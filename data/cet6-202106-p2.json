@@ -1624,34 +1624,34 @@
  },
  "questions": [
   {
-   "prompt": "苏格兰为什么想征收旅游税？",
+   "prompt": "Why does Scotland want to introduce a tourist tax?",
    "options": [
-    "为了让酒店赚更多的钱。",
-    "为了支付游客使用的公共服务，如街道清洁、公交和遗迹维护。",
-    "为了减少来苏格兰的游客数量。",
-    "为了取代市政税。"
+    "To increase hotel profits.",
+    "To pay for public services visitors use, such as street cleaning, transit, and heritage maintenance.",
+    "To cut the number of tourists visiting Scotland.",
+    "To replace the council tax."
    ],
    "answer": 1,
    "explanation": "第一段说税款将交给地方议会，“to pay for the services that visitors use: clean streets, public toilets, buses, and the upkeep of historic sites”。"
   },
   {
-   "prompt": "根据文章，欧洲其他城市征收旅游税的情况如何？",
+   "prompt": "What does the passage say about tourist taxes elsewhere in Europe?",
    "options": [
-    "只有巴黎征收，数额很大。",
-    "巴黎、威尼斯、巴塞罗那等城市已征收，税额很小，游客很少注意到。",
-    "欧洲城市都拒绝征收旅游税。",
-    "欧洲的旅游税只针对本地居民。"
+    "Only Paris charges one, and it is expensive.",
+    "Paris, Venice, and Barcelona already charge small amounts that visitors rarely notice.",
+    "All European cities refuse to charge tourist taxes.",
+    "European tourist taxes apply only to local residents."
    ],
    "answer": 1,
    "explanation": "第二段列举巴黎、威尼斯、巴塞罗那的做法，并说“the tax is small, and few tourists seem to notice it”。"
   },
   {
-   "prompt": "作者对征收旅游税的态度是什么？",
+   "prompt": "What is the author's view of a tourist tax?",
    "options": [
-    "坚决反对，认为会毁掉旅游业。",
-    "认为是一项合理的第一步，能更公平地分担旅游成本。",
-    "认为税收应当越高越好。",
-    "认为只有大城市才需要征税。"
+    "It should be opposed because it will destroy tourism.",
+    "It is a reasonable first step toward sharing tourism costs more fairly.",
+    "It should be as high as possible.",
+    "Only large cities need to charge it."
    ],
    "answer": 1,
    "explanation": "末段说“it is a reasonable first step”，适度的收费能“share the burden more fairly”。"

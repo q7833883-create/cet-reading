@@ -1713,34 +1713,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第二段，全力追逐个人成功的人常常会发生什么？",
+   "prompt": "What often happens to those who put all their energy into personal success, according to paragraph 2?",
    "options": [
-    "他们会失去与曾经最重要朋友的联系，陷入孤独",
-    "他们的事业会立刻失败，一无所有",
-    "他们会搬回故乡，与家人团聚",
-    "他们会变得不再需要任何朋友"
+    "They lose touch with people who once mattered most and become lonely.",
+    "Their careers fail immediately and they lose everything.",
+    "They return to their hometowns and reunite with family.",
+    "They reach a point where they no longer need friends."
    ],
    "answer": 0,
    "explanation": "第二段指出，全力追逐成功的人多年后常常发现已与曾经最重要的朋友失去联系；每个小选择加在一起切断了纽带，对成功的追逐悄悄变成了对孤独的追逐，因此选 A。"
   },
   {
-   "prompt": "根据第三段，美国社会如何看待个人成就与依赖他人？",
+   "prompt": "How does American society regard individual achievement and reliance on others in paragraph 3?",
    "options": [
-    "个人成就被赞美为至高无上的善，依赖他人被视为软弱",
-    "个人成就被认为不重要，依赖他人才受推崇",
-    "社会对两者一视同仁，没有任何偏好",
-    "成功故事总是详细感谢帮助过主人公的每一个人"
+    "It celebrates individual achievement as a supreme good and treats dependence on others as weakness.",
+    "It considers achievement unimportant and celebrates depending on others.",
+    "It values both equally and shows no preference.",
+    "Success stories always thank each person who helped in detail."
    ],
    "answer": 0,
    "explanation": "第三段明确写道，在美国，个人成就被赞美为至高无上的善，而依赖他人则被视为软弱；成功故事很少提到帮助过主人公的人，因此选 A。"
   },
   {
-   "prompt": "从文章末段可以推断出作者主张什么？",
+   "prompt": "What position can be inferred from the final paragraph?",
    "options": [
-    "人们应该放弃一切个人目标，全身心投入集体生活",
-    "应该把友谊本身当作值得投入时间和精力的目标，重建人与人之间的联结",
-    "集体主义已经过时，应该被彻底抛弃",
-    "衡量成功的唯一标准是个人获得了多少财富"
+    "People should give up all personal goals and devote themselves entirely to group life.",
+    "Friendships deserve time and effort in their own right, and people should rebuild their connections.",
+    "Collectivism is obsolete and should be abandoned.",
+    "Personal wealth is the only measure of success."
    ],
    "answer": 1,
    "explanation": "末段呼吁重建联结：不要求放弃目标，而是把友谊本身当作目标；重视人与人纽带的社会比只重视个人胜利的社会更健康，因此选 B。"

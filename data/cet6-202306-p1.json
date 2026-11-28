@@ -1790,34 +1790,34 @@
   },
   "questions": [
     {
-      "prompt": "批评者认为算法对实践判断的最大危险是什么？",
+      "prompt": "What is the greatest threat algorithms pose to practical judgment, according to critics?",
       "options": [
-        "算法给出的答案总是不准确。",
-        "人们可能不再亲自练习判断，人类技能衰退，无人真正理解决定为何做出。",
-        "医生和教师将完全失去工作。",
-        "算法会让人们的决定变得更慢。"
+        "Algorithms always give inaccurate answers.",
+        "People may stop exercising judgment, lose the skill, and no longer understand why decisions are made.",
+        "Doctors and teachers will all lose their jobs.",
+        "Algorithms will make people's decisions slower."
       ],
       "answer": 1,
       "explanation": "第二段写道，危险在于人们可能停止亲自练习判断，机器总做决定时人类技能会衰退，无人真正理解决定为何做出，因此 B 正确。"
     },
     {
-      "prompt": "推荐引擎如何使文化变得更狭窄？",
+      "prompt": "How do recommendation engines narrow people's cultural exposure?",
       "options": [
-        "它删除所有旧内容。",
-        "它只展示与用户过去喜好相似的内容，使人们接触的范围缩小，惊喜变少。",
-        "它强迫用户听不喜欢的音乐。",
-        "它让所有用户看到完全相同的内容。"
+        "They remove all older content.",
+        "They show content like what users already enjoy, leaving fewer surprises and a smaller range of experiences.",
+        "They force people to listen to music they dislike.",
+        "They show every user exactly the same content."
       ],
       "answer": 1,
       "explanation": "第三段写道，推荐引擎展示更多类似内容，人们接触的范围缩小，带来新想法的惊喜变得稀少，因此 B 正确。"
     },
     {
-      "prompt": "作者对算法的总体态度是什么？",
+      "prompt": "What is the author's overall view of algorithms?",
       "options": [
-        "呼吁全面禁止算法。",
-        "认为算法没有任何好处。",
-        "不主张禁止，而是呼吁保持警觉，让技术服务于人的选择而非取代它。",
-        "认为人类应该完全服从算法的决定。"
+        "They should be banned entirely.",
+        "They offer no benefits.",
+        "People should stay alert and make technology serve their own choices.",
+        "People should obey algorithmic decisions without question."
       ],
       "answer": 2,
       "explanation": "最后一段写道，作者不呼吁禁止算法，而是呼吁保持警觉，技术应服务于人的选择而非悄悄取代它，因此 C 正确。"

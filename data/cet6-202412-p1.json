@@ -1657,34 +1657,34 @@
  },
  "questions": [
   {
-   "prompt": "捉迷藏在文中起什么作用？",
+   "prompt": "What role does hide-and-seek play in the passage?",
    "options": [
-    "证明儿童比成年人更害怕黑暗",
-    "作为捕猎的小小演练，在安全情境中练习应对危险",
-    "说明捉迷藏是世界上最古老的游戏",
-    "证明进化使儿童天生喜欢恐怖片"
+    "It proves that children are more afraid of the dark than adults.",
+    "It serves as a small rehearsal for hunting and evasion, allowing children to practice handling danger in safety.",
+    "It shows that hide-and-seek is the world's oldest game.",
+    "It proves that evolution gave children an innate love of horror films."
    ],
    "answer": 1,
    "explanation": "第二段写道，捉迷藏是一次小小的捕猎演练，躲藏者在安全的情境中感受恐惧，大脑在安全环境中练习应对危险。"
   },
   {
-   "prompt": "恐怖片为什么能带来愉悦？",
+   "prompt": "Why can horror films be enjoyable?",
    "options": [
-    "因为观众真的相信怪物会走出屏幕",
-    "因为从紧张到释然的摆动让人感觉良好，还能学会面对恐惧",
-    "因为恐怖片的票价比其他电影便宜",
-    "因为看恐怖片可以提高人的智力"
+    "Viewers actually believe the monsters will come out of the screen.",
+    "The shift from tension to relief feels good and can teach viewers to face fear.",
+    "Horror films cost less than other films.",
+    "Watching horror films increases intelligence."
    ],
    "answer": 1,
    "explanation": "第三段写道，从紧张到释然的摆动感觉很好，它还教给人们一个道理：恐惧可以被面对、被战胜。"
   },
   {
-   "prompt": "根据文章，决定一个人能否享受恐怖片的关键因素是什么？",
+   "prompt": "What determines whether a person can enjoy a horror film, according to the passage?",
    "options": [
-    "这个人的年龄大小",
-    "这个人是否看过足够多的恐怖片",
-    "恐惧是自己选择的还是被迫承受的",
-    "电影院的座位是否舒适"
+    "How old they are.",
+    "Whether they have watched enough horror films.",
+    "Whether they choose to experience the fear or have it imposed on them.",
+    "Whether the cinema seats are comfortable."
    ],
    "answer": 2,
    "explanation": "第四段指出，关键因素是选择：自己选择的恐惧感觉像游戏，被迫承受的恐惧感觉像伤害。"

@@ -1657,34 +1657,34 @@
   },
   "questions": [
     {
-      "prompt": "什么是“以工作为基础的自尊”？",
+      "prompt": "What does work-based self-esteem mean?",
       "options": [
-        "用工作中的成就来衡量自身价值的习惯。",
-        "只在工作时才感到自信。",
-        "认为工作毫无价值的态度。",
-        "把工资高低作为唯一成功标准。"
+        "A habit of judging one's worth by achievements at work.",
+        "Feeling confident only while working.",
+        "The belief that work has no value.",
+        "Treating pay as the only measure of success."
       ],
       "answer": 0,
       "explanation": "第一段写道，心理学家称之为 work-based self-esteem，即用工作中的成就衡量自身价值的习惯，因此 A 正确。"
     },
     {
-      "prompt": "研究发现，这类员工面对批评时有什么表现？",
+      "prompt": "How did employees with work-based self-esteem respond to criticism in the study?",
       "options": [
-        "他们完全不在乎批评。",
-        "他们比同事焦虑得多，工作时间更长、睡眠更少，难以放松。",
-        "他们立刻辞职换工作。",
-        "他们的表现反而变得更好。"
+        "They did not care about it at all.",
+        "They felt much more anxious, worked longer, slept less, and struggled to relax.",
+        "They quit at once and found different jobs.",
+        "Their performance improved in response."
       ],
       "answer": 1,
       "explanation": "第三段写道，这类员工对批评的反应比同事焦虑得多，工作时间更长、睡眠更少，即使在家也难以放松，因此 B 正确。"
     },
     {
-      "prompt": "作者认为应该如何对待工作与自我价值的关系？",
+      "prompt": "What relationship between work and self-worth does the author recommend?",
       "options": [
-        "工作应该是自我价值的唯一来源。",
-        "应该彻底放弃雄心，不再追求工作成就。",
-        "要保持平衡：让工作重要，但不让它决定你是谁，同时建立家庭、友谊、健康等多方面的价值基础。",
-        "自尊高的人在工作中表现一定更差。"
+        "Work should be the only source of self-worth.",
+        "People should give up ambition and stop pursuing achievements at work.",
+        "Work can matter alongside family, friendship, health, and other sources of self-worth.",
+        "People with high self-esteem must perform worse at work."
       ],
       "answer": 2,
       "explanation": "第四段和最后一段写道，应为自尊建立更广泛的基础，让工作成为一根支柱而非全部，并保持平衡，因此 C 正确。"

@@ -1608,34 +1608,34 @@
   },
   "questions": [
     {
-      "prompt": "研究表明，自然拼读法有什么优势？",
+      "prompt": "What advantage does research attribute to phonics?",
       "options": [
-        "它能让孩子靠猜测读出生词。",
-        "它给初学者一个可靠的工具，孩子读得更准确，优势持续多年。",
-        "它比沉浸式教学更能培养阅读兴趣。",
-        "它不需要教师接受任何培训。"
+        "It lets children decode unfamiliar words by guessing.",
+        "It gives beginners a reliable tool, improves reading accuracy, and offers benefits that last for years.",
+        "It inspires a greater love of reading than immersion instruction.",
+        "It requires no training for teachers."
       ],
       "answer": 1,
       "explanation": "第二段写道，清晰教授字母发音给初学者可靠的工具，孩子读得更准确，优势持续多年，因此 B 正确。"
     },
     {
-      "prompt": "为什么许多课堂仍不采用拼读法？",
+      "prompt": "Why do many classrooms still avoid phonics?",
       "options": [
-        "因为拼读法已被证明无效。",
-        "因为接受沉浸式教学训练的教师被告知拼读会扼杀孩子对书的热爱。",
-        "因为拼读法成本太高。",
-        "因为家长反对拼读法。"
+        "It has been shown to be ineffective.",
+        "Teachers trained in immersion were told that phonics would undermine children's love of books.",
+        "It costs too much.",
+        "Parents object to it."
       ],
       "answer": 1,
       "explanation": "第三段写道，接受沉浸式教学训练的教师被告知拼读会扼杀孩子对书的热爱，因此 B 正确。"
     },
     {
-      "prompt": "密西西比州的例子说明了什么？",
+      "prompt": "What does the example of Mississippi show?",
       "options": [
-        "富裕的州阅读成绩必然更好。",
-        "遵循科学方法教学后，长期垫底的州几年内阅读成绩大幅上升，超过几个更富裕的州。",
-        "通过法律强制教学没有效果。",
-        "落后的孩子应该直接升年级。"
+        "Wealthy states inevitably achieve better reading scores.",
+        "A state long near the bottom improved its reading results in a few years with evidence-based teaching and overtook several wealthier states.",
+        "Requiring a teaching method by law is ineffective.",
+        "Students who fall behind should skip a grade."
       ],
       "answer": 1,
       "explanation": "第四段写道，密西西比州 2013 年立法按科学方法教阅读，几年内四年级阅读成绩大幅上升，超过几个更富裕的州，因此 B 正确。"

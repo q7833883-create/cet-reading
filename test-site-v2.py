@@ -4,11 +4,17 @@
 Covers: daily still works, papers list + filters, open paper, quiz on a
 paper, level-switch counterpart, back button, vocab label, progress.
 """
+import os
 import sys
-from patchright.sync_api import sync_playwright
+from pathlib import Path
 
-URL = "file:///home/hatch/workspace/cet-reading/site.html"
-CHROME = "/home/hatch/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome"
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:
+    from patchright.sync_api import sync_playwright
+
+URL = Path(__file__).resolve().with_name("index.html").as_uri()
+CHROME = os.environ.get("CHROMIUM_EXECUTABLE")
 
 results = []
 
@@ -42,6 +48,11 @@ with sync_playwright() as p:
     check("session filters = 3", page.locator("#filter-session button").count() == 3)
     n_all = page.locator(".paper-item").count()
     check("CET-4 papers list = 22", n_all == 22, f"{n_all} items")
+    source_urls = page.locator(".paper-item a.paper-open").evaluate_all(
+        "links => links.map(link => link.href)"
+    )
+    check("each CET-4 passage has a distinct original exam link",
+          len(set(source_urls)) == 22 and all("/cet4/sections/" in url for url in source_urls))
     # filter year 2021 -> 4 items (2 sessions x 2 passages)
     page.locator("#filter-year button", has_text="2021年").click()
     page.wait_for_timeout(300)
@@ -64,7 +75,7 @@ with sync_playwright() as p:
     page.wait_for_timeout(300)
 
     # --- open first paper (CET-4 2021-06 P1) ---
-    page.locator(".paper-item").first.click()
+    page.locator(".paper-item .paper-practice").first.click()
     page.wait_for_timeout(500)
     title = (page.text_content("h2.title") or "").strip()
     check("paper opens (CET-4 2021-06 P1)", title == "Learning by Making Things", title)
@@ -72,6 +83,8 @@ with sync_playwright() as p:
     check("paper meta shows session+passage", "2021年6月" in meta and "Passage 1" in meta, meta)
     check("back button visible in paper view", page.locator("#back-to-papers").is_visible())
     check("daystrip hidden in paper view", not page.locator("#daystrip").is_visible())
+    check("practice question stems and options are marked as English",
+          page.locator('#quiz .prompt[lang="en"], #quiz .opt[lang="en"]').count() == 15)
     # word click in paper
     page.locator(".w").first.click()
     page.wait_for_timeout(400)
@@ -111,6 +124,11 @@ with sync_playwright() as p:
     # CET-6 list shows 22 papers too
     n6 = page.locator(".paper-item").count()
     check("CET-6 papers list = 22", n6 == 22, f"{n6} items")
+    source_urls = page.locator(".paper-item a.paper-open").evaluate_all(
+        "links => links.map(link => link.href)"
+    )
+    check("each CET-6 passage has a distinct original exam link",
+          len(set(source_urls)) == 22 and all("/cet6/sections/" in url for url in source_urls))
     # vocab book label for paper word
     page.locator("#nav-vocab").click()
     page.wait_for_timeout(400)

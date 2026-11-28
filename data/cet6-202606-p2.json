@@ -1622,34 +1622,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第二段，跨国公司大规模转移利润的主要原因是什么？",
+   "prompt": "What is the main reason companies shift large amounts of profit, according to paragraph 2?",
    "options": [
-    "避税天堂与普通国家之间的税率差距太大，转移利润比缴税划算得多",
-    "跨国公司的利润在 2019 年突然大幅下降",
-    "大多数国家已经取消了企业税",
-    "转移利润是唯一合法的经营方式"
+    "The tax-rate gap between havens and other countries makes shifting profits much cheaper than paying local taxes.",
+    "Multinational profits suddenly fell sharply in 2019.",
+    "Most countries have already abolished corporate taxes.",
+    "Shifting profits is the only legal way to operate."
    ],
    "answer": 0,
    "explanation": "第二段指出，主要原因很简单：避税天堂与普通国家之间的税率差距太大，转移利润比在国内缴税划算得多，因此选 A。"
   },
   {
-   "prompt": "根据第四段，为什么二十国集团计划未能兑现？",
+   "prompt": "Why did the G20 plan fall short, according to paragraph 4?",
    "options": [
-    "协议留下了漏洞，且执行依赖于从该体系中受益的国家",
-    "所有国家都拒绝签署该协议",
-    "跨国公司已经全部倒闭，不再产生利润",
-    "全球最低税率已经被证明完全无效"
+    "The agreement left loopholes and depended on countries that benefited from the system to enforce it.",
+    "Every country refused to sign it.",
+    "All multinational companies went bankrupt and stopped making profits.",
+    "A global minimum tax rate was proved completely ineffective."
    ],
    "answer": 0,
    "explanation": "第四段指出两个原因：协议留下了漏洞，公司可通过子公司链转移利润；执行依赖于从该体系受益的国家，这些国家没有配合的动力，因此选 A。"
   },
   {
-   "prompt": "从文章末段可以推断出什么？",
+   "prompt": "What can be inferred from the final paragraph?",
    "options": [
-    "如果不采取更有力的行动，利润转移很可能继续增长",
-    "避税天堂已经彻底消失，不再是问题",
-    "全球最低税率一旦实施就一定能立即见效",
-    "发展中国家不再需要企业税来资助学校和医院"
+    "Without stronger action, profit shifting will likely continue to grow.",
+    "Tax havens have disappeared and no longer pose a problem.",
+    "A global minimum tax rate is guaranteed to work immediately.",
+    "Developing countries no longer need corporate tax revenue for schools and hospitals."
    ],
    "answer": 0,
    "explanation": "末段指出，最近的趋势几乎没有给人安慰：如果不采取更有力的行动，利润转移很可能继续增长，账单也将继续增加，因此选 A。"

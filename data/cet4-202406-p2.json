@@ -1466,34 +1466,34 @@
  },
  "questions": [
   {
-   "prompt": "关于衰老的大脑，新研究得出了什么结论？",
+   "prompt": "What did the new research find about the aging brain?",
    "options": [
-    "大脑在七十岁后就完全停止变化",
-    "成年大脑终身保持改变自身的能力",
-    "记忆衰退是衰老中无法改变的部分",
-    "学习新技能只对年轻人大脑有效"
+    "It stops changing completely after age seventy.",
+    "The adult brain retains the ability to change throughout life.",
+    "Age-related memory decline cannot be influenced.",
+    "Learning new skills benefits only young brains."
    ],
    "answer": 1,
    "explanation": "第一段指出，成年大脑终身保持改变自身的能力，在七十、八十甚至九十岁时仍能形成神经细胞之间的新连接。"
   },
   {
-   "prompt": "玛尔塔学钢琴一年后发生了什么变化？",
+   "prompt": "What changed after Marta had studied piano for a year?",
    "options": [
-    "她成为了一名职业钢琴家",
-    "她能凭记忆弹奏短曲，记忆测试得分明显提高",
-    "她放弃了钢琴，转而学习绘画",
-    "她的手指再也不会按错琴键"
+    "She became a professional pianist.",
+    "She could play short pieces from memory and scored much better on a memory test.",
+    "She gave up piano to study painting.",
+    "She never hit a wrong note again."
    ],
    "answer": 1,
    "explanation": "第二段写道，经过一年练习，她能够凭记忆弹奏短曲，当地诊所的测试显示她的记忆得分有了明显提高。"
   },
   {
-   "prompt": "从全文可以推断出什么？",
+   "prompt": "What can be inferred from the passage?",
    "options": [
-    "老年人学习新技能纯粹是为了打发时间",
-    "年龄越大，学习新技能的收获就越小",
-    "坚持学习有助于保持记忆敏锐并降低晚年记忆疾病的风险",
-    "大脑可塑性只存在于童年时期"
+    "Older adults learn new skills only to pass the time.",
+    "The older someone is, the less they gain from learning new skills.",
+    "Continued learning can help keep memory sharp and reduce the risk of memory disorders later in life.",
+    "The brain can adapt only during childhood."
    ],
    "answer": 2,
    "explanation": "最后一段指出，规律的脑力锻炼可以让记忆保持敏锐，一些研究还把它与晚年记忆疾病风险的降低联系起来。"

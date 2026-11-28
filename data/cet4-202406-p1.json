@@ -1459,34 +1459,34 @@
  },
  "questions": [
   {
-   "prompt": "莉娜小时候形成了怎样的信念？",
+   "prompt": "What belief did Lena develop as a child?",
    "options": [
-    "爱必须通过取悦他人来赢得",
-    "只有成绩优秀才能得到父母的爱",
-    "安静的孩子更容易被忽视",
-    "向别人提要求是一种自私的行为"
+    "Love had to be earned by pleasing other people.",
+    "Only excellent grades could earn her parents' love.",
+    "Quiet children were easier to overlook.",
+    "Asking anyone for anything was selfish."
    ],
    "answer": 0,
    "explanation": "第二段写道，她逐渐相信了一条简单的规则：love must be earned by pleasing others，即爱必须通过取悦他人来赢得。"
   },
   {
-   "prompt": "莉娜的身体发出了哪些警告？",
+   "prompt": "What warning signs did Lena notice in her body?",
    "options": [
-    "体重下降和视力模糊",
-    "头痛、睡眠差和持续的压力感",
-    "食欲大增和经常感冒",
-    "记忆力衰退和关节疼痛"
+    "Weight loss and blurred vision.",
+    "Headaches, poor sleep, and persistent stress.",
+    "Increased appetite and frequent colds.",
+    "Memory loss and joint pain."
    ],
    "answer": 1,
    "explanation": "第三段明确列出身体的警告：headaches, poor sleep, and a constant feeling of stress，即头痛、睡眠差和持续的压力感。"
   },
   {
-   "prompt": "从全文可以推断出什么？",
+   "prompt": "What can be inferred from the passage?",
    "options": [
-    "帮助别人本身就是一种错误",
-    "真正的朋友只在你顺从时才会留下",
-    "学会自我认可才能让人更强大、自信和快乐",
-    "衡量自我价值的唯一标准是工作成就"
+    "Helping other people is inherently wrong.",
+    "True friends stay only while you do what they want.",
+    "Learning to approve of yourself can make you stronger, more confident, and happier.",
+    "Career success is the only measure of self-worth."
    ],
    "answer": 2,
    "explanation": "最后一段写道，莉娜不再用别人的赞扬衡量自己的价值，感到更强大、更平静、更快乐，因为她的价值来自她自己的认可，这正是全文的主旨。"

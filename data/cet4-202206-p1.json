@@ -1277,34 +1277,34 @@
  },
  "questions": [
   {
-   "prompt": "学生在网课中缺乏学习动力的表现是什么？",
+   "prompt": "How does students' lack of motivation show up in online classes?",
    "options": [
-    "他们不喜欢穿睡衣上课。",
-    "摄像头关闭、无人注视时注意力容易走神。",
-    "他们觉得线上课程太难了。",
-    "他们不愿意使用电脑和手机。"
+    "They dislike attending class in their pajamas.",
+    "They easily lose focus when their cameras are off and no one is watching.",
+    "They think online courses are too difficult.",
+    "They refuse to use computers and phones."
    ],
    "answer": 1,
    "explanation": "第一段说线上学习时“With cameras off and nobody watching, it was easy to let the mind wander”，即注意力容易走神。"
   },
   {
-   "prompt": "根据文章，学生的作业出现了什么问题？",
+   "prompt": "What problem with assignments does the passage describe?",
    "options": [
-    "作业量太少，学生很快就做完了。",
-    "学生匆忙应付或抄袭答案，老师看不出谁感到困惑。",
-    "老师布置的作业都超出了学生的能力。",
-    "学生都拒绝交作业。"
+    "There is so little homework that students finish it quickly.",
+    "Students rush or copy answers, so teachers cannot tell who is confused.",
+    "Assignments are always beyond students' abilities.",
+    "Students refuse to hand in any assignments."
    ],
    "answer": 1,
    "explanation": "第二段说学生“rushed through assignments just to finish them, or copied answers from classmates”，老师“could not see who was confused”。"
   },
   {
-   "prompt": "作者对网课的主要观点是什么？",
+   "prompt": "What is the author's main view of online classes?",
    "options": [
-    "网课应当完全取代传统课堂。",
-    "网课重速度和便利、轻批判性思维，只能辅助教学，不能取代真实课堂。",
-    "网课对学习毫无帮助，应当被取消。",
-    "只要有短视频和测验，网课就和课堂一样好。"
+    "They should completely replace traditional classrooms.",
+    "Their emphasis on speed and convenience can crowd out critical thinking, so they should supplement classroom teaching.",
+    "They offer no learning benefits and should be abolished.",
+    "Short videos and quizzes make them just as good as classroom lessons."
    ],
    "answer": 1,
    "explanation": "第三段指出网课奖励速度和便利而非深入思考，第四段说工具应当“support teaching, not replace it”，教育的中心是师生间的实时交流。"

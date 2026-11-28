@@ -1790,34 +1790,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第二段，黑人学生在高等教育方面面临什么处境？",
+   "prompt": "What obstacle do Black students face in higher education, according to paragraph 2?",
    "options": [
-    "他们进入一流大学的机会仍远低于背景相似的白人学生",
-    "他们完成高中的比例在过去二十年里没有任何进步",
-    "他们支付的大学学费比白人学生低得多",
-    "他们大多数都能轻松进入一流大学"
+    "They are still much less likely to enter elite universities than white students with similar backgrounds.",
+    "Their high school completion rate has not improved in twenty years.",
+    "They pay much lower university fees than white students do.",
+    "Most can enter top universities with ease."
    ],
    "answer": 0,
    "explanation": "第二段指出，黑人学生完成高中取得了进步，但进入一流大学的机会仍远低于背景相似的白人学生，原因包括学校资金少、教师流失、学费上涨，因此选 A。"
   },
   {
-   "prompt": "根据第三段，大多数美国人对国家现状持什么看法？",
+   "prompt": "How do most Americans view the state of the country, according to paragraph 3?",
    "options": [
-    "国家已经分裂，正在朝着错误的方向前进",
-    "国家已经完全实现了平等，不再有问题",
-    "市场 alone 已经弥合了所有差距",
-    "所有美国人都对解决办法达成了共识"
+    "The country is divided and moving in the wrong direction.",
+    "It has achieved full equality and has no remaining problems.",
+    "The market has already closed every gap on its own.",
+    "Americans all agree on how to solve the problems."
    ],
    "answer": 0,
    "explanation": "第三段写道，当被问及国家现状时，多数人说国家已经分裂，正在朝着错误的方向前进；但对解决办法并无共识，因此选 A。"
   },
   {
-   "prompt": "根据第四段，作者认为弥合分歧需要什么？",
+   "prompt": "What does the author say it takes to bridge divisions in paragraph 4?",
    "options": [
-    "等待市场自动解决问题",
-    "学校、雇主、政府各尽其责，公民共同努力",
-    "出台一部法律就能彻底完成这项工作",
-    "让每个人只关注自己的经历"
+    "Waiting for the market to solve them on its own.",
+    "Schools, employers, and government doing their part, along with citizens working together.",
+    "Passing a single law that completes the work.",
+    "Having everyone focus only on their own experiences."
    ],
    "answer": 1,
    "explanation": "第四段指出，弥合分歧需要共同努力——学校、雇主和政府各尽其责，普通公民愿意倾听与自己不同的经历；没有任何一部法律能单独完成这项工作，因此选 B。"

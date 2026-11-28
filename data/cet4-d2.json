@@ -853,34 +853,34 @@
   },
   "questions": [
     {
-      "prompt": "治理工程与哪项活动有关？",
+      "prompt": "What event was the cleanup project connected with?",
       "options": [
-        "一场在巴黎举行的青少年游泳比赛",
-        "2024 年奥运会",
-        "一次欧洲水质监测会议",
-        "塞纳河上的年度船展"
+        "A youth swimming competition in Paris.",
+        "The 2024 Olympic Games.",
+        "A European conference on water monitoring.",
+        "An annual boat show on the Seine."
       ],
       "answer": 1,
       "explanation": "第二段明确写道“The work was linked to the 2024 Olympics”，接着说明当时有运动员在河中比赛。"
     },
     {
-      "prompt": "哪项最能概括本文？",
+      "prompt": "Which statement best summarizes the passage?",
       "options": [
-        "巴黎主要靠限制船只来改善市民健康。",
-        "居民的反对导致巴黎取消了河中游泳项目。",
-        "塞纳河经过污染治理后向公众有限度地恢复开放游泳。",
-        "塞纳河目前主要作为竞技体育场地使用。"
+        "Paris improved public health mainly by restricting boat traffic.",
+        "Residents' objections led Paris to cancel river swimming.",
+        "After cleanup efforts, parts of the Seine reopened to public swimming.",
+        "The Seine is now used mainly for competitive sports."
       ],
       "answer": 2,
       "explanation": "第一段交代三处游泳点开放，第二段介绍先前的“cleanup project”，最后一段指出“only in the designated areas”，共同说明恢复开放有范围限制。"
     },
     {
-      "prompt": "从第三段可以推断出什么？",
+      "prompt": "What can be inferred from paragraph 3?",
       "options": [
-        "官方开放部分河段后，仍有人对河水的清洁程度有所顾虑。",
-        "所有观看者最终都下了水。",
-        "巴黎已经停止使用塞纳河通航。",
-        "市政府会把整条河划为游泳区。"
+        "Some people still questioned the water's cleanliness after parts of the river reopened.",
+        "All the spectators eventually entered the water.",
+        "Paris no longer allows boats to use the Seine.",
+        "The city plans to turn the entire river into a swimming area."
       ],
       "answer": 0,
       "explanation": "第三段写道“he would wait until the river looked cleaner”，表明这名居民觉得还要等河水看起来更干净才愿意下水。"

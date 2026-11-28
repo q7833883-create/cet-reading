@@ -1133,34 +1133,34 @@
   },
   "questions": [
     {
-      "prompt": "展签为什么请参观者顺着一根线观察？",
+      "prompt": "Why did the label ask visitors to follow a single thread?",
       "options": [
-        "帮助他们确认这块布最初是谁织的。",
-        "用一项具体任务引导他们仔细观察。",
-        "说明这件纺织品为何被移到另一个展厅。",
-        "解释那幅挂毯为什么出名。"
+        "To help them identify who originally wove the fabric.",
+        "To guide their close observation with a specific task.",
+        "To explain why the textile had been moved to another gallery.",
+        "To explain why the tapestry was famous."
       ],
       "answer": 1,
       "explanation": "第二段写展签“asked them to trace a thread”，有些参观者顺着线发现了修补痕迹。段末说明这项任务让“looking closely feel worthwhile”，因此目的是引导细看。"
     },
     {
-      "prompt": "从放大投影的例子可以推断出什么？",
+      "prompt": "What can be inferred from the example of the enlarged projection?",
       "options": [
-        "放大的图像让展出原件变得没有必要。",
-        "身边没有其他人时，参观者通常更能集中注意力。",
-        "使用投影的展览更需要关注参观人数。",
-        "其他参观者若能引导人们留意细节，就能加深彼此的观展体验。"
+        "Enlarged images make it unnecessary to display the original.",
+        "Visitors usually concentrate better when no one else is nearby.",
+        "Exhibitions with projections need to pay more attention to visitor numbers.",
+        "Other visitors can deepen one another's experience by drawing attention to details."
       ],
       "answer": 3,
       "explanation": "末段说参观者“pointed out details to one another”，还明确指出“the presence of other people helped sustain attention”，可见相互提示可以帮助大家持续观察，获得更深入的观展体验。"
     },
     {
-      "prompt": "最后一句中的 “room” 最接近哪一含义？",
+      "prompt": "What does “room” most nearly mean in the final sentence?",
       "options": [
-        "仔细观看并重新审视第一印象的机会。",
-        "专门陈列较小纺织品的独立展厅。",
-        "主展品附近的一个排队位置。",
-        "用于投影图像的一片更大的墙面。"
+        "An opportunity to look closely and reconsider a first impression.",
+        "A separate gallery for displaying smaller textiles.",
+        "A place in the queue near the main exhibit.",
+        "A larger wall surface for the projected images."
       ],
       "answer": 0,
       "explanation": "末句将“room”具体说明为能“notice something that alters their first impression”。此处强调参观者有机会细看并修正初步印象，实体展厅只是文章中的场景。"

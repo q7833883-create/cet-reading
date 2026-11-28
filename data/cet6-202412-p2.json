@@ -1643,34 +1643,34 @@
  },
  "questions": [
   {
-   "prompt": "文中所说的“网红脸”有什么特征？",
+   "prompt": "What features characterize the face popular among influencers?",
    "options": [
-    "圆脸、小眼睛和雀斑",
-    "丰满的嘴唇、棱角分明的颧骨、光滑的皮肤和大眼睛",
-    "高鼻梁、单眼皮和深色皮肤",
-    "宽下颌、薄嘴唇和小鼻子"
+    "A round face, small eyes, and freckles.",
+    "Full lips, pronounced cheekbones, smooth skin, and large eyes.",
+    "A high nose bridge, single eyelids, and dark skin.",
+    "A broad jaw, thin lips, and a small nose."
    ],
    "answer": 1,
    "explanation": "第一段写道，获胜的那张脸是 full lips, sharp cheekbones, smooth skin, and large eyes，即丰满的嘴唇、棱角分明的颧骨、光滑的皮肤和大眼睛。"
   },
   {
-   "prompt": "滤镜和修图带来了什么后果？",
+   "prompt": "What is one consequence of filters and photo editing?",
    "options": [
-    "青少年自尊降低，有人拿着滤镜照片去诊所要求整成同一张脸",
-    "所有用户都放弃了社交媒体",
-    "品牌停止与网红合作",
-    "滤镜让每个人的长相都变得完全相同"
+    "Teenagers' self-esteem declines, and some people bring filtered pictures to clinics asking for the same face.",
+    "Every user abandons social media.",
+    "Brands stop working with influencers.",
+    "Filters make everyone's actual face identical."
    ],
    "answer": 0,
    "explanation": "第三段写道，研究把大量使用修图照片与自尊降低联系起来，一些诊所报告说年轻患者带着滤镜照片来要求整成同一张脸。"
   },
   {
-   "prompt": "作者认为出路是什么？",
+   "prompt": "What way forward does the author propose?",
    "options": [
-    "彻底禁止所有社交媒体平台",
-    "看清标准是软件制造的风格而非自然法则，让多种面孔共同制定标准",
-    "要求每个人都接受整形手术",
-    "让算法只推荐精致的面孔"
+    "Ban all social media platforms.",
+    "Recognize that software created the style and let a wider variety of faces shape beauty standards.",
+    "Require everyone to have cosmetic surgery.",
+    "Make algorithms promote only highly polished faces."
    ],
    "answer": 1,
    "explanation": "最后一段指出，出路始于看清这个标准的本质：它是由软件制造的一种风格，而不是自然法则；任务是让许多张脸、而不是一张脸来制定标准。"

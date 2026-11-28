@@ -1221,34 +1221,34 @@
  },
  "questions": [
   {
-   "prompt": "居家办公后，员工的哪些开支增加了？",
+   "prompt": "Which expenses increased when employees worked from home?",
    "options": [
-    "午餐和交通费用。",
-    "取暖、照明、网络、电费以及桌椅等费用。",
-    "孩子的学费和医疗费用。",
-    "公司的租金和办公设备费用。"
+    "Lunch and transportation costs.",
+    "Heating, lighting, internet, electricity, and furniture costs.",
+    "Children's tuition and healthcare costs.",
+    "Company rent and office equipment costs."
    ],
    "answer": 1,
    "explanation": "第二段说员工在家要支付“heat, light, and internet”，还要自购桌椅、支付更高的电费。"
   },
   {
-   "prompt": "文中曼彻斯特那位母亲的例子说明了什么？",
+   "prompt": "What does the example of the mother in Manchester illustrate?",
    "options": [
-    "她通过居家办公挣到了更多的钱。",
-    "公司省下的租金远超她增加的开支，对她而言像一次未经同意的降薪。",
-    "她不喜欢居家办公，想要回到办公室。",
-    "她的雇主已经全额报销了她的家庭开支。"
+    "She earned more by working from home.",
+    "Her employer saved far more in rent than her costs rose, and the change felt like a pay cut she had not agreed to.",
+    "She disliked working from home and wanted to return to the office.",
+    "Her employer reimbursed all her household expenses."
    ],
    "answer": 1,
    "explanation": "第二段写道她的账单每月增加约 60 英镑，而雇主省下的租金“far more than that”，她感到“like a pay cut she had never agreed to”。"
   },
   {
-   "prompt": "作者对居家办公的态度是什么？",
+   "prompt": "How does the author view working from home?",
    "options": [
-    "应当取消居家办公，让所有人回办公室。",
-    "居家办公可以继续，但雇主应当分担成本、分享节省。",
-    "居家办公只对公司有利，对员工毫无好处。",
-    "员工应当无偿承担全部居家办公成本。"
+    "It should end and everyone should return to the office.",
+    "It can continue if employers share the costs and the savings.",
+    "It benefits companies and offers employees nothing.",
+    "Employees should cover all the costs without compensation."
    ],
    "answer": 1,
    "explanation": "第四段说“Remote work can last, but only if the savings are shared”，雇主支付自己的一份才是公平的做法。"

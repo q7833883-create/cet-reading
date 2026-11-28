@@ -1459,34 +1459,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第二段，渔民的例子说明了什么？",
+   "prompt": "What does the example of the fishers illustrate in paragraph 2?",
    "options": [
-    "自私行为带来快速回报，而合作带来持久回报",
-    "渔民比其他职业的人更自私",
-    "湖里的鱼迟早会被捞空，无法避免",
-    "限制捕捞量会让渔民立刻赚到更多钱"
+    "Selfish behavior offers quick rewards, while cooperation offers lasting ones.",
+    "Fishers are more selfish than people in other occupations.",
+    "The fish in the lake will inevitably run out.",
+    "Catch limits immediately increase fishers' earnings."
    ],
    "answer": 0,
    "explanation": "第二段用渔民共用湖泊的例子说明：多捞者今天赚得更多，但人人都这样湖就会空；限制捕捞则能让湖年年鱼满，即自私带来快速回报、合作带来持久回报，因此选 A。"
   },
   {
-   "prompt": "根据第三段，双生子研究发现了什么？",
+   "prompt": "What did the twin study in paragraph 3 find?",
    "options": [
-    "同卵双胞胎在分享游戏中的表现比其他双胞胎更相似",
-    "双胞胎都比独生子女更慷慨",
-    "基因对人的行为没有任何影响",
-    "某一个基因决定了一个人是否善良"
+    "Identical twins behaved more similarly in a sharing game than other twins did.",
+    "Twins are more generous than only children.",
+    "Genes have no influence on human behavior.",
+    "A single gene determines whether someone is kind."
    ],
    "answer": 0,
    "explanation": "第三段指出，玩分享游戏时，同卵双胞胎的表现比其他双胞胎更相似，这表明慷慨与自私行为都有基因根源；文中还强调没有任何单一基因能决定此事，因此选 A。"
   },
   {
-   "prompt": "从文章末段可以推断出什么？",
+   "prompt": "What can be inferred from the final paragraph?",
    "options": [
-    "人的善良或自私完全由基因决定，环境毫无作用",
-    "合作的愿望根植于人性，并可被周围环境强化",
-    "在骗子中间长大的孩子注定会成为骗子",
-    "自私是一种失败，应该被彻底消除"
+    "Kindness and selfishness are determined entirely by genes.",
+    "The impulse to cooperate is rooted in human nature and can be reinforced by one's surroundings.",
+    "Children raised around cheaters are destined to cheat.",
+    "Selfishness is a failing that should be eliminated entirely."
    ],
    "answer": 1,
    "explanation": "末段说，合作帮助祖先生存下来，所以合作的愿望写进了人性，并且可以被周围的世界强化；同时经历可以把平衡推向任何一方，因此选 B。"

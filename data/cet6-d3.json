@@ -1182,34 +1182,34 @@
   },
   "questions": [
     {
-      "prompt": "一些店主为什么反对改善市场附近的排水？",
+      "prompt": "Why did some shopkeepers oppose improving drainage near the market?",
       "options": [
-        "他们认为市场已经有足够的排水设施。",
-        "他们把预计积水较浅误解为受淹的可能性较低。",
-        "他们以为新排水设施会阻断公交线路。",
-        "他们认为应该先加高河畔防洪墙。"
+        "They thought the market already had enough drainage.",
+        "They mistook shallow predicted flooding for a low chance of flooding.",
+        "They believed new drains would block bus routes.",
+        "They thought the riverside flood wall should be raised first."
       ],
       "answer": 1,
       "explanation": "第一段说居民以为颜色表示“where flooding was most likely”，接着说店主因为市场的“predicted water depth was modest”而反对拨款。他们把积水深度误当成了受淹可能性。"
     },
     {
-      "prompt": "区议会为什么优先改善通往住宅区的线路沿线排水？",
+      "prompt": "Why did the council prioritize drainage along the route to the housing estate?",
       "options": [
-        "地图显示那里预计积水最深。",
-        "区议会希望扩大住宅区的公交覆盖面。",
-        "店主指出这里比市场更常受淹。",
-        "即便积水很浅，也可能切断居民通往唯一一条有公交服务的道路的通道。"
+        "The map predicted the deepest flooding there.",
+        "The council wanted to extend bus service to the estate.",
+        "Shopkeepers said it flooded more often than the market.",
+        "Even shallow water could cut residents off from the only road with bus service."
       ],
       "answer": 3,
       "explanation": "第二段说“even shallow flooding could isolate a large housing complex”，并指出积水会阻断通往唯一一条有公交服务的道路的通道。这解释了区议会为何调整拨款顺序。"
     },
     {
-      "prompt": "这一事例主要说明了什么？",
+      "prompt": "What does this case mainly illustrate?",
       "options": [
-        "让公众看懂风险指标并联系自身经历，有助于改善决策。",
-        "准确的预测应尽可能把所有风险合成一个指标。",
-        "在有专业预测的情况下，居民的经验对防洪决策作用有限。",
-        "防洪项目应依据积水深度确定拨款顺序。"
+        "Decisions improve when people understand risk measures and relate them to their own experience.",
+        "Accurate forecasts should combine as many risks as possible into one measure.",
+        "Residents' experience is of little value when experts can forecast floods.",
+        "Flood-control funding should be allocated according to water depth alone."
       ],
       "answer": 0,
       "explanation": "第三段指出地图原本就准确，改变的是居民能否“connect the information with decisions that affected them”。第二次会议区分了深度与频率，也让居民说明实际出行需要，因此帮助区议会改善了决策。"

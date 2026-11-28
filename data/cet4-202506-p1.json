@@ -1438,34 +1438,34 @@
  },
  "questions": [
   {
-   "prompt": "生活在舒适栖息地的大熊猫有什么行为特点？",
+   "prompt": "How do giant pandas behave in comfortable habitats?",
    "options": [
-    "它们经常长途迁徙寻找新配偶",
-    "它们几乎从不离开出生的山谷",
-    "它们会主动攻击其他群体的大熊猫",
-    "它们每年都会换一个山谷生活"
+    "They often travel long distances to find new mates.",
+    "They rarely leave the valleys where they were born.",
+    "They actively attack pandas from other groups.",
+    "They move to a different valley every year."
    ],
    "answer": 1,
    "explanation": "第一段写道，大熊猫很少离开出生的山谷；第二段也指出，最富足山谷里的大熊猫几乎从不搬家。"
   },
   {
-   "prompt": "金凤花原则（Goldilocks 原则）指的是什么？",
+   "prompt": "What does the Goldilocks principle mean in this passage?",
    "options": [
-    "栖息地越富足，大熊猫繁殖越快",
-    "家园既不太好也不太差，适度才最有利于大熊猫外出活动",
-    "大熊猫应该生活在完全没有天敌的地方",
-    "保护区越大，大熊猫的基因就越多"
+    "The richer a habitat is, the faster pandas reproduce.",
+    "Conditions that are neither too comfortable nor too harsh are most likely to encourage pandas to move.",
+    "Pandas should live somewhere without any predators.",
+    "Larger reserves give individual pandas more genes."
    ],
    "answer": 1,
    "explanation": "第三段解释说，金凤花原则是 not too good, not too bad，即家园既不太好也不太差；食物刚刚够吃时，大熊猫必须外出觅食，从而遇到其他群体的配偶。"
   },
   {
-   "prompt": "这项研究对大熊猫保护工作有什么启示？",
+   "prompt": "What does the research suggest for panda conservation?",
    "options": [
-    "应该把所有保护区都变成食物最丰富的乐园",
-    "应该把大熊猫全部迁往贫瘠的山谷",
-    "不应只追求完美的栖息地，绿色廊道和适度不适有助于基因交流",
-    "大熊猫的基因多样性已经无法挽回"
+    "Every reserve should offer the greatest possible abundance of food.",
+    "All pandas should be moved to barren valleys.",
+    "Habitat corridors and a degree of discomfort can encourage genetic exchange.",
+    "The loss of panda genetic diversity is irreversible."
    ],
    "answer": 2,
    "explanation": "最后一段提出，更好的方案是用绿色廊道连接山谷，并指出适度的艰苦能让物种保持迁徙、基因交流和强壮。"

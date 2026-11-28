@@ -1650,34 +1650,34 @@
  },
  "questions": [
   {
-   "prompt": "教育部长在公开信中表达了什么看法？",
+   "prompt": "What position did the education secretary express in the open letter?",
    "options": [
-    "所有缺勤都应一视同仁，每一天缺勤都是同等伤害",
-    "只有无故缺勤才值得关注",
-    "缺勤问题主要由学校造成",
-    "家长假条应该被取消"
+    "All absences should be treated alike because each missed day causes the same harm.",
+    "Only unexcused absences are worth attention.",
+    "Schools are chiefly responsible for absenteeism.",
+    "Parent notes authorizing absences should be abolished."
    ],
    "answer": 0,
    "explanation": "第一段写道，教育部长的信把每一天缺勤都视为同等伤害（treated every missed day as equal harm），并敦促学校把孩子们带回课堂。"
   },
   {
-   "prompt": "研究发现了什么？",
+   "prompt": "What did the study find?",
    "options": [
-    "家长准假的缺勤对成绩几乎无害，仅一次无故缺勤成绩就明显下滑",
-    "所有缺勤都会让成绩大幅下降",
-    "无故缺勤对成绩没有影响",
-    "成绩下滑只与家庭收入有关"
+    "Parent-approved absences did little harm to grades, but even one unexcused absence was associated with a clear drop.",
+    "Every absence caused a large drop in grades.",
+    "Unexcused absences had no effect on grades.",
+    "Falling grades were linked only to household income."
    ],
    "answer": 0,
    "explanation": "第二段写道，带着家长假条缺课的学生成绩几乎没有下降，但仅一次无故缺勤就标志着分数明显下滑。"
   },
   {
-   "prompt": "作者建议学校如何应对缺勤问题？",
+   "prompt": "How does the author suggest schools respond to absences?",
    "options": [
-    "对所有缺勤家庭一律罚款",
-    "把缺勤学生直接开除",
-    "问清缺勤原因，提供餐食、交通、医疗等实际帮助",
-    "取消家长假条制度"
+    "Fine every family whose child misses school.",
+    "Expel any student who misses school.",
+    "Ask why students miss school and offer practical help such as food, transport, and healthcare.",
+    "End the system of parent-approved absences."
    ],
    "answer": 2,
    "explanation": "第四段指出，有帮助的是及早善意地问孩子为什么没来，答案可能指向免费午餐、乘车上学或诊所就诊等实际帮助。"

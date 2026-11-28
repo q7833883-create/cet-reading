@@ -1459,34 +1459,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第二段，越来越多七十多岁的美国人继续工作的原因不包括以下哪一项？",
+   "prompt": "Which factor is NOT given as a reason more Americans in their seventies keep working?",
    "options": [
-    "工资增长缓慢，养老金变少或更难拿到",
-    "人们寿命延长、身体更健康",
-    "办公室工作者喜欢同事陪伴和工作的使命感",
-    "政府强制规定所有人必须工作到 75 岁"
+    "Slow wage growth and smaller or less accessible pensions.",
+    "Longer lives and better health.",
+    "Office workers' enjoyment of colleagues and a sense of purpose.",
+    "A law requiring everyone to work until seventy-five."
    ],
    "answer": 3,
    "explanation": "第二段提到工资增长缓慢和养老金减少，第三段提到更健康长寿以及高学历者看重同事陪伴与使命感；文中从未提到政府强制工作到 75 岁，因此选 D。"
   },
   {
-   "prompt": "黑尔与洛佩斯的例子对比说明了什么？",
+   "prompt": "What does the contrast between Hale and Lopez illustrate?",
    "options": [
-    "高学历的办公室工作者可以选择继续工作，而体力劳动者往往因身体原因无法选择",
-    "女性比男性更愿意延迟退休",
-    "教师的工资远高于酒店清洁工的工资",
-    "住在芝加哥的人比住在其他城市的人退休更晚"
+    "Educated office workers can choose to keep working, while the physical demands of manual labor often limit that choice.",
+    "Women are more willing than men to delay retirement.",
+    "Teachers earn far more than hotel cleaners.",
+    "Chicago residents retire later than people in other cities."
    ],
    "answer": 0,
    "explanation": "第四段写道，办公室工作者可以选择留下来，而体力劳动者往往不能；洛佩斯因膝盖问题不得不慢下来、盼望退休，与黑尔形成对比，因此选 A。"
   },
   {
-   "prompt": "从文章末段可以推断出作者的什么观点？",
+   "prompt": "What view can be inferred from the final paragraph?",
    "options": [
-    "老年人工作到七十多岁对社会只有好处，没有任何问题",
-    "真正的问题在于，不同职业的老年人能否公平地选择停下来",
-    "所有七十多岁的人都应该立即退休",
-    "养老金制度已经完善，不再需要改革"
+    "Working into one's seventies poses no problems for society.",
+    "The concern is whether older people in different occupations have a fair chance to choose when to stop working.",
+    "Everyone in their seventies should retire immediately.",
+    "The pension system is already adequate and needs no reform."
    ],
    "answer": 1,
    "explanation": "末段指出，问题不再是老年人能不能工作，而是他们是否都有公平的机会停下来，专家也强调这种差距很重要，因此选 B。"

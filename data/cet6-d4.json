@@ -972,34 +972,34 @@
   },
   "questions": [
     {
-      "prompt": "伊德里斯为什么选了一条较长的路线？",
+      "prompt": "Why did Idris choose a longer route?",
       "options": [
-        "他误读了地图上的比例尺。",
-        "他以为老师要求经过面包店。",
-        "他想到赶集时摊位会堵住近路的入口。",
-        "他认为广场离学校比街道更远。"
+        "He misread the scale on the map.",
+        "He thought the teacher wanted him to pass the bakery.",
+        "He knew market stalls would block the entrance to the shortcut.",
+        "He thought the square was farther from school than the street."
       ],
       "answer": 2,
       "explanation": "第二段说近路要穿过广场，而集市当天“stalls blocked the entrance”。伊德里斯考虑了地图上没有画出的障碍。"
     },
     {
-      "prompt": "妮拉第二堂课的设计主要体现了怎样的教学思路？",
+      "prompt": "What teaching approach did Nila use in her second lesson?",
       "options": [
-        "让孩子先背下街区的路线，再练习比例尺换算。",
-        "让孩子运用测量技能，同时考察现实条件如何影响路线选择。",
-        "让孩子根据导师的示范，画出与原图相同的地图。",
-        "让孩子用估计用时完全代替距离测量。"
+        "She had the children memorize local routes before practicing scale conversions.",
+        "She had the children use measurement skills while examining how real conditions affect route choices.",
+        "She had the children follow a demonstration to reproduce the original map.",
+        "She had the children use estimated travel times in place of all distance measurements."
       ],
       "answer": 1,
       "explanation": "末段说原图让孩子“practice measurement”，改过的地图则让他们“question what they were measuring”。两张地图一起帮助孩子练习测量，并思考实际通行条件。"
     },
     {
-      "prompt": "故事结尾写伊德里斯第一个伸手拿尺子，最可能暗示什么？",
+      "prompt": "What does Idris's reaching for the ruler first most likely suggest?",
       "options": [
-        "他想证明赶集时的路线也一定最短。",
-        "他已经记住了两张图上的所有距离。",
-        "他愿意用测量来探究自己注意到的实际问题。",
-        "他打算按妮拉最初的要求抄下正确路线。"
+        "He wanted to prove the market-day route would always be shortest.",
+        "He had memorized every distance on both maps.",
+        "He was ready to use measurement to investigate a practical problem he had noticed.",
+        "He intended to copy the correct route as Nila had originally asked."
       ],
       "answer": 2,
       "explanation": "首段写伊德里斯用手指划出较长路线，末段写他“was the first to reach for a ruler”。加入实际障碍后，他主动拿起测量工具，暗示他愿意用测量继续探究路线问题。"

@@ -1587,34 +1587,34 @@
  },
  "questions": [
   {
-   "prompt": "纯粹派反对核能的主要理由是什么？",
+   "prompt": "What are the main objections to nuclear power among its strongest critics?",
    "options": [
-    "核电站会让电价大幅上涨",
-    "核废料长期危险、事故后果严重、新建核电站成本高",
-    "风能和太阳能无法满足用电需求",
-    "核能会加剧全球变暖"
+    "Nuclear power stations sharply raise electricity prices.",
+    "Waste remains hazardous, accidents can have severe consequences, and new plants are costly.",
+    "Wind and solar power cannot meet electricity demand.",
+    "Nuclear power worsens global warming."
    ],
    "answer": 1,
    "explanation": "第二段列出纯粹派的理由：废料数千年都有危险、事故能让土地数十年受污染、新建核电站常常超出预算。"
   },
   {
-   "prompt": "德国的例子说明了什么？",
+   "prompt": "What does Germany's example illustrate?",
    "options": [
-    "德国已经完全摆脱了煤炭",
-    "关闭核电站后，煤炭仍在填补缺口，碳排放下降慢于计划",
-    "德国的风电场建设已经停滞",
-    "法国的电网比德国的电网更依赖煤炭"
+    "It has completely stopped using coal.",
+    "After nuclear plants closed, coal still filled the gap and emissions fell more slowly than planned.",
+    "Construction of wind farms in Germany has stopped.",
+    "France's grid depends more heavily on coal than Germany's."
    ],
    "answer": 1,
    "explanation": "第四段写道，在黑暗的冬日，燃煤电厂仍在填补缺口，碳排放下降的速度比计划慢得多。"
   },
   {
-   "prompt": "作者提到法国的目的是什么？",
+   "prompt": "Why does the author mention France?",
    "options": [
-    "说明法国的核电站也存在安全问题",
-    "作为对比，说明保留核电可以实现低碳电网",
-    "证明法国的能源转型比德国更失败",
-    "说明欧洲各国都反对核能"
+    "To show that French nuclear plants also have safety problems.",
+    "To provide a comparison showing that keeping nuclear power can support a low-carbon grid.",
+    "To prove that France's energy transition has been less successful than Germany's.",
+    "To show that every European country opposes nuclear power."
    ],
    "answer": 1,
    "explanation": "第四段用法国作对比：法国保留了核电机组，如今运行着欧洲碳排放最低的电网之一，与德国关闭核电后仍需烧煤形成对照。"

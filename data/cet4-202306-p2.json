@@ -1466,34 +1466,34 @@
   },
   "questions": [
     {
-      "prompt": "根据研究，最有雄心的创始人有什么问题？",
+      "prompt": "What problem did the study identify among the most ambitious founders?",
       "options": [
-        "他们最快放弃亏损产品。",
-        "他们最慢放弃亏损产品，公司失败更频繁。",
-        "他们从不设定明确目标。",
-        "他们总是听从他人建议。"
+        "They dropped unprofitable products the fastest.",
+        "They were slowest to drop losing products, and their companies failed more often.",
+        "They never set clear goals.",
+        "They always followed other people's advice."
       ],
       "answer": 1,
       "explanation": "第二段写道，研究发现最有雄心的创始人放弃亏损产品最慢，他们的公司比灵活领导者带领的公司失败更频繁，因此 B 正确。"
     },
     {
-      "prompt": "过强的雄心如何改变创业者对失败的看法？",
+      "prompt": "How can excessive ambition affect how founders view failure?",
       "options": [
-        "失败被看作一次学习机会。",
-        "失败被看作灾难，创业者会隐瞒错误、借钱掩盖亏损。",
-        "失败让他们立刻放弃创业。",
-        "失败对他们没有任何影响。"
+        "They treat failure as a learning opportunity.",
+        "They treat it as a disaster, hide mistakes, and borrow money to cover losses.",
+        "It makes them give up their business immediately.",
+        "It has no effect on them."
       ],
       "answer": 1,
       "explanation": "第三段写道，当成功成为唯一衡量标准时，挫折感觉像灾难，创业者会隐瞒错误、借钱掩盖亏损、工作到身体垮掉，因此 B 正确。"
     },
     {
-      "prompt": "作者对雄心的主张是什么？",
+      "prompt": "What does the author recommend about ambition?",
       "options": [
-        "人们应该完全放弃雄心。",
-        "雄心只会带来坏处，越少越好。",
-        "要轻拿雄心：目标明确，但随时准备学习、调整，证据变化时可抽身。",
-        "雄心越强越好，绝不能改变方向。"
+        "Give it up entirely.",
+        "Keep it as low as possible because it only causes harm.",
+        "Set clear goals while staying ready to learn, adjust, or walk away when the evidence changes.",
+        "Be as ambitious as possible and never change course."
       ],
       "answer": 2,
       "explanation": "最后一段写道，关键在于轻拿雄心：设定明确目标，但随时准备学习、调整，甚至在证据变化时抽身离开，因此 C 正确。"

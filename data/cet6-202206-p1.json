@@ -1540,34 +1540,34 @@
  },
  "questions": [
   {
-   "prompt": "根据文章，关于精英大学学费，作者强调了什么事实？",
+   "prompt": "What does the author emphasize about tuition at elite universities?",
    "options": [
-    "所有学生都必须支付每年 8 万多美元的全额费用。",
-    "很少有学生支付标价，许多普通家庭的学生付得很少甚至不用付费。",
-    "精英大学从不向贫困学生提供资助。",
-    "学费高是因为学校把钱都花在了广告上。"
+    "Every student pays the full annual price of over $80,000.",
+    "Few students pay the listed price, and many from ordinary families pay little or nothing.",
+    "Elite universities never give financial aid to poor students.",
+    "Tuition is expensive because universities spend everything on advertising."
    ],
    "answer": 1,
    "explanation": "第二段说“few students pay it”，许多家庭“pay far less than the headline price”，一些普通家庭的学生“pay nothing at all”。"
   },
   {
-   "prompt": "针对“精英大学不教就业技能”的指责，作者如何反驳？",
+   "prompt": "How does the author respond to the claim that elite universities fail to teach job skills?",
    "options": [
-    "承认大学确实毫无用处。",
-    "认为大学应当只开设职业培训课程。",
-    "认为大学教育的意义在于教会人学习，清晰思考、写作和判断的技能终身受用。",
-    "认为雇主从不雇用精英大学的毕业生。"
+    "By conceding that universities are useless.",
+    "By arguing that their courses should focus only on vocational training.",
+    "By arguing that universities teach people how to learn and build lasting skills in thinking, writing, and judgment.",
+    "By claiming employers never hire their graduates."
    ],
    "answer": 2,
    "explanation": "第四段说大学教育的关键是“The university teaches people how to learn”，思考、写作和判断的技能“last a lifetime”。"
   },
   {
-   "prompt": "作者对精英大学的总体态度是什么？",
+   "prompt": "What is the author's overall attitude toward elite universities?",
    "options": [
-    "应当彻底废除精英大学。",
-    "精英大学毫无缺点，不需要任何改变。",
-    "肯定其价值，同时认为应当把大门开得更宽、更公平地分享。",
-    "认为只有富家子弟才配上精英大学。"
+    "They should be abolished.",
+    "They are flawless and require no changes.",
+    "They offer value, but access to their benefits should be broader and fairer.",
+    "Only students from wealthy families deserve to attend."
    ],
    "answer": 2,
    "explanation": "末段说精英大学“have real faults, and they should open their doors wider”，但其财富与师资是公共财富，“The task is to share that good more fairly”。"

@@ -1701,34 +1701,34 @@
  },
  "questions": [
   {
-   "prompt": "文章的主旨是什么？",
+   "prompt": "What is the main idea of the passage?",
    "options": [
-    "雇主应当禁止查看求职者的社交媒体。",
-    "社交媒体筛查有帮助，但只有在规则明确、公开谨慎的前提下才是公平的。",
-    "求职者的社交媒体完全不能反映其真实品格。",
-    "简历比社交媒体更能反映一个人的真实情况。"
+    "Employers should be banned from checking applicants' social media.",
+    "Social media screening can help, but it is fair only when used carefully under clear, transparent rules.",
+    "Applicants' social media tells employers nothing about their character.",
+    "Résumés always give a truer picture of applicants than social media."
    ],
    "answer": 1,
    "explanation": "末段总结：社交媒体“can help employers hire well, but only with clear rules”，秘密使用会变成不公平筛选。"
   },
   {
-   "prompt": "根据文章，用社交媒体筛选求职者有哪些风险？",
+   "prompt": "What risks come with screening applicants through social media?",
    "options": [
-    "核查速度太慢、成本太高。",
-    "侵犯隐私、带来偏见、脱离语境误读旧内容。",
-    "求职者会因此删除所有社交账号。",
-    "雇主无法看到求职者的简历。"
+    "Checks are too slow and expensive.",
+    "It can invade privacy, introduce bias, and lead to old posts being read out of context.",
+    "Applicants will delete all their social accounts.",
+    "Employers will lose access to applicants' résumés."
    ],
    "answer": 1,
    "explanation": "第三段列出三点风险：privacy、bias、context，即隐私、偏见和语境问题。"
   },
   {
-   "prompt": "文中提到的“中间道路”做法包括什么？",
+   "prompt": "What does the middle-ground approach involve?",
    "options": [
-    "只看与工作相关的公开帖子、提前告知、征得同意、培训筛选人员并记录依据。",
-    "只查看求职者五年前的帖子。",
-    "让求职者自己删除所有不利内容。",
-    "完全依赖社交媒体，不再看简历。"
+    "Checking only public, job-related posts, giving advance notice, seeking consent, training reviewers, and documenting decisions.",
+    "Looking only at posts from five years ago.",
+    "Having applicants delete all unfavorable material.",
+    "Relying entirely on social media and ignoring résumés."
    ],
    "answer": 0,
    "explanation": "第四段说公司“look only at public posts that relate to the job”，提前告知、征得同意、培训筛选人员并记录发现及原因。"

@@ -1713,34 +1713,34 @@
  },
  "questions": [
   {
-   "prompt": "萨姆所在工厂的事故发生的主要原因是什么？",
+   "prompt": "What was the main cause of the accident at Sam's factory?",
    "options": [
-    "工厂缺少安全规则",
-    "传送带本身存在设计缺陷",
-    "在场的人都保持沉默，无人干预",
-    "工人没有接受过安全培训"
+    "The factory lacked safety rules.",
+    "The conveyor belt had a design flaw.",
+    "Everyone present stayed silent and no one intervened.",
+    "Workers had never received safety training."
    ],
    "answer": 2,
    "explanation": "第一段指出，事故并非源于缺少规则，而是源于沉默（It came from silence），萨姆和周围的老工人都什么也没说。"
   },
   {
-   "prompt": "根据文章，旁观者效应指的是什么现象？",
+   "prompt": "What does the bystander effect refer to in the passage?",
    "options": [
-    "目击者越多，每个人越觉得别人会行动，责任被分散",
-    "人们在危险面前总是先保护自己",
-    "工人越有经验，越不愿意帮助新手",
-    "旁观者会主动承担本不属于自己的责任"
+    "With more witnesses, each person is more likely to expect someone else to act, so responsibility is spread out.",
+    "People always protect themselves first when they sense danger.",
+    "Experienced workers are less willing to help newcomers.",
+    "Bystanders willingly take on responsibilities they were never assigned."
    ],
    "answer": 0,
    "explanation": "第二段解释说，每位目击者都以为别人会行动，帮助的责任被分摊得如此之薄，以至于不属于任何人。"
   },
   {
-   "prompt": "第四段中的 staged fault 最接近什么意思？",
+   "prompt": "What does “staged fault” most nearly mean in paragraph 4?",
    "options": [
-    "人为设置的故障",
-    "突然发生的故障",
-    "非常严重的故障",
-    "难以发现的故障"
+    "A fault deliberately set up for an exercise.",
+    "A fault that happened without warning.",
+    "An extremely serious fault.",
+    "A fault that is hard to detect."
    ],
    "answer": 0,
    "explanation": "第四段说公司组织演练，让团队练习就一个 staged fault 直言发声，staged 指事先安排、人为设置的，用于演练。"

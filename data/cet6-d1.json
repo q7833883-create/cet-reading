@@ -1231,34 +1231,34 @@
   },
   "questions": [
     {
-      "prompt": "附近小镇的居民为什么更容易提前安排照护？",
+      "prompt": "Why could residents of the nearby town arrange care further in advance?",
       "options": [
-        "当地雇主提前公布排班。",
-        "配送中心为夜班员工提供照护。",
-        "家庭收入增幅超过沿海小镇。",
-        "当地雇主缩短了所有轮班的工时。"
+        "Local employers released work schedules ahead of time.",
+        "The distribution center provided care for night-shift workers.",
+        "Household income rose more than in the coastal town.",
+        "Local employers shortened every shift."
       ],
       "answer": 0,
       "explanation": "第二段说，雇主推出了“schedules that workers could see weeks in advance”，接着指出居民能提前安排照护，避免为临时求助多花钱。"
     },
     {
-      "prompt": "作者想用两个小镇的对比说明什么？",
+      "prompt": "What does the comparison between the towns illustrate?",
       "options": [
-        "改善交通总能带来加薪。",
-        "小镇的经济表现主要取决于工业区规模。",
-        "收入涨幅本身不足以衡量家庭经济福祉。",
-        "家庭平均收入下降时，空闲时间才会增加。"
+        "Better transport always leads to higher wages.",
+        "A town's economic performance mainly depends on the size of its industrial zone.",
+        "Income growth alone is an incomplete measure of household economic well-being.",
+        "Households gain free time only when average income falls."
       ],
       "answer": 2,
       "explanation": "第一段指出收入数字几乎没有说明挣钱的条件。第二段说“Once those gains are counted”，沿海小镇的优势就没那么有说服力。两段合起来表明，收入涨幅之外还需考虑时间和排班等因素。"
     },
     {
-      "prompt": "作者对更全面的经济评估持什么态度？",
+      "prompt": "How does the author view a broader economic assessment?",
       "options": [
-        "只有能为每个人的空闲时间定价，评估才有价值。",
-        "它能揭示值得讨论的取舍，但精确度有局限。",
-        "它适合比较个人偏好，却无法反映收益如何分配。",
-        "它应把工资数字从经济讨论中剔除。"
+        "It is valuable only if it puts a price on everyone's free time.",
+        "It reveals trade-offs worth discussing, although its precision is limited.",
+        "It can compare personal preferences but cannot show who receives the benefits.",
+        "It should leave wage figures out of economic discussions."
       ],
       "answer": 1,
       "explanation": "第三段用“determine exactly”说明评估无法精确为每人的空闲时间定价，再以“making the trade-offs visible”指出它的价值。"

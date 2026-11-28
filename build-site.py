@@ -17,6 +17,23 @@ sys.path.insert(0, str(WORKDIR))
 from validate import check_file, load_schema, TOKEN_RE
 
 
+def exam_sources():
+    """Read the source link for each indexed Section C passage."""
+    sources = {}
+    inventory = (WORKDIR / "papers-inventory.md").read_text()
+    for row in inventory.splitlines():
+        columns = [column.strip() for column in row.strip("|").split("|")]
+        if len(columns) != 9 or not columns[0].isdigit():
+            continue
+        year, month, level, passage, *_details, url = columns
+        session = year + ("06" if month == "6月" else "12")
+        article_id = f"{level.lower().replace('-', '')}-{session}-p{passage[-1]}"
+        if article_id in sources or not url.startswith("https://"):
+            raise ValueError(f"Invalid or duplicate exam source: {article_id}")
+        sources[article_id] = url
+    return sources
+
+
 def main():
     out = Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else WORKDIR / "site.html"
     schema = load_schema()
@@ -52,7 +69,11 @@ def main():
         print("duplicate article ids!")
         sys.exit(1)
 
-    payload = {"articles": articles}
+    sources = exam_sources()
+    paper_ids = {a["id"] for a in articles if a.get("collection") == "papers"}
+    if paper_ids != sources.keys():
+        sys.exit(f"exam source inventory mismatch: {sorted(paper_ids ^ sources.keys())}")
+    payload = {"articles": articles, "examSources": sources}
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     blob = blob.replace("</script", "<\\/script")
     template = (WORKDIR / "site-template.html").read_text()

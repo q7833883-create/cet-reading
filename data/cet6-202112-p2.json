@@ -1498,34 +1498,34 @@
  },
  "questions": [
   {
-   "prompt": "根据文章，“无添加”标签是如何起到推销作用的？",
+   "prompt": "How do “free-from” labels help sell a product?",
    "options": [
-    "标签如实说明了产品的全部成分。",
-    "标签突出一种缺失成分，把注意力从产品全貌上引开。",
-    "标签让产品价格变得更便宜。",
-    "标签保证产品对所有人都是健康的。"
+    "They give a complete and accurate list of its ingredients.",
+    "They draw attention to one absent ingredient and away from the product as a whole.",
+    "They make the product cheaper.",
+    "They guarantee the product is healthy for everyone."
    ],
    "answer": 1,
    "explanation": "第二段说标签“tells the truth about one thing that is missing”，但“draws the shopper’s eye away from the full picture”。"
   },
   {
-   "prompt": "文章认为，这类标签对消费者造成了哪些影响？",
+   "prompt": "What effects does the author associate with these labels?",
    "options": [
-    "只会让消费者花更少的钱。",
-    "制造焦虑、损害信任，还伤害了真正需要清晰标签的过敏者。",
-    "让消费者完全不再购买加工食品。",
-    "使所有食品都变得更健康。"
+    "They simply save consumers money.",
+    "They create anxiety, undermine trust, and hurt people with allergies who need clear information.",
+    "They make consumers stop buying processed food entirely.",
+    "They improve the health value of every food."
    ],
    "answer": 1,
    "explanation": "第三段列出三点影响：create worry、trust suffers、伤害有真正过敏症的人。"
   },
   {
-   "prompt": "作者建议购物者应当怎么做？",
+   "prompt": "What does the author advise shoppers to do?",
    "options": [
-    "只买带有无添加标签的食品。",
-    "完全不看标签，凭感觉购买。",
-    "越过大字宣称，读背面的小字和配料表，相信小字而非大承诺。",
-    "要求厂商取消所有标签。"
+    "Buy only items with “free-from” labels.",
+    "Ignore all labels and shop by instinct.",
+    "Look past prominent claims and pay closer attention to the small print and ingredients on the back.",
+    "Demand an end to all food labeling."
    ],
    "answer": 2,
    "explanation": "第四段建议“looks past the big claim on the front and reads the small print on the back”，末段总结“trust the small print more than the big promise”。"

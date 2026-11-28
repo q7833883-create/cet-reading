@@ -15,6 +15,7 @@ from pathlib import Path
 
 WORKDIR = Path(__file__).resolve().parent
 TOKEN_RE = re.compile(r"[A-Za-z]+(?:['\u2019\u2011\-][A-Za-z]+)*")
+HAN_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]")
 
 
 def tokenize(paragraph):
@@ -99,6 +100,10 @@ def check_file(path, schema, validator=None):
         opts = q.get("options", [])
         if len(opts) != 4 or len(set(opts)) != 4:
             problems.append(f"Q{i+1}: options not 4 unique")
+        for text in [q.get("prompt"), *opts]:
+            if not isinstance(text, str) or not TOKEN_RE.search(text) or HAN_RE.search(text):
+                problems.append(f"Q{i+1}: prompt and options must be in English")
+                break
         if q.get("answer") not in (0, 1, 2, 3):
             problems.append(f"Q{i+1}: bad answer index {q.get('answer')}")
         if not q.get("explanation"):

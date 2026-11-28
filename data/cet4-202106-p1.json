@@ -1392,34 +1392,34 @@
    "answer": 1,
    "explanation": "第一段说林老师希望学生“learn by building things with their hands”，即通过亲手制作东西来学习，而不是只听讲和做练习题。",
    "options": [
-    "为了让学生少做练习题，多休息。",
-    "为了让学生通过亲手制作来学习和思考。",
-    "为了给科技公司做产品广告。",
-    "为了提高学生的考试分数而补课。"
+    "To give students more breaks and fewer exercises.",
+    "To help students learn and think by making things.",
+    "To advertise the technology company's products.",
+    "To give students extra lessons to raise their test scores."
    ],
-   "prompt": "林老师为什么要在教室里开设手工制作角？"
+   "prompt": "Why did Ms. Lin set up a makers' corner in her classroom?"
   },
   {
    "answer": 0,
    "explanation": "第三段指出学生通过制作练习了“solve problems”“work in a team”“keep going after failure”等技能，第四段总结动手制作能培养创造性思维、测试和团队合作，这正是文章主旨。",
    "options": [
-    "动手制作活动能培养学生的创造力、解决问题和合作等能力。",
-    "科学课的考试成绩只能靠多做练习题来提高。",
-    "科技公司应当为学校提供昂贵的机器设备。",
-    "学生在课堂上安静听讲比动手操作更重要。"
+    "Making things helps students develop creativity, problem-solving, and teamwork skills.",
+    "Doing more exercises is the only way to raise science test scores.",
+    "Technology companies should provide schools with expensive equipment.",
+    "Listening quietly in class is more important than working with one's hands."
    ],
-   "prompt": "文章主要说明了什么？"
+   "prompt": "What is the main point of the passage?"
   },
   {
    "answer": 0,
    "explanation": "第二段写道工程师“visited the school, donated materials, and showed students how real products are tested and improved”，与 A 项一致。",
    "options": [
-    "派工程师到校指导、捐赠材料并展示产品测试改进的过程。",
-    "为学校修建了一座新的教学楼。",
-    "要求学生为公司设计新产品并支付报酬。",
-    "把学生的模型拿到市场上出售。"
+    "It sent engineers to guide students, donated materials, and demonstrated product testing and improvement.",
+    "It built a new teaching block.",
+    "It hired students to design new products.",
+    "It sold the students' models on the market."
    ],
-   "prompt": "根据文章，当地科技公司为这个项目提供了哪些帮助？"
+   "prompt": "How did the local technology company help?"
   }
  ],
  "coreVocabulary": [

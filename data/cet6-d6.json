@@ -1259,34 +1259,34 @@
   },
   "questions": [
     {
-      "prompt": "为什么多数发言者不在群动态里发布令人失望的消息？",
+      "prompt": "Why did most contributors keep disappointing news out of the group feed?",
       "options": [
-        "他们担心群管理员会删除批评性消息。",
-        "他们预计这类消息会引来过多回复。",
-        "他们在任何场合都不愿谈论私生活。",
-        "群里有些人他们不熟悉，因此更愿意私下分享。"
+        "They feared the administrators would remove critical posts.",
+        "They expected such news would attract too many replies.",
+        "They never discussed their personal lives in any setting.",
+        "They barely knew some group members and preferred to share privately."
       ],
       "answer": 3,
       "explanation": "第二段说“whose members include people they barely know”，接着说“most contributors reserve disappointing news for private conversations”，说明群里有不熟的人，所以多数人把坏消息留到私下交流。"
     },
     {
-      "prompt": "由玛拉起初对自己和邻居的比较，可以推断出什么？",
+      "prompt": "What can be inferred from Mara's initial comparison of herself with her neighbors?",
       "options": [
-        "她把邻居生活中经过筛选的片段当成了日常。",
-        "她以为邻居聚会的次数比以前少了。",
-        "她把邻居私下发出的邀约和自己帖子收到的反馈进行了比较。",
-        "她认为照片是摆拍的，目的是掩盖聚会的失败。"
+        "She treated selected moments from their lives as everyday reality.",
+        "She thought her neighbors met less often than before.",
+        "She compared her neighbors' private invitations with reactions to her own posts.",
+        "She thought the pictures were staged to hide how badly the gatherings had gone."
       ],
       "answer": 0,
       "explanation": "第二段指出人容易“mistake occasional gatherings for a routine”，并解释比较的一边是完整生活，另一边是“selected moments”，可见玛拉把邻居精选的片段误当成了日常。"
     },
     {
-      "prompt": "作者如何看待这个聊天群的价值？",
+      "prompt": "How does the author assess the value of the chat group?",
       "options": [
-        "它的主要价值是让邻居了解每一场社交活动。",
-        "当成员收到的反馈数量相近时，它最有价值。",
-        "它能促成联系，但公开的互动很难反映关系的深浅。",
-        "只有人人都分享好消息和坏消息，它才能改善人际关系。"
+        "Its main value is informing neighbors about every social event.",
+        "It is most valuable when members receive similar numbers of reactions.",
+        "It helps people connect, but public interactions reveal little about the depth of relationships.",
+        "It improves relationships only if everyone shares both good and bad news."
       ],
       "answer": 2,
       "explanation": "末段说群聊“helped her find people who lived close enough to meet”，但数帖子收到的反馈“told her very little”，说明群聊能促成联系，互动数字却难以说明关系的深浅。"

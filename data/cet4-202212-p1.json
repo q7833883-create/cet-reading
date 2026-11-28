@@ -1396,34 +1396,34 @@
   },
   "questions": [
     {
-      "prompt": "根据文章，意大利南部村庄的人们有什么饮食特点？",
+      "prompt": "What does the passage say about eating habits in southern Italian villages?",
       "options": [
-        "他们每天吃大量肉类和快餐。",
-        "他们以豆类、谷物、橄榄油和新鲜蔬菜为主食，肉只在特殊日子吃。",
-        "他们严格计算每一餐的卡路里。",
-        "他们只吃鱼，从不吃蔬菜。"
+        "People eat a lot of meat and fast food every day.",
+        "People mainly eat beans, grains, olive oil, and fresh vegetables, with meat on special occasions.",
+        "People count the calories in every meal.",
+        "People eat only fish and never eat vegetables."
       ],
       "answer": 1,
       "explanation": "第二段写道，当地饭菜以豆类、谷物、橄榄油和新鲜蔬菜为主，鱼经常出现，但肉只留到特殊的日子吃，因此 B 正确。"
     },
     {
-      "prompt": "冲绳人的“腹八分”习惯指的是什么？",
+      "prompt": "What does the Okinawan practice of eating until eighty percent full involve?",
       "options": [
-        "每餐只吃八种食物。",
-        "每天只吃八顿饭。",
-        "吃到大约八分饱就停下来。",
-        "八十岁以后才开始注意饮食。"
+        "Eating only eight kinds of food at a meal.",
+        "Eating exactly eight meals a day.",
+        "Stopping when one feels about eighty percent full.",
+        "Paying attention to diet only after turning eighty."
       ],
       "answer": 2,
       "explanation": "第三段写道，他们吃到大约八成饱（about eighty percent full）就停下，这种习惯叫 hara hachi bu，因此 C 正确。"
     },
     {
-      "prompt": "文章的主旨是什么？",
+      "prompt": "What is the main idea of the passage?",
       "options": [
-        "长寿的关键在于找到一种神奇的食物。",
-        "健康饮食的核心是整体生活方式：食物多样、本地新鲜、量适度、每天运动。",
-        "严格节食几周就能获得长期健康。",
-        "只有住在意大利或日本才能健康长寿。"
+        "The secret to a long life is finding a miracle food.",
+        "Healthy eating is part of a lifestyle that includes varied, fresh local foods, moderate portions, and daily movement.",
+        "A few weeks of strict dieting ensure long-term health.",
+        "People can live long and well only in Italy or Japan."
       ],
       "answer": 1,
       "explanation": "最后一段总结说，真正的启示是整体模式——多样的食物、新鲜的本地农产品、适度的分量和每天的运动，健康饮食是一种生活方式，因此 B 正确。"

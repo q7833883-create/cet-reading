@@ -1615,34 +1615,34 @@
   },
   "questions": [
     {
-      "prompt": "根据文章，过去四十年减税政策的实际记录是什么？",
+      "prompt": "How does the passage describe the record of tax cuts over the past forty years?",
       "options": [
-        "富人更富，普通工人工资几乎没动，增长依然缓慢。",
-        "所有人的工资都大幅上涨。",
-        "减税让小企业迅速扩张。",
-        "经济增长速度创下历史新高。"
+        "Wealthy people grew wealthier, wages for ordinary workers barely moved, and growth remained slow.",
+        "Everyone's wages rose sharply.",
+        "Small businesses expanded rapidly because of tax cuts.",
+        "Economic growth set a historic record."
       ],
       "answer": 0,
       "explanation": "第一段写道，在一个又一个国家，减税让富人更富，而普通工人工资几乎没动，增长依然缓慢，因此 A 正确。"
     },
     {
-      "prompt": "作者认为企业雇人的真正原因是什么？",
+      "prompt": "Why do businesses actually hire, according to the author?",
       "options": [
-        "企业手头有闲钱。",
-        "政府给了减税优惠。",
-        "顾客有钱花，市场需求旺盛。",
-        "企业主想做好事。"
+        "They have spare cash.",
+        "The government gives them tax breaks.",
+        "Customers have money to spend and demand is strong.",
+        "Business owners want to do a good deed."
       ],
       "answer": 2,
       "explanation": "第二段写道，企业雇人是因为顾客有钱花，订单满满的工厂主会找到扩张资金，需求而非闲钱驱动增长，因此 C 正确。"
     },
     {
-      "prompt": "亨利·福特 1914 年涨工资的例子说明了什么？",
+      "prompt": "What does Henry Ford's wage increase in 1914 illustrate?",
       "options": [
-        "涨工资只会提高成本，损害企业。",
-        "工人赚得更多、买得更多，可以成为增长的引擎，福特销量飙升、成本下降。",
-        "福特的决定让其他公司破产。",
-        "工资翻倍后工人不再买车。"
+        "Higher wages only raise costs and hurt businesses.",
+        "Higher earnings can fuel growth through spending, as Ford's sales rose and costs fell.",
+        "Ford's decision caused other companies to go bankrupt.",
+        "Workers stopped buying cars after their wages doubled."
       ],
       "answer": 1,
       "explanation": "第三段写道，福特把工资涨到每天五美元后，销量飙升、每辆车成本下降，其他公司纷纷效仿，因此 B 正确。"

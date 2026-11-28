@@ -1175,34 +1175,34 @@
   },
   "questions": [
     {
-      "prompt": "根据全球估算，哪一群体的身体活动不足比例较高？",
+      "prompt": "Which group had a higher rate of insufficient physical activity in the global estimates?",
       "options": [
-        "男性高于女性。",
-        "女性高于男性。",
-        "较年轻的成年人高于 60 岁以上的成年人。",
-        "达到活动标准的成年人高于未达标者。"
+        "Men had a higher rate than women.",
+        "Women had a higher rate than men.",
+        "Younger adults had a higher rate than adults over 60.",
+        "Adults who met the activity guidelines had a higher rate than those who did not."
       ],
       "answer": 1,
       "explanation": "第二段说“Inactivity was more prevalent among women than among men”，直接表明全球女性的身体活动不足比例高于男性。"
     },
     {
-      "prompt": "本文主要讨论什么？",
+      "prompt": "What is the main focus of the passage?",
       "options": [
-        "为什么国际指南用高强度活动取代了中等强度活动。",
-        "为什么部分国家的进步使全球目标失去了必要性。",
-        "全球身体活动不足如何加剧，以及各国政府可以如何应对。",
-        "研究人员如何证明乘坐公共交通能预防糖尿病。"
+        "Why international guidelines replaced moderate activity with vigorous activity.",
+        "Why progress in some countries made the global target unnecessary.",
+        "How physical inactivity is worsening worldwide and what governments can do about it.",
+        "How researchers proved that public transport prevents diabetes."
       ],
       "answer": 2,
       "explanation": "首段指出活动不足比例比 2010 年约高 5 个百分点，末段说“The agency urged governments to make movement easier to incorporate into ordinary routines”，交代了全球趋势和政策应对。"
     },
     {
-      "prompt": "文中为什么举步行去公交站的例子？",
+      "prompt": "Why does the passage mention walking to a bus stop?",
       "options": [
-        "说明日常出行可以提供身体活动的机会。",
-        "说明乘坐公共交通的人通常超过每周活动标准。",
-        "建议用步行取代社区体育活动。",
-        "解释研究人员如何统计短途出行。"
+        "To show how everyday travel can provide opportunities for physical activity.",
+        "To show that public transport users usually exceed weekly activity guidelines.",
+        "To suggest replacing community sports with walking.",
+        "To explain how researchers count short trips."
       ],
       "answer": 0,
       "explanation": "末句说“can build activity into a journey already made regularly”，说明安全步行到公交站可以让人们在原本就要走的行程中增加活动。"

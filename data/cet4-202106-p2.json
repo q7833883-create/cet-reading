@@ -1312,34 +1312,34 @@
  },
  "questions": [
   {
-   "prompt": "员工对公司 IT 支持最不满的是什么？",
+   "prompt": "What most dissatisfied employees about their company's IT support?",
    "options": [
-    "系统运行速度太慢。",
-    "系统是为 IT 部门方便而设计的，而不是为使用者。",
-    "公司不给员工配备新电脑。",
-    "IT 部门人手不足。"
+    "The systems ran too slowly.",
+    "The systems were designed for the convenience of the IT department instead of the users.",
+    "The company did not give employees new computers.",
+    "The IT department was understaffed."
    ],
    "answer": 1,
    "explanation": "第一段说员工抱怨系统“seemed designed to make life easy for the IT department, not for the people who had to use them”，与 B 项一致。"
   },
   {
-   "prompt": "根据调查，员工们希望得到什么样的系统？",
+   "prompt": "What kinds of systems did employees want, according to the survey?",
    "options": [
-    "功能最花哨的系统。",
-    "与他们已有工作方式相符、尊重他们时间的系统。",
-    "完全不需要密码的系统。",
-    "由 IT 部门全权决定的系统。"
+    "Systems with the flashiest features.",
+    "Systems that fit how they already worked and respected their time.",
+    "Systems that did not require passwords.",
+    "Systems chosen entirely by the IT department."
    ],
    "answer": 1,
    "explanation": "第三段说员工想要“systems that fit the way they already work”和“tools that respect their time and their real tasks”。"
   },
   {
-   "prompt": "文章认为，IT 团队应当如何衡量自己的成功？",
+   "prompt": "How does the passage suggest IT teams measure success?",
    "options": [
-    "关闭工单的数量。",
-    "为其他员工节省的时间。",
-    "购买的新软件数量。",
-    "处理问题的速度有多快。"
+    "By the number of support tickets they close.",
+    "By how much time they save other employees.",
+    "By the amount of new software they buy.",
+    "By how quickly they handle problems."
    ],
    "answer": 1,
    "explanation": "第四段说 IT 团队应“measure success not by how many tickets they close, but by how much time they save other workers”。"

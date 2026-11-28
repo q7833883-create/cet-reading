@@ -1424,34 +1424,34 @@
  },
  "questions": [
   {
-   "prompt": "文章开头提到的研究发现了什么？",
+   "prompt": "What did the study mentioned at the beginning find?",
    "options": [
-    "城市人口已经超过了农村人口",
-    "人造物品的总重量已超过所有生物的重量总和",
-    "现代人每天使用手机的时间大幅增加",
-    "地球上的森林面积正在迅速恢复"
+    "Urban residents now outnumber rural residents.",
+    "The total weight of human-made objects exceeds that of all living things.",
+    "People spend far more time on their phones every day.",
+    "The world's forest cover is recovering rapidly."
    ],
    "answer": 1,
    "explanation": "第一段指出，研究发现所有人造物品的总重量已经超过了所有生物的重量总和。"
   },
   {
-   "prompt": "波特兰社区的邻居们做了什么？",
+   "prompt": "What did the neighbors in Portland do?",
    "options": [
-    "他们关闭了社区里的所有商店",
-    "他们把一块闲置空地变成了公共花园",
-    "他们组织了一次保护森林的游行",
-    "他们要求政府禁止进口外地食物"
+    "They closed all the neighborhood shops.",
+    "They turned an unused lot into a community garden.",
+    "They organized a march to protect forests.",
+    "They asked the government to ban food from elsewhere."
    ],
    "answer": 1,
    "explanation": "第三段写道，邻居们把一块闲置的空地变成了一个公共花园，任何人都可以在里面种植水果和蔬菜。"
   },
   {
-   "prompt": "文章的主旨是什么？",
+   "prompt": "What is the main idea of the passage?",
    "options": [
-    "现代城市应该拆除高楼以恢复自然",
-    "公共花园能帮助人们重建与自然和食物来源的联系",
-    "儿童应该远离卡通，多去田野劳动",
-    "进口食物是人们失去自然联系的唯一原因"
+    "Cities should tear down tall buildings to restore nature.",
+    "Community gardens can reconnect people with nature and the sources of their food.",
+    "Children should stop watching cartoons and work in fields.",
+    "Imported food is the only reason people lose touch with nature."
    ],
    "answer": 1,
    "explanation": "全文围绕人与自然联系的弱化展开，最后一段总结说，种下一颗种子、看着它生长，城市就能重建与自然的联系，公共花园正是这一重建的起点。"

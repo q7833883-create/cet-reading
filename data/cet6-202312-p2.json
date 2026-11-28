@@ -1552,34 +1552,34 @@
   },
   "questions": [
     {
-      "prompt": "研究发现，顶级心理学和脑科学期刊的编辑群体有什么特点？",
+      "prompt": "What did researchers find about editors of leading psychology and brain science journals?",
       "options": [
-        "男女比例大致相等。",
-        "男性约占四分之三，大多数在美国大学工作，女性和外国科学家只占很小份额。",
-        "女性占大多数，男性只占少数。",
-        "编辑大多来自发展中国家。"
+        "Men and women were represented in roughly equal numbers.",
+        "About three quarters were men, most worked at US universities, and women and non-US scientists had little representation.",
+        "Women were the majority and men were a small minority.",
+        "Most editors were from developing countries."
       ],
       "answer": 1,
       "explanation": "第二段写道，男性约占编辑职位的四分之三，大多数编辑在美国大学工作，女性和外国科学家只占很小份额，因此 B 正确。"
     },
     {
-      "prompt": "为什么编辑群体的失衡很重要？",
+      "prompt": "Why does the makeup of editorial boards matter?",
       "options": [
-        "因为编辑只负责检查语法。",
-        "因为编辑决定哪些问题值得问、哪些方法可靠、哪些发现值得关注，编委会的构成会使整个领域向其观点倾斜。",
-        "因为编辑决定期刊的售价。",
-        "因为编辑人数太多。"
+        "Editors only check grammar.",
+        "Editors decide which questions, methods, and findings gain attention, so a board's makeup can steer an entire field.",
+        "Editors decide journal prices.",
+        "There are too many editors."
       ],
       "answer": 1,
       "explanation": "第三段写道，编辑决定哪些问题值得问、哪些方法可靠、哪些发现值得关注，领域会朝着编辑们的观点倾斜，因此 B 正确。"
     },
     {
-      "prompt": "作者建议期刊如何改变这种状况？",
+      "prompt": "What does the author suggest journals do?",
       "options": [
-        "实行固定配额，强制男女各半。",
-        "公布编委会构成、邀请更多女性和外国科学家任职、设定明确任期使席位轮换。",
-        "取消所有编辑职位。",
-        "只发表美国科学家的研究。"
+        "Set fixed quotas requiring equal numbers of men and women.",
+        "Publish the makeup of their boards, invite more women and international researchers, and rotate seats through clear terms.",
+        "Eliminate every editorial position.",
+        "Publish only the work of scientists in the United States."
       ],
       "answer": 1,
       "explanation": "最后一段写道，作者不呼吁固定配额，但呼吁公布编委会构成、邀请更多女性和外国科学家任职、设定明确任期使席位轮换，因此 B 正确。"

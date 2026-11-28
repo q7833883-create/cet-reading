@@ -1354,34 +1354,34 @@
   },
   "questions": [
     {
-      "prompt": "研究发现，人们如何看待被描述为忙碌的陌生人？",
+      "prompt": "How did people view strangers described as busy in the study?",
       "options": [
-        "认为他们懒惰、不值得尊敬。",
-        "认为他们更重要、更有能力、更值得尊敬。",
-        "认为他们生活空虚、没有目标。",
-        "认为他们比闲暇的人更不快乐。"
+        "As lazy and unworthy of respect.",
+        "As more important, more capable, and more worthy of respect.",
+        "As leading empty lives without direction.",
+        "As less happy than people with free time."
       ],
       "answer": 1,
       "explanation": "第二段写道，被描述为忙碌的人被认为更重要、更有能力、更值得尊敬，因此 B 正确。"
     },
     {
-      "prompt": "忙碌文化会带来什么代价？",
+      "prompt": "What is a cost of a culture of busyness?",
       "options": [
-        "人们工作更少，休息更多。",
-        "人们承担过多工作、为休息内疚，长期压力导致倦怠。",
-        "人们不再重视工作，只追求闲暇。",
-        "人们的收入普遍下降。"
+        "People work less and rest more.",
+        "People take on too much, feel guilty about resting, and can burn out under prolonged stress.",
+        "People stop valuing work and pursue only leisure.",
+        "Income generally falls."
       ],
       "answer": 1,
       "explanation": "第三段写道，人们承担超出能力的工作、为休息内疚、缺觉、错过家庭聚餐，压力积累后进入倦怠状态，因此 B 正确。"
     },
     {
-      "prompt": "研究人员建议用什么标准衡量美好的生活？",
+      "prompt": "How do the researchers suggest measuring a good life?",
       "options": [
-        "看一个人的日程排得有多满。",
-        "看一个人赚了多少钱。",
-        "看一个人是否有时间陪朋友、休息和做有意义的事，生活是否平衡。",
-        "看一个人是否从不休假。"
+        "By how full a person's schedule is.",
+        "By how much a person earns.",
+        "By whether life is balanced, with time for friends, rest, and meaningful activities.",
+        "By whether a person never takes a vacation."
       ],
       "answer": 2,
       "explanation": "最后一段写道，研究人员建议问一个人生活得怎么样：有没有时间陪朋友、休息、做有意义的事，平衡的生活才是真正持久的，因此 C 正确。"

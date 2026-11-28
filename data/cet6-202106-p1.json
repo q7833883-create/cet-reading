@@ -1687,34 +1687,34 @@
  },
  "questions": [
   {
-   "prompt": "文章的主旨是什么？",
+   "prompt": "What is the main idea of the passage?",
    "options": [
-    "基因决定学业表现，天赋完全是天生的。",
-    "基因有影响但不是命运，不能用基因分数给人排序或歧视。",
-    "基因研究毫无价值，应当停止。",
-    "家庭环境对学习没有任何作用。"
+    "Genes determine academic performance and talent is entirely inherited.",
+    "Genes have an influence, but genetic scores should not be used to rank or discriminate against people.",
+    "Genetic research has no value and should end.",
+    "Family circumstances have no effect on learning."
    ],
    "answer": 1,
    "explanation": "末段总结“Genes matter, but they are not fate”，并反对按 DNA 给孩子排名，主张改善学校和家庭。"
   },
   {
-   "prompt": "根据文章，已发现的基因标记能解释成绩差异的多少？",
+   "prompt": "How much of the difference in academic performance can known genetic markers explain?",
    "options": [
-    "几乎全部差异。",
-    "大约一半差异。",
-    "只是一小部分，通常不到十分之一。",
-    "完全不能解释任何差异。"
+    "Nearly all of it.",
+    "About half of it.",
+    "Only a small share, usually less than a tenth.",
+    "None of it at all."
    ],
    "answer": 2,
    "explanation": "第二段说基因标记“explain only a small part of why one student scores higher than another, often less than a tenth of the difference”。"
   },
   {
-   "prompt": "作者对用基因分数筛选学生的态度是什么？",
+   "prompt": "How does the author view using genetic scores to screen students?",
    "options": [
-    "支持，认为这样选拔更公平。",
-    "反对，认为这会造成新型歧视，低分可能跟随孩子一生。",
-    "中立，认为与自己无关。",
-    "支持，但只建议用于雇主招聘。"
+    "The author supports it as a fairer way to select students.",
+    "The author objects because it could create a new kind of discrimination and a low score might follow a child for life.",
+    "The author has no opinion because it is irrelevant to them.",
+    "The author supports it for hiring decisions alone."
    ],
    "answer": 1,
    "explanation": "第四段警告按基因分数分类“will not be fairer selection but a new kind of discrimination”，低分“could follow a child for life”。"

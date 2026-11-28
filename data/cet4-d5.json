@@ -1007,34 +1007,34 @@
   },
   "questions": [
     {
-      "prompt": "海伦的儿子通常会问她什么？",
+      "prompt": "What does Helen's son usually ask her?",
       "options": [
-        "她当天做了什么。",
-        "她有没有吃药。",
-        "她什么时候去社区中心。",
-        "她是怎么种菜的。"
+        "What she did that day.",
+        "Whether she has taken her medicine.",
+        "When she is going to the community center.",
+        "How she grows vegetables."
       ],
       "answer": 1,
       "explanation": "第二段说 “He usually asked whether she had taken her medicine.” 因此，他通常问的是母亲是否吃了药。"
     },
     {
-      "prompt": "本文主要想说明什么？",
+      "prompt": "What is the passage mainly about?",
       "options": [
-        "年长者需要固定的家庭通话时间。",
-        "频繁通话通常会让年长者情绪低落。",
-        "家人应该先谈健康，再谈共同爱好。",
-        "家人通话的质量可能比通话频率更重要。"
+        "Older adults need to schedule family calls at fixed times.",
+        "Frequent calls usually make older adults feel worse.",
+        "Relatives should discuss health before shared interests.",
+        "The quality of family calls may matter more than how often they happen."
       ],
       "answer": 3,
       "explanation": "首段说 “counting calls can hide what matters during a conversation”，结尾又说 “A short talk can feel warm when both people have something to say.” 两处都表明，通话的内容和感受可能比频率更重要。"
     },
     {
-      "prompt": "作者为什么在最后一段提到受伤？",
+      "prompt": "Why does the author mention an injury in the last paragraph?",
       "options": [
-        "为了说明同一件事会让通话变多，也会让生活变难。",
-        "为了说明受伤的人为什么通常会避开电话。",
-        "为了说明频繁通话能帮助伤势更快好转。",
-        "为了说明工作人员为什么让家人遵守通话时间表。"
+        "To show how one event can lead to more calls while making life harder.",
+        "To explain why people who are injured usually avoid phone calls.",
+        "To show that frequent calls can speed up recovery from injuries.",
+        "To explain why staff asked families to follow a calling schedule."
       ],
       "answer": 0,
       "explanation": "末段指出 “An injury can lead to more calls and also make everyday life harder.” 受伤可能同时带来更多问候和生活困难，因此通话频繁与情绪低落并存时，不能把情绪低落归因于通话。"

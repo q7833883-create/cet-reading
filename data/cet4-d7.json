@@ -839,34 +839,34 @@
   },
   "questions": [
     {
-      "prompt": "两家分店最初出现运费差异的直接原因是什么？",
+      "prompt": "What directly caused the initial difference in shipping costs between the two branches?",
       "options": [
-        "运费较低的分店寄出的箱子更轻。",
-        "运费较低的分店预订配送的时间更早。",
-        "运费较高的分店使用了不同的配送服务商。",
-        "运费较高的分店无法拿到专门给另一家的优惠费率。"
+        "The branch that paid less shipped lighter boxes.",
+        "The branch that paid less booked deliveries earlier.",
+        "The branch that paid more used a different carrier.",
+        "The branch that paid more did not qualify for a special rate offered to the other branch."
       ],
       "answer": 1,
       "explanation": "首段指出 “The cheaper branch simply booked its deliveries earlier”，并排除了箱子重量和特殊费率这两个解释。"
     },
     {
-      "prompt": "从两家分店调整后的结果可以推断出什么？",
+      "prompt": "What can be inferred from the results after the two branches made changes?",
       "options": [
-        "只要使用同一家配送服务商，两家分店的运费就会相同。",
-        "顾客越晚确认订单，主管审批的速度就越快。",
-        "两家分店需要合并订单才能显著降低运费。",
-        "原先的审批流程很可能是推迟预订、抬高运费的原因。"
+        "Using the same carrier ensures both branches pay the same rate.",
+        "The later customers confirm an order, the sooner supervisors approve it.",
+        "The branches must combine orders to cut shipping costs significantly.",
+        "The original approval process likely delayed bookings and drove up shipping costs."
       ],
       "answer": 3,
       "explanation": "第二段说 “Approval often took two days.” 允许两家分店在顾客确认后立刻预订，运费差距就几乎消失了。由此可推断，等待审批可能让员工错过了更便宜的预订时机。"
     },
     {
-      "prompt": "为什么作者在最后一段提到每月寄送几百笔订单？",
+      "prompt": "Why does the author mention that the branches send hundreds of orders a month?",
       "options": [
-        "说明单笔节省虽少，累积起来却可能相当可观。",
-        "说明只有寄送大量订单才有资格提前预订。",
-        "说明订单增加以后，单笔运费必然下降。",
-        "说明分店以往每个月只在月底集中寄送订单。"
+        "To show that small savings on each order can add up.",
+        "To show that only high-volume shippers can book early.",
+        "To show that the cost per order must fall as the number of orders rises.",
+        "To show that branches used to ship only at the end of each month."
       ],
       "answer": 0,
       "explanation": "末段说 “a branch sending several hundred orders a month would soon notice the difference”。每笔大约节省四美元，一月几百笔订单的节省额加总后就很明显。"

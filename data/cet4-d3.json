@@ -881,34 +881,34 @@
   },
   "questions": [
     {
-      "prompt": "哪组的纸桥能撑住更重的硬币袋？",
+      "prompt": "Which group's paper bridge held a heavier bag of coins?",
       "options": [
-        "用平整纸张横跨空隙的小组。",
-        "照着老师提供的模型搭桥的小组。",
-        "把纸折出一排凸脊的小组。",
-        "在桌间缩短跨度的小组。"
+        "The group that laid a flat sheet across the gap.",
+        "The group that followed the teacher's model.",
+        "The group that folded the paper into a row of ridges.",
+        "The group that reduced the gap between the tables."
       ],
       "answer": 2,
       "explanation": "第二段提到“folded the paper into a series of ridges”，随后明确说这个小组发现纸桥“could support a heavier bag”。"
     },
     {
-      "prompt": "文章主要说明了什么？",
+      "prompt": "What is the main point of the passage?",
       "options": [
-        "普通材料和动手试验也能培养观察与解决问题的能力。",
-        "科学课应该先讲解所有概念，再让学生动手。",
-        "昂贵的器材是学校开设科学课的前提。",
-        "合作学习主要是为了让各组做出同样的作品。"
+        "Simple materials and practical experiments can build observation and problem-solving skills.",
+        "Science teachers should explain every concept before students begin an experiment.",
+        "Schools need expensive equipment to offer science lessons.",
+        "The main purpose of group work is to make every group produce the same result."
       ],
       "answer": 0,
       "explanation": "第三段说“ordinary supplies could encourage careful observation”，并把“test an idea”和“revise their design”列为学习过程，表明简单材料也能支持探究。"
     },
     {
-      "prompt": "老师为什么先让学生自行设计，再解释原理？",
+      "prompt": "Why did the teacher ask the students to design their own bridges before explaining the principle?",
       "options": [
-        "她想让学生尽快完成相同的纸桥。",
-        "她想通过实验筛选出最擅长折纸的学生。",
-        "她希望学生证明材料的种类决定纸桥强度。",
-        "她想让学生先看到不同结果，再追问产生差异的原因。"
+        "She wanted them to finish identical bridges as quickly as possible.",
+        "She wanted to identify the students who were best at folding paper.",
+        "She wanted them to prove that the type of material determined bridge strength.",
+        "She wanted them to observe different results and then ask what caused them."
       ],
       "answer": 3,
       "explanation": "第一段说老师先给各组时间“try their own designs”，第三段又说学生因此有理由追问“why one design worked better than another”。"

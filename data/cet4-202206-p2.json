@@ -1305,34 +1305,34 @@
  },
  "questions": [
   {
-   "prompt": "公开辩论如何加速科学发展？",
+   "prompt": "How can open debate accelerate scientific progress?",
    "options": [
-    "科学家不再需要写论文。",
-    "众多专家可以同时审阅新研究并快速指出错误。",
-    "公众可以直接决定哪项研究正确。",
-    "期刊不再发表任何文章。"
+    "Scientists no longer have to write papers.",
+    "Many experts can review new research at the same time and quickly point out errors.",
+    "The public can decide which studies are correct.",
+    "Journals stop publishing papers altogether."
    ],
    "answer": 1,
    "explanation": "第二段说新主张提出后，“hundreds of experts can read it at once and point out its flaws”，新药的例子中纠正只用了一周。"
   },
   {
-   "prompt": "根据文章，公众从观看科学辩论中得到什么？",
+   "prompt": "What can the public gain from watching scientific debates?",
    "options": [
-    "学会相信所有专家的说法。",
-    "了解到分歧是正常的、证据决定对错，并学会要求证据。",
-    "发现科学永远不会犯错。",
-    "学会了如何写科研论文。"
+    "A reason to believe every claim made by an expert.",
+    "An understanding that disagreement is normal, evidence settles disputes, and it is reasonable to ask for proof.",
+    "The discovery that science never makes mistakes.",
+    "The ability to write scientific papers."
    ],
    "answer": 1,
    "explanation": "第三段说人们了解到“disagreement is normal in science, and that evidence, not fame, decides who is right”，辩论教会人们“to ask for proof”。"
   },
   {
-   "prompt": "作者如何看待专家对公开辩论的担忧？",
+   "prompt": "What does the author think of experts' concerns about open debate?",
    "options": [
-    "担忧完全正确，应当禁止公开辩论。",
-    "担忧过头了；公开辩论利大于弊，沉默的危害更大。",
-    "担忧无关紧要，因为公众根本不关心科学。",
-    "只有资深专家才有资格担心公开辩论。"
+    "They are entirely justified, so open debate should be banned.",
+    "They are overstated, since open debate does more good than harm and silence is more damaging.",
+    "They are irrelevant because the public has no interest in science.",
+    "Only senior experts have the right to worry about open debate."
    ],
    "answer": 1,
    "explanation": "第四段说“The worries about public debate are therefore too strong”，沉默更糟，公开辩论能让错误被发现和纠正。"

@@ -1762,34 +1762,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第一段，作者对全面禁止青少年使用社交媒体持什么看法？",
+   "prompt": "How does the author view a blanket ban on teens' social media use in paragraph 1?",
    "options": [
-    "全面禁止是个错误，应该在保留好处的前提下减少伤害",
-    "全面禁止是唯一有效的办法，应该立即实施",
-    "社交媒体对青少年只有好处，没有任何风险",
-    "这个问题不重要，不值得讨论"
+    "It would be a mistake, since policy should reduce harm while preserving benefits.",
+    "It is the only effective solution and should take effect immediately.",
+    "Social media offers teenagers only benefits and carries no risks.",
+    "The question is too unimportant to discuss."
    ],
    "answer": 0,
    "explanation": "第一段明确写道，作者的回答很清楚：全面禁止将是一个错误；更好的问题是如何在不失去好处的前提下减少伤害，因此选 A。"
   },
   {
-   "prompt": "根据第二段，英国关于少女的研究发现了什么？",
+   "prompt": "What did the British research on teenage girls find, according to paragraph 2?",
    "options": [
-    "在社交媒体上花很长时间的少女报告的抑郁程度更高",
-    "使用社交媒体的少女成绩普遍比不用者更好",
-    "少女使用社交媒体的时间与心情没有任何关系",
-    "网络骚扰只发生在成年女性身上，与少女无关"
+    "Girls who spent a long time on social media reported higher levels of depression.",
+    "Girls who used social media generally earned better grades than girls who did not.",
+    "Time spent on social media had no relationship to girls' moods.",
+    "Online harassment affected only adult women and did not affect girls."
    ],
    "answer": 0,
    "explanation": "第二段指出，英国研究发现，在社交媒体上花很长时间的少女报告的抑郁程度高于使用时间较少的少女，刷屏时间越长心情往往越差，因此选 A。"
   },
   {
-   "prompt": "根据第三段，作者如何看待这些研究发现？",
+   "prompt": "How does the author assess these findings in paragraph 3?",
    "options": [
-    "研究只显示了关联而非因果，但反复出现的模式仍不应被低估",
-    "研究已经证明社交媒体必然导致抑郁",
-    "研究结果毫无价值，应该被完全忽视",
-    "研究证明不开心的青少年从不使用社交媒体"
+    "The studies show associations, but the recurring pattern still deserves attention.",
+    "The studies prove social media inevitably causes depression.",
+    "The findings are worthless and should be ignored entirely.",
+    "The studies prove that unhappy teenagers never use social media."
    ],
    "answer": 0,
    "explanation": "第三段说，研究显示的是关联而不是因果，无法解决因果问题；但作者坚持认为，不确定性不是无所作为的理由，反复出现的模式其重要性不应被低估，因此选 A。"

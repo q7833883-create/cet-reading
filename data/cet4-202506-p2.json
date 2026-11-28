@@ -1473,34 +1473,34 @@
  },
  "questions": [
   {
-   "prompt": "《坚毅》一书的核心观点是什么？",
+   "prompt": "What is the central argument of Grit?",
    "options": [
-    "成功关键在于天赋而非努力",
-    "成功关键不在天赋而在坚毅，即激情与毅力的结合",
-    "只有最有天赋的学生才能取得成功",
-    "努力对成功没有任何作用"
+    "Success depends on talent instead of effort.",
+    "Success depends on grit, a combination of passion and perseverance, more than on talent.",
+    "Only the most talented students can succeed.",
+    "Effort has no effect on success."
    ],
    "answer": 1,
    "explanation": "第一段指出，达克沃斯认为成功较少来自天生的禀赋，更多来自坚毅，即激情与毅力的结合。"
   },
   {
-   "prompt": "根据达克沃斯的观点，努力在两个方面起什么作用？",
+   "prompt": "What two roles does effort play, according to Duckworth?",
    "options": [
-    "努力能代替天赋，让人不用练习",
-    "努力把天赋变成技能，再把技能变成成就",
-    "努力只能提高成绩，不能改变能力",
-    "努力只对音乐家和作家有效"
+    "It replaces talent and makes practice unnecessary.",
+    "It turns talent into skill and skill into achievement.",
+    "It can raise grades without changing what people can do.",
+    "It benefits only musicians and writers."
    ],
    "answer": 1,
    "explanation": "第二段写道，第一，努力把天赋变成技能；第二，努力把技能变成成就。"
   },
   {
-   "prompt": "坚毅如何改变人们对失败的看法？",
+   "prompt": "How does grit change how people view failure?",
    "options": [
-    "坚毅的人从不失败",
-    "坚毅的人把挫折看作有用的信息，不再执着于完美",
-    "坚毅的人认为失败证明天赋是假的",
-    "坚毅的人失败后会立刻放弃梦想"
+    "Gritty people never fail.",
+    "Gritty people treat setbacks as useful information and let go of perfectionism.",
+    "Gritty people see failure as proof that talent is a myth.",
+    "Gritty people give up their dreams as soon as they fail."
    ],
    "answer": 1,
    "explanation": "第三段写道，坚毅的人把挫折看作关于下一步该修正什么的有用信息，这种看法使他们摆脱了对完美的执念。"

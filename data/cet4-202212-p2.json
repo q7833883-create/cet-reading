@@ -1298,34 +1298,34 @@
   },
   "questions": [
     {
-      "prompt": "第一项研究发现，情商测试得分最高的人有什么表现？",
+      "prompt": "What happened to the highest scorers on the emotional intelligence test in the first study?",
       "options": [
-        "他们几乎没有任何生理反应。",
-        "他们的心率上升更快，压力激素保持高水平的时间更长。",
-        "他们看不懂影片中人物的情绪。",
-        "他们比其他人更快恢复平静。"
+        "They showed almost no physical reaction.",
+        "Their hearts sped up more quickly and their stress hormones stayed high longer.",
+        "They could not identify the emotions of characters in the film.",
+        "They calmed down more quickly than everyone else."
       ],
       "answer": 1,
       "explanation": "第二段写道，得分最高的志愿者心率上升更快，压力激素保持高水平的时间更长，身体需要更长时间恢复平静，因此 B 正确。"
     },
     {
-      "prompt": "第二项实验是如何设计的？",
+      "prompt": "How was the second experiment set up?",
       "options": [
-        "让志愿者先在陌生人面前演讲，再休息并测量心率。",
-        "让志愿者观看喜剧片并记录笑声。",
-        "让志愿者连续工作一周不休息。",
-        "让志愿者互相评价对方的演讲。"
+        "Volunteers gave a speech to strangers, then rested while their heart rates were measured.",
+        "Volunteers watched a comedy while researchers recorded their laughter.",
+        "Volunteers worked for a week without a break.",
+        "Volunteers rated one another's speeches."
       ],
       "answer": 0,
       "explanation": "第三段写道，志愿者先在陌生人面前演讲，然后休息，同时科学家测量心率，因此 A 正确。"
     },
     {
-      "prompt": "关于情商，研究人员的总体结论是什么？",
+      "prompt": "What overall conclusion did the researchers draw about emotional intelligence?",
       "options": [
-        "情商完全有害，应该避免培养。",
-        "情商只有好处，没有任何代价。",
-        "情商有益，但对情绪高度敏感的人也需要学会设定界限和休息。",
-        "情商高的人比其他人更不适合团队工作。"
+        "It is entirely harmful and should not be encouraged.",
+        "It offers benefits without any drawbacks.",
+        "It is beneficial, but people who are highly sensitive to emotions also need boundaries and rest.",
+        "People with high emotional intelligence are less suited to teamwork."
       ],
       "answer": 2,
       "explanation": "最后一段写道，情商有助于建立关系和团队合作，但也有代价，对情绪高度敏感的人学会设定界限和休息与能力本身同样重要，因此 C 正确。"

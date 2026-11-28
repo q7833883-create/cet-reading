@@ -1692,34 +1692,34 @@
   },
   "questions": [
     {
-      "prompt": "联合国报告的核心结论是什么？",
+      "prompt": "What is the central finding of the United Nations report?",
       "options": [
-        "人类索取自然的速度已超过自然恢复的速度，且差距逐年扩大。",
-        "地球的自我修复能力正在增强。",
-        "野生动物种群数量自 1970 年以来保持稳定。",
-        "自然损害只影响自然爱好者。"
+        "Humans are using nature faster than it can recover, and the gap is growing each year.",
+        "The Earth's ability to repair itself is improving.",
+        "Wildlife populations have stayed steady since 1970.",
+        "Damage to nature affects only nature enthusiasts."
       ],
       "answer": 0,
       "explanation": "第一段写道，我们向自然索取的速度超过了自然恢复的速度，差距每年都在扩大，因此 A 正确。"
     },
     {
-      "prompt": "报告为什么说自然损害也是经济问题？",
+      "prompt": "Why does the report describe damage to nature as an economic issue?",
       "options": [
-        "因为保护自然不需要花钱。",
-        "因为自然提供食物、水和空气等服务，损害造成每年数万亿美元的经济损失。",
-        "因为农民种地赚得更多了。",
-        "因为工厂排污可以增加税收。"
+        "Protecting nature costs nothing.",
+        "Nature supplies food, water, and clean air, and damage costs trillions of dollars each year.",
+        "Farmers are earning more from their land.",
+        "Industrial pollution can increase tax revenues."
       ],
       "answer": 1,
       "explanation": "第三段写道，自然提供食物、清洁水源和空气等服务，损害每年给世界经济造成数万亿美元损失，因此 B 正确。"
     },
     {
-      "prompt": "关于修复自然，报告的态度是什么？",
+      "prompt": "What does the report say about restoring nature?",
       "options": [
-        "修复是不可能的，人类只能接受现实。",
-        "只要及时行动，修复是可能的，南欧和亚洲的例子证明了这一点。",
-        "只有政府行动才有效，个人行动毫无意义。",
-        "修复自然需要放弃所有农业。"
+        "Restoration is impossible, so people must accept the damage.",
+        "It is possible if action is taken in time, as examples in southern Europe and Asia show.",
+        "Only governments can act effectively, so individual action is pointless.",
+        "Restoring nature requires giving up all agriculture."
       ],
       "answer": 1,
       "explanation": "第四段写道，南欧种树让鸟儿回归、亚洲红树林抵御风暴的例子证明，及时行动时修复是可能的，因此 B 正确。"

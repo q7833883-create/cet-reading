@@ -1326,34 +1326,34 @@
  },
  "questions": [
   {
-   "prompt": "根据文章，好奇心主要推动着什么？",
+   "prompt": "What does curiosity mainly drive, according to the passage?",
    "options": [
-    "大部分学习。",
-    "动物的进食。",
-    "成人的工作。",
-    "儿童的游戏。"
+    "Most learning.",
+    "Feeding in animals.",
+    "Adult work.",
+    "Children's play."
    ],
    "answer": 0,
    "explanation": "第一段末句说“Curiosity ... drives much of learning”，即好奇心推动着大部分学习。"
   },
   {
-   "prompt": "文中提到猴子咬到有毒果实、老鼠走进陷阱，目的是什么？",
+   "prompt": "Why does the author mention the monkey biting poisonous fruit and the mouse entering a trap?",
    "options": [
-    "说明动物比人类更聪明。",
-    "说明探索新事物也可能带来危险，好奇心是有代价的。",
-    "说明动物不喜欢探索新环境。",
-    "说明有毒的果实味道更好。"
+    "To show that animals are smarter than humans.",
+    "To illustrate that exploring unfamiliar things can be dangerous and that curiosity has costs.",
+    "To show that animals dislike exploring new places.",
+    "To show that poisonous fruit tastes better."
    ],
    "answer": 1,
    "explanation": "第二段在讲探索的回报后转折：“But exploring can also be dangerous”，举猴子和老鼠的例子说明好奇心可能致命。"
   },
   {
-   "prompt": "文章最后认为，我们应当如何对待好奇心？",
+   "prompt": "What approach to curiosity does the author recommend?",
    "options": [
-    "彻底抛弃好奇心，避免一切风险。",
-    "只让科学家保持好奇心，普通人不必好奇。",
-    "带着小心保持好奇：提问、用安全方式检验想法、从别人的错误中学习。",
-    "只在有确定回报时才满足好奇心。"
+    "Give it up entirely to avoid every risk.",
+    "Leave it to scientists.",
+    "Stay curious while asking questions, testing ideas safely, and learning from others' mistakes.",
+    "Satisfy curiosity only when a reward is guaranteed."
    ],
    "answer": 2,
    "explanation": "第四段说需要的是“curiosity with care”，要提问、用安全方式检验想法、从别人的错误中学习。"

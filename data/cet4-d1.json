@@ -909,34 +909,34 @@
   },
   "questions": [
     {
-      "prompt": "为什么有些随车工作人员开始忽略警告？",
+      "prompt": "Why did some onboard staff start ignoring the warnings?",
       "options": [
-        "屏幕在起雾时无法显示消息。",
-        "他们多次看到小故障触发同一种警告。",
-        "试运行时没有人为他们解释固定路线。",
-        "供应商关闭了紧急提示音。"
+        "The screen could not display messages in fog.",
+        "They repeatedly saw minor faults trigger the same warning.",
+        "No one explained the fixed route during the trial.",
+        "The supplier turned off the emergency alert sound."
       ],
       "answer": 1,
       "explanation": "第二段说“After seeing the warning several times for minor problems”，说明同样的警告多次由小问题触发，工作人员因此开始忽视它。"
     },
     {
-      "prompt": "文章主要说明了什么？",
+      "prompt": "What is the main point of the passage?",
       "options": [
-        "自动驾驶接驳车适合取代人工服务。",
-        "固定路线可以解决车辆的识别问题。",
-        "书面说明足以让工作人员应付故障。",
-        "清晰的警报和实际训练有助于人员在自动驾驶失灵时介入。"
+        "Self-driving shuttles are suitable replacements for staffed services.",
+        "Fixed routes can solve the vehicles' recognition problems.",
+        "Written instructions are enough to help staff handle failures.",
+        "Clear alerts and hands-on training help staff intervene when automation fails."
       ],
       "answer": 3,
       "explanation": "第二段指出两种问题会触发“the same warning”，第三段则安排“a distinct sound”和“practice sessions”，对应区分警报和练习接管两项改进。"
     },
     {
-      "prompt": "第三段的“distinct”在文中最接近哪个意思？",
+      "prompt": "What does “distinct” most nearly mean in paragraph 3?",
       "options": [
-        "容易与其他声音区分的",
-        "持续时间较长的",
-        "只能在车外听到的",
-        "随故障反复响起的"
+        "Easy to tell apart from other sounds.",
+        "Lasting for a relatively long time.",
+        "Audible only outside the vehicle.",
+        "Repeated whenever a fault occurs."
       ],
       "answer": 0,
       "explanation": "前一段的问题是“the same warning”，第三段要求为紧急消息配上“a distinct sound”，目的是让紧急提示容易与其他警报区分。"

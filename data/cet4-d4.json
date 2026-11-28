@@ -909,34 +909,34 @@
   },
   "questions": [
     {
-      "prompt": "第二周，学生用什么方式记录饮食？",
+      "prompt": "How did the students record what they ate in the second week?",
       "options": [
-        "在每次吃喝后立即做简短记录。",
-        "在晚饭后统一填写当天的记录。",
-        "请同伴回忆自己当天吃过的食物。",
-        "只在下课后登记当天的正餐。"
+        "They made a short note immediately after eating or drinking.",
+        "They filled in the whole day's record after dinner.",
+        "They asked a classmate to remember what they had eaten.",
+        "They recorded only their main meals after class."
       ],
       "answer": 0,
       "explanation": "第二段写道“made a brief note just after eating or drinking”，说明学生每次吃喝后就立即做了记录。"
     },
     {
-      "prompt": "文章主要说明了什么？",
+      "prompt": "What is the main point of the passage?",
       "options": [
-        "在正餐之间进食主要源于课程过多。",
-        "只记录正餐就能看清饮食习惯。",
-        "只有专业人士才能准确分析日常饮食。",
-        "及时记下零食和饮料，有助于发现只靠回忆容易忽视的饮食习惯。"
+        "Eating between meals is mostly a result of having too many classes.",
+        "Recording only main meals is enough to reveal eating habits.",
+        "Only professionals can accurately analyze everyday diets.",
+        "Recording snacks and drinks promptly reveals habits that memory alone can miss."
       ],
       "answer": 3,
       "explanation": "第二段说明零碎食物在“relied on memory”时容易被漏掉，第三段总结“A simple record can reveal habits”，并明确建议把零食和饮料记进去。"
     },
     {
-      "prompt": "第二段的“overlook”在文中指什么？",
+      "prompt": "What does “overlook” mean in paragraph 2?",
       "options": [
-        "重新核对食物的分量",
-        "没留意或没记下某些食物",
-        "刻意改变进食时间",
-        "比较不同食物的味道"
+        "To double-check how much food there was.",
+        "To fail to notice or record certain items.",
+        "To deliberately change meal times.",
+        "To compare how different foods taste."
       ],
       "answer": 1,
       "explanation": "第二段用“relied on memory”交代原因，第一段用“forgot the biscuits”和“left out the sweet drink”给出例子，都是说回忆时无意间漏掉了食物或饮料。"

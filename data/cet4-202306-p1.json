@@ -1263,34 +1263,34 @@
   },
   "questions": [
     {
-      "prompt": "根据文章，过去五十年美国新建房屋发生了什么变化？",
+      "prompt": "How have newly built American homes changed over the past fifty years?",
       "options": [
-        "房子变小了，家庭变大了。",
-        "房子变得大得多，而住在其中的家庭却变小了。",
-        "房子大小没有变化，只是价格上涨了。",
-        "小房子越来越多，大房子越来越少。"
+        "Homes have become smaller and households larger.",
+        "Homes have become much larger, even though the households living in them have shrunk.",
+        "The size of homes has stayed the same, but prices have risen.",
+        "Small homes have become more common and large ones less common."
       ],
       "answer": 1,
       "explanation": "第一段写道，新房平均面积变得大得多，而住在其中的平均家庭却变小了，1970 年典型新房约 1500 平方英尺，如今常常是两倍，因此 B 正确。"
     },
     {
-      "prompt": "为什么建筑商更愿意建大房子？",
+      "prompt": "Why do builders prefer putting up large houses?",
       "options": [
-        "因为大房子建造成本更低。",
-        "因为大房子利润更高，且地方法规也推动建大房。",
-        "因为买家都不想要小房子。",
-        "因为政府禁止建造小房子。"
+        "Large houses cost less to build.",
+        "Large houses bring higher profits, and local regulations encourage them.",
+        "No buyers want small houses.",
+        "The government bans small houses."
       ],
       "answer": 1,
       "explanation": "第二段写道，大房子利润更高，地方规则也推动建大房，许多城镇规定新房最小面积或限制每块地上的套数，因此 B 正确。"
     },
     {
-      "prompt": "作者认为住房变成奢侈品会带来什么后果？",
+      "prompt": "What does the author see as a consequence of housing becoming a luxury?",
       "options": [
-        "普通人更容易买到房子。",
-        "租金下降，街区更加多样化。",
-        "经济适用房更少、租金更高，只有富人能住进某些街区。",
-        "老年人独居的问题得到解决。"
+        "It becomes easier for ordinary people to buy a home.",
+        "Rents fall and neighborhoods become more diverse.",
+        "Affordable homes grow scarce, rents rise, and only wealthy people can afford certain neighborhoods.",
+        "Older adults no longer face problems living alone."
       ],
       "answer": 2,
       "explanation": "最后一段写道，当住房变成奢侈品时，普通人要付出代价：经济适用房更少、租金更高，整个街区只有富人才能住，因此 C 正确。"

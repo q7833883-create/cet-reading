@@ -1403,34 +1403,34 @@
  },
  "questions": [
   {
-   "prompt": "根据第二段，科学研究在营养方面得出了什么结论？",
+   "prompt": "What does the research in paragraph 2 say about nutrition?",
    "options": [
-    "有机食品和普通食品在维生素和矿物质方面几乎没有差别",
-    "有机番茄的维生素含量是普通番茄的两倍",
-    "有机食品的味道明显更好，因此营养也更高",
-    "普通食品完全没有营养，只能提供热量"
+    "Organic and conventional foods contain nearly the same levels of vitamins and minerals.",
+    "Organic tomatoes contain twice as many vitamins as conventional tomatoes.",
+    "Organic food tastes better and is therefore more nutritious.",
+    "Conventional food provides calories without any nutrients."
    ],
    "answer": 0,
    "explanation": "第二段指出，几项大型综述比较后发现有机食品与普通食品在维生素和矿物质方面几乎没有差别，有机番茄与普通番茄所含营养几乎相同，因此选 A。"
   },
   {
-   "prompt": "根据第三段，为什么有机食品上也可能出现农药残留？",
+   "prompt": "Why might organic produce contain pesticide residue, according to paragraph 3?",
    "options": [
-    "因为有机农场会偷偷使用大量人造农药",
-    "因为残留常被风或水从附近的田地带过来",
-    "因为有机食品在运输途中被喷洒了农药",
-    "因为有机食品的保质期更长，容易滋生农药"
+    "Organic farms secretly use large amounts of synthetic pesticides.",
+    "Wind or water can carry residue from nearby fields.",
+    "Organic food is sprayed during transportation.",
+    "Organic food lasts longer and is therefore more likely to produce pesticides."
    ],
    "answer": 1,
    "explanation": "第三段说，研究发现农药残留也可能出现在有机农产品上，常常是被风或水从附近的田地带来的，因此选 B。"
   },
   {
-   "prompt": "从文章末段可以推断出作者对购买有机食品的什么看法？",
+   "prompt": "What can be inferred from the final paragraph about buying organic food?",
    "options": [
-    "有机食品明显更健康，所有人都应该购买",
-    "有机食品在环境方面的代价为零，是完美选择",
-    "是否购买有机食品取决于个人价值观，科学没有给出简单答案",
-    "有机食品价格太高，应该被禁止销售"
+    "Everyone should buy it because it is clearly healthier.",
+    "It has no environmental costs and is the perfect choice.",
+    "The choice depends on personal priorities because the science offers no simple answer.",
+    "It is so expensive that its sale should be banned."
    ],
    "answer": 2,
    "explanation": "末段指出，科学家认为这个决定是个人化的：有机食品未必明显更健康，但它可能反映购买者看重的价值观；全文也强调科学没有简单答案，因此选 C。"

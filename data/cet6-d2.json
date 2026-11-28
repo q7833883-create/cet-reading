@@ -1140,34 +1140,34 @@
   },
   "questions": [
     {
-      "prompt": "志愿者发现，什么办法有助于发现漏掉的姓氏？",
+      "prompt": "What helped volunteers spot missing surnames?",
       "options": [
-        "根据转写结果的置信度排序。",
-        "让年代较早的信件排在首位。",
-        "按街道名把转写文本归类。",
-        "把信件原图摆在转写文本旁边。"
+        "Sorting the transcriptions by confidence score.",
+        "Putting older letters at the top of the list.",
+        "Grouping transcriptions by street name.",
+        "Displaying images of the original letters beside the transcriptions."
       ],
       "answer": 3,
       "explanation": "第二段说，漏掉的姓氏在“the original image appeared beside the transcript”时更容易发现，即原图与转写文本并排呈现时。"
     },
     {
-      "prompt": "从图书馆的做法可以推断出什么？",
+      "prompt": "What can be inferred from the library's approach?",
       "options": [
-        "自动检索的便利可以与用户核查并存。",
-        "只要系统对转写足够有把握，就可以省去核查。",
-        "档案搜索的主要目标是减少志愿者的工作。",
-        "历史价值最高的信件通常最容易转写。"
+        "The convenience of automated search can coexist with user verification.",
+        "When a system has high confidence in a transcription, checks can be skipped.",
+        "The main purpose of searching archives is to reduce volunteers' work.",
+        "The most valuable historical letters are usually the easiest to transcribe."
       ],
       "answer": 0,
       "explanation": "末段先说图书馆“kept the tool”，又说它公开显示存疑段落、允许读者提出更正。这些做法说明检索便利和人工核查可以同时保留。"
     },
     {
-      "prompt": "为什么作者说增加的工作量“恰恰是必须做的”？",
+      "prompt": "Why does the author consider the extra work necessary?",
       "options": [
-        "档案原件的保存工作比转写更费时。",
-        "缺少额外核查时，便捷的搜索可能反而使错误更难被察觉。",
-        "读者提出的更正可以代替历史学家判断信件的价值。",
-        "按置信度排序必须由志愿者逐份完成。"
+        "Preserving the original records takes longer than transcribing them.",
+        "Without extra checks, convenient search tools can make mistakes harder to spot.",
+        "Readers' corrections can replace historians' judgments about the letters' value.",
+        "Volunteers must manually rank each document by confidence score."
       ],
       "answer": 1,
       "explanation": "末段说“its mistakes can become harder to notice because users stop looking elsewhere”，表明使用便利的搜索工具后，人们可能不再对照其他材料，因此有必要投入额外精力让错误更容易被发现。"

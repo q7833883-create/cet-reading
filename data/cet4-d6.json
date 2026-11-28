@@ -832,34 +832,34 @@
   },
   "questions": [
     {
-      "prompt": "米娜为什么在灯笼上画了一把钥匙？",
+      "prompt": "Why did Mina paint a key on her lantern?",
       "options": [
-        "因为画鱼鳞的颜料用完了。",
-        "因为叔叔建议她照着旧照片画。",
-        "因为她想讲述一家人在渡轮上得到帮助的经历。",
-        "因为小男孩请她画一把钥匙。"
+        "She ran out of paint for the fish scales.",
+        "Her uncle suggested copying an old photograph.",
+        "She wanted to tell the story of how her family received help on a ferry.",
+        "A young boy asked her to paint a key."
       ],
       "answer": 2,
       "explanation": "第二段说 “She remembered the captain using a key to open a dry cabin for them.” 钥匙对应船长打开舱室帮助她一家人的经历。"
     },
     {
-      "prompt": "米娜的叔叔拿出旧照片，最可能是为了说明什么？",
+      "prompt": "What did Mina's uncle most likely want to show her with the old photograph?",
       "options": [
-        "家里以前也有人用不同的图案表达个人谢意。",
-        "鱼的图案是为了纪念一位船长。",
-        "灯笼上画的鞋代表对船只平安归来的祝愿。",
-        "米娜应该把钥匙换成家人熟悉的鱼。"
+        "Other family members had used different designs to express personal thanks.",
+        "The fish design was created to honor a captain.",
+        "The shoes on the lantern expressed a wish for boats to return safely.",
+        "Mina should replace the key with the fish her family knew."
       ],
       "answer": 0,
       "explanation": "第二段说照片中的灯笼上有鞋，第三段解释 “His mother had painted those shoes to thank a neighbor”。叔叔借家里的旧例说明，用图案记录一段个人经历、表达谢意，早就有人做过。"
     },
     {
-      "prompt": "哪个选项最能概括这个故事？",
+      "prompt": "Which statement best sums up the story?",
       "options": [
-        "旧照片比口述故事更能保存家族记忆。",
-        "节庆传统可以通过新的图案承载个人故事。",
-        "港口的灯节主要是为了感谢渡轮船员。",
-        "要学会制作传统灯笼，需要先了解每个图案的固定含义。"
+        "Old photographs preserve family memories better than oral stories.",
+        "Festival traditions can carry personal stories through new designs.",
+        "The harbor festival is mainly a way to thank ferry crews.",
+        "To make traditional lanterns, people must first learn the fixed meaning of every design."
       ],
       "answer": 1,
       "explanation": "米娜想让灯笼讲述遇到渡轮的故事，文中说 “She wanted her lantern to tell that story.” 她仍参加灯节，却画了一个有个人意义的新图案，还把故事讲给了小男孩。"

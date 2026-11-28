@@ -1410,34 +1410,34 @@
  },
  "questions": [
   {
-   "prompt": "这篇文章主要想告诉我们什么？",
+   "prompt": "What is the main point of the passage?",
    "options": [
-    "服药的时间会影响药效，医生和患者都应重视服药时机",
-    "降胆固醇药只能在夜间服用，早上服用完全无效",
-    "大多数疾病都无法通过药物治愈，只能靠自身节律调节",
-    "医生开处方时故意不写服药时间是为了让患者多复诊"
+    "The time of day can affect how medicines work, so doctors and patients should pay attention to timing.",
+    "Cholesterol-lowering drugs work only at night and have no effect in the morning.",
+    "Most illnesses cannot be treated with drugs and must be regulated by the body's own rhythms.",
+    "Doctors deliberately omit timing instructions to bring patients in for more visits."
    ],
    "answer": 0,
    "explanation": "全文围绕“服药时机影响疗效”展开：第二段讲靶点蛋白按昼夜节律波动，第三段举降压药、哮喘药、癌症治疗的例子，末段建议医生在处方上写明最佳服药时间，因此主旨是选项 A。"
   },
   {
-   "prompt": "根据第二段，为什么药片有时会“被浪费”？",
+   "prompt": "Why does paragraph 2 suggest that a dose can go to waste?",
    "options": [
-    "因为患者经常忘记按时服药，导致药片过期失效",
-    "因为药片到达时，其作用的靶点蛋白正处于最低水平",
-    "因为肝脏在夜间制造的胆固醇会分解掉大部分药物",
-    "因为医生开的药量通常不足，达不到治疗所需的剂量"
+    "Patients often forget to take it, allowing the pills to expire.",
+    "Its target protein may be at its lowest level when the drug arrives.",
+    "Cholesterol produced by the liver at night breaks down most of the drug.",
+    "Doctors usually prescribe less than the amount needed to treat an illness."
    ],
    "answer": 1,
    "explanation": "第二段马什说：“如果药片到达时靶点蛋白正处于最低水平，那么大部分药物就被浪费了。”因此选 B。"
   },
   {
-   "prompt": "根据文章，医生在开处方时通常存在什么问题？",
+   "prompt": "What do doctors often leave out of a prescription?",
    "options": [
-    "他们只写每天吃几片，却很少写明应在一天中的什么时间吃",
-    "他们开的药片数量太多，患者根本吃不完",
-    "他们从不告诉患者药物的副作用",
-    "他们只给重病患者开处方，轻病患者拿不到药"
+    "The time of day to take the medicine, even when they specify the number of pills per day.",
+    "A limit on the number of pills, so patients never finish them all.",
+    "Every possible side effect of a drug.",
+    "Access to drugs for any patients whose illness is mild."
    ],
    "answer": 0,
    "explanation": "第四段指出，医生开处方时通常只说每天吃几片，却不说什么时候吃，患者则想当然地认为任何时间都可以，因此选 A。"

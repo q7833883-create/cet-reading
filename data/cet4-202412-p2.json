@@ -1466,34 +1466,34 @@
  },
  "questions": [
   {
-   "prompt": "到二十世纪七十年代末，女性占工程专业学生的比例是多少？",
+   "prompt": "What percentage of engineering students were women by the end of the 1970s?",
    "options": [
-    "不到百分之一",
-    "百分之九",
-    "百分之二十一",
-    "百分之五十"
+    "Less than one percent.",
+    "Nine percent.",
+    "Twenty-one percent.",
+    "Fifty percent."
    ],
    "answer": 1,
    "explanation": "第一段写道，到那个十年结束时，这一比例已增长到百分之九（the share had grown to nine percent）。"
   },
   {
-   "prompt": "玛丽亚·陈在求职时遭遇了什么？",
+   "prompt": "What happened when Maria Chen applied for a job?",
    "options": [
-    "一位经理告诉她公司没有女性工程师的位置",
-    "她的实验搭档抢走了她的研究成果",
-    "大学拒绝授予她工程学位",
-    "她的导师劝她转去学习医学"
+    "A manager told her there was no place for women engineers at the company.",
+    "Her lab partner took credit for her research.",
+    "The university refused to grant her an engineering degree.",
+    "Her adviser suggested switching to medicine."
    ],
    "answer": 0,
    "explanation": "第二段写道，玛丽亚·陈记得一位经理告诉她，公司没有女性工程师的位置（the firm had no place for a woman engineer）。"
   },
   {
-   "prompt": "根据文章，先驱们认为年轻女性应该怎么做？",
+   "prompt": "What did the pioneers advise young women to do?",
    "options": [
-    "等待行业文化自然改变",
-    "尽早找导师、记录工作成果、为自己的想法发声",
-    "只选择女性占多数的工程领域",
-    "把家庭负担完全交给别人"
+    "Wait for the industry culture to change on its own.",
+    "Find mentors early, document their work, and speak up for their ideas.",
+    "Choose only engineering fields where women are the majority.",
+    "Leave all family responsibilities to other people."
    ],
    "answer": 1,
    "explanation": "最后一段给出先驱们的建议：Find a mentor early, keep a record of your work, and speak up when your ideas are passed over，即尽早找导师、记录工作成果、为自己的想法发声。"

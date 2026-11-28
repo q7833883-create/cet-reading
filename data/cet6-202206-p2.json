@@ -1813,34 +1813,34 @@
  },
  "questions": [
   {
-   "prompt": "文章的主旨是什么？",
+   "prompt": "What is the main idea of the passage?",
    "options": [
-    "常识在任何情况下都是可靠的。",
-    "常识常是习惯而非真理，重大问题上应相信经过检验的科学，而非感觉。",
-    "科学永远不会犯错。",
-    "个人经历比科学研究更有说服力。"
+    "Common sense is reliable in every situation.",
+    "Common sense often reflects habit, so important questions call for tested science.",
+    "Science can never make mistakes.",
+    "Personal experience is more persuasive than scientific research."
    ],
    "answer": 1,
    "explanation": "末段总结：常识在日常生活中有用，但对健康、气候、经济等重大问题，“feeling is not enough”，应信任经过检验的科学。"
   },
   {
-   "prompt": "文中提到两位澳大利亚医生发现溃疡由细菌引起，这个例子的目的是什么？",
+   "prompt": "Why does the author mention two Australian doctors who found that bacteria cause ulcers?",
    "options": [
-    "说明常识总是正确的。",
-    "说明科学通过检验纠正常识的错误，即使起初遭到嘲笑。",
-    "说明医生比科学家更聪明。",
-    "说明诺贝尔奖很容易获得。"
+    "To show that common sense is always right.",
+    "To show how testing can correct conventional wisdom even when a claim is initially ridiculed.",
+    "To show that doctors are smarter than scientists.",
+    "To show that Nobel Prizes are easy to win."
    ],
    "answer": 1,
    "explanation": "第二段说医生们的主张违背常识、遭到嘲笑，但他们检验了主张、找到了细菌并治愈了病人，说明科学能纠正常识错误。"
   },
   {
-   "prompt": "根据文章，常识为什么常常失灵？",
+   "prompt": "Why does common sense often fail, according to the passage?",
    "options": [
-    "因为人们不喜欢思考。",
-    "因为大脑为快速生存而构建，会偏向已有信念、重视个人经历胜过数据。",
-    "因为科学研究总是在误导公众。",
-    "因为常识从来没有任何用处。"
+    "People dislike thinking.",
+    "The brain evolved to make quick survival decisions and favors prior beliefs and personal experience over data.",
+    "Scientific research always misleads the public.",
+    "Common sense has never had any use."
    ],
    "answer": 1,
    "explanation": "第三段说大脑“was built for quick survival, not for truth”，人们只注意符合已有信念的例子，个人经历感觉上比统计数据更有力。"

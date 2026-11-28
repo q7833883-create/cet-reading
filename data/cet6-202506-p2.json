@@ -1678,34 +1678,34 @@
  },
  "questions": [
   {
-   "prompt": "作者在过去十年里一直劝人做什么？",
+   "prompt": "What advice had the author been giving people for the past decade?",
    "options": [
-    "先找一份高薪工作，再考虑兴趣",
-    "追随自己的热爱，金钱自会随之而来",
-    "不要相信任何职业建议",
-    "只选择家人安排好的职业"
+    "Find a well-paid job before thinking about interests.",
+    "Follow your passion and the money will follow.",
+    "Never trust any career advice.",
+    "Accept only a career arranged by your family."
    ],
    "answer": 1,
    "explanation": "第一段写道，作者十年来一直说 follow your passion, and the money will follow，即追随热爱，金钱自会随之而来。"
   },
   {
-   "prompt": "雇主如何对待热情的员工？",
+   "prompt": "How do employers treat passionate workers, according to the passage?",
    "options": [
-    "给热情员工更高的工资和更短的工时",
-    "把热爱当作工具，以更低的工资和更长工时雇用他们",
-    "拒绝雇用对工作充满热爱的人",
-    "为热情员工提供免费培训"
+    "They give them higher pay and shorter hours.",
+    "They take advantage of their passion by offering lower pay and expecting longer hours.",
+    "They refuse to hire people who are passionate about their work.",
+    "They offer passionate workers free training."
    ],
    "answer": 1,
    "explanation": "第三段写道，把工作称为使命的工作室可以付更少的钱、要求更长的工作时间，热爱成了廉价劳动力的体面名字。"
   },
   {
-   "prompt": "作者认为更公平的职业建议是什么？",
+   "prompt": "What career advice does the author consider fairer?",
    "options": [
-    "继续劝所有人追随热爱",
-    "先培养技能、找能谋生的工作，让热爱从擅长的事中生长",
-    "放弃一切梦想，只追求金钱",
-    "只有富裕家庭的孩子才配谈热爱"
+    "Continue urging everyone to follow their passion.",
+    "Build skills, find work that pays the bills, and let passion grow from work you do well.",
+    "Give up all dreams and pursue money alone.",
+    "Talk about passion only if you come from a wealthy family."
    ],
    "answer": 1,
    "explanation": "最后两段指出，更好的路始于技能，作者建议年轻人培养技能、寻找能谋生的工作，让热爱从他们擅长的事情中生长出来。"

@@ -121,60 +121,137 @@
   .filter-row button{min-height:36px;padding:4px 14px;border:1px solid var(--line);background:#fff;border-radius:999px;font-size:14px;cursor:pointer;color:var(--ink);}
   .filter-row button.active{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600;}
   .filter-label{font-size:13px;color:var(--muted);margin:0 0 6px;}
-  .paper-item{border-top:1px solid var(--line);padding:12px 0;cursor:pointer;}
+  .paper-item{border-top:1px solid var(--line);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;}
   .paper-item:first-of-type{border-top:none;}
   .paper-item .pt{font-weight:700;font-size:16px;}
   .paper-item .pm{color:var(--muted);font-size:13px;margin-top:2px;}
   .backbtn{width:100%;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;font-size:15px;cursor:pointer;margin-bottom:14px;}
+  :root{
+    --bg:#f3f1f8;--ink:#221b35;--teal:#54409a;--teal-soft:#eee8fa;
+    --line:#e1dbea;--muted:#625b70;--card:#fffefd;--radius:18px;
+    --serif:Georgia,"Times New Roman",serif;
+  }
+  .wrap{width:min(100%,1240px);max-width:none;padding:0 clamp(14px,4vw,54px) 48px}
+  header.top{padding:26px 0 20px}
+  .masthead{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:0 0 22px}
+  h1{font-size:clamp(23px,4vw,35px);font-weight:800;letter-spacing:-.04em;margin:0}
+  .tabs{flex:0 0 auto;margin:0;padding:4px;gap:3px;background:#e8e2f1;border-radius:12px}
+  .tabs button{min-height:38px;padding:0 14px;border:0;background:transparent;font-size:14px;white-space:nowrap}
+  .tabs button.active{background:var(--card);color:var(--teal);box-shadow:0 1px 3px #30274922}
+  .mainnav{gap:6px;margin:0;border-bottom:1px solid var(--line)}
+  .mainnav .navbtn{flex:0 1 auto;min-width:92px;border:0;border-radius:8px 8px 0 0;background:none;color:var(--muted);padding:0 16px;font-size:14px}
+  .mainnav .navbtn.active{color:var(--teal);background:var(--teal-soft);box-shadow:inset 0 -2px var(--teal)}
+  button{font-family:inherit}
+  :is(button,a):focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+  .progress{align-items:center;padding:10px 14px;gap:6px 16px;background:#eae4f4;color:var(--ink);border:0;border-radius:12px}
+  .daystrip{gap:6px;margin-bottom:8px}
+  .daystrip button{min-width:66px;padding:0 8px}
+  .daystrip button.active{box-shadow:inset 0 0 0 1px var(--teal)}
+  .reader-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+  .reader-aside{display:grid;gap:16px;min-width:0}
+  .reader-layout .card{margin:0}
+  .card{box-shadow:0 3px 12px #30274908;padding:clamp(16px,2.6vw,30px)}
+  #article{overflow:hidden;padding:0}
+  .article-head{padding:clamp(20px,3.5vw,38px);background:#eee9f8;border-bottom:1px solid var(--line)}
+  .article-head .badge{background:#e3d9f4}
+  .article-head .badge.grey{background:#f8f5fc}
+  .article-head .meta:last-child{margin-bottom:0}
+  h2.title{font:700 clamp(29px,4.3vw,52px)/1.06 var(--serif);letter-spacing:-.04em;margin:12px 0}
+  .article-content{padding:clamp(20px,3.5vw,38px)}
+  .body p{font:400 clamp(18px,1.75vw,20px)/1.72 var(--serif);margin-bottom:1.05em}
+  .section-header{font-size:clamp(25px,4vw,36px);letter-spacing:-.04em;margin:0 0 10px}
+  .sec-title{font-size:18px;margin:0 0 12px}
+  .q{padding:16px 0 5px}
+  .q .prompt{line-height:1.5}
+  .opt{display:flex;align-items:baseline;gap:10px;line-height:1.45}
+  .opt .choice-letter{flex:none;color:var(--teal);font-size:13px;font-weight:700}
+  .opt.correct{border-color:#2d6f51;background:#e8f5ee}
+  .opt.correct .choice-letter{color:#2d6f51}
+  .filter-label:not(:first-child){margin-top:14px}
+  .filter-row:last-child{margin-bottom:0}
+  .paper-actions{display:flex;align-items:center;gap:8px;flex:none}
+  .paper-open,.paper-practice{display:inline-flex;align-items:center;justify-content:center;min-height:42px;text-align:center;
+    padding:7px 12px;border-radius:9px;border:1px solid var(--teal);font-size:14px;font-weight:600;cursor:pointer;text-decoration:none}
+  .paper-open{color:#fff;background:var(--teal)}
+  .paper-practice{color:var(--teal);background:var(--card)}
+  .paper-open:hover{background:#44347c}
+  .paper-practice:hover{background:var(--teal-soft)}
+  .sheet{margin-inline:auto;max-width:560px}
+  #view-vocab{max-width:760px;margin-inline:auto}
+  .skip-link{position:absolute;top:4px;left:4px;transform:translateY(-150%);z-index:10;background:#fff;color:var(--teal);padding:8px}
+  .skip-link:focus{transform:none}
+  @media(min-width:900px){
+    .reader-layout{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px}
+    #view-papers .filters{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+  }
+  @media(max-width:560px){
+    header.top{padding-top:18px}
+    .masthead{align-items:flex-start;flex-direction:column;gap:12px;padding-bottom:12px}
+    .mainnav .navbtn{flex:1;min-width:0;padding:0 6px}
+    .paper-item{align-items:flex-start;flex-direction:column}
+    .progress{font-size:13px}
+  }
   [hidden]{display:none !important;}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">跳到主要内容</a>
 <div class="wrap">
   <header class="top">
-    <h1>四六级每日阅读</h1>
-    <p class="subtitle">每天一篇短阅读，点词即查，做完打卡；真题库覆盖 2021–2026 年 11 场仔细阅读。</p>
-    <div class="tabs" role="tablist" aria-label="级别">
-      <button id="tab-cet4" role="tab" aria-selected="true">四级 CET-4</button>
-      <button id="tab-cet6" role="tab" aria-selected="false">六级 CET-6</button>
+    <div class="masthead">
+      <h1>四六级每日阅读</h1>
+      <div class="tabs" role="tablist" aria-label="级别">
+        <button id="tab-cet4" role="tab" aria-selected="true">四级 CET-4</button>
+        <button id="tab-cet6" role="tab" aria-selected="false">六级 CET-6</button>
+      </div>
     </div>
-    <div class="mainnav">
-      <button id="nav-read" class="navbtn active">阅读</button>
+    <nav class="mainnav" aria-label="主导航">
+      <button id="nav-read" class="navbtn active" aria-current="page">每日阅读</button>
       <button id="nav-papers" class="navbtn">真题库</button>
       <button id="nav-vocab" class="navbtn">生词本 <span id="vocab-count"></span></button>
-    </div>
+    </nav>
   </header>
 
   <div id="storage-warn" class="warn" hidden>此设备暂时无法保存学习记录（浏览器存储不可用），本次使用内仍可正常阅读与做题。</div>
 
-  <main>
+  <main id="main">
     <section id="view-read">
       <button class="backbtn" id="back-to-papers" hidden>← 返回真题库</button>
       <div class="progress" id="progress"></div>
       <div class="daystrip" id="daystrip" role="tablist" aria-label="日期"></div>
-      <article class="card" id="article"></article>
-      <section class="card" id="core-vocab-card">
-        <h3 class="sec-title">核心词汇</h3>
-        <div id="core-vocab"></div>
-      </section>
-      <section class="card" id="quiz-card">
-        <h3 class="sec-title">阅读理解</h3>
-        <div id="quiz"></div>
-      </section>
+      <div class="reader-layout">
+        <article class="card" id="article"></article>
+        <div class="reader-aside">
+          <section class="card" id="quiz-card">
+            <h3 class="sec-title" lang="en">Reading Comprehension</h3>
+            <div id="quiz"></div>
+          </section>
+          <section class="card" id="core-vocab-card">
+            <h3 class="sec-title">核心词汇</h3>
+            <div id="core-vocab"></div>
+          </section>
+        </div>
+      </div>
     </section>
 
     <section id="view-papers" hidden>
+      <h2 class="section-header">历年真题</h2>
       <div class="progress" id="papers-progress"></div>
-      <div class="card">
-        <p class="filter-label">年份</p>
-        <div class="filter-row" id="filter-year"></div>
-        <p class="filter-label">场次</p>
-        <div class="filter-row" id="filter-session"></div>
+      <div class="card filters">
+        <div>
+          <p class="filter-label">年份</p>
+          <div class="filter-row" id="filter-year"></div>
+        </div>
+        <div>
+          <p class="filter-label">场次</p>
+          <div class="filter-row" id="filter-session"></div>
+        </div>
       </div>
       <div class="card" id="papers-list"></div>
     </section>
 
     <section id="view-vocab" hidden>
+      <h2 class="section-header">生词本</h2>
       <div class="vocab-toolbar">
         <button id="selftest-btn">自测模式：关</button>
       </div>
@@ -183,7 +260,7 @@
     </section>
   </main>
 
-  <footer>内容为真题改编与原创短文，仅供学习使用 · 数据保存在本机浏览器</footer>
+  <footer>学习记录和生词保存在本机浏览器</footer>
 </div>
 
 <div class="backdrop" id="backdrop" hidden></div>
@@ -273,6 +350,10 @@ function papersOf(level) {
 function getPaperById(id) { return DATA.articles.find(a => a.id === id) || null; }
 function sessionLabel(s) { return s.slice(0, 4) + "年" + (s.slice(5) === "06" ? "6月" : "12月"); }
 function paperLabel(a) { return a.level + " " + sessionLabel(a.session) + " P" + a.passage; }
+function examLink(a) {
+  return '<a class="paper-open" href="' + esc(DATA.examSources[a.id]) +
+    '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(paperLabel(a)) + ' 真题原文与原题（新标签页）">真题原文与原题 ↗</a>';
+}
 function articleLabel(a) { return a.collection === "papers" ? paperLabel(a) : a.level + " Day " + a.day; }
 function getArticle(level, day) {
   return DATA.articles.find(a => a.level === level && a.day === day) || null;
@@ -316,7 +397,7 @@ function renderProgress() {
   const papersDone = DATA.articles.filter(a => a.collection === "papers" && isCompleted(a.id)).length;
   $("#progress").innerHTML =
     "已读文章 <b>" + done + " / " + list.length + "</b>" +
-    "<span>真题库已读 <b>" + papersDone + " / 44</b></span>" +
+    "<span>配套练习 <b>" + papersDone + " / " + Object.keys(DATA.examSources).length + "</b></span>" +
     "<span>已读 <b>" + days + "</b> 天</span>" +
     "<span>连续打卡 <b>" + streakDays() + "</b> 天</span>" +
     "<span>今日推荐 Day " + recommendedDay() + "</span>";
@@ -367,27 +448,30 @@ function renderArticle() {
   } else if (a.type === "真题改编" && a.source && a.source.examReference) {
     srcHtml = '<p class="meta">改编自：' + esc(a.source.examReference) + "</p>";
   }
-  let html = '<div class="badges"><span class="badge">' + esc(typeBadge) + '</span>' +
+  let html = '<header class="article-head"><div class="badges"><span class="badge">' + esc(typeBadge) + '</span>' +
     '<span class="badge grey">' + esc(a.topic) + '</span>' +
     (isCompleted(a.id) ? '<span class="badge">已完成 ✓</span>' : "") + "</div>";
-  html += '<h2 class="title">' + esc(a.title) + "</h2>";
+  html += '<h2 class="title" lang="en">' + esc(a.title) + "</h2>";
   const where = currentCollection === "papers"
     ? esc(sessionLabel(a.session)) + " · Passage " + a.passage
     : "Day " + a.day;
   html += '<p class="meta">' + esc(a.level) + " · " + where + " · " + words + " 词 · 约 " + minutesFor(words) + " 分钟</p>";
   html += srcHtml;
-  html += '<div class="body">';
+  if (a.collection === "papers") html += examLink(a);
+  html += '</header><div class="article-content"><div class="body" lang="en">';
   a.bodyEn.forEach((p, i) => { html += "<p>" + tokenizeParagraph(p, i + 1, a) + "</p>"; });
   html += "</div>";
-  html += '<button class="tr-toggle" id="tr-toggle">' + (settings.showTranslation ? "收起全文翻译" : "显示全文翻译") + "</button>";
+  html += '<button class="tr-toggle" id="tr-toggle" aria-controls="translation" aria-expanded="' +
+    settings.showTranslation + '">' + (settings.showTranslation ? "收起全文翻译" : "显示全文翻译") + "</button>";
   html += '<div class="translation" id="translation" ' + (settings.showTranslation ? "" : "hidden") + ">";
   a.translationZh.forEach(p => { html += "<p>" + esc(p) + "</p>"; });
-  html += "</div>";
+  html += "</div></div>";
   box.innerHTML = html;
   $("#tr-toggle").addEventListener("click", () => {
     settings.showTranslation = !settings.showTranslation;
     lsSet(LS_KEYS.settings, settings);
     $("#translation").hidden = !settings.showTranslation;
+    $("#tr-toggle").setAttribute("aria-expanded", String(settings.showTranslation));
     $("#tr-toggle").textContent = settings.showTranslation ? "收起全文翻译" : "显示全文翻译";
   });
   box.querySelectorAll(".w").forEach(sp => {
@@ -413,7 +497,7 @@ function renderQuiz(a) {
   const box = $("#quiz");
   let html = "";
   a.questions.forEach((q, qi) => {
-    html += '<div class="q" data-qi="' + qi + '"><p class="prompt">' + (qi + 1) + ". " + esc(q.prompt) + "</p>";
+    html += '<div class="q" data-qi="' + qi + '"><p class="prompt" lang="en">' + (qi + 1) + ". " + esc(q.prompt) + "</p>";
     q.options.forEach((opt, oi) => {
       const picked = quizState[qi] === oi;
       let cls = "opt" + (picked ? " picked" : "");
@@ -421,8 +505,9 @@ function renderQuiz(a) {
         if (oi === q.answer) cls += " correct";
         else if (picked) cls += " wrong-pick";
       }
-      html += '<button class="' + cls + '" data-qi="' + qi + '" data-oi="' + oi + '"' +
-        (quizSubmitted ? " disabled" : "") + ">" + "ABCD"[oi] + ". " + esc(opt) + "</button>";
+      html += '<button class="' + cls + '" lang="en" data-qi="' + qi + '" data-oi="' + oi +
+        '" aria-pressed="' + picked + '"' + (quizSubmitted ? " disabled" : "") +
+        '><span class="choice-letter">' + "ABCD"[oi] + ".</span><span>" + esc(opt) + "</span></button>";
     });
     html += '<div class="expl' + (quizSubmitted ? " show" : "") + '" id="expl-' + qi + '"></div></div>';
   });
@@ -431,10 +516,10 @@ function renderQuiz(a) {
     (quizSubmitted ? "已交卷" : "交卷（已选 " + answered + " / " + a.questions.length + "）") + "</button>";
   if (quizSubmitted) {
     const score = a.questions.reduce((s, q, qi) => s + (quizState[qi] === q.answer ? 1 : 0), 0);
-    html = '<p class="score">得分：' + score + " / " + a.questions.length + "（已打卡 ✓）</p>" + html;
+    html = '<p class="score" tabindex="-1">得分：' + score + " / " + a.questions.length + "（已打卡 ✓）</p>" + html;
     html += '<button class="redo" id="quiz-redo">重做本篇</button>';
   } else {
-    html += '<p class="hint">三题都选好才能交卷。交卷后立即出分并打卡。</p>';
+    html += '<p class="hint">回答全部题目后可交卷并查看解析。</p>';
   }
   box.innerHTML = html;
   box.querySelectorAll(".opt").forEach(btn => {
@@ -442,6 +527,7 @@ function renderQuiz(a) {
       if (quizSubmitted) return;
       quizState[+btn.dataset.qi] = +btn.dataset.oi;
       renderQuiz(a);
+      box.querySelector('.opt[data-qi="' + btn.dataset.qi + '"][data-oi="' + btn.dataset.oi + '"]').focus({preventScroll:true});
     });
   });
   const submit = $("#quiz-submit");
@@ -450,6 +536,7 @@ function renderQuiz(a) {
       quizSubmitted = true;
       markCompleted(a.id);
       renderQuiz(a);
+      box.querySelector(".score").focus();
       renderProgress();
       renderDayStrip();
     });
@@ -476,13 +563,14 @@ function markCompleted(articleId) {
 function renderPapersList() {
   const all = papersOf(currentLevel);
   const done = all.filter(a => isCompleted(a.id)).length;
-  $("#papers-progress").innerHTML = "真题库 · " + esc(currentLevel) + " 已读 <b>" + done + " / " + all.length + "</b>" +
-    "<span>全部 44 篇 · 2021–2026 年 11 场</span>";
-  const years = ["全部", "2021", "2022", "2023", "2024", "2025", "2026"];
+  $("#papers-progress").innerHTML = "<span>" + esc(currentLevel) + " · " + all.length + " 篇真题 · 仔细阅读 Section C</span>" +
+    "<span>配套练习 <b>" + done + " / " + all.length + "</b></span>";
+  const years = ["全部", ...new Set(all.map(a => a.session.slice(0, 4)))];
   $("#filter-year").innerHTML = "";
   years.forEach(y => {
     const b = document.createElement("button");
     b.textContent = y === "全部" ? "全部年份" : y + "年";
+    b.setAttribute("aria-pressed", String(paperYear === y));
     if (paperYear === y) b.className = "active";
     b.addEventListener("click", () => { paperYear = y; renderPapersList(); });
     $("#filter-year").appendChild(b);
@@ -492,6 +580,7 @@ function renderPapersList() {
   sessions.forEach(([v, label]) => {
     const b = document.createElement("button");
     b.textContent = label;
+    b.setAttribute("aria-pressed", String(paperSession === v));
     if (paperSession === v) b.className = "active";
     b.addEventListener("click", () => { paperSession = v; renderPapersList(); });
     $("#filter-session").appendChild(b);
@@ -501,15 +590,15 @@ function renderPapersList() {
     (paperSession === "全部" || a.session.slice(5) === paperSession));
   const el = $("#papers-list");
   if (!list.length) { el.innerHTML = '<div class="empty">该筛选下暂无文章。</div>'; return; }
-  el.innerHTML = list.map(a => {
-    const words = wordCount(a.bodyEn);
-    return '<div class="paper-item" data-id="' + esc(a.id) + '">' +
-      '<div class="pt">' + esc(a.title) + (isCompleted(a.id) ? " ✓" : "") + "</div>" +
-      '<div class="pm">' + esc(sessionLabel(a.session)) + " · Passage " + a.passage + " · " + esc(a.topic) +
-      " · " + words + " 词 · 约 " + minutesFor(words) + " 分钟</div></div>";
-  }).join("");
-  el.querySelectorAll(".paper-item").forEach(item => {
-    item.addEventListener("click", () => openPaper(item.dataset.id));
+  el.innerHTML = list.map(a =>
+    '<div class="paper-item" data-id="' + esc(a.id) + '"><div>' +
+    '<div class="pt">' + esc(sessionLabel(a.session)) + " · Passage " + a.passage + "</div>" +
+    '<div class="pm" lang="en">' + esc(a.title) + "</div></div>" +
+    '<div class="paper-actions">' + examLink(a) + '<button class="paper-practice" type="button">配套练习' +
+    (isCompleted(a.id) ? " ✓" : "") + "</button></div></div>"
+  ).join("");
+  el.querySelectorAll(".paper-practice").forEach(button => {
+    button.addEventListener("click", () => openPaper(button.closest(".paper-item").dataset.id));
   });
 }
 function openPaper(id) {
@@ -642,14 +731,26 @@ function showView(which) {
   $("#view-read").hidden = which !== "read";
   $("#view-vocab").hidden = which !== "vocab";
   $("#view-papers").hidden = which !== "papers";
-  $("#nav-read").classList.toggle("active", which === "read");
-  $("#nav-vocab").classList.toggle("active", which === "vocab");
-  $("#nav-papers").classList.toggle("active", which === "papers");
+  const activeView = which === "read" && currentCollection === "papers" ? "papers" : which;
+  for (const view of ["read", "vocab", "papers"]) {
+    const button = $("#nav-" + view);
+    button.classList.toggle("active", view === activeView);
+    if (view === activeView) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  }
   if (which === "vocab") renderVocabList();
   if (which === "papers") renderPapersList();
   window.scrollTo({ top: 0 });
 }
-$("#nav-read").addEventListener("click", () => { currentCollection = "daily"; showView("read"); renderAll(); });
+$("#nav-read").addEventListener("click", () => {
+  if (currentCollection !== "daily") {
+    currentCollection = "daily";
+    quizState = {};
+    quizSubmitted = false;
+  }
+  showView("read");
+  renderAll();
+});
 $("#nav-vocab").addEventListener("click", () => showView("vocab"));
 $("#nav-papers").addEventListener("click", () => showView("papers"));
 $("#back-to-papers").addEventListener("click", () => showView("papers"));

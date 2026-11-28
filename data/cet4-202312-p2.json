@@ -1235,34 +1235,34 @@
   },
   "questions": [
     {
-      "prompt": "研究发现，女性商务机票比男性便宜多少？",
+      "prompt": "How much less did women pay for business flights in the study?",
       "options": [
-        "每张平均少付约 18 美元。",
-        "每张平均少付约 180 美元。",
-        "每张平均多付约 18 美元。",
-        "男女机票价格完全相同。"
+        "About $18 less per ticket on average.",
+        "About $180 less per ticket on average.",
+        "About $18 more per ticket on average.",
+        "They paid exactly the same as men."
       ],
       "answer": 0,
       "explanation": "第一段写道，女性员工每张机票比男同事平均少付约 18 美元，因此 A 正确。"
     },
     {
-      "prompt": "造成票价差距的主要原因是什么？",
+      "prompt": "What was the main reason for the fare difference?",
       "options": [
-        "女性选择的舱位更低。",
-        "女性平均提前约 1.8 天预订机票，而临近出行机票更贵。",
-        "航空公司给女性打折。",
-        "男性出差次数更多。"
+        "Women chose lower cabin classes.",
+        "Women booked about 1.8 days earlier on average, and fares rose closer to departure.",
+        "Airlines offered women discounts.",
+        "Men took more business trips."
       ],
       "answer": 1,
       "explanation": "第二段写道，女性平均比男性提前约 1.8 天预订，机票价格随出行日期临近而上涨，提前预订解释了大部分差距，因此 B 正确。"
     },
     {
-      "prompt": "研究人员用什么概念解释剩余的价格差异？",
+      "prompt": "What concept did researchers use to explain the remaining difference?",
       "options": [
-        "积极互惠：受到优待后主动回报。",
-        "消极互惠：感到不公平对待时以小举动让对方付出代价。",
-        "供需规律：需求越低价格越低。",
-        "规模效应：买得越多越便宜。"
+        "Positive reciprocity, or returning a favor.",
+        "Negative reciprocity, or imposing a small cost in response to treatment perceived as unfair.",
+        "Supply and demand, since prices fall with demand.",
+        "Economies of scale, since buying more lowers prices."
       ],
       "answer": 1,
       "explanation": "第三段写道，研究人员转向“消极互惠”的概念：觉得受到不公平对待时，会以让对方付出代价的小举动回应，因此 B 正确。"
