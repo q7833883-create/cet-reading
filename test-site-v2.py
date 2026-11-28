@@ -122,6 +122,7 @@ with sync_playwright() as p:
     done_items = page.locator(".paper-item", has_text="✓").count()
     check("completed paper marked ✓ in list", done_items >= 1, f"{done_items} marked")
     # CET-6 list shows 22 papers too
+    page.locator("#tab-cet6").click()
     n6 = page.locator(".paper-item").count()
     check("CET-6 papers list = 22", n6 == 22, f"{n6} items")
     source_urls = page.locator(".paper-item a.paper-open").evaluate_all(
