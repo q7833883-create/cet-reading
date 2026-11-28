@@ -1,0 +1,1567 @@
+{
+ "id": "cet4-202406-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2024-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "The Aging Brain Can Still Learn",
+ "topic": "健康",
+ "bodyEn": [
+  "Many people believe that the brain stops learning as the body grows old. They picture memory loss and slow thinking as a fixed part of aging, and they accept it as fate. New research tells a different story. The adult brain keeps the power to change itself through life, and it can form fresh links between nerve cells at seventy, eighty, or even ninety years of age. Growing old does not close the door to learning; it only changes the speed at which new skills arrive.",
+  "Marta Ruiz, a retired schoolteacher in Madrid, offers a clear example. At seventy two, she began to study the piano, a new instrument for her. Her first lessons were slow and clumsy. Her fingers missed the keys, and she often forgot the notes. After a year of daily practice, however, she could play short pieces from memory, and a test at a local clinic showed that her memory scores had risen. Learning had given her a new joy, and it had trained her brain.",
+  "Scientists explain this change with the idea of brain plasticity. Each time we learn a new skill, the brain builds or strengthens links between cells, and those links help us remember and think. New experiences are the best fuel for this process. A language class, a dance lesson, or a walk along a new road can all wake up parts of the brain that routine leaves asleep. Even simple acts, like cooking a new dish, push the brain to stay active and flexible.",
+  "The message for older adults is hopeful and practical. Age alone is no reason to stop learning, and the risks of doing nothing are far greater than the effort of trying. Regular mental exercise can keep memory sharper for longer, and some studies link it to a lower risk of memory disease. The brain, like a muscle, grows stronger with use. A new skill at seventy may take longer to learn, but the reward is the same as at twenty: a mind that stays alive and curious."
+ ],
+ "translationZh": [
+  "许多人认为，随着身体变老，大脑也会停止学习。他们把记忆衰退和思维迟缓看作衰老中固定不变的一部分，并把它当作命运接受下来。新研究讲述了一个不同的故事。成年大脑终身保持着改变自身的能力，在七十岁、八十岁甚至九十岁时仍能形成神经细胞之间的新连接。变老并不会关上学习的大门，它只是改变了新技能到来的速度。",
+  "马德里一位退休教师玛尔塔·鲁伊斯提供了一个清晰的例子。七十二岁时，她开始学习钢琴——对她来说是一件全新的乐器。最初的课程缓慢而笨拙。她的手指总按错琴键，也常常忘记音符。然而经过一年的每日练习，她能够凭记忆弹奏短曲，当地一家诊所的测试显示她的记忆得分提高了。学习给了她新的快乐，也锻炼了她的大脑。",
+  "科学家用大脑可塑性的概念解释这种变化。每当我们学习一项新技能，大脑就会建立或强化细胞之间的连接，而这些连接帮助我们记忆和思考。新体验是这一过程最好的燃料。一堂语言课、一节舞蹈课，或沿着一条新路散步，都能唤醒那些被日常惯例遗忘的大脑区域。即使是简单的行为，比如做一道新菜，也能推动大脑保持活跃和灵活。",
+  "给老年人的信息既充满希望又切实可行。年龄本身不是停止学习的理由，而什么都不做的风险远远大于尝试付出的努力。规律的脑力锻炼可以让记忆在更长时间内保持敏锐，一些研究还把它与记忆疾病风险的降低联系起来。大脑就像肌肉一样，越用越强。七十岁时学一项新技能可能需要更长时间，但收获与二十岁时相同：一个保持鲜活、好奇的心智。"
+ ],
+ "glossary": {
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "believe": {
+   "definitionEn": "It means to accept that something is true.",
+   "ipa": "/bɪˈliv/",
+   "meaningZh": "相信",
+   "pos": "v.",
+   "word": "believe"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "brain": {
+   "word": "brain",
+   "pos": "n.",
+   "ipa": "/breɪn/",
+   "meaningZh": "大脑",
+   "definitionEn": "the organ in the head that thinks."
+  },
+  "stops": {
+   "word": "stops",
+   "pos": "n.",
+   "ipa": "/stɑps/",
+   "meaningZh": "站点",
+   "definitionEn": "places where passengers can board or leave a vehicle."
+  },
+  "learning": {
+   "definitionEn": "It is the act of gaining knowledge.",
+   "ipa": "/ˈlɝnɪŋ/",
+   "meaningZh": "学习",
+   "pos": "n.",
+   "word": "learning"
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "body": {
+   "word": "body",
+   "pos": "n.",
+   "ipa": "/ˈbɑdi/",
+   "meaningZh": "身体",
+   "definitionEn": "the physical form of a person."
+  },
+  "grows": {
+   "definitionEn": "It is the third-person singular of grow.",
+   "ipa": "/ɡroʊz/",
+   "meaningZh": "变大；生长（grow 的第三人称单数）",
+   "pos": "v.",
+   "word": "grows"
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "picture": {
+   "word": "picture",
+   "pos": "n.",
+   "ipa": "/ˈpɪktʃɚ/",
+   "meaningZh": "整体情况",
+   "definitionEn": "the general state of affairs."
+  },
+  "memory": {
+   "word": "memory",
+   "pos": "n.",
+   "ipa": "/ˈmɛməri/",
+   "meaningZh": "记忆",
+   "definitionEn": "It is the ability to remember past events or information."
+  },
+  "loss": {
+   "definitionEn": "It is the fact of no longer having something.",
+   "ipa": "/lɔs/",
+   "meaningZh": "丧失；失去",
+   "pos": "n.",
+   "word": "loss"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "slow": {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "/sloʊ/",
+   "meaningZh": "缓慢的",
+   "definitionEn": "not fast."
+  },
+  "thinking": {
+   "definitionEn": "It is the use of the mind.",
+   "ipa": "/ˈθɪŋkɪŋ/",
+   "meaningZh": "思考",
+   "pos": "n.",
+   "word": "thinking"
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "fixed": {
+   "word": "fixed",
+   "pos": "adj.",
+   "ipa": "/fɪkst/",
+   "meaningZh": "固定的",
+   "definitionEn": "It describes something that does not change."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "aging": {
+   "definitionEn": "It is the process of growing old.",
+   "ipa": "/ˈeɪdʒɪŋ/",
+   "meaningZh": "衰老",
+   "pos": "n.",
+   "word": "aging"
+  },
+  "accept": {
+   "definitionEn": "It means to take something offered.",
+   "ipa": "/əkˈsɛpt/",
+   "meaningZh": "接受",
+   "pos": "v.",
+   "word": "accept"
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "fate": {
+   "definitionEn": "It is a power that is believed to control events.",
+   "ipa": "/feɪt/",
+   "meaningZh": "命运",
+   "pos": "n.",
+   "word": "fate"
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "research": {
+   "word": "research",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃ/",
+   "meaningZh": "研究",
+   "definitionEn": "careful study of a subject."
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "story": {
+   "word": "story",
+   "pos": "n.",
+   "ipa": "/ˈstɔri/",
+   "meaningZh": "故事",
+   "definitionEn": "an account of events."
+  },
+  "adult": {
+   "word": "adult",
+   "pos": "adj.",
+   "ipa": "/əˈdʌlt/",
+   "meaningZh": "成年的",
+   "definitionEn": "fully grown."
+  },
+  "keeps": {
+   "word": "keeps",
+   "pos": "v.",
+   "ipa": "/kips/",
+   "meaningZh": "使保持",
+   "definitionEn": "causes something to continue in a state."
+  },
+  "power": {
+   "definitionEn": "It is the ability to do something.",
+   "ipa": "/ˈpaʊər/",
+   "meaningZh": "能力；力量",
+   "pos": "n.",
+   "word": "power"
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "form": {
+   "definitionEn": "It means to come into being.",
+   "ipa": "/fɔrm/",
+   "meaningZh": "形成",
+   "pos": "v.",
+   "word": "form"
+  },
+  "fresh": {
+   "definitionEn": "It describes something newly made or recently done.",
+   "ipa": "/frɛʃ/",
+   "meaningZh": "新的；新鲜的",
+   "pos": "adj.",
+   "word": "fresh"
+  },
+  "links": {
+   "definitionEn": "They are connections between things.",
+   "ipa": "/lɪŋks/",
+   "meaningZh": "连接",
+   "pos": "n.",
+   "word": "links"
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "nerve": {
+   "definitionEn": "It carries messages between the brain and the body.",
+   "ipa": "/nɝv/",
+   "meaningZh": "神经",
+   "pos": "n.",
+   "word": "nerve"
+  },
+  "cells": {
+   "definitionEn": "They are the smallest units of living things.",
+   "ipa": "/sɛlz/",
+   "meaningZh": "细胞",
+   "pos": "n.",
+   "word": "cells"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "seventy": {
+   "definitionEn": "It is the number 70.",
+   "ipa": "/ˈsɛvənti/",
+   "meaningZh": "七十",
+   "pos": "num.",
+   "word": "seventy"
+  },
+  "eighty": {
+   "definitionEn": "It is the number 80.",
+   "ipa": "/ˈeɪti/",
+   "meaningZh": "八十",
+   "pos": "num.",
+   "word": "eighty"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "ninety": {
+   "definitionEn": "It is the number 90.",
+   "ipa": "/ˈnaɪnti/",
+   "meaningZh": "九十",
+   "pos": "num.",
+   "word": "ninety"
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "age": {
+   "word": "age",
+   "pos": "n.",
+   "ipa": "/eɪdʒ/",
+   "meaningZh": "时代；年龄",
+   "definitionEn": "a period of history; how old someone is."
+  },
+  "growing": {
+   "word": "growing",
+   "pos": "v.",
+   "ipa": "/ˈɡroʊɪŋ/",
+   "meaningZh": "种植",
+   "definitionEn": "raising plants."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "close": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "接近的；紧密的",
+   "definitionEn": "near in amount or relationship."
+  },
+  "door": {
+   "word": "door",
+   "pos": "n.",
+   "ipa": "/dɔr/",
+   "meaningZh": "门",
+   "definitionEn": "an entrance to a room or building."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "changes": {
+   "definitionEn": "It is the form of change used with he, she, or it.",
+   "ipa": "/ˈtʃeɪndʒɪz/",
+   "meaningZh": "改变（第三人称单数）",
+   "pos": "v.",
+   "word": "changes"
+  },
+  "speed": {
+   "definitionEn": "It is how fast something moves or happens.",
+   "ipa": "/spid/",
+   "meaningZh": "速度",
+   "pos": "n.",
+   "word": "speed"
+  },
+  "which": {
+   "word": "which",
+   "pos": "pron.",
+   "ipa": "/wɪtʃ/",
+   "meaningZh": "关系代词，指前述情况",
+   "definitionEn": "It links a clause to the thing it describes."
+  },
+  "skills": {
+   "definitionEn": "They are abilities learned through practice.",
+   "ipa": "/skɪlz/",
+   "meaningZh": "技能（复数）",
+   "pos": "n.",
+   "word": "skills"
+  },
+  "arrive": {
+   "definitionEn": "It means to reach a place.",
+   "ipa": "/əˈraɪv/",
+   "meaningZh": "到达",
+   "pos": "v.",
+   "word": "arrive"
+  },
+  "marta": {
+   "definitionEn": "It is a female given name.",
+   "ipa": "/ˈmɑrtə/",
+   "meaningZh": "玛尔塔（人名）",
+   "pos": "n.",
+   "word": "Marta"
+  },
+  "ruiz": {
+   "definitionEn": "It is a family name.",
+   "ipa": "/ruˈiz/",
+   "meaningZh": "鲁伊斯（姓氏）",
+   "pos": "n.",
+   "word": "Ruiz"
+  },
+  "retired": {
+   "word": "retired",
+   "pos": "adj.",
+   "ipa": "/rɪˈtaɪərd/",
+   "meaningZh": "已退休的",
+   "definitionEn": "having stopped working."
+  },
+  "schoolteacher": {
+   "definitionEn": "It is a person who teaches in a school.",
+   "ipa": "/ˈskulˌtitʃər/",
+   "meaningZh": "学校教师",
+   "pos": "n.",
+   "word": "schoolteacher"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "madrid": {
+   "definitionEn": "It is the capital city of Spain.",
+   "ipa": "/məˈdrɪd/",
+   "meaningZh": "马德里（西班牙首都）",
+   "pos": "n.",
+   "word": "Madrid"
+  },
+  "offers": {
+   "word": "offers",
+   "pos": "v.",
+   "ipa": "/ˈɔfərz/",
+   "meaningZh": "提供",
+   "definitionEn": "third person singular of offer."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "example": {
+   "definitionEn": "It is a case that shows what something is like.",
+   "ipa": "/ɪɡˈzæmpəl/",
+   "meaningZh": "例子",
+   "pos": "n.",
+   "word": "example"
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "began": {
+   "word": "began",
+   "pos": "v.",
+   "ipa": "/bɪˈɡæn/",
+   "meaningZh": "开始",
+   "definitionEn": "It means started doing something."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "piano": {
+   "definitionEn": "It is a musical instrument with keys.",
+   "ipa": "/piˈænoʊ/",
+   "meaningZh": "钢琴",
+   "pos": "n.",
+   "word": "piano"
+  },
+  "instrument": {
+   "definitionEn": "It is a device used to make music.",
+   "ipa": "/ˈɪnstrəmənt/",
+   "meaningZh": "乐器",
+   "pos": "n.",
+   "word": "instrument"
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "lessons": {
+   "definitionEn": "They are periods of teaching.",
+   "ipa": "/ˈlɛsənz/",
+   "meaningZh": "课程",
+   "pos": "n.",
+   "word": "lessons"
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "clumsy": {
+   "definitionEn": "It describes awkward movement.",
+   "ipa": "/ˈklʌmzi/",
+   "meaningZh": "笨拙的",
+   "pos": "adj.",
+   "word": "clumsy"
+  },
+  "fingers": {
+   "definitionEn": "They are the long thin parts of the hand.",
+   "ipa": "/ˈfɪŋɡərz/",
+   "meaningZh": "手指",
+   "pos": "n.",
+   "word": "fingers"
+  },
+  "missed": {
+   "word": "missed",
+   "pos": "v.",
+   "ipa": "/mɪst/",
+   "meaningZh": "错过",
+   "definitionEn": "failed to attend."
+  },
+  "keys": {
+   "definitionEn": "They are the parts of a piano that are pressed to make sound.",
+   "ipa": "/kiz/",
+   "meaningZh": "琴键",
+   "pos": "n.",
+   "word": "keys"
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "forgot": {
+   "word": "forgot",
+   "pos": "v.",
+   "ipa": "/fərˈɡɑt/",
+   "meaningZh": "忘记了",
+   "definitionEn": "It means failed to remember something."
+  },
+  "notes": {
+   "word": "notes",
+   "pos": "n.",
+   "ipa": "/noʊts/",
+   "meaningZh": "记录；笔记",
+   "definitionEn": "They are short pieces of written information."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "daily": {
+   "word": "daily",
+   "pos": "adj.",
+   "ipa": "/ˈdeɪli/",
+   "meaningZh": "日常的",
+   "definitionEn": "happening or experienced every day."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "however": {
+   "word": "however",
+   "pos": "adv.",
+   "ipa": "/haʊˈɛvər/",
+   "meaningZh": "然而",
+   "definitionEn": "It signals a contrast."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "play": {
+   "definitionEn": "It is activity done for fun.",
+   "ipa": "/pleɪ/",
+   "meaningZh": "玩耍",
+   "pos": "n.",
+   "word": "play"
+  },
+  "short": {
+   "word": "short",
+   "pos": "adj.",
+   "ipa": "/ʃɔrt/",
+   "meaningZh": "简短的",
+   "definitionEn": "It describes something lasting little time."
+  },
+  "pieces": {
+   "definitionEn": "They are short works of music, or small parts.",
+   "ipa": "/ˈpisɪz/",
+   "meaningZh": "乐曲；小块",
+   "pos": "n.",
+   "word": "pieces"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "local": {
+   "word": "local",
+   "pos": "adj.",
+   "ipa": "/ˈloʊkəl/",
+   "meaningZh": "当地的",
+   "definitionEn": "belonging to the nearby area."
+  },
+  "clinic": {
+   "word": "clinic",
+   "pos": "n.",
+   "ipa": "/ˈklɪnɪk/",
+   "meaningZh": "诊所",
+   "definitionEn": "a place where people receive medical care."
+  },
+  "showed": {
+   "word": "showed",
+   "pos": "v.",
+   "ipa": "/ʃoʊd/",
+   "meaningZh": "显示",
+   "definitionEn": "It means displayed something so people could see it."
+  },
+  "scores": {
+   "definitionEn": "They are numbers that show how well someone did.",
+   "ipa": "/skɔrz/",
+   "meaningZh": "得分；分数",
+   "pos": "n.",
+   "word": "scores"
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "risen": {
+   "definitionEn": "It is the past participle of rise.",
+   "ipa": "/ˈrɪzən/",
+   "meaningZh": "上升（过去分词）",
+   "pos": "v.",
+   "word": "risen"
+  },
+  "given": {
+   "definitionEn": "It is the past participle of give.",
+   "ipa": "/ˈɡɪvən/",
+   "meaningZh": "给（过去分词）",
+   "pos": "v.",
+   "word": "given"
+  },
+  "joy": {
+   "definitionEn": "It is a feeling of great happiness.",
+   "ipa": "/dʒɔɪ/",
+   "meaningZh": "快乐；喜悦",
+   "pos": "n.",
+   "word": "joy"
+  },
+  "trained": {
+   "definitionEn": "It is the past form of train.",
+   "ipa": "/treɪnd/",
+   "meaningZh": "训练（train 的过去式）",
+   "pos": "v.",
+   "word": "trained"
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "explain": {
+   "word": "explain",
+   "pos": "v.",
+   "ipa": "/ɪkˈspleɪn/",
+   "meaningZh": "解释",
+   "definitionEn": "It means to make something clear."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "idea": {
+   "word": "idea",
+   "pos": "n.",
+   "ipa": "/aɪˈdiə/",
+   "meaningZh": "想法",
+   "definitionEn": "It is a thought about what to do."
+  },
+  "plasticity": {
+   "definitionEn": "It is the ability to change shape or form.",
+   "ipa": "/plæˈstɪsəti/",
+   "meaningZh": "可塑性",
+   "pos": "n.",
+   "word": "plasticity"
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "we": {
+   "word": "we",
+   "pos": "pron.",
+   "ipa": "/wi/",
+   "meaningZh": "我们",
+   "definitionEn": "the people speaking."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "skill": {
+   "definitionEn": "It is an ability learned through practice.",
+   "ipa": "/skɪl/",
+   "meaningZh": "技能",
+   "pos": "n.",
+   "word": "skill"
+  },
+  "builds": {
+   "word": "builds",
+   "pos": "v.",
+   "ipa": "/bɪldz/",
+   "meaningZh": "建立；建造",
+   "definitionEn": "makes something."
+  },
+  "strengthens": {
+   "definitionEn": "It is the form of strengthen used with he, she, or it.",
+   "ipa": "/ˈstrɛŋθənz/",
+   "meaningZh": "加强（第三人称单数）",
+   "pos": "v.",
+   "word": "strengthens"
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "us": {
+   "word": "us",
+   "pos": "pron.",
+   "ipa": "/ʌs/",
+   "meaningZh": "我们（宾格）",
+   "definitionEn": "the object form of we."
+  },
+  "remember": {
+   "word": "remember",
+   "pos": "v.",
+   "ipa": "/rɪˈmɛmbər/",
+   "meaningZh": "记得；想起",
+   "definitionEn": "It means to bring a past fact or event to mind."
+  },
+  "think": {
+   "definitionEn": "It means to use the mind.",
+   "ipa": "/θɪŋk/",
+   "meaningZh": "思考",
+   "pos": "v.",
+   "word": "think"
+  },
+  "experiences": {
+   "word": "experiences",
+   "pos": "n.",
+   "ipa": "/ɪkˈspɪriənsɪz/",
+   "meaningZh": "经历",
+   "definitionEn": "things that happen to a person."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "fuel": {
+   "definitionEn": "It is something that gives energy to a process.",
+   "ipa": "/ˈfjuəl/",
+   "meaningZh": "燃料；动力",
+   "pos": "n.",
+   "word": "fuel"
+  },
+  "process": {
+   "definitionEn": "It is a series of actions that lead to a result.",
+   "ipa": "/ˈprɑsɛs/",
+   "meaningZh": "过程",
+   "pos": "n.",
+   "word": "process"
+  },
+  "language": {
+   "word": "language",
+   "pos": "n.",
+   "ipa": "/ˈlæŋɡwɪdʒ/",
+   "meaningZh": "语言",
+   "definitionEn": "words used to communicate."
+  },
+  "class": {
+   "word": "class",
+   "pos": "n.",
+   "ipa": "/klæs/",
+   "meaningZh": "课堂；课",
+   "definitionEn": "It is a period when a group of students is taught."
+  },
+  "dance": {
+   "definitionEn": "It means to move the body to music.",
+   "ipa": "/dæns/",
+   "meaningZh": "跳舞",
+   "pos": "v.",
+   "word": "dance"
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "walk": {
+   "word": "walk",
+   "pos": "v.",
+   "ipa": "/wɔk/",
+   "meaningZh": "步行",
+   "definitionEn": "move on foot at a regular pace."
+  },
+  "along": {
+   "word": "along",
+   "pos": "prep.",
+   "ipa": "/əˈlɔŋ/",
+   "meaningZh": "沿着",
+   "definitionEn": "indicates position following the length of something."
+  },
+  "road": {
+   "word": "road",
+   "pos": "n.",
+   "ipa": "/roʊd/",
+   "meaningZh": "道路",
+   "definitionEn": "It is a prepared surface for travel."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "wake": {
+   "definitionEn": "It means to stop sleeping.",
+   "ipa": "/weɪk/",
+   "meaningZh": "醒来",
+   "pos": "v.",
+   "word": "wake"
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "parts": {
+   "definitionEn": "They are pieces of a whole.",
+   "ipa": "/pɑrts/",
+   "meaningZh": "部分；区域",
+   "pos": "n.",
+   "word": "parts"
+  },
+  "routine": {
+   "word": "routine",
+   "pos": "n.",
+   "ipa": "/ɹuˈtin/",
+   "meaningZh": "常态；惯例",
+   "definitionEn": "a regular pattern of activity."
+  },
+  "leaves": {
+   "word": "leaves",
+   "pos": "v.",
+   "ipa": "/livz/",
+   "meaningZh": "遗漏（leaves out）",
+   "definitionEn": "omits something when used with out."
+  },
+  "asleep": {
+   "definitionEn": "It describes something in a state of sleep.",
+   "ipa": "/əˈslip/",
+   "meaningZh": "沉睡的；未被唤醒的",
+   "pos": "adj.",
+   "word": "asleep"
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "acts": {
+   "word": "acts",
+   "pos": "v.",
+   "ipa": "/ækts/",
+   "meaningZh": "起作用",
+   "definitionEn": "third person singular of act."
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "cooking": {
+   "definitionEn": "It is the present participle of cook.",
+   "ipa": "/ˈkʊkɪŋ/",
+   "meaningZh": "正在做饭",
+   "pos": "v.",
+   "word": "cooking"
+  },
+  "dish": {
+   "definitionEn": "It is food prepared for a meal.",
+   "ipa": "/dɪʃ/",
+   "meaningZh": "一道菜",
+   "pos": "n.",
+   "word": "dish"
+  },
+  "push": {
+   "word": "push",
+   "pos": "v.",
+   "ipa": "/pʊʃ/",
+   "meaningZh": "使移到",
+   "definitionEn": "move something to a different position."
+  },
+  "stay": {
+   "word": "stay",
+   "pos": "v.",
+   "ipa": "/steɪ/",
+   "meaningZh": "留下；停留",
+   "definitionEn": "to remain in a place."
+  },
+  "active": {
+   "word": "active",
+   "pos": "adj.",
+   "ipa": "/ˈæktɪv/",
+   "meaningZh": "身体活动多的",
+   "definitionEn": "engaging in physical movement."
+  },
+  "flexible": {
+   "definitionEn": "It describes something able to change easily.",
+   "ipa": "/ˈflɛksəbəl/",
+   "meaningZh": "灵活的",
+   "pos": "adj.",
+   "word": "flexible"
+  },
+  "message": {
+   "word": "message",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒ/",
+   "meaningZh": "信息；主旨",
+   "definitionEn": "words sent to someone; the main idea."
+  },
+  "older": {
+   "word": "older",
+   "pos": "adj.",
+   "ipa": "/ˈoʊldər/",
+   "meaningZh": "年长的",
+   "definitionEn": "of a greater age."
+  },
+  "adults": {
+   "word": "adults",
+   "pos": "n.",
+   "ipa": "/əˈdʌlts/",
+   "meaningZh": "成年人",
+   "definitionEn": "fully grown people."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "hopeful": {
+   "word": "hopeful",
+   "pos": "adj.",
+   "ipa": "/ˈhoʊpfəl/",
+   "meaningZh": "充满希望的",
+   "definitionEn": "feeling that good things will happen."
+  },
+  "practical": {
+   "word": "practical",
+   "pos": "adj.",
+   "ipa": "/ˈpɹæktɪkəl/",
+   "meaningZh": "实际上的",
+   "definitionEn": "relating to what happens in practice."
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "reason": {
+   "word": "reason",
+   "pos": "n.",
+   "ipa": "/ˈrizən/",
+   "meaningZh": "原因",
+   "definitionEn": "It is why something happens."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "risks": {
+   "word": "risks",
+   "pos": "n.",
+   "ipa": "/rɪsks/",
+   "meaningZh": "风险",
+   "definitionEn": "chances of harm."
+  },
+  "doing": {
+   "word": "doing",
+   "pos": "v.",
+   "ipa": "/ˈduɪŋ/",
+   "meaningZh": "做",
+   "definitionEn": "performing an action."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "greater": {
+   "definitionEn": "It describes something larger than another.",
+   "ipa": "/ˈɡreɪtər/",
+   "meaningZh": "更大的",
+   "pos": "adj.",
+   "word": "greater"
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "effort": {
+   "word": "effort",
+   "pos": "n.",
+   "ipa": "/ˈɛfərt/",
+   "meaningZh": "努力",
+   "definitionEn": "hard work."
+  },
+  "trying": {
+   "definitionEn": "It is the present participle of try.",
+   "ipa": "/ˈtraɪɪŋ/",
+   "meaningZh": "正在尝试",
+   "pos": "v.",
+   "word": "trying"
+  },
+  "regular": {
+   "definitionEn": "It describes something done at fixed times.",
+   "ipa": "/ˈrɛɡjələr/",
+   "meaningZh": "规律的；定期的",
+   "pos": "adj.",
+   "word": "regular"
+  },
+  "mental": {
+   "word": "mental",
+   "pos": "adj.",
+   "ipa": "/ˈmɛntəl/",
+   "meaningZh": "心理的；精神的",
+   "definitionEn": "relating to the mind."
+  },
+  "exercise": {
+   "word": "exercise",
+   "pos": "n.",
+   "ipa": "/ˈɛksɚˌsaɪz/",
+   "meaningZh": "活动；练习",
+   "definitionEn": "an organized activity for a specific purpose."
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "sharper": {
+   "definitionEn": "It describes a mind more quick and clear than before.",
+   "ipa": "/ˈʃɑrpər/",
+   "meaningZh": "更敏锐的",
+   "pos": "adj.",
+   "word": "sharper"
+  },
+  "longer": {
+   "word": "longer",
+   "pos": "adj.",
+   "ipa": "/ˈlɔŋɡɚ/",
+   "meaningZh": "更长的",
+   "definitionEn": "covering a greater distance."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "link": {
+   "word": "link",
+   "pos": "n.",
+   "ipa": "/lɪŋk/",
+   "meaningZh": "关联；联系",
+   "definitionEn": "a connection between things."
+  },
+  "lower": {
+   "word": "lower",
+   "pos": "adj.",
+   "ipa": "/ˈloʊər/",
+   "meaningZh": "更低的",
+   "definitionEn": "less than something else."
+  },
+  "risk": {
+   "word": "risk",
+   "pos": "n.",
+   "ipa": "/rɪsk/",
+   "meaningZh": "风险",
+   "definitionEn": "It is the possibility of harm or loss."
+  },
+  "disease": {
+   "word": "disease",
+   "pos": "n.",
+   "ipa": "/dɪˈziz/",
+   "meaningZh": "疾病",
+   "definitionEn": "an illness that affects the body or mind."
+  },
+  "muscle": {
+   "definitionEn": "It is body tissue that moves parts of the body.",
+   "ipa": "/ˈmʌsəl/",
+   "meaningZh": "肌肉",
+   "pos": "n.",
+   "word": "muscle"
+  },
+  "stronger": {
+   "word": "stronger",
+   "pos": "adj.",
+   "ipa": "/ˈstrɔŋɡər/",
+   "meaningZh": "更强的",
+   "definitionEn": "having more strength."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "take": {
+   "word": "take",
+   "pos": "v.",
+   "ipa": "/teɪk/",
+   "meaningZh": "服用；拿",
+   "definitionEn": "to swallow medicine; to hold something."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "reward": {
+   "word": "reward",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrd/",
+   "meaningZh": "回报；奖励",
+   "definitionEn": "something given for good work."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "twenty": {
+   "word": "twenty",
+   "pos": "num.",
+   "ipa": "/ˈtwɛnti/",
+   "meaningZh": "二十",
+   "definitionEn": "the number 20."
+  },
+  "mind": {
+   "word": "mind",
+   "pos": "n.",
+   "ipa": "/maɪnd/",
+   "meaningZh": "头脑；心智",
+   "definitionEn": "the part of a person that thinks."
+  },
+  "stays": {
+   "definitionEn": "It is the form of stay used with he, she, or it.",
+   "ipa": "/steɪz/",
+   "meaningZh": "停留（第三人称单数）",
+   "pos": "v.",
+   "word": "stays"
+  },
+  "alive": {
+   "definitionEn": "It describes something living or full of life.",
+   "ipa": "/əˈlaɪv/",
+   "meaningZh": "鲜活的；活着的",
+   "pos": "adj.",
+   "word": "alive"
+  },
+  "curious": {
+   "definitionEn": "It describes a strong wish to learn.",
+   "ipa": "/ˈkjʊriəs/",
+   "meaningZh": "好奇的",
+   "pos": "adj.",
+   "word": "curious"
+  },
+  "leaves@3.66": {
+   "word": "leaves",
+   "pos": "v.",
+   "ipa": "/livz/",
+   "meaningZh": "使……处于（leave sb/sth + 补语）",
+   "definitionEn": "It means to cause someone or something to remain in a state."
+  },
+  "close@1.72": {
+   "word": "close",
+   "pos": "v.",
+   "ipa": "/kloʊz/",
+   "meaningZh": "关闭",
+   "definitionEn": "It means to shut something."
+  },
+  "change@3.4": {
+   "word": "change",
+   "pos": "n.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "变化",
+   "definitionEn": "It is the act of becoming different."
+  },
+  "play@2.53": {
+   "word": "play",
+   "pos": "v.",
+   "ipa": "/pleɪ/",
+   "meaningZh": "弹奏",
+   "definitionEn": "It means to perform music on an instrument."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "关于衰老的大脑，新研究得出了什么结论？",
+   "options": [
+    "大脑在七十岁后就完全停止变化",
+    "成年大脑终身保持改变自身的能力",
+    "记忆衰退是衰老中无法改变的部分",
+    "学习新技能只对年轻人大脑有效"
+   ],
+   "answer": 1,
+   "explanation": "第一段指出，成年大脑终身保持改变自身的能力，在七十、八十甚至九十岁时仍能形成神经细胞之间的新连接。"
+  },
+  {
+   "prompt": "玛尔塔学钢琴一年后发生了什么变化？",
+   "options": [
+    "她成为了一名职业钢琴家",
+    "她能凭记忆弹奏短曲，记忆测试得分明显提高",
+    "她放弃了钢琴，转而学习绘画",
+    "她的手指再也不会按错琴键"
+   ],
+   "answer": 1,
+   "explanation": "第二段写道，经过一年练习，她能够凭记忆弹奏短曲，当地诊所的测试显示她的记忆得分有了明显提高。"
+  },
+  {
+   "prompt": "从全文可以推断出什么？",
+   "options": [
+    "老年人学习新技能纯粹是为了打发时间",
+    "年龄越大，学习新技能的收获就越小",
+    "坚持学习有助于保持记忆敏锐并降低晚年记忆疾病的风险",
+    "大脑可塑性只存在于童年时期"
+   ],
+   "answer": 2,
+   "explanation": "最后一段指出，规律的脑力锻炼可以让记忆保持敏锐，一些研究还把它与晚年记忆疾病风险的降低联系起来。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "plasticity",
+   "pos": "n.",
+   "meaningZh": "可塑性",
+   "exampleEn": "The plasticity of young minds makes childhood the best time to learn a language."
+  },
+  {
+   "word": "nerve",
+   "pos": "n.",
+   "meaningZh": "神经",
+   "exampleEn": "A sharp pain shot along the nerve in his leg."
+  },
+  {
+   "word": "clumsy",
+   "pos": "adj.",
+   "meaningZh": "笨拙的",
+   "exampleEn": "The clumsy waiter dropped two plates on his first day."
+  },
+  {
+   "word": "test",
+   "pos": "n.",
+   "meaningZh": "测试；测验",
+   "exampleEn": "The math test took one hour."
+  },
+  {
+   "word": "flexible",
+   "pos": "adj.",
+   "meaningZh": "灵活的",
+   "exampleEn": "A flexible plan can change when the weather turns bad."
+  },
+  {
+   "word": "routine",
+   "pos": "n.",
+   "meaningZh": "日常惯例",
+   "exampleEn": "His morning routine starts with a cup of tea."
+  },
+  {
+   "word": "sharper",
+   "pos": "adj.",
+   "meaningZh": "更敏锐的",
+   "exampleEn": "Regular reading keeps her mind sharper than before."
+  },
+  {
+   "word": "curious",
+   "pos": "adj.",
+   "meaningZh": "好奇的",
+   "exampleEn": "The curious child asked questions about every star."
+  },
+  {
+   "word": "reward",
+   "pos": "n.",
+   "meaningZh": "回报；奖赏",
+   "exampleEn": "The reward for her hard work was a place at a good school."
+  },
+  {
+   "word": "retired",
+   "pos": "adj.",
+   "meaningZh": "退休的",
+   "exampleEn": "The retired farmer still rises before dawn each day."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2024年6月 Section C Passage 2 改编"
+ }
+}

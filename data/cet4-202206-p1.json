@@ -1,0 +1,1378 @@
+{
+ "id": "cet4-202206-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2022-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "The Limits of Online Classes",
+ "topic": "教育",
+ "bodyEn": [
+  "When schools moved classes online, many students were pleased at first. They could stay at home, sleep a little longer, and watch lessons in their pajamas. But after a few months, a problem became clear. A survey of college students found that most of them felt less eager to learn online than in a real classroom. With cameras off and nobody watching, it was easy to let the mind wander.",
+  "Homework showed the same problem. Many students rushed through assignments just to finish them, or copied answers from classmates. Teachers could not see who was confused, because a silent screen tells them nothing. In a classroom, a puzzled face or a raised hand gives the teacher a signal. Online, that signal is gone, and struggling students fall quietly behind. Some teachers tried to fix this with quick quizzes, but a quiz can only show which answers are wrong, not why a student chose them.",
+  "The deeper problem is what online classes reward. They reward speed and convenience: watch the video, click the answer, collect the grade. Real learning, however, needs something slower. It needs students to argue about ideas, to defend a view with evidence, and to change their minds when they are wrong. A recorded lecture can deliver facts, but it cannot ask a sharp question at the right moment, or push a quiet student to speak.",
+  "None of this means online tools are useless. A short video can explain a hard idea, and a quiz can check what students remember. But tools should support teaching, not replace it. The heart of education is not the screen. It is the live exchange between teacher and student, where questions are asked, ideas are tested, and thinking is trained. Until online classes can do that, they will remain a helpful helper, not a true classroom."
+ ],
+ "translationZh": [
+  "当学校把课程搬到线上时，许多学生起初很高兴。他们可以待在家里，多睡一会儿，穿着睡衣看课。但几个月后，一个问题变得明显起来。一项针对大学生的调查发现，他们中的大多数人觉得线上学习不如在真实课堂上学习有积极性。摄像头关闭、无人注视时，注意力很容易走神。",
+  "作业也反映了同样的问题。许多学生只是为了完成作业而匆匆应付，或者抄袭同学的答案。老师看不出谁感到困惑，因为沉默的屏幕什么也告诉不了他们。在教室里，一张困惑的脸或一只举起的手会给老师一个信号。而在线上，这个信号消失了，学习吃力的学生悄悄地落在了后面。一些老师尝试用快速测验来补救，但测验只能显示哪些答案错了，却说不出学生为什么选了它们。",
+  "更深层次的问题在于网课奖励的是什么。它奖励速度和便利：看视频、点答案、拿分数。然而，真正的学习需要更慢的东西。它需要学生就观点展开争论，用证据为自己的看法辩护，并在犯错时改变主意。一段录播讲座可以传递事实，但它无法在恰当的时刻提出一个犀利的问题，也无法推动一个安静的学生开口说话。",
+  "这些并不意味着线上工具毫无用处。一段短视频可以解释一个难懂的概念，一次小测验可以检查学生的记忆。但工具应当辅助教学，而不是取代教学。教育的核心不是屏幕，而是师生之间实时的交流，在那里问题被提出、观点被检验、思维得到训练。在网课能够做到这一点之前，它们只能是一位有用的帮手，而不是真正的课堂。"
+ ],
+ "glossary": {
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "classes": {
+   "word": "classes",
+   "pos": "n.",
+   "ipa": "/ˈklæsɪz/",
+   "meaningZh": "一节节课",
+   "definitionEn": "They are periods of instruction."
+  },
+  "online": {
+   "word": "online",
+   "pos": "adj.",
+   "ipa": "/ˈɔnˌlaɪn/",
+   "meaningZh": "线上的",
+   "definitionEn": "on the internet."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "pleased": {
+   "word": "pleased",
+   "pos": "v.",
+   "ipa": "/plizd/",
+   "meaningZh": "愿意；喜欢",
+   "definitionEn": "wished or chose to do something."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "stay": {
+   "word": "stay",
+   "pos": "v.",
+   "ipa": "/steɪ/",
+   "meaningZh": "留下；停留",
+   "definitionEn": "to remain in a place."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "sleep": {
+   "word": "sleep",
+   "pos": "n.",
+   "ipa": "/slip/",
+   "meaningZh": "睡眠",
+   "definitionEn": "the state of resting at night."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "little": {
+   "word": "little",
+   "pos": "pron.",
+   "ipa": "/ˈlɪtəl/",
+   "meaningZh": "很少的信息",
+   "definitionEn": "a small amount."
+  },
+  "longer": {
+   "word": "longer",
+   "pos": "adj.",
+   "ipa": "/ˈlɔŋɡɚ/",
+   "meaningZh": "更长的",
+   "definitionEn": "covering a greater distance."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "watch": {
+   "definitionEn": "It means to look at something.",
+   "ipa": "/wɑtʃ/",
+   "meaningZh": "看着",
+   "pos": "v.",
+   "word": "watch"
+  },
+  "lessons": {
+   "definitionEn": "They are periods of teaching.",
+   "ipa": "/ˈlɛsənz/",
+   "meaningZh": "课程（复数）",
+   "pos": "n.",
+   "word": "lessons"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "pajamas": {
+   "definitionEn": "They are loose clothes worn in bed.",
+   "ipa": "/pəˈdʒɑməz/",
+   "meaningZh": "睡衣",
+   "pos": "n.",
+   "word": "pajamas"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "months": {
+   "definitionEn": "They are periods of about four weeks.",
+   "ipa": "/mʌnθs/",
+   "meaningZh": "月（复数）",
+   "pos": "n.",
+   "word": "months"
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "became": {
+   "word": "became",
+   "pos": "v.",
+   "ipa": "/bɪˈkeɪm/",
+   "meaningZh": "变成；成为",
+   "definitionEn": "came to be something."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "survey": {
+   "definitionEn": "It is a set of questions asked to many people.",
+   "ipa": "/ˈsɝveɪ/",
+   "meaningZh": "调查",
+   "pos": "n.",
+   "word": "survey"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "college": {
+   "word": "college",
+   "pos": "n.",
+   "ipa": "/ˈkɑlɪdʒ/",
+   "meaningZh": "大学",
+   "definitionEn": "It is a place where people study after secondary school."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "felt": {
+   "word": "felt",
+   "pos": "v.",
+   "ipa": "/fɛlt/",
+   "meaningZh": "感到",
+   "definitionEn": "experienced an emotion or sensation."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "eager": {
+   "word": "eager",
+   "pos": "adj.",
+   "ipa": "/ˈiɡər/",
+   "meaningZh": "渴望的；热切的",
+   "definitionEn": "It describes someone who strongly wants to do something."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "classroom": {
+   "definitionEn": "It is a room where students learn.",
+   "ipa": "/ˈklæsˌrum/",
+   "meaningZh": "教室",
+   "pos": "n.",
+   "word": "classroom"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "cameras": {
+   "definitionEn": "They are devices used to record video.",
+   "ipa": "/ˈkæmrəz/",
+   "meaningZh": "摄像头（复数）",
+   "pos": "n.",
+   "word": "cameras"
+  },
+  "off": {
+   "word": "off",
+   "pos": "adv.",
+   "ipa": "/ɔf/",
+   "meaningZh": "处于某种境况",
+   "definitionEn": "indicates a state of well-being in better off."
+  },
+  "nobody": {
+   "definitionEn": "It means no person.",
+   "ipa": "/ˈnoʊˌbɑdi/",
+   "meaningZh": "没有人",
+   "pos": "pron.",
+   "word": "nobody"
+  },
+  "watching": {
+   "definitionEn": "It means looking at something.",
+   "ipa": "/ˈwɑtʃɪŋ/",
+   "meaningZh": "观看",
+   "pos": "v.",
+   "word": "watching"
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "let": {
+   "definitionEn": "With down, it means to disappoint someone.",
+   "ipa": "/lɛt/",
+   "meaningZh": "使失望（let down）",
+   "pos": "v.",
+   "word": "let"
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "mind": {
+   "word": "mind",
+   "pos": "n.",
+   "ipa": "/maɪnd/",
+   "meaningZh": "头脑；心智",
+   "definitionEn": "the part of a person that thinks."
+  },
+  "wander": {
+   "definitionEn": "It means to move without a clear direction.",
+   "ipa": "/ˈwɑndər/",
+   "meaningZh": "走神；漫游",
+   "pos": "v.",
+   "word": "wander"
+  },
+  "homework": {
+   "definitionEn": "It is work that students do at home.",
+   "ipa": "/ˈhoʊmˌwɝk/",
+   "meaningZh": "家庭作业",
+   "pos": "n.",
+   "word": "homework"
+  },
+  "showed": {
+   "word": "showed",
+   "pos": "v.",
+   "ipa": "/ʃoʊd/",
+   "meaningZh": "显示",
+   "definitionEn": "It means displayed something so people could see it."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "rushed": {
+   "definitionEn": "It is the past form of rush.",
+   "ipa": "/rʌʃt/",
+   "meaningZh": "匆忙完成（rush 的过去式）",
+   "pos": "v.",
+   "word": "rushed"
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "assignments": {
+   "definitionEn": "They are pieces of work given to students.",
+   "ipa": "/əˈsaɪnmənts/",
+   "meaningZh": "作业（复数）",
+   "pos": "n.",
+   "word": "assignments"
+  },
+  "just": {
+   "word": "just",
+   "pos": "adv.",
+   "ipa": "/dʒʌst/",
+   "meaningZh": "紧接着；刚刚",
+   "definitionEn": "It indicates that only a short time separates two events."
+  },
+  "finish": {
+   "word": "finish",
+   "pos": "v.",
+   "ipa": "/ˈfɪnɪʃ/",
+   "meaningZh": "完成",
+   "definitionEn": "to bring something to an end."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "copied": {
+   "definitionEn": "It is the past form of copy.",
+   "ipa": "/ˈkɑpid/",
+   "meaningZh": "抄袭；复制（copy 的过去式）",
+   "pos": "v.",
+   "word": "copied"
+  },
+  "answers": {
+   "definitionEn": "They are replies to questions.",
+   "ipa": "/ˈænsərz/",
+   "meaningZh": "答案（复数）",
+   "pos": "n.",
+   "word": "answers"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "classmates": {
+   "definitionEn": "They are students in the same class.",
+   "ipa": "/ˈklæsˌmeɪts/",
+   "meaningZh": "同班同学（复数）",
+   "pos": "n.",
+   "word": "classmates"
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "confused": {
+   "definitionEn": "It describes someone unable to understand.",
+   "ipa": "/kənˈfjuzd/",
+   "meaningZh": "困惑的",
+   "pos": "adj.",
+   "word": "confused"
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "silent": {
+   "definitionEn": "It describes someone making no sound.",
+   "ipa": "/ˈsaɪlənt/",
+   "meaningZh": "沉默的；安静的",
+   "pos": "adj.",
+   "word": "silent"
+  },
+  "screen": {
+   "word": "screen",
+   "pos": "n.",
+   "ipa": "/skrin/",
+   "meaningZh": "屏幕",
+   "definitionEn": "It is a surface that displays images or information."
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "puzzled": {
+   "definitionEn": "It describes someone confused.",
+   "ipa": "/ˈpʌzəld/",
+   "meaningZh": "困惑的",
+   "pos": "adj.",
+   "word": "puzzled"
+  },
+  "face": {
+   "word": "face",
+   "pos": "v.",
+   "ipa": "/feɪs/",
+   "meaningZh": "面对；应对",
+   "definitionEn": "It means to deal with something difficult."
+  },
+  "raised": {
+   "word": "raised",
+   "pos": "v.",
+   "ipa": "/reɪzd/",
+   "meaningZh": "抚养；养育",
+   "definitionEn": "brought up a child."
+  },
+  "hand": {
+   "definitionEn": "It is the part of the arm used to hold things.",
+   "ipa": "/hænd/",
+   "meaningZh": "手",
+   "pos": "n.",
+   "word": "hand"
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "teacher": {
+   "word": "teacher",
+   "pos": "n.",
+   "ipa": "/ˈtitʃər/",
+   "meaningZh": "老师",
+   "definitionEn": "It is a person who helps others learn."
+  },
+  "signal": {
+   "definitionEn": "It is a sign that tells someone something.",
+   "ipa": "/ˈsɪɡnəl/",
+   "meaningZh": "信号",
+   "pos": "n.",
+   "word": "signal"
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "gone": {
+   "word": "gone",
+   "pos": "v.",
+   "ipa": "/ɡɔn/",
+   "meaningZh": "处于（某种状态）",
+   "definitionEn": "remained in a specified state."
+  },
+  "struggling": {
+   "definitionEn": "It means having difficulty doing something.",
+   "ipa": "/ˈstrʌɡəlɪŋ/",
+   "meaningZh": "吃力的；挣扎的",
+   "pos": "v.",
+   "word": "struggling"
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "quietly": {
+   "word": "quietly",
+   "pos": "adv.",
+   "ipa": "/ˈkwaɪətli/",
+   "meaningZh": "悄悄地",
+   "definitionEn": "without making noise."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "tried": {
+   "word": "tried",
+   "pos": "v.",
+   "ipa": "/traɪd/",
+   "meaningZh": "试用；尝试",
+   "definitionEn": "It means did or used something to see whether it worked."
+  },
+  "fix": {
+   "word": "fix",
+   "pos": "v.",
+   "ipa": "/fɪks/",
+   "meaningZh": "解决；修理",
+   "definitionEn": "to repair or solve something."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "quick": {
+   "word": "quick",
+   "pos": "adj.",
+   "ipa": "/kwɪk/",
+   "meaningZh": "快速的",
+   "definitionEn": "happening in a short time."
+  },
+  "quizzes": {
+   "definitionEn": "They are short tests.",
+   "ipa": "/ˈkwɪzɪz/",
+   "meaningZh": "小测验（复数）",
+   "pos": "n.",
+   "word": "quizzes"
+  },
+  "quiz": {
+   "definitionEn": "It is a short test.",
+   "ipa": "/kwɪz/",
+   "meaningZh": "小测验",
+   "pos": "n.",
+   "word": "quiz"
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "show": {
+   "word": "show",
+   "pos": "v.",
+   "ipa": "/ʃoʊ/",
+   "meaningZh": "表明",
+   "definitionEn": "make a fact clear."
+  },
+  "which": {
+   "word": "which",
+   "pos": "pron.",
+   "ipa": "/wɪtʃ/",
+   "meaningZh": "关系代词，指前述情况",
+   "definitionEn": "It links a clause to the thing it describes."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "wrong": {
+   "word": "wrong",
+   "pos": "adj.",
+   "ipa": "/rɔŋ/",
+   "meaningZh": "错误的；不对的",
+   "definitionEn": "not correct."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "student": {
+   "word": "student",
+   "pos": "n.",
+   "ipa": "/ˈstudənt/",
+   "meaningZh": "学生",
+   "definitionEn": "It is a person who studies at a school or other institution."
+  },
+  "chose": {
+   "definitionEn": "It is the past form of choose.",
+   "ipa": "/tʃoʊz/",
+   "meaningZh": "选择（choose 的过去式）",
+   "pos": "v.",
+   "word": "chose"
+  },
+  "deeper": {
+   "definitionEn": "It describes something more serious.",
+   "ipa": "/ˈdipər/",
+   "meaningZh": "更深层次的",
+   "pos": "adj.",
+   "word": "deeper"
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "reward": {
+   "word": "reward",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrd/",
+   "meaningZh": "回报；奖励",
+   "definitionEn": "something given for good work."
+  },
+  "speed": {
+   "definitionEn": "It is the quality of being fast.",
+   "ipa": "/spid/",
+   "meaningZh": "速度",
+   "pos": "n.",
+   "word": "speed"
+  },
+  "convenience": {
+   "word": "convenience",
+   "pos": "n.",
+   "ipa": "/kənˈvinjəns/",
+   "meaningZh": "便利",
+   "definitionEn": "ease of use or access."
+  },
+  "video": {
+   "definitionEn": "It is a recording of moving images.",
+   "ipa": "/ˈvɪdioʊ/",
+   "meaningZh": "视频",
+   "pos": "n.",
+   "word": "video"
+  },
+  "click": {
+   "definitionEn": "It means to press a computer mouse button.",
+   "ipa": "/klɪk/",
+   "meaningZh": "点击",
+   "pos": "v.",
+   "word": "click"
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "collect": {
+   "definitionEn": "It means to gather something.",
+   "ipa": "/kəˈlɛkt/",
+   "meaningZh": "获得；收集",
+   "pos": "v.",
+   "word": "collect"
+  },
+  "grade": {
+   "definitionEn": "It is a mark given for school work.",
+   "ipa": "/ɡreɪd/",
+   "meaningZh": "分数；成绩",
+   "pos": "n.",
+   "word": "grade"
+  },
+  "learning": {
+   "definitionEn": "It is the act of gaining knowledge.",
+   "ipa": "/ˈlɝnɪŋ/",
+   "meaningZh": "学习",
+   "pos": "n.",
+   "word": "learning"
+  },
+  "however": {
+   "word": "however",
+   "pos": "adv.",
+   "ipa": "/haʊˈɛvər/",
+   "meaningZh": "然而",
+   "definitionEn": "It signals a contrast."
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "something": {
+   "word": "something",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "meaningZh": "某些话，某事",
+   "definitionEn": "a thing of an unspecified kind."
+  },
+  "slower": {
+   "definitionEn": "It describes something less fast.",
+   "ipa": "/ˈsloʊər/",
+   "meaningZh": "更慢的",
+   "pos": "adj.",
+   "word": "slower"
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "ideas": {
+   "definitionEn": "They are thoughts or plans.",
+   "ipa": "/aɪˈdiəz/",
+   "meaningZh": "想法（复数）",
+   "pos": "n.",
+   "word": "ideas"
+  },
+  "defend": {
+   "definitionEn": "It means to support an idea with reasons.",
+   "ipa": "/dɪˈfɛnd/",
+   "meaningZh": "为……辩护",
+   "pos": "v.",
+   "word": "defend"
+  },
+  "view": {
+   "word": "view",
+   "pos": "n.",
+   "ipa": "/vju/",
+   "meaningZh": "看法；观点",
+   "definitionEn": "an opinion or way of thinking."
+  },
+  "evidence": {
+   "word": "evidence",
+   "pos": "n.",
+   "ipa": "/ˈɛvɪdəns/",
+   "meaningZh": "证据",
+   "definitionEn": "information supporting a conclusion."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "minds": {
+   "definitionEn": "They are the parts of people that think.",
+   "ipa": "/maɪndz/",
+   "meaningZh": "头脑；心智（复数）",
+   "pos": "n.",
+   "word": "minds"
+  },
+  "recorded": {
+   "definitionEn": "It describes something saved on video or sound.",
+   "ipa": "/rɪˈkɔrdɪd/",
+   "meaningZh": "录制的",
+   "pos": "adj.",
+   "word": "recorded"
+  },
+  "lecture": {
+   "definitionEn": "It is a talk given to teach a subject.",
+   "ipa": "/ˈlɛktʃər/",
+   "meaningZh": "讲座；讲课",
+   "pos": "n.",
+   "word": "lecture"
+  },
+  "deliver": {
+   "word": "deliver",
+   "pos": "v.",
+   "ipa": "/dɪˈlɪvər/",
+   "meaningZh": "兑现；实现",
+   "definitionEn": "to do what was promised."
+  },
+  "facts": {
+   "definitionEn": "They are things that are known to be true.",
+   "ipa": "/fækts/",
+   "meaningZh": "事实（复数）",
+   "pos": "n.",
+   "word": "facts"
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "sharp": {
+   "definitionEn": "It describes a question that is clever and direct.",
+   "ipa": "/ʃɑrp/",
+   "meaningZh": "犀利的",
+   "pos": "adj.",
+   "word": "sharp"
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "right": {
+   "word": "right",
+   "pos": "adj.",
+   "ipa": "/raɪt/",
+   "meaningZh": "正确的；合适的",
+   "definitionEn": "correct; suitable."
+  },
+  "moment": {
+   "definitionEn": "It is a very short time.",
+   "ipa": "/ˈmoʊmənt/",
+   "meaningZh": "时刻",
+   "pos": "n.",
+   "word": "moment"
+  },
+  "push": {
+   "word": "push",
+   "pos": "v.",
+   "ipa": "/pʊʃ/",
+   "meaningZh": "使移到",
+   "definitionEn": "move something to a different position."
+  },
+  "quiet": {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "/ˈkwaɪət/",
+   "meaningZh": "安静的",
+   "definitionEn": "making little noise."
+  },
+  "speak": {
+   "word": "speak",
+   "pos": "v.",
+   "ipa": "/spik/",
+   "meaningZh": "说；谈论",
+   "definitionEn": "to use words."
+  },
+  "none": {
+   "definitionEn": "It means not any of something.",
+   "ipa": "/nʌn/",
+   "meaningZh": "没有；一点也不",
+   "pos": "pron.",
+   "word": "none"
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "tools": {
+   "definitionEn": "They are objects used to make things.",
+   "ipa": "/tulz/",
+   "meaningZh": "工具（复数）",
+   "pos": "n.",
+   "word": "tools"
+  },
+  "useless": {
+   "definitionEn": "It describes something of no use.",
+   "ipa": "/ˈjusləs/",
+   "meaningZh": "无用的",
+   "pos": "adj.",
+   "word": "useless"
+  },
+  "short": {
+   "word": "short",
+   "pos": "adj.",
+   "ipa": "/ʃɔrt/",
+   "meaningZh": "简短的",
+   "definitionEn": "It describes something lasting little time."
+  },
+  "explain": {
+   "word": "explain",
+   "pos": "v.",
+   "ipa": "/ɪkˈspleɪn/",
+   "meaningZh": "解释",
+   "definitionEn": "It means to make something clear."
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "idea": {
+   "word": "idea",
+   "pos": "n.",
+   "ipa": "/aɪˈdiə/",
+   "meaningZh": "想法",
+   "definitionEn": "It is a thought about what to do."
+  },
+  "check": {
+   "definitionEn": "It means to look at something to see if it is right.",
+   "ipa": "/tʃɛk/",
+   "meaningZh": "查看；检查",
+   "pos": "v.",
+   "word": "check"
+  },
+  "remember": {
+   "word": "remember",
+   "pos": "v.",
+   "ipa": "/rɪˈmɛmbər/",
+   "meaningZh": "记得；想起",
+   "definitionEn": "It means to bring a past fact or event to mind."
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "support": {
+   "word": "support",
+   "pos": "v.",
+   "ipa": "/səˈpɔrt/",
+   "meaningZh": "支撑",
+   "definitionEn": "It means to bear the weight of something."
+  },
+  "teaching": {
+   "word": "teaching",
+   "pos": "n.",
+   "ipa": "/ˈtitʃɪŋ/",
+   "meaningZh": "教学",
+   "definitionEn": "the activity of helping people learn."
+  },
+  "replace": {
+   "definitionEn": "It means to take the place of something.",
+   "ipa": "/rɪˈpleɪs/",
+   "meaningZh": "取代",
+   "pos": "v.",
+   "word": "replace"
+  },
+  "heart": {
+   "word": "heart",
+   "pos": "n.",
+   "ipa": "/hɑɹt/",
+   "meaningZh": "心脏",
+   "definitionEn": "the organ that pumps blood."
+  },
+  "education": {
+   "word": "education",
+   "pos": "n.",
+   "ipa": "/ˌɛdʒəˈkeɪʃən/",
+   "meaningZh": "教育",
+   "definitionEn": "learning at school or college."
+  },
+  "live": {
+   "word": "live",
+   "pos": "v.",
+   "ipa": "/lɪv/",
+   "meaningZh": "居住；生活",
+   "definitionEn": "reside in a place."
+  },
+  "exchange": {
+   "word": "exchange",
+   "pos": "v.",
+   "ipa": "/ɪksˈtʃeɪndʒ/",
+   "meaningZh": "互相交流",
+   "definitionEn": "to give and receive in return."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "questions": {
+   "word": "questions",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃənz/",
+   "meaningZh": "疑问",
+   "definitionEn": "things people want to find out."
+  },
+  "asked": {
+   "word": "asked",
+   "pos": "v.",
+   "ipa": "/æskt/",
+   "meaningZh": "要求；请求",
+   "definitionEn": "It means requested that someone do something."
+  },
+  "tested": {
+   "word": "tested",
+   "pos": "v.",
+   "ipa": "/ˈtɛstɪd/",
+   "meaningZh": "试用",
+   "definitionEn": "It means tried something to see how it worked."
+  },
+  "thinking": {
+   "definitionEn": "It is the use of the mind.",
+   "ipa": "/ˈθɪŋkɪŋ/",
+   "meaningZh": "思考",
+   "pos": "n.",
+   "word": "thinking"
+  },
+  "trained": {
+   "definitionEn": "It is the past form of train.",
+   "ipa": "/treɪnd/",
+   "meaningZh": "训练（train 的过去式）",
+   "pos": "v.",
+   "word": "trained"
+  },
+  "until": {
+   "word": "until",
+   "pos": "conj.",
+   "ipa": "/ənˈtɪl/",
+   "meaningZh": "直到",
+   "definitionEn": "It marks when a situation or action ends."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "remain": {
+   "word": "remain",
+   "pos": "v.",
+   "ipa": "/ɹɪˈmeɪn/",
+   "meaningZh": "仍然处于",
+   "definitionEn": "continue in a particular state."
+  },
+  "helpful": {
+   "definitionEn": "It describes something that helps.",
+   "ipa": "/ˈhɛlpfəl/",
+   "meaningZh": "有帮助的",
+   "pos": "adj.",
+   "word": "helpful"
+  },
+  "helper": {
+   "definitionEn": "It is something that helps.",
+   "ipa": "/ˈhɛlpər/",
+   "meaningZh": "帮手",
+   "pos": "n.",
+   "word": "helper"
+  },
+  "true": {
+   "definitionEn": "It describes something real and correct.",
+   "ipa": "/tru/",
+   "meaningZh": "真正的",
+   "pos": "adj.",
+   "word": "true"
+  }
+ },
+ "questions": [
+  {
+   "prompt": "学生在网课中缺乏学习动力的表现是什么？",
+   "options": [
+    "他们不喜欢穿睡衣上课。",
+    "摄像头关闭、无人注视时注意力容易走神。",
+    "他们觉得线上课程太难了。",
+    "他们不愿意使用电脑和手机。"
+   ],
+   "answer": 1,
+   "explanation": "第一段说线上学习时“With cameras off and nobody watching, it was easy to let the mind wander”，即注意力容易走神。"
+  },
+  {
+   "prompt": "根据文章，学生的作业出现了什么问题？",
+   "options": [
+    "作业量太少，学生很快就做完了。",
+    "学生匆忙应付或抄袭答案，老师看不出谁感到困惑。",
+    "老师布置的作业都超出了学生的能力。",
+    "学生都拒绝交作业。"
+   ],
+   "answer": 1,
+   "explanation": "第二段说学生“rushed through assignments just to finish them, or copied answers from classmates”，老师“could not see who was confused”。"
+  },
+  {
+   "prompt": "作者对网课的主要观点是什么？",
+   "options": [
+    "网课应当完全取代传统课堂。",
+    "网课重速度和便利、轻批判性思维，只能辅助教学，不能取代真实课堂。",
+    "网课对学习毫无帮助，应当被取消。",
+    "只要有短视频和测验，网课就和课堂一样好。"
+   ],
+   "answer": 1,
+   "explanation": "第三段指出网课奖励速度和便利而非深入思考，第四段说工具应当“support teaching, not replace it”，教育的中心是师生间的实时交流。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "pleased",
+   "pos": "adj.",
+   "meaningZh": "高兴的",
+   "exampleEn": "She was pleased with her exam result."
+  },
+  {
+   "word": "eager",
+   "pos": "adj.",
+   "meaningZh": "渴望的；积极的",
+   "exampleEn": "The eager students arrived early for the lesson."
+  },
+  {
+   "word": "wander",
+   "pos": "v.",
+   "meaningZh": "走神；漫游",
+   "exampleEn": "His mind began to wander during the long talk."
+  },
+  {
+   "word": "confused",
+   "pos": "adj.",
+   "meaningZh": "困惑的",
+   "exampleEn": "The confused student asked the teacher again."
+  },
+  {
+   "word": "signal",
+   "pos": "n.",
+   "meaningZh": "信号",
+   "exampleEn": "A red light is a signal to stop."
+  },
+  {
+   "word": "reward",
+   "pos": "v.",
+   "meaningZh": "奖励；回报",
+   "exampleEn": "Hard work will reward you in the end."
+  },
+  {
+   "word": "defend",
+   "pos": "v.",
+   "meaningZh": "为……辩护",
+   "exampleEn": "She defended her idea with strong facts."
+  },
+  {
+   "word": "exchange",
+   "pos": "n.",
+   "meaningZh": "交流",
+   "exampleEn": "The exchange of ideas made the class lively."
+  },
+  {
+   "word": "replace",
+   "pos": "v.",
+   "meaningZh": "取代",
+   "exampleEn": "No machine can replace a good teacher."
+  },
+  {
+   "word": "silent",
+   "pos": "adj.",
+   "meaningZh": "沉默的；安静的",
+   "exampleEn": "The silent room showed that no one knew the answer."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2022年6月 Section C Passage 1 改编"
+ }
+}

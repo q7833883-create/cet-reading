@@ -1,0 +1,1228 @@
+{
+  "id": "cet6-d7",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 7,
+  "type": "真题改编",
+  "title": "Room to Look",
+  "topic": "文化",
+  "bodyEn": [
+    "At a regional museum, visitors line up for a celebrated tapestry whose image appears on every admission ticket. Once they reach it, an attendant keeps the line moving. Many leave with a photograph but without having noticed that several figures near the border are working while those in the center are feasting. The arrangement of the figures, which can change how a viewer reads the scene, is easy to overlook when the visit becomes a race to see the next object.",
+    "The museum tried directing visitors to a smaller textile in an adjoining room. Rather than announcing its historical importance, a label asked them to trace a thread that changed color halfway across the cloth. Following it led some visitors to notice a repair, which prompted questions about who had kept the textile in use. The label offered a task that made looking closely feel worthwhile.",
+    "A crowded gallery can still offer a rewarding encounter. In another room, visitors gathered around a projected enlargement and pointed out details to one another. Here the presence of other people helped sustain attention. Attendance figures may tell a museum how widely it has opened its doors, but they reveal little about whether visitors have had room, in the practical sense, to notice something that alters their first impression."
+  ],
+  "translationZh": [
+    "在一座地方博物馆，参观者排队看一幅著名的挂毯，每张门票上都印着它的图案。他们排到挂毯前时，工作人员会催促队伍继续往前走。许多人拍了照片便离开，却没注意到靠近边缘的几个人物正在劳作，而中央的人物在尽情宴饮。人物的布局可以改变观众解读这个场景的方式，但参观一旦变成争先赶着看下一件展品，这种布局就容易被忽略。",
+    "博物馆试着引导参观者去隔壁展厅，看一件较小的纺织品。展签没有介绍它的历史地位，而是请大家沿着一根线看下去，这根线在布面中途变了颜色。有些参观者顺着线看，发现了一处修补的痕迹，进而想知道是谁让这件纺织品得以继续使用。展签给了他们一项任务，让他们觉得仔细观察是值得的。",
+    "拥挤的展厅依然能让人有所收获。在另一个展厅，参观者围着放大的投影图像，互相指出其中的细节。在这里，其他人在场反而有助于人们保持注意力。参观人数或许可以告诉博物馆它接待了多少公众，却很难表明参观者是否真的有足够的机会，去发现能改变第一印象的东西。"
+  ],
+  "glossary": {
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在（某地点）",
+      "definitionEn": "indicates a location."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一辆",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "regional": {
+      "word": "regional",
+      "pos": "adj.",
+      "ipa": "/ˈɹidʒənəl/",
+      "meaningZh": "地方的；地区的",
+      "definitionEn": "relating to a particular area."
+    },
+    "museum": {
+      "word": "museum",
+      "pos": "n.",
+      "ipa": "/mjuˈziəm/",
+      "meaningZh": "博物馆",
+      "definitionEn": "a place that displays objects of cultural or historical interest."
+    },
+    "visitors": {
+      "word": "visitors",
+      "pos": "n.",
+      "ipa": "/ˈvɪzətərz/",
+      "meaningZh": "访客",
+      "definitionEn": "They are people who come to a place for a visit."
+    },
+    "line": {
+      "word": "line",
+      "pos": "v.",
+      "ipa": "/laɪn/",
+      "meaningZh": "排队（line up）",
+      "definitionEn": "with up, means form a queue."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "排成队（line up）",
+      "definitionEn": "With line, it indicates forming a queue."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "为了；为看",
+      "definitionEn": "introduces the purpose of waiting in line."
+    },
+    "celebrated": {
+      "word": "celebrated",
+      "pos": "adj.",
+      "ipa": "/ˈsɛləˌbɹeɪtɪd/",
+      "meaningZh": "著名的",
+      "definitionEn": "widely known and admired."
+    },
+    "tapestry": {
+      "word": "tapestry",
+      "pos": "n.",
+      "ipa": "/ˈtæpəstɹi/",
+      "meaningZh": "挂毯",
+      "definitionEn": "a thick woven cloth with a design or picture."
+    },
+    "whose": {
+      "word": "whose",
+      "pos": "det.",
+      "ipa": "/huz/",
+      "meaningZh": "其；……的",
+      "definitionEn": "introduces something belonging to the preceding noun."
+    },
+    "image": {
+      "word": "image",
+      "pos": "n.",
+      "ipa": "/ˈɪmɪdʒ/",
+      "meaningZh": "图像",
+      "definitionEn": "a visual reproduction of something."
+    },
+    "appears": {
+      "word": "appears",
+      "pos": "v.",
+      "ipa": "/əˈpɪɹz/",
+      "meaningZh": "出现；印在",
+      "definitionEn": "is visible in a particular place."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "It indicates position on a surface."
+    },
+    "every": {
+      "word": "every",
+      "pos": "det.",
+      "ipa": "/ˈɛvri/",
+      "meaningZh": "每个",
+      "definitionEn": "used to refer to each member of a group."
+    },
+    "admission": {
+      "word": "admission",
+      "pos": "n.",
+      "ipa": "/ədˈmɪʃən/",
+      "meaningZh": "入场",
+      "definitionEn": "permission to enter a place."
+    },
+    "ticket": {
+      "word": "ticket",
+      "pos": "n.",
+      "ipa": "/ˈtɪkət/",
+      "meaningZh": "票",
+      "definitionEn": "a document that allows someone to enter."
+    },
+    "once": {
+      "word": "once",
+      "pos": "conj.",
+      "ipa": "/wʌns/",
+      "meaningZh": "一……就；当……时",
+      "definitionEn": "introduces what happens after a point is reached."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "reach": {
+      "word": "reach",
+      "pos": "v.",
+      "ipa": "/ɹitʃ/",
+      "meaningZh": "到达",
+      "definitionEn": "arrive at a place."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它",
+      "definitionEn": "It refers to a thing already mentioned."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一名",
+      "definitionEn": "It introduces a singular noun before a vowel sound."
+    },
+    "attendant": {
+      "word": "attendant",
+      "pos": "n.",
+      "ipa": "/əˈtɛndənt/",
+      "meaningZh": "工作人员",
+      "definitionEn": "a worker who assists visitors or supervises a place."
+    },
+    "keeps": {
+      "word": "keeps",
+      "pos": "v.",
+      "ipa": "/kips/",
+      "meaningZh": "使保持",
+      "definitionEn": "causes something to continue in a state."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "moving": {
+      "word": "moving",
+      "pos": "v.",
+      "ipa": "/ˈmuvɪŋ/",
+      "meaningZh": "前进；移动",
+      "definitionEn": "going forward."
+    },
+    "many": {
+      "word": "many",
+      "pos": "pron.",
+      "ipa": "/ˈmɛni/",
+      "meaningZh": "许多人",
+      "definitionEn": "refers to a large number of people."
+    },
+    "leave": {
+      "word": "leave",
+      "pos": "v.",
+      "ipa": "/liv/",
+      "meaningZh": "离开",
+      "definitionEn": "go away from a place."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "带着",
+      "definitionEn": "indicates something a person has when leaving."
+    },
+    "photograph": {
+      "word": "photograph",
+      "pos": "n.",
+      "ipa": "/ˈfoʊtəˌɡræf/",
+      "meaningZh": "照片",
+      "definitionEn": "a picture taken with a camera."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It introduces a contrast."
+    },
+    "without": {
+      "word": "without",
+      "pos": "prep.",
+      "ipa": "/wɪˈðaʊt/",
+      "meaningZh": "无需；没有",
+      "definitionEn": "indicates the absence of an action or thing."
+    },
+    "having": {
+      "word": "having",
+      "pos": "aux.",
+      "ipa": "/ˈhævɪŋ/",
+      "meaningZh": "构成完成式",
+      "definitionEn": "forms a perfect participle with a past participle."
+    },
+    "noticed": {
+      "word": "noticed",
+      "pos": "v.",
+      "ipa": "/ˈnoʊtɪst/",
+      "meaningZh": "注意到；发现",
+      "definitionEn": "It means became aware of something."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引导内容从句",
+      "definitionEn": "introduces what someone notices."
+    },
+    "several": {
+      "word": "several",
+      "pos": "det.",
+      "ipa": "/ˈsɛvərəl/",
+      "meaningZh": "几次；若干",
+      "definitionEn": "It means more than two but not many."
+    },
+    "figures": {
+      "word": "figures",
+      "pos": "n.",
+      "ipa": "/ˈfɪɡjɚz/",
+      "meaningZh": "画面中的人物",
+      "definitionEn": "representations of people in a work of art."
+    },
+    "near": {
+      "word": "near",
+      "pos": "prep.",
+      "ipa": "/nɪɹ/",
+      "meaningZh": "在……附近",
+      "definitionEn": "indicates a short distance from something."
+    },
+    "border": {
+      "word": "border",
+      "pos": "n.",
+      "ipa": "/ˈbɔɹdɚ/",
+      "meaningZh": "边缘；饰边",
+      "definitionEn": "the outer edge of a design or piece of cloth."
+    },
+    "are": {
+      "word": "are",
+      "pos": "aux.",
+      "ipa": "/ɑɹ/",
+      "meaningZh": "构成现在进行时",
+      "definitionEn": "combines with an -ing form to describe ongoing action."
+    },
+    "working": {
+      "word": "working",
+      "pos": "v.",
+      "ipa": "/ˈwɝkɪŋ/",
+      "meaningZh": "劳作",
+      "definitionEn": "performing labor or tasks."
+    },
+    "while": {
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "meaningZh": "当……时；同时",
+      "definitionEn": "It introduces an event occurring at the same time."
+    },
+    "those": {
+      "word": "those",
+      "pos": "pron.",
+      "ipa": "/ðoʊz/",
+      "meaningZh": "那些人",
+      "definitionEn": "refers to particular people already indicated."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "It marks a time, situation, or setting."
+    },
+    "center": {
+      "word": "center",
+      "pos": "n.",
+      "ipa": "/ˈsɛntɚ/",
+      "meaningZh": "中央；中间",
+      "definitionEn": "the middle of an area or image."
+    },
+    "feasting": {
+      "word": "feasting",
+      "pos": "v.",
+      "ipa": "/ˈfistɪŋ/",
+      "meaningZh": "尽情宴饮",
+      "definitionEn": "eating and drinking at a large meal."
+    },
+    "arrangement": {
+      "word": "arrangement",
+      "pos": "n.",
+      "ipa": "/əˈɹeɪndʒmənt/",
+      "meaningZh": "布局；排列",
+      "definitionEn": "the way things are placed in relation to one another."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "It links a thing to its subject, whole, or owner."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "关系代词，指布局",
+      "definitionEn": "introduces a clause about the arrangement."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses ability or possibility."
+    },
+    "change": {
+      "word": "change",
+      "pos": "v.",
+      "ipa": "/tʃeɪndʒ/",
+      "meaningZh": "改变",
+      "definitionEn": "make something different."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何",
+      "definitionEn": "It introduces the way something happens."
+    },
+    "viewer": {
+      "word": "viewer",
+      "pos": "n.",
+      "ipa": "/ˈvjuɚ/",
+      "meaningZh": "观看者；观众",
+      "definitionEn": "a person looking at something."
+    },
+    "reads": {
+      "word": "reads",
+      "pos": "v.",
+      "ipa": "/ɹidz/",
+      "meaningZh": "解读；理解",
+      "definitionEn": "interprets the meaning of something."
+    },
+    "scene": {
+      "word": "scene",
+      "pos": "n.",
+      "ipa": "/sin/",
+      "meaningZh": "场景；画面",
+      "definitionEn": "a situation shown in a work of art."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "links a subject to a description."
+    },
+    "easy": {
+      "word": "easy",
+      "pos": "adj.",
+      "ipa": "/ˈizi/",
+      "meaningZh": "容易的",
+      "definitionEn": "It describes something requiring little effort."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tə/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "introduces the base form of a verb in an infinitive."
+    },
+    "overlook": {
+      "word": "overlook",
+      "pos": "v.",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "meaningZh": "忽略；漏掉",
+      "definitionEn": "It means to fail to notice or consider something."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces the time of an event."
+    },
+    "visit": {
+      "word": "visit",
+      "pos": "n.",
+      "ipa": "/ˈvɪzɪt/",
+      "meaningZh": "参观",
+      "definitionEn": "an occasion of going to see a place."
+    },
+    "becomes": {
+      "word": "becomes",
+      "pos": "v.",
+      "ipa": "/bɪˈkʌmz/",
+      "meaningZh": "变得",
+      "definitionEn": "comes to be."
+    },
+    "race": {
+      "word": "race",
+      "pos": "n.",
+      "ipa": "/ɹeɪs/",
+      "meaningZh": "争先赶做某事",
+      "definitionEn": "an effort to do something as quickly as possible."
+    },
+    "see": {
+      "word": "see",
+      "pos": "v.",
+      "ipa": "/si/",
+      "meaningZh": "观看",
+      "definitionEn": "look at something with the eyes."
+    },
+    "next": {
+      "word": "next",
+      "pos": "adj.",
+      "ipa": "/nɛkst/",
+      "meaningZh": "接下来的",
+      "definitionEn": "It describes what comes immediately after the time mentioned."
+    },
+    "object": {
+      "word": "object",
+      "pos": "n.",
+      "ipa": "/ˈɑbdʒɛkt/",
+      "meaningZh": "物件；展品",
+      "definitionEn": "a physical item on display."
+    },
+    "tried": {
+      "word": "tried",
+      "pos": "v.",
+      "ipa": "/traɪd/",
+      "meaningZh": "试用；尝试",
+      "definitionEn": "It means did or used something to see whether it worked."
+    },
+    "directing": {
+      "word": "directing",
+      "pos": "v.",
+      "ipa": "/dəˈɹɛktɪŋ/",
+      "meaningZh": "引导",
+      "definitionEn": "showing people where to go."
+    },
+    "smaller": {
+      "word": "smaller",
+      "pos": "adj.",
+      "ipa": "/ˈsmɔlɚ/",
+      "meaningZh": "较小的",
+      "definitionEn": "lower in size or amount."
+    },
+    "textile": {
+      "word": "textile",
+      "pos": "n.",
+      "ipa": "/ˈtɛkstaɪl/",
+      "meaningZh": "纺织品",
+      "definitionEn": "a piece of material made by weaving or a similar process."
+    },
+    "adjoining": {
+      "word": "adjoining",
+      "pos": "adj.",
+      "ipa": "/əˈdʒɔɪnɪŋ/",
+      "meaningZh": "毗邻的；隔壁的",
+      "definitionEn": "located immediately next to something."
+    },
+    "room": {
+      "word": "room",
+      "pos": "n.",
+      "ipa": "/ɹum/",
+      "meaningZh": "房间；展厅",
+      "definitionEn": "a space inside a building used for a purpose."
+    },
+    "rather": {
+      "word": "rather",
+      "pos": "adv.",
+      "ipa": "/ˈɹæðɚ/",
+      "meaningZh": "而不是（rather than）",
+      "definitionEn": "with than, introduces a rejected alternative."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "而不是（rather than）",
+      "definitionEn": "links a choice with the alternative it replaces."
+    },
+    "announcing": {
+      "word": "announcing",
+      "pos": "v.",
+      "ipa": "/əˈnaʊnsɪŋ/",
+      "meaningZh": "说明；宣告",
+      "definitionEn": "stating something publicly."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "It shows that something belongs to the thing mentioned."
+    },
+    "historical": {
+      "word": "historical",
+      "pos": "adj.",
+      "ipa": "/hɪˈstɔɹɪkəl/",
+      "meaningZh": "历史上的",
+      "definitionEn": "relating to past events or their study."
+    },
+    "importance": {
+      "word": "importance",
+      "pos": "n.",
+      "ipa": "/ɪmˈpɔɹtəns/",
+      "meaningZh": "重要性；地位",
+      "definitionEn": "the quality of being significant."
+    },
+    "label": {
+      "word": "label",
+      "pos": "n.",
+      "ipa": "/ˈleɪbəl/",
+      "meaningZh": "展签",
+      "definitionEn": "a sign that gives information about an exhibit."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "要求；请求",
+      "definitionEn": "It means requested that someone do something."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们",
+      "definitionEn": "the people already mentioned."
+    },
+    "trace": {
+      "word": "trace",
+      "pos": "v.",
+      "ipa": "/tɹeɪs/",
+      "meaningZh": "沿着……观察",
+      "definitionEn": "follow the path or outline of something."
+    },
+    "thread": {
+      "word": "thread",
+      "pos": "n.",
+      "ipa": "/θɹɛd/",
+      "meaningZh": "线",
+      "definitionEn": "a thin strand used to make or sew cloth."
+    },
+    "changed": {
+      "word": "changed",
+      "pos": "v.",
+      "ipa": "/tʃeɪndʒd/",
+      "meaningZh": "改变了",
+      "definitionEn": "became different."
+    },
+    "color": {
+      "word": "color",
+      "pos": "n.",
+      "ipa": "/ˈkʌlɚ/",
+      "meaningZh": "颜色",
+      "definitionEn": "the visual quality that makes something appear red, blue, or another hue."
+    },
+    "halfway": {
+      "word": "halfway",
+      "pos": "adv.",
+      "ipa": "/ˌhæfˈweɪ/",
+      "meaningZh": "在中途；到一半时",
+      "definitionEn": "at the middle point between two ends."
+    },
+    "across": {
+      "word": "across",
+      "pos": "prep.",
+      "ipa": "/əˈkrɔs/",
+      "meaningZh": "横跨",
+      "definitionEn": "It means from one side to the other."
+    },
+    "cloth": {
+      "word": "cloth",
+      "pos": "n.",
+      "ipa": "/klɔθ/",
+      "meaningZh": "布；织物",
+      "definitionEn": "material made by weaving fibers or threads."
+    },
+    "following": {
+      "word": "following",
+      "pos": "v.",
+      "ipa": "/ˈfɑloʊɪŋ/",
+      "meaningZh": "沿着……观察",
+      "definitionEn": "tracing the course of something."
+    },
+    "led": {
+      "word": "led",
+      "pos": "v.",
+      "ipa": "/lɛd/",
+      "meaningZh": "促成；引出",
+      "definitionEn": "brought about a result."
+    },
+    "some": {
+      "word": "some",
+      "pos": "det.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些",
+      "definitionEn": "It indicates an unspecified number or amount."
+    },
+    "notice": {
+      "word": "notice",
+      "pos": "v.",
+      "ipa": "/ˈnoʊtɪs/",
+      "meaningZh": "留意；观察",
+      "definitionEn": "It means to become aware of something."
+    },
+    "repair": {
+      "word": "repair",
+      "pos": "n.",
+      "ipa": "/ɹɪˈpɛɹ/",
+      "meaningZh": "修补处；修补痕迹",
+      "definitionEn": "a place where damage has been fixed."
+    },
+    "prompted": {
+      "word": "prompted",
+      "pos": "v.",
+      "ipa": "/ˈpɹɑmptɪd/",
+      "meaningZh": "引发；促使",
+      "definitionEn": "caused someone to think or act."
+    },
+    "questions": {
+      "word": "questions",
+      "pos": "n.",
+      "ipa": "/ˈkwɛstʃənz/",
+      "meaningZh": "疑问",
+      "definitionEn": "things people want to find out."
+    },
+    "about": {
+      "word": "about",
+      "pos": "prep.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "关于",
+      "definitionEn": "It introduces the subject under discussion."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "谁",
+      "definitionEn": "introduces an indirect question about a person."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "marks an action completed before a past time."
+    },
+    "kept": {
+      "word": "kept",
+      "pos": "v.",
+      "ipa": "/kɛpt/",
+      "meaningZh": "使保持；维持",
+      "definitionEn": "caused something to remain in a state."
+    },
+    "use": {
+      "word": "use",
+      "pos": "n.",
+      "ipa": "/jus/",
+      "meaningZh": "使用（in use 表示仍在使用）",
+      "definitionEn": "the act or state of being used."
+    },
+    "offered": {
+      "word": "offered",
+      "pos": "v.",
+      "ipa": "/ˈɔfɚd/",
+      "meaningZh": "提供；给出",
+      "definitionEn": "made something available."
+    },
+    "task": {
+      "word": "task",
+      "pos": "n.",
+      "ipa": "/tæsk/",
+      "meaningZh": "任务",
+      "definitionEn": "an activity given to someone to do."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "使得",
+      "definitionEn": "It means caused something to become a certain way."
+    },
+    "looking": {
+      "word": "looking",
+      "pos": "v.",
+      "ipa": "/ˈlʊkɪŋ/",
+      "meaningZh": "看；观察",
+      "definitionEn": "directing attention toward something visible."
+    },
+    "closely": {
+      "word": "closely",
+      "pos": "adv.",
+      "ipa": "/ˈkloʊsli/",
+      "meaningZh": "仔细地",
+      "definitionEn": "with careful attention to details."
+    },
+    "feel": {
+      "word": "feel",
+      "pos": "v.",
+      "ipa": "/fil/",
+      "meaningZh": "给人……的感觉",
+      "definitionEn": "to give a particular impression."
+    },
+    "worthwhile": {
+      "word": "worthwhile",
+      "pos": "adj.",
+      "ipa": "/ˌwɝθˈwaɪl/",
+      "meaningZh": "值得花工夫的",
+      "definitionEn": "worth the time or effort involved."
+    },
+    "crowded": {
+      "word": "crowded",
+      "pos": "adj.",
+      "ipa": "/ˈkɹaʊdɪd/",
+      "meaningZh": "拥挤的",
+      "definitionEn": "filled with many people."
+    },
+    "gallery": {
+      "word": "gallery",
+      "pos": "n.",
+      "ipa": "/ˈɡæləɹi/",
+      "meaningZh": "展厅",
+      "definitionEn": "a room where works of art are displayed."
+    },
+    "still": {
+      "word": "still",
+      "pos": "adv.",
+      "ipa": "/stɪl/",
+      "meaningZh": "仍然",
+      "definitionEn": "It indicates that a situation continues."
+    },
+    "offer": {
+      "word": "offer",
+      "pos": "v.",
+      "ipa": "/ˈɔfər/",
+      "meaningZh": "提供",
+      "definitionEn": "It means to make something available."
+    },
+    "rewarding": {
+      "word": "rewarding",
+      "pos": "adj.",
+      "ipa": "/ɹɪˈwɔɹdɪŋ/",
+      "meaningZh": "有收获的",
+      "definitionEn": "giving satisfaction or a valuable experience."
+    },
+    "encounter": {
+      "word": "encounter",
+      "pos": "n.",
+      "ipa": "/ɪnˈkaʊntɚ/",
+      "meaningZh": "接触；相遇",
+      "definitionEn": "an occasion of coming into contact with something."
+    },
+    "another": {
+      "word": "another",
+      "pos": "det.",
+      "ipa": "/əˈnʌðɚ/",
+      "meaningZh": "另一个",
+      "definitionEn": "identifies a different example of the same kind."
+    },
+    "gathered": {
+      "word": "gathered",
+      "pos": "v.",
+      "ipa": "/ˈɡæðɚd/",
+      "meaningZh": "聚集",
+      "definitionEn": "came together in one place."
+    },
+    "around": {
+      "word": "around",
+      "pos": "prep.",
+      "ipa": "/əˈɹaʊnd/",
+      "meaningZh": "围绕",
+      "definitionEn": "indicates a position on several sides of something."
+    },
+    "projected": {
+      "word": "projected",
+      "pos": "adj.",
+      "ipa": "/pɹəˈdʒɛktɪd/",
+      "meaningZh": "投影显示的",
+      "definitionEn": "displayed on a surface by a beam of light."
+    },
+    "enlargement": {
+      "word": "enlargement",
+      "pos": "n.",
+      "ipa": "/ɪnˈlɑɹdʒmənt/",
+      "meaningZh": "放大的图像",
+      "definitionEn": "a copy of an image made larger than the original."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "It joins words or ideas."
+    },
+    "pointed": {
+      "word": "pointed",
+      "pos": "v.",
+      "ipa": "/ˈpɔɪntɪd/",
+      "meaningZh": "指出（point out）",
+      "definitionEn": "with out, means drew attention to something."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "指出（point out）",
+      "definitionEn": "combines with point to indicate drawing attention to something."
+    },
+    "details": {
+      "word": "details",
+      "pos": "n.",
+      "ipa": "/ˈditeɪlz/",
+      "meaningZh": "细节",
+      "definitionEn": "They are individual facts or features of something."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "彼此（one another）",
+      "definitionEn": "with another, refers to people acting toward each other."
+    },
+    "here": {
+      "word": "here",
+      "pos": "adv.",
+      "ipa": "/hɪɹ/",
+      "meaningZh": "在这里",
+      "definitionEn": "in the place or situation just described."
+    },
+    "presence": {
+      "word": "presence",
+      "pos": "n.",
+      "ipa": "/ˈpɹɛzəns/",
+      "meaningZh": "在场",
+      "definitionEn": "the state of being in a place."
+    },
+    "other": {
+      "word": "other",
+      "pos": "det.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "其他的",
+      "definitionEn": "It refers to additional or different people or things."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "They are human beings."
+    },
+    "helped": {
+      "word": "helped",
+      "pos": "v.",
+      "ipa": "/hɛlpt/",
+      "meaningZh": "帮助",
+      "definitionEn": "made something easier to do."
+    },
+    "sustain": {
+      "word": "sustain",
+      "pos": "v.",
+      "ipa": "/səˈsteɪn/",
+      "meaningZh": "维持；保持",
+      "definitionEn": "keep something going over time."
+    },
+    "attention": {
+      "word": "attention",
+      "pos": "n.",
+      "ipa": "/əˈtɛnʃən/",
+      "meaningZh": "注意力",
+      "definitionEn": "mental focus directed at something."
+    },
+    "attendance": {
+      "word": "attendance",
+      "pos": "n.",
+      "ipa": "/əˈtɛndəns/",
+      "meaningZh": "到场；参观人数",
+      "definitionEn": "the number of people who visit or attend."
+    },
+    "may": {
+      "word": "may",
+      "pos": "aux.",
+      "ipa": "/meɪ/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possibility."
+    },
+    "tell": {
+      "word": "tell",
+      "pos": "v.",
+      "ipa": "/tɛl/",
+      "meaningZh": "告诉",
+      "definitionEn": "to give information in words."
+    },
+    "widely": {
+      "word": "widely",
+      "pos": "adv.",
+      "ipa": "/ˈwaɪdli/",
+      "meaningZh": "广泛地",
+      "definitionEn": "across a large group or range."
+    },
+    "has": {
+      "word": "has",
+      "pos": "aux.",
+      "ipa": "/hæz/",
+      "meaningZh": "构成现在完成时",
+      "definitionEn": "marks a past action that is relevant now."
+    },
+    "opened": {
+      "word": "opened",
+      "pos": "v.",
+      "ipa": "/ˈoʊpənd/",
+      "meaningZh": "开放",
+      "definitionEn": "It means made a place available for use."
+    },
+    "doors": {
+      "word": "doors",
+      "pos": "n.",
+      "ipa": "/dɔɹz/",
+      "meaningZh": "大门（open its doors 指向公众开放）",
+      "definitionEn": "entrances to a building, here suggesting access for the public."
+    },
+    "reveal": {
+      "word": "reveal",
+      "pos": "v.",
+      "ipa": "/rɪˈvil/",
+      "meaningZh": "揭示；使显现",
+      "definitionEn": "It means to make something known or visible."
+    },
+    "little": {
+      "word": "little",
+      "pos": "pron.",
+      "ipa": "/ˈlɪtəl/",
+      "meaningZh": "很少的信息",
+      "definitionEn": "a small amount."
+    },
+    "whether": {
+      "word": "whether",
+      "pos": "conj.",
+      "ipa": "/ˈwɛðər/",
+      "meaningZh": "是否",
+      "definitionEn": "introduces an indirect yes-or-no question."
+    },
+    "have": {
+      "word": "have",
+      "pos": "aux.",
+      "ipa": "/hæv/",
+      "meaningZh": "构成现在完成时",
+      "definitionEn": "marks an experience up to the present."
+    },
+    "practical": {
+      "word": "practical",
+      "pos": "adj.",
+      "ipa": "/ˈpɹæktɪkəl/",
+      "meaningZh": "实际上的",
+      "definitionEn": "relating to what happens in practice."
+    },
+    "sense": {
+      "word": "sense",
+      "pos": "n.",
+      "ipa": "/sɛns/",
+      "meaningZh": "含义；意义",
+      "definitionEn": "a particular way of understanding a word or idea."
+    },
+    "something": {
+      "word": "something",
+      "pos": "pron.",
+      "ipa": "/ˈsʌmθɪŋ/",
+      "meaningZh": "某些话，某事",
+      "definitionEn": "a thing of an unspecified kind."
+    },
+    "alters": {
+      "word": "alters",
+      "pos": "v.",
+      "ipa": "/ˈɔltɚz/",
+      "meaningZh": "改变",
+      "definitionEn": "makes something different."
+    },
+    "their": {
+      "word": "their",
+      "pos": "det.",
+      "ipa": "/ðɛr/",
+      "meaningZh": "他们的",
+      "definitionEn": "It shows that something belongs or relates to them."
+    },
+    "first": {
+      "word": "first",
+      "pos": "adj.",
+      "ipa": "/fɝst/",
+      "meaningZh": "最初的",
+      "definitionEn": "coming before others in time or order."
+    },
+    "impression": {
+      "word": "impression",
+      "pos": "n.",
+      "ipa": "/ɪmˈpɹɛʃən/",
+      "meaningZh": "印象",
+      "definitionEn": "an idea formed from an experience or observation."
+    },
+    "line@1.27": {
+      "word": "line",
+      "pos": "n.",
+      "ipa": "/laɪn/",
+      "meaningZh": "队伍",
+      "definitionEn": "a row of people waiting in order."
+    },
+    "that@2.28": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，指丝线",
+      "definitionEn": "introduces a clause describing the thread."
+    },
+    "that@2.60": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，指任务",
+      "definitionEn": "introduces a clause describing the task."
+    },
+    "that@3.65": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，指发现的事物",
+      "definitionEn": "introduces a clause describing what might be noticed."
+    },
+    "figures@3.36": {
+      "word": "figures",
+      "pos": "n.",
+      "ipa": "/ˈfɪɡjɚz/",
+      "meaningZh": "统计数字",
+      "definitionEn": "numbers that report a total or quantity."
+    },
+    "which@2.44": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "关系代词，指发现修补痕迹一事",
+      "definitionEn": "introduces the consequence of noticing the repair."
+    },
+    "to@2.6": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "到；往",
+      "definitionEn": "marks a destination."
+    },
+    "to@3.23": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "向；对",
+      "definitionEn": "identifies the recipient of a gesture or message."
+    },
+    "room@3.57": {
+      "word": "room",
+      "pos": "n.",
+      "ipa": "/ɹum/",
+      "meaningZh": "机会；余地",
+      "definitionEn": "an opportunity or freedom to do something."
+    },
+    "had@3.56": {
+      "word": "had",
+      "pos": "v.",
+      "ipa": "/hæd/",
+      "meaningZh": "有；获得",
+      "definitionEn": "experienced or had available."
+    },
+    "another@3.25": {
+      "word": "another",
+      "pos": "pron.",
+      "ipa": "/əˈnʌðɚ/",
+      "meaningZh": "彼此（one another）",
+      "definitionEn": "with one, indicates a reciprocal action between people."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "展签为什么请参观者顺着一根线观察？",
+      "options": [
+        "帮助他们确认这块布最初是谁织的。",
+        "用一项具体任务引导他们仔细观察。",
+        "说明这件纺织品为何被移到另一个展厅。",
+        "解释那幅挂毯为什么出名。"
+      ],
+      "answer": 1,
+      "explanation": "第二段写展签“asked them to trace a thread”，有些参观者顺着线发现了修补痕迹。段末说明这项任务让“looking closely feel worthwhile”，因此目的是引导细看。"
+    },
+    {
+      "prompt": "从放大投影的例子可以推断出什么？",
+      "options": [
+        "放大的图像让展出原件变得没有必要。",
+        "身边没有其他人时，参观者通常更能集中注意力。",
+        "使用投影的展览更需要关注参观人数。",
+        "其他参观者若能引导人们留意细节，就能加深彼此的观展体验。"
+      ],
+      "answer": 3,
+      "explanation": "末段说参观者“pointed out details to one another”，还明确指出“the presence of other people helped sustain attention”，可见相互提示可以帮助大家持续观察，获得更深入的观展体验。"
+    },
+    {
+      "prompt": "最后一句中的 “room” 最接近哪一含义？",
+      "options": [
+        "仔细观看并重新审视第一印象的机会。",
+        "专门陈列较小纺织品的独立展厅。",
+        "主展品附近的一个排队位置。",
+        "用于投影图像的一片更大的墙面。"
+      ],
+      "answer": 0,
+      "explanation": "末句将“room”具体说明为能“notice something that alters their first impression”。此处强调参观者有机会细看并修正初步印象，实体展厅只是文章中的场景。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "celebrated",
+      "pos": "adj.",
+      "meaningZh": "著名的",
+      "exampleEn": "The committee honored a celebrated architect at its annual dinner."
+    },
+    {
+      "word": "tapestry",
+      "pos": "n.",
+      "meaningZh": "挂毯",
+      "exampleEn": "An embroidered tapestry hung above the staircase."
+    },
+    {
+      "word": "attendant",
+      "pos": "n.",
+      "meaningZh": "工作人员",
+      "exampleEn": "An attendant checked each locker before closing time."
+    },
+    {
+      "word": "overlook",
+      "pos": "v.",
+      "meaningZh": "忽略；漏掉",
+      "exampleEn": "A quick inspection can overlook small cracks in the surface."
+    },
+    {
+      "word": "adjoining",
+      "pos": "adj.",
+      "meaningZh": "毗邻的；隔壁的",
+      "exampleEn": "Music drifted in from the adjoining apartment."
+    },
+    {
+      "word": "trace",
+      "pos": "v.",
+      "meaningZh": "沿着……观察",
+      "exampleEn": "Use a pencil to trace the outline of the leaf."
+    },
+    {
+      "word": "prompted",
+      "pos": "v.",
+      "meaningZh": "引发；促使",
+      "exampleEn": "The sudden change in temperature prompted an inspection."
+    },
+    {
+      "word": "rewarding",
+      "pos": "adj.",
+      "meaningZh": "有收获的",
+      "exampleEn": "Training the new staff proved rewarding."
+    },
+    {
+      "word": "sustain",
+      "pos": "v.",
+      "meaningZh": "维持；保持",
+      "exampleEn": "The team struggled to sustain its early momentum."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 历年真题·文化类阅读改编"
+  }
+}

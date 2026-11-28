@@ -1,0 +1,1814 @@
+{
+ "id": "cet6-202406-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2024-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Why No One Steps In",
+ "topic": "社会",
+ "bodyEn": [
+  "On a factory floor in Ohio, a worker named Sam watched a colleague reach past a safety guard to clear a belt. The machine was running. Sam knew the rule: stop the line first. Yet he said nothing, and neither did the older hands around him. Minutes later, the belt caught the sleeve of the man, and the shift ended with an ambulance at the gate. The accident did not come from a lack of rules. It came from silence, the most common danger in any workplace.",
+  "Psychologists have a name for this silence: the bystander effect. In classic studies, a person in trouble was far less likely to receive help when many witnesses were present than when only one was near. Each witness assumed that someone else would act, and the duty spread so thin that it belonged to no one. The factory floor works the same way. When ten people see a risk, each one trusts that the other nine will speak first. The result is a room of watchers and no actor.",
+  "Fear adds a second lock to the door. Workers who speak up worry about punishment: a bad mark on their record, a lost shift, or a cold shoulder from the boss. Others fear extra work. To report a fault may mean long forms and a repair job that falls on the reporter. Some fear looking foolish in front of older hands. These fears are rarely spoken, but they shape behavior every day. A worker weighs silence against speaking, and silence usually feels safer.",
+  "Research on safety points to one remedy: build a climate where action is praised, not punished. In plants with the best records, managers thank workers who stop a line and never ask who caused the delay. Some firms run drills in which teams practice speaking up about a staged fault. Others set up anonymous lines for workers to report a risk without a name. When action brings praise and silence brings questions, the balance shifts. The fear of speaking fades, and the habit of acting takes its place.",
+  "The lesson is plain: safety is not only rules on a wall. It is a culture in which every worker feels able to act. Guards, helmets, and manuals can prevent many accidents, but only people can stop the one that is about to happen. When a workplace trains people to speak and protects them when they do, silence loses its power. The next Sam may still feel fear. The difference is that he will feel that stepping in is his job, and that the room is behind him."
+ ],
+ "translationZh": [
+  "在俄亥俄州的一家工厂车间里，一名叫萨姆的工人看到一位同事伸手越过安全护罩去清理传送带。机器还在运转。萨姆知道规则：先停线。然而他什么也没说，周围的老工人也没有说话。几分钟后，传送带卷住了那个人的袖子，这一班以一辆救护车停在门口告终。这起事故并非源于缺少规则，而是源于沉默——任何工作场所中最常见的危险。",
+  "心理学家给这种沉默起了个名字：旁观者效应。在经典研究中，身处困境的人在有很多目击者在场时，得到帮助的可能性远远低于只有一人在场时。每位目击者都以为别人会行动，于是帮助的责任被分摊得如此之薄，以至于不属于任何人。工厂车间也是如此。当十个人看到风险，每个人都相信另外九个人会先开口。结果就是满屋子都是旁观者，却没有一个行动者。",
+  "恐惧给这扇门又加了一把锁。敢于直言的工人担心受到惩罚：档案上的不良记录、失去一个班次，或者老板的冷脸。另一些人害怕额外的工作。报告一个故障可能意味着要填长长的表格，还要承担落在报告者头上的维修工作。有些人害怕在老工人面前显得愚蠢。这些恐惧很少被说出口，但它们每天都在塑造行为。工人在沉默与直言之间权衡，而沉默通常感觉更安全。",
+  "安全研究指向一种解决办法：建立一种赞扬行动而非惩罚行动的氛围。在安全记录最好的工厂里，管理者会感谢停线的工人，从不追问是谁造成了延误。一些公司会组织演练，让团队练习就一个人为设置的故障直言发声。另一些公司设立匿名热线，让工人可以不具名报告风险。当行动带来赞扬、沉默招致质疑时，天平就会倾斜。对直言的恐惧消退了，行动的习惯取而代之。",
+  "教训很明白：安全不仅仅是墙上的规则。它是一种文化，在这种文化中，每位工人都觉得自己能够行动。护罩、安全帽和手册可以预防许多事故，但只有人才能阻止即将发生的那一起事故。当一个工作场所培训员工直言发声，并在他们这样做时保护他们，沉默就失去了力量。下一个萨姆可能仍然会感到害怕。不同的是，他还会感到挺身而出就是他的工作，而且整个车间都站在他身后。"
+ ],
+ "glossary": {
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "factory": {
+   "definitionEn": "It is a building where goods are made.",
+   "ipa": "/ˈfæktəri/",
+   "meaningZh": "工厂",
+   "pos": "n.",
+   "word": "factory"
+  },
+  "floor": {
+   "definitionEn": "It is the working area of a factory.",
+   "ipa": "/flɔr/",
+   "meaningZh": "车间地面",
+   "pos": "n.",
+   "word": "floor"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "ohio": {
+   "definitionEn": "It is a state in the United States.",
+   "ipa": "/oʊˈhaɪoʊ/",
+   "meaningZh": "俄亥俄（美国州名）",
+   "pos": "n.",
+   "word": "Ohio"
+  },
+  "worker": {
+   "word": "worker",
+   "pos": "n.",
+   "ipa": "/ˈwɝkɚ/",
+   "meaningZh": "劳动者",
+   "definitionEn": "a person who does paid work."
+  },
+  "named": {
+   "definitionEn": "It is the past participle of name.",
+   "ipa": "/neɪmd/",
+   "meaningZh": "名叫（过去分词）",
+   "pos": "v.",
+   "word": "named"
+  },
+  "sam": {
+   "definitionEn": "It is a male given name.",
+   "ipa": "/sæm/",
+   "meaningZh": "萨姆（人名）",
+   "pos": "n.",
+   "word": "Sam"
+  },
+  "watched": {
+   "word": "watched",
+   "pos": "v.",
+   "ipa": "/wɑtʃt/",
+   "meaningZh": "观看；看护",
+   "definitionEn": "It means looked at something over a period of time."
+  },
+  "colleague": {
+   "definitionEn": "It is a person who works with you.",
+   "ipa": "/ˈkɑliɡ/",
+   "meaningZh": "同事",
+   "pos": "n.",
+   "word": "colleague"
+  },
+  "reach": {
+   "word": "reach",
+   "pos": "v.",
+   "ipa": "/ɹitʃ/",
+   "meaningZh": "到达",
+   "definitionEn": "arrive at a place."
+  },
+  "past": {
+   "word": "past",
+   "pos": "n.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去",
+   "definitionEn": "time before now."
+  },
+  "safety": {
+   "word": "safety",
+   "pos": "n.",
+   "ipa": "/ˈseɪfti/",
+   "meaningZh": "安全",
+   "definitionEn": "It is the condition of being protected from harm."
+  },
+  "guard": {
+   "word": "guard",
+   "pos": "v.",
+   "ipa": "/ɡɑrd/",
+   "meaningZh": "守护；保护",
+   "definitionEn": "to protect something."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "belt": {
+   "definitionEn": "It is a moving band that carries things in a factory.",
+   "ipa": "/bɛlt/",
+   "meaningZh": "传送带",
+   "pos": "n.",
+   "word": "belt"
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "machine": {
+   "word": "machine",
+   "pos": "n.",
+   "ipa": "/məˈʃin/",
+   "meaningZh": "机器",
+   "definitionEn": "It is a device that performs work."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "running": {
+   "definitionEn": "It means working or operating.",
+   "ipa": "/ˈrʌnɪŋ/",
+   "meaningZh": "运转",
+   "pos": "v.",
+   "word": "running"
+  },
+  "knew": {
+   "definitionEn": "It is the past form of know.",
+   "ipa": "/nu/",
+   "meaningZh": "知道（过去式）",
+   "pos": "v.",
+   "word": "knew"
+  },
+  "rule": {
+   "word": "rule",
+   "pos": "n.",
+   "ipa": "/rul/",
+   "meaningZh": "规定",
+   "definitionEn": "It is an instruction about what is allowed or required."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "line": {
+   "word": "line",
+   "pos": "v.",
+   "ipa": "/laɪn/",
+   "meaningZh": "排队（line up）",
+   "definitionEn": "with up, means form a queue."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "he": {
+   "word": "he",
+   "pos": "pron.",
+   "ipa": "/hi/",
+   "meaningZh": "他",
+   "definitionEn": "It refers to a male person already mentioned."
+  },
+  "said": {
+   "word": "said",
+   "pos": "v.",
+   "ipa": "/sɛd/",
+   "meaningZh": "说；表示",
+   "definitionEn": "It means expressed something in words."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "neither": {
+   "word": "neither",
+   "pos": "pron.",
+   "ipa": "/ˈniðər/",
+   "meaningZh": "两者都不",
+   "definitionEn": "refers to not one and not the other."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "older": {
+   "word": "older",
+   "pos": "adj.",
+   "ipa": "/ˈoʊldər/",
+   "meaningZh": "年长的",
+   "definitionEn": "of a greater age."
+  },
+  "hands": {
+   "word": "hands",
+   "pos": "n.",
+   "ipa": "/hændz/",
+   "meaningZh": "手",
+   "definitionEn": "the parts at the ends of the arms used for holding things."
+  },
+  "around": {
+   "word": "around",
+   "pos": "adv.",
+   "ipa": "/əˈɹaʊnd/",
+   "meaningZh": "大约",
+   "definitionEn": "means approximately."
+  },
+  "him": {
+   "word": "him",
+   "pos": "pron.",
+   "ipa": "/hɪm/",
+   "meaningZh": "他（宾格）",
+   "definitionEn": "refers to a male person as an object."
+  },
+  "minutes": {
+   "word": "minutes",
+   "pos": "n.",
+   "ipa": "/ˈmɪnəts/",
+   "meaningZh": "分钟",
+   "definitionEn": "units of time lasting sixty seconds each."
+  },
+  "later": {
+   "word": "later",
+   "pos": "adv.",
+   "ipa": "/ˈleɪtər/",
+   "meaningZh": "后来；以后",
+   "definitionEn": "at a time after now."
+  },
+  "caught": {
+   "word": "caught",
+   "pos": "adj.",
+   "ipa": "/kɔt/",
+   "meaningZh": "陷入的；被困的",
+   "definitionEn": "stuck in a difficult situation."
+  },
+  "sleeve": {
+   "definitionEn": "It is the part of clothing that covers the arm.",
+   "ipa": "/sliv/",
+   "meaningZh": "袖子",
+   "pos": "n.",
+   "word": "sleeve"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "man": {
+   "word": "man",
+   "pos": "n.",
+   "ipa": "/mæn/",
+   "meaningZh": "男子",
+   "definitionEn": "It is an adult male person."
+  },
+  "shift": {
+   "word": "shift",
+   "pos": "n.",
+   "ipa": "/ʃɪft/",
+   "meaningZh": "班次",
+   "definitionEn": "It is a scheduled period of work."
+  },
+  "ended": {
+   "word": "ended",
+   "pos": "v.",
+   "ipa": "/ˈɛndɪd/",
+   "meaningZh": "结束",
+   "definitionEn": "came to a stop."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "ambulance": {
+   "definitionEn": "It is a vehicle that carries sick people to hospital.",
+   "ipa": "/ˈæmbjələns/",
+   "meaningZh": "救护车",
+   "pos": "n.",
+   "word": "ambulance"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "gate": {
+   "definitionEn": "It is an entrance to a place.",
+   "ipa": "/ɡeɪt/",
+   "meaningZh": "大门；门口",
+   "pos": "n.",
+   "word": "gate"
+  },
+  "accident": {
+   "definitionEn": "It is an event that causes harm by chance.",
+   "ipa": "/ˈæksədənt/",
+   "meaningZh": "事故",
+   "pos": "n.",
+   "word": "accident"
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "come": {
+   "definitionEn": "It means to move toward a place.",
+   "ipa": "/kʌm/",
+   "meaningZh": "来",
+   "pos": "v.",
+   "word": "come"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "lack": {
+   "word": "lack",
+   "pos": "n.",
+   "ipa": "/læk/",
+   "meaningZh": "缺乏",
+   "definitionEn": "the state of not having enough."
+  },
+  "rules": {
+   "word": "rules",
+   "pos": "n.",
+   "ipa": "/rulz/",
+   "meaningZh": "规定",
+   "definitionEn": "instructions that say what people must or may do."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "came": {
+   "word": "came",
+   "pos": "v.",
+   "ipa": "/keɪm/",
+   "meaningZh": "来了",
+   "definitionEn": "moved toward or arrived at a place."
+  },
+  "silence": {
+   "definitionEn": "It is a complete lack of sound or speech.",
+   "ipa": "/ˈsaɪləns/",
+   "meaningZh": "寂静；沉默",
+   "pos": "n.",
+   "word": "silence"
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "common": {
+   "word": "common",
+   "pos": "adj.",
+   "ipa": "/ˈkɑmən/",
+   "meaningZh": "常见的；普通的",
+   "definitionEn": "usual; found often."
+  },
+  "danger": {
+   "definitionEn": "It is the possibility of harm.",
+   "ipa": "/ˈdeɪndʒər/",
+   "meaningZh": "危险",
+   "pos": "n.",
+   "word": "danger"
+  },
+  "any": {
+   "word": "any",
+   "pos": "det.",
+   "ipa": "/ˈɛni/",
+   "meaningZh": "任何；一些",
+   "definitionEn": "some, no matter which one."
+  },
+  "workplace": {
+   "definitionEn": "It is the place where people work.",
+   "ipa": "/ˈwɝkˌpleɪs/",
+   "meaningZh": "工作场所",
+   "pos": "n.",
+   "word": "workplace"
+  },
+  "psychologists": {
+   "definitionEn": "They are people who study the mind.",
+   "ipa": "/saɪˈkɑlədʒɪsts/",
+   "meaningZh": "心理学家",
+   "pos": "n.",
+   "word": "psychologists"
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "name": {
+   "word": "name",
+   "pos": "v.",
+   "ipa": "/neɪm/",
+   "meaningZh": "说出名称；说出是什么",
+   "definitionEn": "It means to identify something by saying what it is."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "bystander": {
+   "definitionEn": "It is a person who watches an event without taking part.",
+   "ipa": "/ˈbaɪstændər/",
+   "meaningZh": "旁观者",
+   "pos": "n.",
+   "word": "bystander"
+  },
+  "effect": {
+   "definitionEn": "It is a result or a named pattern.",
+   "ipa": "/ɪˈfɛkt/",
+   "meaningZh": "效应",
+   "pos": "n.",
+   "word": "effect"
+  },
+  "classic": {
+   "definitionEn": "It describes a well known example of its kind.",
+   "ipa": "/ˈklæsɪk/",
+   "meaningZh": "经典的",
+   "pos": "adj.",
+   "word": "classic"
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "trouble": {
+   "word": "trouble",
+   "pos": "n.",
+   "ipa": "/ˈtrʌbəl/",
+   "meaningZh": "麻烦；故障",
+   "definitionEn": "It is a difficult or problematic situation."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "likely": {
+   "word": "likely",
+   "pos": "adj.",
+   "ipa": "/ˈlaɪkli/",
+   "meaningZh": "可能发生的",
+   "definitionEn": "expected to happen."
+  },
+  "receive": {
+   "word": "receive",
+   "pos": "v.",
+   "ipa": "/rɪˈsiv/",
+   "meaningZh": "收到；获得",
+   "definitionEn": "to get something."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "witnesses": {
+   "definitionEn": "They are people who see an event.",
+   "ipa": "/ˈwɪtnəsɪz/",
+   "meaningZh": "目击者（复数）",
+   "pos": "n.",
+   "word": "witnesses"
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "present": {
+   "word": "present",
+   "pos": "adj.",
+   "ipa": "/ˈprɛzənt/",
+   "meaningZh": "存在的；出席的",
+   "definitionEn": "being in a place; existing."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "near": {
+   "word": "near",
+   "pos": "prep.",
+   "ipa": "/nɪɹ/",
+   "meaningZh": "在……附近",
+   "definitionEn": "indicates a short distance from something."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "witness": {
+   "definitionEn": "It is a person who sees an event.",
+   "ipa": "/ˈwɪtnəs/",
+   "meaningZh": "目击者",
+   "pos": "n.",
+   "word": "witness"
+  },
+  "assumed": {
+   "word": "assumed",
+   "pos": "v.",
+   "ipa": "/əˈsumd/",
+   "meaningZh": "以为",
+   "definitionEn": "accepted something as true without checking."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "someone": {
+   "word": "someone",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmˌwʌn/",
+   "meaningZh": "某人",
+   "definitionEn": "an unspecified person."
+  },
+  "else": {
+   "word": "else",
+   "pos": "adv.",
+   "ipa": "/ɛls/",
+   "meaningZh": "其他",
+   "definitionEn": "in addition to what is already mentioned."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "act": {
+   "word": "act",
+   "pos": "v.",
+   "ipa": "/ækt/",
+   "meaningZh": "起作用；行动",
+   "definitionEn": "to have an effect; to do something."
+  },
+  "duty": {
+   "definitionEn": "It is something one ought to do.",
+   "ipa": "/ˈduti/",
+   "meaningZh": "责任；义务",
+   "pos": "n.",
+   "word": "duty"
+  },
+  "spread": {
+   "definitionEn": "It is the past form of spread, to share out thinly.",
+   "ipa": "/sprɛd/",
+   "meaningZh": "扩散；分摊（过去式）",
+   "pos": "v.",
+   "word": "spread"
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "thin": {
+   "definitionEn": "It describes something spread out or weak.",
+   "ipa": "/θɪn/",
+   "meaningZh": "薄的；稀薄的",
+   "pos": "adj.",
+   "word": "thin"
+  },
+  "belonged": {
+   "definitionEn": "It is the past form of belong.",
+   "ipa": "/bɪˈlɔŋd/",
+   "meaningZh": "属于（过去式）",
+   "pos": "v.",
+   "word": "belonged"
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "ten": {
+   "word": "ten",
+   "pos": "num.",
+   "ipa": "/tɛn/",
+   "meaningZh": "十",
+   "definitionEn": "the number 10."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "risk": {
+   "word": "risk",
+   "pos": "n.",
+   "ipa": "/rɪsk/",
+   "meaningZh": "风险",
+   "definitionEn": "It is the possibility of harm or loss."
+  },
+  "trusts": {
+   "word": "trusts",
+   "pos": "v.",
+   "ipa": "/trʌsts/",
+   "meaningZh": "信任",
+   "definitionEn": "believes someone is honest."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "nine": {
+   "definitionEn": "It is the number 9.",
+   "ipa": "/naɪn/",
+   "meaningZh": "九",
+   "pos": "num.",
+   "word": "nine"
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "speak": {
+   "word": "speak",
+   "pos": "v.",
+   "ipa": "/spik/",
+   "meaningZh": "说；谈论",
+   "definitionEn": "to use words."
+  },
+  "result": {
+   "word": "result",
+   "pos": "n.",
+   "ipa": "/rɪˈzʌlt/",
+   "meaningZh": "结果",
+   "definitionEn": "something that happens because of an action."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "room": {
+   "word": "room",
+   "pos": "n.",
+   "ipa": "/rum/",
+   "meaningZh": "余地；空间",
+   "definitionEn": "It is the freedom or opportunity to do something."
+  },
+  "watchers": {
+   "definitionEn": "They are people who watch without acting.",
+   "ipa": "/ˈwɑtʃərz/",
+   "meaningZh": "旁观者",
+   "pos": "n.",
+   "word": "watchers"
+  },
+  "actor": {
+   "definitionEn": "It is a person who acts.",
+   "ipa": "/ˈæktər/",
+   "meaningZh": "行动者",
+   "pos": "n.",
+   "word": "actor"
+  },
+  "fear": {
+   "definitionEn": "It is a feeling of worry about danger.",
+   "ipa": "/fɪr/",
+   "meaningZh": "害怕；恐惧",
+   "pos": "n.",
+   "word": "fear"
+  },
+  "adds": {
+   "definitionEn": "It is the third-person singular of add.",
+   "ipa": "/ædz/",
+   "meaningZh": "加收（add 的第三人称单数）",
+   "pos": "v.",
+   "word": "adds"
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "lock": {
+   "definitionEn": "It is a device that keeps a door shut.",
+   "ipa": "/lɑk/",
+   "meaningZh": "锁",
+   "pos": "n.",
+   "word": "lock"
+  },
+  "door": {
+   "word": "door",
+   "pos": "n.",
+   "ipa": "/dɔr/",
+   "meaningZh": "门",
+   "definitionEn": "an entrance to a room or building."
+  },
+  "workers": {
+   "word": "workers",
+   "pos": "n.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "工作人员",
+   "definitionEn": "They are people who do a job."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "worry": {
+   "word": "worry",
+   "pos": "v.",
+   "ipa": "/ˈwɜri/",
+   "meaningZh": "担忧",
+   "definitionEn": "to feel troubled."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "punishment": {
+   "definitionEn": "It is a penalty for wrong action.",
+   "ipa": "/ˈpʌnɪʃmənt/",
+   "meaningZh": "惩罚",
+   "pos": "n.",
+   "word": "punishment"
+  },
+  "bad": {
+   "definitionEn": "It describes something of poor quality.",
+   "ipa": "/bæd/",
+   "meaningZh": "差的；坏的",
+   "pos": "adj.",
+   "word": "bad"
+  },
+  "mark": {
+   "word": "mark",
+   "pos": "v.",
+   "ipa": "/mɑɹk/",
+   "meaningZh": "标出",
+   "definitionEn": "indicate the location of something."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "record": {
+   "word": "record",
+   "pos": "n.",
+   "ipa": "/ˈrɛkərd/",
+   "meaningZh": "记录",
+   "definitionEn": "It is information kept so it can be checked later."
+  },
+  "lost": {
+   "word": "lost",
+   "pos": "adj.",
+   "ipa": "/lɔst/",
+   "meaningZh": "失去的",
+   "definitionEn": "no longer having something."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "cold": {
+   "definitionEn": "It describes a lack of warmth or friendliness.",
+   "ipa": "/koʊld/",
+   "meaningZh": "冷淡的；冷的",
+   "pos": "adj.",
+   "word": "cold"
+  },
+  "shoulder": {
+   "definitionEn": "It is part of the body; a cold shoulder means unfriendly treatment.",
+   "ipa": "/ˈʃoʊldər/",
+   "meaningZh": "肩膀；冷遇（cold shoulder）",
+   "pos": "n.",
+   "word": "shoulder"
+  },
+  "boss": {
+   "definitionEn": "It is a person who controls workers.",
+   "ipa": "/bɔs/",
+   "meaningZh": "老板",
+   "pos": "n.",
+   "word": "boss"
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "extra": {
+   "word": "extra",
+   "pos": "adv.",
+   "ipa": "/ˈɛkstɹə/",
+   "meaningZh": "额外地",
+   "definitionEn": "beyond the usual amount."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "report": {
+   "word": "report",
+   "pos": "v.",
+   "ipa": "/rɪˈpɔrt/",
+   "meaningZh": "报告",
+   "definitionEn": "to tell people about something."
+  },
+  "fault": {
+   "definitionEn": "It is something wrong in a machine.",
+   "ipa": "/fɔlt/",
+   "meaningZh": "故障",
+   "pos": "n.",
+   "word": "fault"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "mean": {
+   "word": "mean",
+   "pos": "v.",
+   "ipa": "/min/",
+   "meaningZh": "意味着",
+   "definitionEn": "to have a particular meaning."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "forms": {
+   "definitionEn": "They are printed sheets with spaces to fill in.",
+   "ipa": "/fɔrmz/",
+   "meaningZh": "表格（复数）",
+   "pos": "n.",
+   "word": "forms"
+  },
+  "repair": {
+   "word": "repair",
+   "pos": "n.",
+   "ipa": "/ɹɪˈpɛɹ/",
+   "meaningZh": "修补处；修补痕迹",
+   "definitionEn": "a place where damage has been fixed."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "falls": {
+   "definitionEn": "With apart, it means breaks into pieces.",
+   "ipa": "/fɔlz/",
+   "meaningZh": "瓦解（fall apart）",
+   "pos": "v.",
+   "word": "falls"
+  },
+  "reporter": {
+   "definitionEn": "It is a person who reports something.",
+   "ipa": "/rɪˈpɔrtər/",
+   "meaningZh": "报告者",
+   "pos": "n.",
+   "word": "reporter"
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "looking": {
+   "word": "looking",
+   "pos": "v.",
+   "ipa": "/ˈlʊkɪŋ/",
+   "meaningZh": "看起来；显得（现在分词）",
+   "definitionEn": "It is the present participle of look."
+  },
+  "foolish": {
+   "definitionEn": "It describes a lack of good sense.",
+   "ipa": "/ˈfulɪʃ/",
+   "meaningZh": "愚蠢的",
+   "pos": "adj.",
+   "word": "foolish"
+  },
+  "front": {
+   "definitionEn": "It is the side that faces forward.",
+   "ipa": "/frʌnt/",
+   "meaningZh": "前面",
+   "pos": "n.",
+   "word": "front"
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "fears": {
+   "definitionEn": "They are feelings of worry about danger.",
+   "ipa": "/fɪrz/",
+   "meaningZh": "恐惧",
+   "pos": "n.",
+   "word": "fears"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "rarely": {
+   "word": "rarely",
+   "pos": "adv.",
+   "ipa": "/ˈɹɛɹli/",
+   "meaningZh": "很少",
+   "definitionEn": "not often."
+  },
+  "spoken": {
+   "definitionEn": "It is the past participle of speak.",
+   "ipa": "/ˈspoʊkən/",
+   "meaningZh": "说（过去分词）",
+   "pos": "v.",
+   "word": "spoken"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "shape": {
+   "word": "shape",
+   "pos": "n.",
+   "ipa": "/ʃeɪp/",
+   "meaningZh": "形状",
+   "definitionEn": "It is the form or outline of an object."
+  },
+  "behavior": {
+   "word": "behavior",
+   "pos": "n.",
+   "ipa": "/bɪˈheɪvjər/",
+   "meaningZh": "行为",
+   "definitionEn": "the way someone acts."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "weighs": {
+   "definitionEn": "It is the form of weigh used with he, she, or it.",
+   "ipa": "/weɪz/",
+   "meaningZh": "权衡（第三人称单数）",
+   "pos": "v.",
+   "word": "weighs"
+  },
+  "against": {
+   "word": "against",
+   "pos": "prep.",
+   "ipa": "/əˈɡɛnst/",
+   "meaningZh": "以……为参照",
+   "definitionEn": "indicates a standard for comparison."
+  },
+  "speaking": {
+   "definitionEn": "It is the present participle of speak.",
+   "ipa": "/ˈspikɪŋ/",
+   "meaningZh": "正在说",
+   "pos": "v.",
+   "word": "speaking"
+  },
+  "usually": {
+   "word": "usually",
+   "pos": "adv.",
+   "ipa": "/ˈjuʒuəli/",
+   "meaningZh": "通常",
+   "definitionEn": "It means on most occasions."
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "safer": {
+   "definitionEn": "It describes something with less danger.",
+   "ipa": "/ˈseɪfər/",
+   "meaningZh": "更安全的",
+   "pos": "adj.",
+   "word": "safer"
+  },
+  "research": {
+   "word": "research",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃ/",
+   "meaningZh": "研究",
+   "definitionEn": "careful study of a subject."
+  },
+  "points": {
+   "word": "points",
+   "pos": "n.",
+   "ipa": "/pɔɪnts/",
+   "meaningZh": "百分点（percentage points）",
+   "definitionEn": "units of difference between percentages."
+  },
+  "remedy": {
+   "definitionEn": "It is a way to fix a problem.",
+   "ipa": "/ˈrɛmədi/",
+   "meaningZh": "解决办法",
+   "pos": "n.",
+   "word": "remedy"
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "climate": {
+   "definitionEn": "It is the shared mood or attitude in a group.",
+   "ipa": "/ˈklaɪmət/",
+   "meaningZh": "氛围；风气",
+   "pos": "n.",
+   "word": "climate"
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "action": {
+   "word": "action",
+   "pos": "n.",
+   "ipa": "/ˈækʃən/",
+   "meaningZh": "行动",
+   "definitionEn": "something done to deal with a problem."
+  },
+  "praised": {
+   "word": "praised",
+   "pos": "v.",
+   "ipa": "/preɪzd/",
+   "meaningZh": "赞美",
+   "definitionEn": "spoke highly of someone."
+  },
+  "punished": {
+   "definitionEn": "It is the past participle of punish.",
+   "ipa": "/ˈpʌnɪʃt/",
+   "meaningZh": "受惩罚（过去分词）",
+   "pos": "v.",
+   "word": "punished"
+  },
+  "plants": {
+   "definitionEn": "They are living things that grow in soil.",
+   "ipa": "/plænts/",
+   "meaningZh": "植物（复数）",
+   "pos": "n.",
+   "word": "plants"
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "records": {
+   "definitionEn": "They are written accounts of facts.",
+   "ipa": "/ˈrɛkərdz/",
+   "meaningZh": "记录",
+   "pos": "n.",
+   "word": "records"
+  },
+  "managers": {
+   "definitionEn": "They are people who control a business or team.",
+   "ipa": "/ˈmænədʒərz/",
+   "meaningZh": "管理者",
+   "pos": "n.",
+   "word": "managers"
+  },
+  "thank": {
+   "word": "thank",
+   "pos": "v.",
+   "ipa": "/θæŋk/",
+   "meaningZh": "感谢",
+   "definitionEn": "to express gratitude to someone."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "caused": {
+   "definitionEn": "It is the past form of cause.",
+   "ipa": "/kɔzd/",
+   "meaningZh": "引起（cause 的过去式）",
+   "pos": "v.",
+   "word": "caused"
+  },
+  "delay": {
+   "word": "delay",
+   "pos": "n.",
+   "ipa": "/dɪˈleɪ/",
+   "meaningZh": "延误",
+   "definitionEn": "a wait that makes something happen later than expected."
+  },
+  "firms": {
+   "definitionEn": "They are business companies.",
+   "ipa": "/fɝmz/",
+   "meaningZh": "公司（复数）",
+   "pos": "n.",
+   "word": "firms"
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "drills": {
+   "definitionEn": "They are practice exercises.",
+   "ipa": "/drɪlz/",
+   "meaningZh": "演练",
+   "pos": "n.",
+   "word": "drills"
+  },
+  "which": {
+   "word": "which",
+   "pos": "pron.",
+   "ipa": "/wɪtʃ/",
+   "meaningZh": "关系代词，指前述情况",
+   "definitionEn": "It links a clause to the thing it describes."
+  },
+  "teams": {
+   "definitionEn": "They are groups working together.",
+   "ipa": "/timz/",
+   "meaningZh": "团队（复数）",
+   "pos": "n.",
+   "word": "teams"
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "staged": {
+   "definitionEn": "It describes something arranged in advance.",
+   "ipa": "/steɪdʒd/",
+   "meaningZh": "人为安排的",
+   "pos": "adj.",
+   "word": "staged"
+  },
+  "set": {
+   "word": "set",
+   "pos": "v.",
+   "ipa": "/sɛt/",
+   "meaningZh": "设定；制定",
+   "definitionEn": "to fix a level or rule."
+  },
+  "anonymous": {
+   "definitionEn": "It describes a person or act with no name given.",
+   "ipa": "/əˈnɑnəməs/",
+   "meaningZh": "匿名的",
+   "pos": "adj.",
+   "word": "anonymous"
+  },
+  "lines": {
+   "definitionEn": "They are phone services for reports.",
+   "ipa": "/laɪnz/",
+   "meaningZh": "热线；线路",
+   "pos": "n.",
+   "word": "lines"
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "brings": {
+   "word": "brings",
+   "pos": "v.",
+   "ipa": "/bɹɪŋz/",
+   "meaningZh": "带来",
+   "definitionEn": "carries or takes something to a place."
+  },
+  "praise": {
+   "definitionEn": "It is words that show approval.",
+   "ipa": "/preɪz/",
+   "meaningZh": "赞扬",
+   "pos": "n.",
+   "word": "praise"
+  },
+  "questions": {
+   "word": "questions",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃənz/",
+   "meaningZh": "疑问",
+   "definitionEn": "things people want to find out."
+  },
+  "balance": {
+   "word": "balance",
+   "pos": "n.",
+   "ipa": "/ˈbæləns/",
+   "meaningZh": "平衡",
+   "definitionEn": "a state in which things are equal or steady."
+  },
+  "shifts": {
+   "word": "shifts",
+   "pos": "n.",
+   "ipa": "/ʃɪfts/",
+   "meaningZh": "轮班；班次",
+   "definitionEn": "scheduled periods of work."
+  },
+  "fades": {
+   "definitionEn": "It is the form of fade used with he, she, or it.",
+   "ipa": "/feɪdz/",
+   "meaningZh": "消退（第三人称单数）",
+   "pos": "v.",
+   "word": "fades"
+  },
+  "habit": {
+   "definitionEn": "It is something done often and without thinking.",
+   "ipa": "/ˈhæbɪt/",
+   "meaningZh": "习惯",
+   "pos": "n.",
+   "word": "habit"
+  },
+  "acting": {
+   "definitionEn": "It is the act of doing something.",
+   "ipa": "/ˈæktɪŋ/",
+   "meaningZh": "行动",
+   "pos": "n.",
+   "word": "acting"
+  },
+  "takes": {
+   "word": "takes",
+   "pos": "v.",
+   "ipa": "/teɪks/",
+   "meaningZh": "拿；花费",
+   "definitionEn": "third person singular of take."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "place": {
+   "word": "place",
+   "pos": "n.",
+   "ipa": "/pleɪs/",
+   "meaningZh": "生效（in place）",
+   "definitionEn": "In this phrase, it means established and still operating."
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "plain": {
+   "definitionEn": "It describes something simple and clear.",
+   "ipa": "/pleɪn/",
+   "meaningZh": "实实在在的；简单的",
+   "pos": "adj.",
+   "word": "plain"
+  },
+  "wall": {
+   "word": "wall",
+   "pos": "n.",
+   "ipa": "/wɔl/",
+   "meaningZh": "墙",
+   "definitionEn": "an upright structure that forms a barrier."
+  },
+  "culture": {
+   "word": "culture",
+   "pos": "n.",
+   "ipa": "/ˈkʌltʃər/",
+   "meaningZh": "文化",
+   "definitionEn": "the ideas and customs of a group."
+  },
+  "able": {
+   "word": "able",
+   "pos": "adj.",
+   "ipa": "/ˈeɪbəl/",
+   "meaningZh": "能够的；有能力的",
+   "definitionEn": "having the power or skill to do something."
+  },
+  "guards": {
+   "definitionEn": "They are covers that protect workers from machines.",
+   "ipa": "/ɡɑrdz/",
+   "meaningZh": "护罩",
+   "pos": "n.",
+   "word": "guards"
+  },
+  "helmets": {
+   "definitionEn": "They are hard hats worn for protection.",
+   "ipa": "/ˈhɛlməts/",
+   "meaningZh": "安全帽；头盔",
+   "pos": "n.",
+   "word": "helmets"
+  },
+  "manuals": {
+   "definitionEn": "They are books of instructions.",
+   "ipa": "/ˈmænjuəlz/",
+   "meaningZh": "手册",
+   "pos": "n.",
+   "word": "manuals"
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "prevent": {
+   "definitionEn": "It means to stop something from happening.",
+   "ipa": "/prɪˈvɛnt/",
+   "meaningZh": "防止；预防",
+   "pos": "v.",
+   "word": "prevent"
+  },
+  "accidents": {
+   "definitionEn": "They are events that cause harm by chance.",
+   "ipa": "/ˈæksədənts/",
+   "meaningZh": "事故",
+   "pos": "n.",
+   "word": "accidents"
+  },
+  "happen": {
+   "definitionEn": "It means to take place.",
+   "ipa": "/ˈhæpən/",
+   "meaningZh": "发生",
+   "pos": "v.",
+   "word": "happen"
+  },
+  "trains": {
+   "word": "trains",
+   "pos": "v.",
+   "ipa": "/treɪnz/",
+   "meaningZh": "训练",
+   "definitionEn": "practices a skill."
+  },
+  "protects": {
+   "definitionEn": "It is the form of protect used with he, she, or it.",
+   "ipa": "/prəˈtɛkts/",
+   "meaningZh": "保护（第三人称单数）",
+   "pos": "v.",
+   "word": "protects"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "loses": {
+   "definitionEn": "It is the form of lose used with he, she, or it.",
+   "ipa": "/ˈluzɪz/",
+   "meaningZh": "失去（第三人称单数）",
+   "pos": "v.",
+   "word": "loses"
+  },
+  "power": {
+   "definitionEn": "It is the ability to do something.",
+   "ipa": "/ˈpaʊər/",
+   "meaningZh": "能力；力量",
+   "pos": "n.",
+   "word": "power"
+  },
+  "next": {
+   "word": "next",
+   "pos": "adj.",
+   "ipa": "/nɛkst/",
+   "meaningZh": "接下来的",
+   "definitionEn": "It describes what comes immediately after the time mentioned."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "feel": {
+   "word": "feel",
+   "pos": "v.",
+   "ipa": "/fil/",
+   "meaningZh": "觉得；感到",
+   "definitionEn": "to think or sense something."
+  },
+  "difference": {
+   "word": "difference",
+   "pos": "n.",
+   "ipa": "/ˈdɪfərəns/",
+   "meaningZh": "影响；效果（make a difference）",
+   "definitionEn": "In this phrase, it means a noticeable effect."
+  },
+  "stepping": {
+   "definitionEn": "It is the present participle of step in.",
+   "ipa": "/ˈstɛpɪŋ/",
+   "meaningZh": "挺身而出（现在分词）",
+   "pos": "v.",
+   "word": "stepping"
+  },
+  "his": {
+   "word": "his",
+   "pos": "det.",
+   "ipa": "/hɪz/",
+   "meaningZh": "他的",
+   "definitionEn": "It shows that something belongs or relates to him."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "run@4.39": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "组织；开展",
+   "definitionEn": "It means to organize and carry out an activity."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "萨姆所在工厂的事故发生的主要原因是什么？",
+   "options": [
+    "工厂缺少安全规则",
+    "传送带本身存在设计缺陷",
+    "在场的人都保持沉默，无人干预",
+    "工人没有接受过安全培训"
+   ],
+   "answer": 2,
+   "explanation": "第一段指出，事故并非源于缺少规则，而是源于沉默（It came from silence），萨姆和周围的老工人都什么也没说。"
+  },
+  {
+   "prompt": "根据文章，旁观者效应指的是什么现象？",
+   "options": [
+    "目击者越多，每个人越觉得别人会行动，责任被分散",
+    "人们在危险面前总是先保护自己",
+    "工人越有经验，越不愿意帮助新手",
+    "旁观者会主动承担本不属于自己的责任"
+   ],
+   "answer": 0,
+   "explanation": "第二段解释说，每位目击者都以为别人会行动，帮助的责任被分摊得如此之薄，以至于不属于任何人。"
+  },
+  {
+   "prompt": "第四段中的 staged fault 最接近什么意思？",
+   "options": [
+    "人为设置的故障",
+    "突然发生的故障",
+    "非常严重的故障",
+    "难以发现的故障"
+   ],
+   "answer": 0,
+   "explanation": "第四段说公司组织演练，让团队练习就一个 staged fault 直言发声，staged 指事先安排、人为设置的，用于演练。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "bystander",
+   "pos": "n.",
+   "meaningZh": "旁观者",
+   "exampleEn": "A bystander called the police after the crash."
+  },
+  {
+   "word": "ambulance",
+   "pos": "n.",
+   "meaningZh": "救护车",
+   "exampleEn": "The ambulance arrived within ten minutes."
+  },
+  {
+   "word": "duty",
+   "pos": "n.",
+   "meaningZh": "责任",
+   "exampleEn": "It is our duty to keep the lab clean."
+  },
+  {
+   "word": "punishment",
+   "pos": "n.",
+   "meaningZh": "惩罚",
+   "exampleEn": "The punishment for late work was a lower grade."
+  },
+  {
+   "word": "anonymous",
+   "pos": "adj.",
+   "meaningZh": "匿名的",
+   "exampleEn": "The survey allowed anonymous answers."
+  },
+  {
+   "word": "staged",
+   "pos": "adj.",
+   "meaningZh": "人为安排的",
+   "exampleEn": "The fire drill used a staged alarm."
+  },
+  {
+   "word": "remedy",
+   "pos": "n.",
+   "meaningZh": "解决办法",
+   "exampleEn": "Fresh air is a simple remedy for a headache."
+  },
+  {
+   "word": "climate",
+   "pos": "n.",
+   "meaningZh": "氛围；风气",
+   "exampleEn": "The school builds a climate of trust."
+  },
+  {
+   "word": "guard",
+   "pos": "n.",
+   "meaningZh": "护罩",
+   "exampleEn": "The machine has a guard over the belt."
+  },
+  {
+   "word": "risk",
+   "pos": "n.",
+   "meaningZh": "风险",
+   "exampleEn": "Smoking is a risk to health."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2024年6月 Section C Passage 1 改编"
+ }
+}

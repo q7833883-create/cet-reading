@@ -1,0 +1,1793 @@
+{
+  "id": "cet6-202212-p2",
+  "level": "CET-6",
+  "collection": "papers",
+  "day": null,
+  "session": "2022-12",
+  "passage": 2,
+  "type": "真题改编",
+  "title": "Using Up the Earth Faster Than It Heals",
+  "topic": "环境",
+  "bodyEn": [
+    "A major study by the United Nations has delivered a hard message: human beings are using up the natural world faster than the Earth can repair itself. The report, written by more than one hundred scientists from many countries, looks at forests, rivers, soils, and wildlife. Its conclusion is plain. The speed at which we take from nature now exceeds the speed at which nature can recover, and the gap grows wider every year.",
+    "The numbers behind the warning are striking. Since 1970, the world has lost about two thirds of its wild animal populations, measured by the size of known groups of mammals, birds, and fish. Forests the size of a large city vanish every day, and nearly a third of the land on Earth has been damaged by farming, mining, or building. The loss is not even: tropical forests, where the most species live, are disappearing fastest of all. Rivers that once ran clear now carry waste from factories and towns, and soils in many places have lost the richness that crops need to grow.",
+    "The report stresses that this damage is not only a problem for nature lovers. Nature gives people food, clean water, and air to breathe; it also holds back floods, stores carbon, and helps control disease. When wetlands are drained, towns lose their natural shield against floods. When bees and other insects vanish, farmers must pay far more to grow the same food. The study puts a price on these losses: they cost the world economy trillions of dollars each year. Clean rivers also save money: towns that keep their water pure spend far less on treatment plants.",
+    "Yet the authors do not end in despair. They point to places where careful action has brought nature back. In one region of southern Europe, farmers who planted trees along their fields saw birds return within a few years. In a coastal town in Asia, restoring mangrove forests protected homes from a storm that once would have destroyed them. Such examples, the report says, prove that repair is possible when people act in time.",
+    "The final message is about choice. The report calls on governments to protect the remaining wild places, to farm in ways that keep soils alive, and to count the value of nature in every major decision. The Earth can heal, the scientists write, but only if we stop asking it to give more than it can bear. The choice, the report says, belongs to this generation, and the time to make it is now."
+  ],
+  "translationZh": [
+    "联合国的一项重大研究传达了一个严峻的信息：人类消耗自然界的速度已经超过了地球自我修复的速度。这份由来自许多国家的一百多位科学家撰写的报告，考察了森林、河流、土壤和野生动物。它的结论很明确：我们向自然索取的速度现在超过了自然恢复的速度，而且差距每年都在扩大。",
+    "警告背后的数字令人震惊。自 1970 年以来，按已知的哺乳动物、鸟类和鱼类种群规模衡量，世界已经失去了约三分之二的野生动物种群。每天都有相当于一座大城市面积的森林消失，地球上近三分之一的土地因农业、采矿或建筑而受损。损失并不均匀：热带森林——物种最多的地方——正在以最快的速度消失。曾经清澈的河流如今携带着工厂和城镇的废物，许多地方的土壤失去了作物生长所需的肥力。",
+    "报告强调，这种损害不仅是自然爱好者的问题。自然为人类提供食物、清洁的水和可呼吸的空气；它还能阻挡洪水、储存碳并帮助控制疾病。当湿地被排干，城镇就失去了抵御洪水的天然屏障。当蜜蜂和其他昆虫消失，农民必须花多得多的钱才能种出同样的粮食。研究给这些损失标了价：它们每年给世界经济造成数万亿美元的损失。清洁的河流也能省钱：保持水质纯净的城镇在水处理厂上的花费要少得多。",
+    "然而，作者并没有以绝望收尾。他们指出一些地方通过谨慎的行动让自然恢复了生机。在南欧的一个地区，沿着田地种树的农民几年内就看到鸟儿回来了。在亚洲的一个沿海城镇，恢复红树林保护了房屋，免受一场本会摧毁它们的风暴侵袭。报告说，这些例子证明，只要人们及时行动，修复是可能的。",
+    "最后的信息关乎选择。报告呼吁各国政府保护剩余的野地，以保持土壤活力的方式耕作，并在每一项重大决策中计入自然的价值。科学家写道，地球能够痊愈，但前提是我们停止要求它付出超出其承受能力的东西。报告说，选择属于这一代人，做出选择的时间就是现在。"
+  ],
+  "glossary": {
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "major": {
+      "word": "major",
+      "pos": "adj.",
+      "ipa": "/ˈmeɪdʒər/",
+      "meaningZh": "主要的；重大的",
+      "definitionEn": "It means very important."
+    },
+    "study": {
+      "word": "study",
+      "pos": "n.",
+      "ipa": "/ˈstʌdi/",
+      "meaningZh": "研究；学习",
+      "definitionEn": "It is careful work to learn."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "由；被；通过",
+      "definitionEn": "It shows the doer or a method."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "united": {
+      "word": "united",
+      "pos": "adj.",
+      "ipa": "/juːˈnaɪtɪd/",
+      "meaningZh": "联合的；统一的",
+      "definitionEn": "It means joined together."
+    },
+    "nations": {
+      "word": "nations",
+      "pos": "n.",
+      "ipa": "/ˈneɪʃənz/",
+      "meaningZh": "国家；民族",
+      "definitionEn": "They are countries."
+    },
+    "has": {
+      "word": "has",
+      "pos": "v.",
+      "ipa": "/hæz/",
+      "meaningZh": "有（第三人称单数）",
+      "definitionEn": "It is the third-person form of have."
+    },
+    "delivered": {
+      "word": "delivered",
+      "pos": "v.",
+      "ipa": "/dɪˈlɪvərd/",
+      "meaningZh": "传达；递送（过去式）",
+      "definitionEn": "It is the past form of deliver."
+    },
+    "hard": {
+      "word": "hard",
+      "pos": "adj.",
+      "ipa": "/hɑːrd/",
+      "meaningZh": "硬的；困难的",
+      "definitionEn": "It means solid or not easy."
+    },
+    "message": {
+      "word": "message",
+      "pos": "n.",
+      "ipa": "/ˈmɛsɪdʒ/",
+      "meaningZh": "信息；消息",
+      "definitionEn": "It is words sent to someone."
+    },
+    "human": {
+      "word": "human",
+      "pos": "adj.",
+      "ipa": "/ˈhjuːmən/",
+      "meaningZh": "人的；人类的",
+      "definitionEn": "It relates to people."
+    },
+    "beings": {
+      "word": "beings",
+      "pos": "n.",
+      "ipa": "/ˈbiːɪŋz/",
+      "meaningZh": "生物；人",
+      "definitionEn": "They are living things."
+    },
+    "are": {
+      "word": "are",
+      "pos": "v.",
+      "ipa": "/ɑːr/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "using": {
+      "word": "using",
+      "pos": "v.",
+      "ipa": "/ˈjuːzɪŋ/",
+      "meaningZh": "使用",
+      "definitionEn": "It is the present participle of use."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "向上",
+      "definitionEn": "It means to a higher place."
+    },
+    "natural": {
+      "word": "natural",
+      "pos": "adj.",
+      "ipa": "/ˈnætʃərəl/",
+      "meaningZh": "自然的；天然的",
+      "definitionEn": "It comes from nature."
+    },
+    "world": {
+      "word": "world",
+      "pos": "n.",
+      "ipa": "/wɜːrld/",
+      "meaningZh": "世界",
+      "definitionEn": "It is the earth and all its people."
+    },
+    "faster": {
+      "word": "faster",
+      "pos": "adv.",
+      "ipa": "/ˈfæstər/",
+      "meaningZh": "更快地",
+      "definitionEn": "It means at a higher speed."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "比",
+      "definitionEn": "It is used in comparisons."
+    },
+    "earth": {
+      "word": "earth",
+      "pos": "n.",
+      "ipa": "/ɜːrθ/",
+      "meaningZh": "地球；土地",
+      "definitionEn": "It is the planet we live on."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能；可以",
+      "definitionEn": "It shows ability or permission."
+    },
+    "repair": {
+      "word": "repair",
+      "pos": "v.",
+      "ipa": "/rɪˈpɛər/",
+      "meaningZh": "修复；修理",
+      "definitionEn": "It means to make whole again."
+    },
+    "itself": {
+      "word": "itself",
+      "pos": "pron.",
+      "ipa": "/ɪtˈsɛlf/",
+      "meaningZh": "它本身",
+      "definitionEn": "It refers to a thing itself."
+    },
+    "report": {
+      "word": "report",
+      "pos": "n.",
+      "ipa": "/rɪˈpɔːrt/",
+      "meaningZh": "报告；报道",
+      "definitionEn": "It is a written or spoken account."
+    },
+    "written": {
+      "word": "written",
+      "pos": "v.",
+      "ipa": "/ˈrɪtən/",
+      "meaningZh": "写（过去分词）",
+      "definitionEn": "It is the past participle of write."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔːr/",
+      "meaningZh": "更多地",
+      "definitionEn": "It shows a larger amount."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It refers to a single person or thing."
+    },
+    "hundred": {
+      "word": "hundred",
+      "pos": "n.",
+      "ipa": "/ˈhʌndrəd/",
+      "meaningZh": "一百",
+      "definitionEn": "It is the number 100."
+    },
+    "scientists": {
+      "word": "scientists",
+      "pos": "n.",
+      "ipa": "/ˈsaɪəntɪsts/",
+      "meaningZh": "科学家",
+      "definitionEn": "They are people who study science."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "从；来自",
+      "definitionEn": "It shows a starting point."
+    },
+    "many": {
+      "word": "many",
+      "pos": "adj.",
+      "ipa": "/ˈmɛni/",
+      "meaningZh": "许多的",
+      "definitionEn": "It refers to a large number."
+    },
+    "countries": {
+      "word": "countries",
+      "pos": "n.",
+      "ipa": "/ˈkʌntriz/",
+      "meaningZh": "国家",
+      "definitionEn": "They are lands with their own governments."
+    },
+    "looks": {
+      "word": "looks",
+      "pos": "v.",
+      "ipa": "/lʊks/",
+      "meaningZh": "看",
+      "definitionEn": "It is the third-person form of look."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在；向；以",
+      "definitionEn": "It shows a place, a time or a rate."
+    },
+    "forests": {
+      "word": "forests",
+      "pos": "n.",
+      "ipa": "/ˈfɔːrəsts/",
+      "meaningZh": "森林",
+      "definitionEn": "They are large areas of trees."
+    },
+    "rivers": {
+      "word": "rivers",
+      "pos": "n.",
+      "ipa": "/ˈrɪvərz/",
+      "meaningZh": "河流",
+      "definitionEn": "They are large streams of water."
+    },
+    "soils": {
+      "word": "soils",
+      "pos": "n.",
+      "ipa": "/sɔɪlz/",
+      "meaningZh": "土壤",
+      "definitionEn": "They are earth for plants."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和",
+      "definitionEn": "It joins words or ideas."
+    },
+    "wildlife": {
+      "word": "wildlife",
+      "pos": "n.",
+      "ipa": "/ˈwaɪldlaɪf/",
+      "meaningZh": "野生动物",
+      "definitionEn": "It is animals living in nature."
+    },
+    "its": {
+      "word": "its",
+      "pos": "pron.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "It shows that something belongs to a thing."
+    },
+    "conclusion": {
+      "word": "conclusion",
+      "pos": "n.",
+      "ipa": "/kənˈkluːʒən/",
+      "meaningZh": "结论",
+      "definitionEn": "It is a final decision."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "plain": {
+      "word": "plain",
+      "pos": "adj.",
+      "ipa": "/pleɪn/",
+      "meaningZh": "简单的；朴素的",
+      "definitionEn": "It means not fancy."
+    },
+    "speed": {
+      "word": "speed",
+      "pos": "n.",
+      "ipa": "/spiːd/",
+      "meaningZh": "速度",
+      "definitionEn": "It is how fast something moves."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪一个；哪个",
+      "definitionEn": "It asks about or refers to a thing."
+    },
+    "we": {
+      "word": "we",
+      "pos": "pron.",
+      "ipa": "/wiː/",
+      "meaningZh": "我们",
+      "definitionEn": "It refers to the speaker and others."
+    },
+    "take": {
+      "word": "take",
+      "pos": "v.",
+      "ipa": "/teɪk/",
+      "meaningZh": "拿；取；花费",
+      "definitionEn": "It means to hold or to use time."
+    },
+    "nature": {
+      "word": "nature",
+      "pos": "n.",
+      "ipa": "/ˈneɪtʃər/",
+      "meaningZh": "自然；本性",
+      "definitionEn": "It is the physical world."
+    },
+    "now": {
+      "word": "now",
+      "pos": "adv.",
+      "ipa": "/naʊ/",
+      "meaningZh": "现在",
+      "definitionEn": "It means at this time."
+    },
+    "exceeds": {
+      "word": "exceeds",
+      "pos": "v.",
+      "ipa": "/ɪkˈsiːdz/",
+      "meaningZh": "超过",
+      "definitionEn": "It is the third-person form of exceed."
+    },
+    "recover": {
+      "word": "recover",
+      "pos": "v.",
+      "ipa": "/rɪˈkʌvər/",
+      "meaningZh": "恢复",
+      "definitionEn": "It means to become well again."
+    },
+    "gap": {
+      "word": "gap",
+      "pos": "n.",
+      "ipa": "/ɡæp/",
+      "meaningZh": "差距",
+      "definitionEn": "It is a space between things."
+    },
+    "grows": {
+      "word": "grows",
+      "pos": "v.",
+      "ipa": "/ɡroʊz/",
+      "meaningZh": "生长",
+      "definitionEn": "It is the third-person form of grow."
+    },
+    "wider": {
+      "word": "wider",
+      "pos": "adj.",
+      "ipa": "/ˈwaɪdər/",
+      "meaningZh": "更宽的",
+      "definitionEn": "It means more wide."
+    },
+    "every": {
+      "word": "every",
+      "pos": "adj.",
+      "ipa": "/ˈɛvri/",
+      "meaningZh": "每一个；所有的",
+      "definitionEn": "It means all of a group."
+    },
+    "year": {
+      "word": "year",
+      "pos": "n.",
+      "ipa": "/jɪər/",
+      "meaningZh": "年",
+      "definitionEn": "It is a period of twelve months."
+    },
+    "numbers": {
+      "word": "numbers",
+      "pos": "n.",
+      "ipa": "/ˈnʌmbərz/",
+      "meaningZh": "数字",
+      "definitionEn": "They are counts of things."
+    },
+    "behind": {
+      "word": "behind",
+      "pos": "prep.",
+      "ipa": "/bɪˈhaɪnd/",
+      "meaningZh": "在……后面",
+      "definitionEn": "It shows a position at the back."
+    },
+    "warning": {
+      "word": "warning",
+      "pos": "n.",
+      "ipa": "/ˈwɔːrnɪŋ/",
+      "meaningZh": "警告",
+      "definitionEn": "It is a message of danger."
+    },
+    "striking": {
+      "word": "striking",
+      "pos": "adj.",
+      "ipa": "/ˈstraɪkɪŋ/",
+      "meaningZh": "惊人的；显著的",
+      "definitionEn": "It means very noticeable."
+    },
+    "since": {
+      "word": "since",
+      "pos": "conj.",
+      "ipa": "/sɪns/",
+      "meaningZh": "自从；因为",
+      "definitionEn": "It shows a time or a reason."
+    },
+    "lost": {
+      "word": "lost",
+      "pos": "v.",
+      "ipa": "/lɔːst/",
+      "meaningZh": "失去（过去式）",
+      "definitionEn": "It is the past form of lose."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "It means nearly."
+    },
+    "two": {
+      "word": "two",
+      "pos": "n.",
+      "ipa": "/tuː/",
+      "meaningZh": "二；两",
+      "definitionEn": "It is the number 2."
+    },
+    "thirds": {
+      "word": "thirds",
+      "pos": "n.",
+      "ipa": "/θɜːrdz/",
+      "meaningZh": "三分之一",
+      "definitionEn": "They are parts of three."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "的；关于",
+      "definitionEn": "It shows a relation between things."
+    },
+    "wild": {
+      "word": "wild",
+      "pos": "adj.",
+      "ipa": "/waɪld/",
+      "meaningZh": "野生的；野外的",
+      "definitionEn": "It means living in nature."
+    },
+    "animal": {
+      "word": "animal",
+      "pos": "adj.",
+      "ipa": "/ˈænəməl/",
+      "meaningZh": "动物的",
+      "definitionEn": "It relates to animals."
+    },
+    "populations": {
+      "word": "populations",
+      "pos": "n.",
+      "ipa": "/ˌpɑːpjəˈleɪʃənz/",
+      "meaningZh": "种群；人口",
+      "definitionEn": "They are groups of living things."
+    },
+    "measured": {
+      "word": "measured",
+      "pos": "v.",
+      "ipa": "/ˈmɛʒərd/",
+      "meaningZh": "测量（过去式）",
+      "definitionEn": "It is the past form of measure."
+    },
+    "size": {
+      "word": "size",
+      "pos": "n.",
+      "ipa": "/saɪz/",
+      "meaningZh": "大小；尺寸",
+      "definitionEn": "It is how big something is."
+    },
+    "known": {
+      "word": "known",
+      "pos": "v.",
+      "ipa": "/noʊn/",
+      "meaningZh": "知道（过去分词）",
+      "definitionEn": "It is the past participle of know."
+    },
+    "groups": {
+      "word": "groups",
+      "pos": "n.",
+      "ipa": "/ɡruːps/",
+      "meaningZh": "群体",
+      "definitionEn": "They are sets of people or things."
+    },
+    "mammals": {
+      "word": "mammals",
+      "pos": "n.",
+      "ipa": "/ˈmæməlz/",
+      "meaningZh": "哺乳动物",
+      "definitionEn": "They are animals that feed milk."
+    },
+    "birds": {
+      "word": "birds",
+      "pos": "n.",
+      "ipa": "/bɜːrdz/",
+      "meaningZh": "鸟",
+      "definitionEn": "They are animals with wings."
+    },
+    "fish": {
+      "word": "fish",
+      "pos": "n.",
+      "ipa": "/fɪʃ/",
+      "meaningZh": "鱼",
+      "definitionEn": "It is an animal living in water."
+    },
+    "large": {
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑːrdʒ/",
+      "meaningZh": "大的；大量的",
+      "definitionEn": "It means great in size."
+    },
+    "city": {
+      "word": "city",
+      "pos": "n.",
+      "ipa": "/ˈsɪti/",
+      "meaningZh": "城市",
+      "definitionEn": "It is a large town."
+    },
+    "vanish": {
+      "word": "vanish",
+      "pos": "v.",
+      "ipa": "/ˈvænɪʃ/",
+      "meaningZh": "消失",
+      "definitionEn": "It means to go away suddenly."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "天；日",
+      "definitionEn": "It is a period of 24 hours."
+    },
+    "nearly": {
+      "word": "nearly",
+      "pos": "adv.",
+      "ipa": "/ˈnɪərli/",
+      "meaningZh": "几乎",
+      "definitionEn": "It means almost."
+    },
+    "third": {
+      "word": "third",
+      "pos": "adj.",
+      "ipa": "/θɜːrd/",
+      "meaningZh": "第三的",
+      "definitionEn": "It means coming after the second."
+    },
+    "land": {
+      "word": "land",
+      "pos": "n.",
+      "ipa": "/lænd/",
+      "meaningZh": "土地；陆地",
+      "definitionEn": "It is the ground or a country."
+    },
+    "on": {
+      "word": "on",
+      "pos": "adv.",
+      "ipa": "/ɑːn/",
+      "meaningZh": "继续；开着",
+      "definitionEn": "It means continuing."
+    },
+    "been": {
+      "word": "been",
+      "pos": "v.",
+      "ipa": "/bɪn/",
+      "meaningZh": "是（过去分词）",
+      "definitionEn": "It is the past participle of be."
+    },
+    "damaged": {
+      "word": "damaged",
+      "pos": "v.",
+      "ipa": "/ˈdæmɪdʒd/",
+      "meaningZh": "损害（过去式）",
+      "definitionEn": "It is the past form of damage."
+    },
+    "farming": {
+      "word": "farming",
+      "pos": "n.",
+      "ipa": "/ˈfɑːrmɪŋ/",
+      "meaningZh": "农业；耕作",
+      "definitionEn": "It is growing crops."
+    },
+    "mining": {
+      "word": "mining",
+      "pos": "n.",
+      "ipa": "/ˈmaɪnɪŋ/",
+      "meaningZh": "采矿",
+      "definitionEn": "It is digging for minerals."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔːr/",
+      "meaningZh": "或",
+      "definitionEn": "It shows a choice."
+    },
+    "building": {
+      "word": "building",
+      "pos": "n.",
+      "ipa": "/ˈbɪldɪŋ/",
+      "meaningZh": "建筑物",
+      "definitionEn": "It is a structure with walls."
+    },
+    "loss": {
+      "word": "loss",
+      "pos": "n.",
+      "ipa": "/lɔːs/",
+      "meaningZh": "损失；丧失",
+      "definitionEn": "It is the act of losing something."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑːt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "It makes a sentence negative."
+    },
+    "even": {
+      "word": "even",
+      "pos": "conj.",
+      "ipa": "/ˈiːvən/",
+      "meaningZh": "即使",
+      "definitionEn": "It adds a surprising condition."
+    },
+    "tropical": {
+      "word": "tropical",
+      "pos": "adj.",
+      "ipa": "/ˈtrɑːpɪkəl/",
+      "meaningZh": "热带的",
+      "definitionEn": "It relates to hot regions."
+    },
+    "where": {
+      "word": "where",
+      "pos": "conj.",
+      "ipa": "/wɛər/",
+      "meaningZh": "在……地方",
+      "definitionEn": "It shows a place."
+    },
+    "most": {
+      "word": "most",
+      "pos": "adv.",
+      "ipa": "/moʊst/",
+      "meaningZh": "最；最多",
+      "definitionEn": "It shows the largest amount."
+    },
+    "species": {
+      "word": "species",
+      "pos": "n.",
+      "ipa": "/ˈspiːʃiːz/",
+      "meaningZh": "物种",
+      "definitionEn": "They are kinds of living things."
+    },
+    "live": {
+      "word": "live",
+      "pos": "v.",
+      "ipa": "/lɪv/",
+      "meaningZh": "生活；居住",
+      "definitionEn": "It means to have a home or to be alive."
+    },
+    "disappearing": {
+      "word": "disappearing",
+      "pos": "v.",
+      "ipa": "/ˌdɪsəˈpɪərɪŋ/",
+      "meaningZh": "消失",
+      "definitionEn": "It is the present participle of disappear."
+    },
+    "fastest": {
+      "word": "fastest",
+      "pos": "adv.",
+      "ipa": "/ˈfæstəst/",
+      "meaningZh": "最快地",
+      "definitionEn": "It means at the highest speed."
+    },
+    "all": {
+      "word": "all",
+      "pos": "adj.",
+      "ipa": "/ɔːl/",
+      "meaningZh": "全部的；所有的",
+      "definitionEn": "It means the whole amount."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个",
+      "definitionEn": "It points to something farther away."
+    },
+    "once": {
+      "word": "once",
+      "pos": "conj.",
+      "ipa": "/wʌns/",
+      "meaningZh": "一旦",
+      "definitionEn": "It shows a condition of time."
+    },
+    "ran": {
+      "word": "ran",
+      "pos": "v.",
+      "ipa": "/ræn/",
+      "meaningZh": "跑（过去式）",
+      "definitionEn": "It is the past form of run."
+    },
+    "clear": {
+      "word": "clear",
+      "pos": "adj.",
+      "ipa": "/klɪər/",
+      "meaningZh": "清楚的；清晰的",
+      "definitionEn": "It means easy to understand."
+    },
+    "carry": {
+      "word": "carry",
+      "pos": "v.",
+      "ipa": "/ˈkæri/",
+      "meaningZh": "携带；运送",
+      "definitionEn": "It means to take something along."
+    },
+    "waste": {
+      "word": "waste",
+      "pos": "n.",
+      "ipa": "/weɪst/",
+      "meaningZh": "废物；浪费",
+      "definitionEn": "It is unwanted material."
+    },
+    "factories": {
+      "word": "factories",
+      "pos": "n.",
+      "ipa": "/ˈfæktəriz/",
+      "meaningZh": "工厂",
+      "definitionEn": "They are places making goods."
+    },
+    "towns": {
+      "word": "towns",
+      "pos": "n.",
+      "ipa": "/taʊnz/",
+      "meaningZh": "城镇",
+      "definitionEn": "They are places smaller than cities."
+    },
+    "in": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进来；在内",
+      "definitionEn": "It means inside."
+    },
+    "places": {
+      "word": "places",
+      "pos": "n.",
+      "ipa": "/ˈpleɪsɪz/",
+      "meaningZh": "地方",
+      "definitionEn": "They are spots or areas."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "有；拥有",
+      "definitionEn": "It means to own or to hold something."
+    },
+    "richness": {
+      "word": "richness",
+      "pos": "n.",
+      "ipa": "/ˈrɪtʃnəs/",
+      "meaningZh": "丰富；肥沃",
+      "definitionEn": "It is having much of something good."
+    },
+    "crops": {
+      "word": "crops",
+      "pos": "n.",
+      "ipa": "/krɑːps/",
+      "meaningZh": "农作物",
+      "definitionEn": "They are plants grown for food."
+    },
+    "need": {
+      "word": "need",
+      "pos": "v.",
+      "ipa": "/niːd/",
+      "meaningZh": "需要",
+      "definitionEn": "It means to require something."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tuː/",
+      "meaningZh": "到；向；为了",
+      "definitionEn": "It shows direction or purpose."
+    },
+    "grow": {
+      "word": "grow",
+      "pos": "v.",
+      "ipa": "/ɡroʊ/",
+      "meaningZh": "生长；增长",
+      "definitionEn": "It means to become larger."
+    },
+    "stresses": {
+      "word": "stresses",
+      "pos": "v.",
+      "ipa": "/ˈstrɛsɪz/",
+      "meaningZh": "强调",
+      "definitionEn": "It is the third-person form of stress."
+    },
+    "this": {
+      "word": "this",
+      "pos": "pron.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这；这个",
+      "definitionEn": "It points to something near."
+    },
+    "damage": {
+      "word": "damage",
+      "pos": "n.",
+      "ipa": "/ˈdæmɪdʒ/",
+      "meaningZh": "损害；破坏",
+      "definitionEn": "It is harm done."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "只；仅仅",
+      "definitionEn": "It means no more than."
+    },
+    "problem": {
+      "word": "problem",
+      "pos": "n.",
+      "ipa": "/ˈprɑːbləm/",
+      "meaningZh": "问题",
+      "definitionEn": "It is a difficult situation."
+    },
+    "for": {
+      "word": "for",
+      "pos": "conj.",
+      "ipa": "/fɔːr/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "lovers": {
+      "word": "lovers",
+      "pos": "n.",
+      "ipa": "/ˈlʌvərz/",
+      "meaningZh": "爱好者",
+      "definitionEn": "They are people who love something."
+    },
+    "gives": {
+      "word": "gives",
+      "pos": "v.",
+      "ipa": "/ɡɪvz/",
+      "meaningZh": "给",
+      "definitionEn": "It is the third-person form of give."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpiːpəl/",
+      "meaningZh": "人们；人民",
+      "definitionEn": "They are human beings."
+    },
+    "food": {
+      "word": "food",
+      "pos": "n.",
+      "ipa": "/fuːd/",
+      "meaningZh": "食物；食品",
+      "definitionEn": "It is what people eat."
+    },
+    "clean": {
+      "word": "clean",
+      "pos": "adj.",
+      "ipa": "/kliːn/",
+      "meaningZh": "干净的；清洁的",
+      "definitionEn": "It means free from dirt."
+    },
+    "water": {
+      "word": "water",
+      "pos": "n.",
+      "ipa": "/ˈwɔːtər/",
+      "meaningZh": "水",
+      "definitionEn": "It is the clear liquid people drink."
+    },
+    "air": {
+      "word": "air",
+      "pos": "n.",
+      "ipa": "/ɛər/",
+      "meaningZh": "空气",
+      "definitionEn": "It is the gas people breathe."
+    },
+    "breathe": {
+      "word": "breathe",
+      "pos": "v.",
+      "ipa": "/briːð/",
+      "meaningZh": "呼吸",
+      "definitionEn": "It means to take air in and out."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "It refers to a thing or an idea."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔːlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds information."
+    },
+    "holds": {
+      "word": "holds",
+      "pos": "v.",
+      "ipa": "/hoʊldz/",
+      "meaningZh": "保持；阻挡",
+      "definitionEn": "It is the third-person form of hold."
+    },
+    "back": {
+      "word": "back",
+      "pos": "adv.",
+      "ipa": "/bæk/",
+      "meaningZh": "回来；返回",
+      "definitionEn": "It means to the place before."
+    },
+    "floods": {
+      "word": "floods",
+      "pos": "n.",
+      "ipa": "/flʌdz/",
+      "meaningZh": "洪水",
+      "definitionEn": "They are large amounts of water."
+    },
+    "stores": {
+      "word": "stores",
+      "pos": "v.",
+      "ipa": "/stɔːrz/",
+      "meaningZh": "储存",
+      "definitionEn": "It is the third-person form of store."
+    },
+    "carbon": {
+      "word": "carbon",
+      "pos": "n.",
+      "ipa": "/ˈkɑːrbən/",
+      "meaningZh": "碳",
+      "definitionEn": "It is a chemical element."
+    },
+    "helps": {
+      "word": "helps",
+      "pos": "v.",
+      "ipa": "/hɛlps/",
+      "meaningZh": "帮助",
+      "definitionEn": "It is the third-person form of help."
+    },
+    "control": {
+      "word": "control",
+      "pos": "v.",
+      "ipa": "/kənˈtroʊl/",
+      "meaningZh": "控制",
+      "definitionEn": "It means to direct something."
+    },
+    "disease": {
+      "word": "disease",
+      "pos": "n.",
+      "ipa": "/dɪˈziːz/",
+      "meaningZh": "疾病",
+      "definitionEn": "It is an illness."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It shows a time."
+    },
+    "wetlands": {
+      "word": "wetlands",
+      "pos": "n.",
+      "ipa": "/ˈwɛtlændz/",
+      "meaningZh": "湿地",
+      "definitionEn": "They are lands covered with water."
+    },
+    "drained": {
+      "word": "drained",
+      "pos": "v.",
+      "ipa": "/dreɪnd/",
+      "meaningZh": "排干（过去式）",
+      "definitionEn": "It is the past form of drain."
+    },
+    "lose": {
+      "word": "lose",
+      "pos": "v.",
+      "ipa": "/luːz/",
+      "meaningZh": "失去；丢失",
+      "definitionEn": "It means to no longer have something."
+    },
+    "their": {
+      "word": "their",
+      "pos": "pron.",
+      "ipa": "/ðɛər/",
+      "meaningZh": "他们的；它们的",
+      "definitionEn": "It shows that something belongs to them."
+    },
+    "shield": {
+      "word": "shield",
+      "pos": "n.",
+      "ipa": "/ʃiːld/",
+      "meaningZh": "屏障；盾",
+      "definitionEn": "It is protection against harm."
+    },
+    "against": {
+      "word": "against",
+      "pos": "prep.",
+      "ipa": "/əˈɡɛnst/",
+      "meaningZh": "反对；靠着",
+      "definitionEn": "It shows opposition or contact."
+    },
+    "bees": {
+      "word": "bees",
+      "pos": "n.",
+      "ipa": "/biːz/",
+      "meaningZh": "蜜蜂",
+      "definitionEn": "They are insects that make honey."
+    },
+    "other": {
+      "word": "other",
+      "pos": "adj.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "其他的；另外的",
+      "definitionEn": "It means different from the one mentioned."
+    },
+    "insects": {
+      "word": "insects",
+      "pos": "n.",
+      "ipa": "/ˈɪnsɛkts/",
+      "meaningZh": "昆虫",
+      "definitionEn": "They are small animals with six legs."
+    },
+    "farmers": {
+      "word": "farmers",
+      "pos": "n.",
+      "ipa": "/ˈfɑːrmərz/",
+      "meaningZh": "农民",
+      "definitionEn": "They are people who farm."
+    },
+    "must": {
+      "word": "must",
+      "pos": "aux.",
+      "ipa": "/mʌst/",
+      "meaningZh": "必须；一定",
+      "definitionEn": "It shows duty or strong belief."
+    },
+    "pay": {
+      "word": "pay",
+      "pos": "v.",
+      "ipa": "/peɪ/",
+      "meaningZh": "支付；付出",
+      "definitionEn": "It means to give money for something."
+    },
+    "far": {
+      "word": "far",
+      "pos": "adj.",
+      "ipa": "/fɑːr/",
+      "meaningZh": "远的",
+      "definitionEn": "It means a long distance away."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的；同样的",
+      "definitionEn": "It means not different."
+    },
+    "puts": {
+      "word": "puts",
+      "pos": "v.",
+      "ipa": "/pʊts/",
+      "meaningZh": "放",
+      "definitionEn": "It is the third-person form of put."
+    },
+    "price": {
+      "word": "price",
+      "pos": "n.",
+      "ipa": "/praɪs/",
+      "meaningZh": "价格",
+      "definitionEn": "It is the money asked for something."
+    },
+    "these": {
+      "word": "these",
+      "pos": "pron.",
+      "ipa": "/ðiːz/",
+      "meaningZh": "这些",
+      "definitionEn": "It points to things near."
+    },
+    "losses": {
+      "word": "losses",
+      "pos": "n.",
+      "ipa": "/ˈlɔːsɪz/",
+      "meaningZh": "亏损；损失",
+      "definitionEn": "They are amounts lost."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to other people or things."
+    },
+    "cost": {
+      "word": "cost",
+      "pos": "n.",
+      "ipa": "/kɔːst/",
+      "meaningZh": "成本；费用",
+      "definitionEn": "It is the money needed for something."
+    },
+    "economy": {
+      "word": "economy",
+      "pos": "n.",
+      "ipa": "/ɪˈkɑːnəmi/",
+      "meaningZh": "经济",
+      "definitionEn": "It is the system of money and trade."
+    },
+    "trillions": {
+      "word": "trillions",
+      "pos": "n.",
+      "ipa": "/ˈtrɪljənz/",
+      "meaningZh": "数万亿",
+      "definitionEn": "They are very large numbers."
+    },
+    "dollars": {
+      "word": "dollars",
+      "pos": "n.",
+      "ipa": "/ˈdɑːlərz/",
+      "meaningZh": "美元",
+      "definitionEn": "They are units of money."
+    },
+    "each": {
+      "word": "each",
+      "pos": "pron.",
+      "ipa": "/iːtʃ/",
+      "meaningZh": "每个；各自",
+      "definitionEn": "It refers to every one of a group."
+    },
+    "save": {
+      "word": "save",
+      "pos": "v.",
+      "ipa": "/seɪv/",
+      "meaningZh": "节省；保存",
+      "definitionEn": "It means to keep money or to rescue."
+    },
+    "money": {
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "meaningZh": "钱；货币",
+      "definitionEn": "It is what people use to buy things."
+    },
+    "keep": {
+      "word": "keep",
+      "pos": "v.",
+      "ipa": "/kiːp/",
+      "meaningZh": "保持；保留",
+      "definitionEn": "It means to continue to have something."
+    },
+    "pure": {
+      "word": "pure",
+      "pos": "adj.",
+      "ipa": "/pjʊər/",
+      "meaningZh": "纯净的",
+      "definitionEn": "It means clean and clear."
+    },
+    "spend": {
+      "word": "spend",
+      "pos": "v.",
+      "ipa": "/spɛnd/",
+      "meaningZh": "花费",
+      "definitionEn": "It means to use money or time."
+    },
+    "less": {
+      "word": "less",
+      "pos": "adv.",
+      "ipa": "/lɛs/",
+      "meaningZh": "更少地",
+      "definitionEn": "It shows a smaller amount."
+    },
+    "treatment": {
+      "word": "treatment",
+      "pos": "n.",
+      "ipa": "/ˈtriːtmənt/",
+      "meaningZh": "处理；治疗",
+      "definitionEn": "It is the act of dealing with something."
+    },
+    "plants": {
+      "word": "plants",
+      "pos": "n.",
+      "ipa": "/plænts/",
+      "meaningZh": "植物",
+      "definitionEn": "They are living things growing in soil."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "但是；然而",
+      "definitionEn": "It shows a contrast."
+    },
+    "authors": {
+      "word": "authors",
+      "pos": "n.",
+      "ipa": "/ˈɔːθərz/",
+      "meaningZh": "作者",
+      "definitionEn": "They are people who write books."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/duː/",
+      "meaningZh": "做；干",
+      "definitionEn": "It means to perform an action."
+    },
+    "end": {
+      "word": "end",
+      "pos": "v.",
+      "ipa": "/ɛnd/",
+      "meaningZh": "结束",
+      "definitionEn": "It means to come to a stop."
+    },
+    "despair": {
+      "word": "despair",
+      "pos": "n.",
+      "ipa": "/dɪˈspɛər/",
+      "meaningZh": "绝望",
+      "definitionEn": "It is losing all hope."
+    },
+    "point": {
+      "word": "point",
+      "pos": "n.",
+      "ipa": "/pɔɪnt/",
+      "meaningZh": "点；观点",
+      "definitionEn": "It is a place or an idea."
+    },
+    "careful": {
+      "word": "careful",
+      "pos": "adj.",
+      "ipa": "/ˈkɛərfəl/",
+      "meaningZh": "仔细的；小心的",
+      "definitionEn": "It means paying attention."
+    },
+    "action": {
+      "word": "action",
+      "pos": "n.",
+      "ipa": "/ˈækʃən/",
+      "meaningZh": "行动；动作",
+      "definitionEn": "It is something done."
+    },
+    "brought": {
+      "word": "brought",
+      "pos": "v.",
+      "ipa": "/brɔːt/",
+      "meaningZh": "带来（过去式）",
+      "definitionEn": "It is the past form of bring."
+    },
+    "region": {
+      "word": "region",
+      "pos": "n.",
+      "ipa": "/ˈriːdʒən/",
+      "meaningZh": "地区",
+      "definitionEn": "It is an area of land."
+    },
+    "southern": {
+      "word": "southern",
+      "pos": "adj.",
+      "ipa": "/ˈsʌðərn/",
+      "meaningZh": "南部的",
+      "definitionEn": "It means in the south."
+    },
+    "europe": {
+      "word": "europe",
+      "pos": "n.",
+      "ipa": "/ˈjʊərəp/",
+      "meaningZh": "欧洲",
+      "definitionEn": "It is a continent."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/huː/",
+      "meaningZh": "谁",
+      "definitionEn": "It asks about or refers to a person."
+    },
+    "planted": {
+      "word": "planted",
+      "pos": "v.",
+      "ipa": "/ˈplæntɪd/",
+      "meaningZh": "种植（过去式）",
+      "definitionEn": "It is the past form of plant."
+    },
+    "trees": {
+      "word": "trees",
+      "pos": "n.",
+      "ipa": "/triːz/",
+      "meaningZh": "树",
+      "definitionEn": "They are tall plants."
+    },
+    "along": {
+      "word": "along",
+      "pos": "prep.",
+      "ipa": "/əˈlɔːŋ/",
+      "meaningZh": "沿着；一起",
+      "definitionEn": "It shows movement beside something."
+    },
+    "fields": {
+      "word": "fields",
+      "pos": "n.",
+      "ipa": "/fiːldz/",
+      "meaningZh": "田野",
+      "definitionEn": "They are open lands for crops."
+    },
+    "saw": {
+      "word": "saw",
+      "pos": "v.",
+      "ipa": "/sɔː/",
+      "meaningZh": "看见（过去式）",
+      "definitionEn": "It is the past form of see."
+    },
+    "return": {
+      "word": "return",
+      "pos": "v.",
+      "ipa": "/rɪˈtɜːrn/",
+      "meaningZh": "返回；归还",
+      "definitionEn": "It means to go back."
+    },
+    "within": {
+      "word": "within",
+      "pos": "prep.",
+      "ipa": "/wɪˈðɪn/",
+      "meaningZh": "在……之内",
+      "definitionEn": "It means inside a limit."
+    },
+    "few": {
+      "word": "few",
+      "pos": "adj.",
+      "ipa": "/fjuː/",
+      "meaningZh": "很少的；几乎没有的",
+      "definitionEn": "It refers to a small number."
+    },
+    "years": {
+      "word": "years",
+      "pos": "n.",
+      "ipa": "/jɪərz/",
+      "meaningZh": "年",
+      "definitionEn": "They are periods of twelve months."
+    },
+    "coastal": {
+      "word": "coastal",
+      "pos": "adj.",
+      "ipa": "/ˈkoʊstəl/",
+      "meaningZh": "沿海的",
+      "definitionEn": "It means near the sea."
+    },
+    "town": {
+      "word": "town",
+      "pos": "n.",
+      "ipa": "/taʊn/",
+      "meaningZh": "城镇",
+      "definitionEn": "It is a place smaller than a city."
+    },
+    "asia": {
+      "word": "asia",
+      "pos": "n.",
+      "ipa": "/ˈeɪʒə/",
+      "meaningZh": "亚洲",
+      "definitionEn": "It is a continent."
+    },
+    "restoring": {
+      "word": "restoring",
+      "pos": "v.",
+      "ipa": "/rɪˈstɔːrɪŋ/",
+      "meaningZh": "恢复",
+      "definitionEn": "It is the present participle of restore."
+    },
+    "mangrove": {
+      "word": "mangrove",
+      "pos": "n.",
+      "ipa": "/ˈmæŋɡroʊv/",
+      "meaningZh": "红树林",
+      "definitionEn": "It is a tree growing in sea water."
+    },
+    "protected": {
+      "word": "protected",
+      "pos": "v.",
+      "ipa": "/prəˈtɛktɪd/",
+      "meaningZh": "保护（过去式）",
+      "definitionEn": "It is the past form of protect."
+    },
+    "homes": {
+      "word": "homes",
+      "pos": "n.",
+      "ipa": "/hoʊmz/",
+      "meaningZh": "家",
+      "definitionEn": "They are places where people live."
+    },
+    "storm": {
+      "word": "storm",
+      "pos": "n.",
+      "ipa": "/stɔːrm/",
+      "meaningZh": "暴风雨",
+      "definitionEn": "It is bad weather with wind."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "会；愿意",
+      "definitionEn": "It shows a possible action or a wish."
+    },
+    "destroyed": {
+      "word": "destroyed",
+      "pos": "v.",
+      "ipa": "/dɪˈstrɔɪd/",
+      "meaningZh": "摧毁（过去式）",
+      "definitionEn": "It is the past form of destroy."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "such": {
+      "word": "such",
+      "pos": "adv.",
+      "ipa": "/sʌtʃ/",
+      "meaningZh": "如此；这么",
+      "definitionEn": "It shows a degree."
+    },
+    "examples": {
+      "word": "examples",
+      "pos": "n.",
+      "ipa": "/ɪɡˈzæmpəlz/",
+      "meaningZh": "例子",
+      "definitionEn": "They are cases that show a rule."
+    },
+    "says": {
+      "word": "says",
+      "pos": "v.",
+      "ipa": "/sɛz/",
+      "meaningZh": "说",
+      "definitionEn": "It is the third-person form of say."
+    },
+    "prove": {
+      "word": "prove",
+      "pos": "v.",
+      "ipa": "/pruːv/",
+      "meaningZh": "证明",
+      "definitionEn": "It means to show something is true."
+    },
+    "possible": {
+      "word": "possible",
+      "pos": "adj.",
+      "ipa": "/ˈpɑːsəbəl/",
+      "meaningZh": "可能的",
+      "definitionEn": "It means able to happen."
+    },
+    "act": {
+      "word": "act",
+      "pos": "n.",
+      "ipa": "/ækt/",
+      "meaningZh": "行为；举动",
+      "definitionEn": "It is something done."
+    },
+    "time": {
+      "word": "time",
+      "pos": "n.",
+      "ipa": "/taɪm/",
+      "meaningZh": "时间；时候",
+      "definitionEn": "It is the passing of hours and days."
+    },
+    "final": {
+      "word": "final",
+      "pos": "adj.",
+      "ipa": "/ˈfaɪnəl/",
+      "meaningZh": "最后的；最终的",
+      "definitionEn": "It means coming at the end."
+    },
+    "choice": {
+      "word": "choice",
+      "pos": "n.",
+      "ipa": "/tʃɔɪs/",
+      "meaningZh": "选择",
+      "definitionEn": "It is the act of picking."
+    },
+    "calls": {
+      "word": "calls",
+      "pos": "v.",
+      "ipa": "/kɔːlz/",
+      "meaningZh": "打电话",
+      "definitionEn": "It is the third-person form of call."
+    },
+    "governments": {
+      "word": "governments",
+      "pos": "n.",
+      "ipa": "/ˈɡʌvərnmənts/",
+      "meaningZh": "政府",
+      "definitionEn": "They are groups ruling countries."
+    },
+    "protect": {
+      "word": "protect",
+      "pos": "v.",
+      "ipa": "/prəˈtɛkt/",
+      "meaningZh": "保护",
+      "definitionEn": "It means to keep safe from harm."
+    },
+    "remaining": {
+      "word": "remaining",
+      "pos": "adj.",
+      "ipa": "/rɪˈmeɪnɪŋ/",
+      "meaningZh": "剩余的",
+      "definitionEn": "It means still left."
+    },
+    "farm": {
+      "word": "farm",
+      "pos": "v.",
+      "ipa": "/fɑːrm/",
+      "meaningZh": "耕作；种地",
+      "definitionEn": "It means to grow crops."
+    },
+    "ways": {
+      "word": "ways",
+      "pos": "n.",
+      "ipa": "/weɪz/",
+      "meaningZh": "方式",
+      "definitionEn": "They are how things are done."
+    },
+    "alive": {
+      "word": "alive",
+      "pos": "adj.",
+      "ipa": "/əˈlaɪv/",
+      "meaningZh": "活着的",
+      "definitionEn": "It means living."
+    },
+    "count": {
+      "word": "count",
+      "pos": "v.",
+      "ipa": "/kaʊnt/",
+      "meaningZh": "数；计数",
+      "definitionEn": "It means to find the number."
+    },
+    "value": {
+      "word": "value",
+      "pos": "n.",
+      "ipa": "/ˈvæljuː/",
+      "meaningZh": "价值",
+      "definitionEn": "It is how much something is worth."
+    },
+    "decision": {
+      "word": "decision",
+      "pos": "n.",
+      "ipa": "/dɪˈsɪʒən/",
+      "meaningZh": "决定；决策",
+      "definitionEn": "It is a choice made."
+    },
+    "heal": {
+      "word": "heal",
+      "pos": "v.",
+      "ipa": "/hiːl/",
+      "meaningZh": "痊愈；修复",
+      "definitionEn": "It means to become well again."
+    },
+    "write": {
+      "word": "write",
+      "pos": "v.",
+      "ipa": "/raɪt/",
+      "meaningZh": "写",
+      "definitionEn": "It means to form words on paper."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It shows a contrast."
+    },
+    "if": {
+      "word": "if",
+      "pos": "conj.",
+      "ipa": "/ɪf/",
+      "meaningZh": "如果",
+      "definitionEn": "It shows a condition."
+    },
+    "stop": {
+      "word": "stop",
+      "pos": "v.",
+      "ipa": "/stɑːp/",
+      "meaningZh": "停止",
+      "definitionEn": "It means to come to a halt."
+    },
+    "asking": {
+      "word": "asking",
+      "pos": "v.",
+      "ipa": "/ˈæskɪŋ/",
+      "meaningZh": "问",
+      "definitionEn": "It is the present participle of ask."
+    },
+    "give": {
+      "word": "give",
+      "pos": "v.",
+      "ipa": "/ɡɪv/",
+      "meaningZh": "给；提供",
+      "definitionEn": "It means to hand something to someone."
+    },
+    "bear": {
+      "word": "bear",
+      "pos": "v.",
+      "ipa": "/bɛər/",
+      "meaningZh": "承受；负担",
+      "definitionEn": "It means to carry a weight."
+    },
+    "belongs": {
+      "word": "belongs",
+      "pos": "v.",
+      "ipa": "/bɪˈlɔːŋz/",
+      "meaningZh": "属于",
+      "definitionEn": "It is the third-person form of belong."
+    },
+    "generation": {
+      "word": "generation",
+      "pos": "n.",
+      "ipa": "/ˌdʒɛnəˈreɪʃən/",
+      "meaningZh": "一代人",
+      "definitionEn": "It is people born at one time."
+    },
+    "make": {
+      "word": "make",
+      "pos": "v.",
+      "ipa": "/meɪk/",
+      "meaningZh": "做；制造；使",
+      "definitionEn": "It means to produce or to cause."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "联合国报告的核心结论是什么？",
+      "options": [
+        "人类索取自然的速度已超过自然恢复的速度，且差距逐年扩大。",
+        "地球的自我修复能力正在增强。",
+        "野生动物种群数量自 1970 年以来保持稳定。",
+        "自然损害只影响自然爱好者。"
+      ],
+      "answer": 0,
+      "explanation": "第一段写道，我们向自然索取的速度超过了自然恢复的速度，差距每年都在扩大，因此 A 正确。"
+    },
+    {
+      "prompt": "报告为什么说自然损害也是经济问题？",
+      "options": [
+        "因为保护自然不需要花钱。",
+        "因为自然提供食物、水和空气等服务，损害造成每年数万亿美元的经济损失。",
+        "因为农民种地赚得更多了。",
+        "因为工厂排污可以增加税收。"
+      ],
+      "answer": 1,
+      "explanation": "第三段写道，自然提供食物、清洁水源和空气等服务，损害每年给世界经济造成数万亿美元损失，因此 B 正确。"
+    },
+    {
+      "prompt": "关于修复自然，报告的态度是什么？",
+      "options": [
+        "修复是不可能的，人类只能接受现实。",
+        "只要及时行动，修复是可能的，南欧和亚洲的例子证明了这一点。",
+        "只有政府行动才有效，个人行动毫无意义。",
+        "修复自然需要放弃所有农业。"
+      ],
+      "answer": 1,
+      "explanation": "第四段写道，南欧种树让鸟儿回归、亚洲红树林抵御风暴的例子证明，及时行动时修复是可能的，因此 B 正确。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "exceed",
+      "pos": "v.",
+      "meaningZh": "超过；超出",
+      "exampleEn": "The cost of the trip exceeded what we had planned."
+    },
+    {
+      "word": "recover",
+      "pos": "v.",
+      "meaningZh": "恢复",
+      "exampleEn": "The forest took years to recover from the fire."
+    },
+    {
+      "word": "striking",
+      "pos": "adj.",
+      "meaningZh": "惊人的；显著的",
+      "exampleEn": "The difference between the two towns was striking."
+    },
+    {
+      "word": "vanish",
+      "pos": "v.",
+      "meaningZh": "消失",
+      "exampleEn": "The mist vanished as the sun rose."
+    },
+    {
+      "word": "wetland",
+      "pos": "n.",
+      "meaningZh": "湿地",
+      "exampleEn": "Wetlands give birds a safe place to rest."
+    },
+    {
+      "word": "shield",
+      "pos": "n.",
+      "meaningZh": "屏障；防护",
+      "exampleEn": "The trees act as a shield against the wind."
+    },
+    {
+      "word": "despair",
+      "pos": "n.",
+      "meaningZh": "绝望",
+      "exampleEn": "After the loss, he felt deep despair."
+    },
+    {
+      "word": "restore",
+      "pos": "v.",
+      "meaningZh": "恢复；修复",
+      "exampleEn": "Workers will restore the old building next year."
+    },
+    {
+      "word": "coastal",
+      "pos": "adj.",
+      "meaningZh": "沿海的",
+      "exampleEn": "The coastal town lives on fishing and tourism."
+    },
+    {
+      "word": "bear",
+      "pos": "v.",
+      "meaningZh": "承受；负担",
+      "exampleEn": "The bridge can bear the weight of heavy trucks."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 2022年12月 Section C Passage 2 改编"
+  }
+}

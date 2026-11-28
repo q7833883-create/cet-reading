@@ -1,0 +1,1497 @@
+{
+  "id": "cet4-202212-p1",
+  "level": "CET-4",
+  "collection": "papers",
+  "day": null,
+  "session": "2022-12",
+  "passage": 1,
+  "type": "真题改编",
+  "title": "What Healthy Food Cultures Share",
+  "topic": "健康",
+  "bodyEn": [
+    "In many parts of the world, people who live long and healthy lives seem to share a few simple eating habits. They do not follow strict diets or count every calorie. Instead, they eat a wide range of foods, choose what grows nearby, and walk a lot each day. These habits look plain, yet doctors say they may matter more than any single food.",
+    "In the villages of southern Italy, for example, meals are built around beans, grains, olive oil, and fresh vegetables. Fish appears often, but meat is saved for special days. People eat slowly, talk with family at the table, and stop when they feel full. Researchers who studied these villages found that heart disease was far less common there than in places where people ate more meat and fast food.",
+    "A similar pattern shows up in Japan, where the island of Okinawa is known for its large number of people over one hundred years old. Their meals often include sweet potatoes, green vegetables, tofu, and small amounts of fish. They eat until they are about eighty percent full, a habit they call hara hachi bu. They also grow much of their own food in small gardens, which keeps them active well into old age. Meals are simple, and old people often eat with neighbors and friends, so food is also a social event.",
+    "Scientists warn that no single food can explain such long lives. The real lesson, they say, is the whole pattern: varied food, fresh local produce, modest portions, and daily movement. A healthy diet is not a list of rules to obey for a few weeks. It is a way of life that fits the place where people live, and it works best when it is shared with others. Even small changes can help: a walk after dinner, one more vegetable on the plate, and a little less salt."
+  ],
+  "translationZh": [
+    "在世界许多地方，长寿健康的人似乎有一些简单的共同饮食习惯。他们不遵循严格的饮食法，也不计算每一卡路里。相反，他们吃种类丰富的食物，选择附近生长的食材，每天大量步行。这些习惯看起来平淡无奇，但医生说，它们可能比任何单一食物都重要。",
+    "例如，在意大利南部的村庄里，饭菜以豆类、谷物、橄榄油和新鲜蔬菜为主。鱼经常出现，但肉只留到特殊的日子吃。人们慢慢地吃，在餐桌上和家人交谈，感到饱了就停下来。研究这些村庄的研究人员发现，那里的心脏病远比肉类和快餐吃得多的地方少见。",
+    "在日本也出现了类似的模式，冲绳岛以百岁老人众多而闻名。他们的饭菜常包括红薯、绿叶蔬菜、豆腐和少量的鱼。他们吃到大约八分饱就停下，这种习惯被称为“腹八分”。他们还在小菜园里自己种很多食物，这让他们到高龄仍保持活跃。饭菜很简单，老人们常和邻居朋友一起吃饭，所以吃饭也是一件社交活动。",
+    "科学家提醒说，没有任何一种单一食物能解释如此长寿。真正的启示，他们说，是整体模式：多样的食物、新鲜的本地农产品、适度的分量和每天的运动。健康的饮食不是要遵守几周的规则清单，而是一种与居住地相适应的生活方式，而且与他人共享时效果最好。即使是小的改变也能有所帮助：晚饭后散步、盘子里多一份蔬菜、少放一点盐。"
+  ],
+  "glossary": {
+    "in": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进来；在内",
+      "definitionEn": "It means inside."
+    },
+    "many": {
+      "word": "many",
+      "pos": "adj.",
+      "ipa": "/ˈmɛni/",
+      "meaningZh": "许多的",
+      "definitionEn": "It refers to a large number."
+    },
+    "parts": {
+      "word": "parts",
+      "pos": "n.",
+      "ipa": "/pɑːrts/",
+      "meaningZh": "部分",
+      "definitionEn": "They are pieces of a whole."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "的；关于",
+      "definitionEn": "It shows a relation between things."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "world": {
+      "word": "world",
+      "pos": "n.",
+      "ipa": "/wɜːrld/",
+      "meaningZh": "世界",
+      "definitionEn": "It is the earth and all its people."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpiːpəl/",
+      "meaningZh": "人们；人民",
+      "definitionEn": "They are human beings."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/huː/",
+      "meaningZh": "谁",
+      "definitionEn": "It asks about or refers to a person."
+    },
+    "live": {
+      "word": "live",
+      "pos": "v.",
+      "ipa": "/lɪv/",
+      "meaningZh": "生活；居住",
+      "definitionEn": "It means to have a home or to be alive."
+    },
+    "long": {
+      "word": "long",
+      "pos": "adj.",
+      "ipa": "/lɔːŋ/",
+      "meaningZh": "长的；长久的",
+      "definitionEn": "It means great in length or time."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和",
+      "definitionEn": "It joins words or ideas."
+    },
+    "healthy": {
+      "word": "healthy",
+      "pos": "adj.",
+      "ipa": "/ˈhɛlθi/",
+      "meaningZh": "健康的",
+      "definitionEn": "It means in good health."
+    },
+    "lives": {
+      "word": "lives",
+      "pos": "n.",
+      "ipa": "/laɪvz/",
+      "meaningZh": "生活",
+      "definitionEn": "They are the times when people are alive."
+    },
+    "seem": {
+      "word": "seem",
+      "pos": "v.",
+      "ipa": "/siːm/",
+      "meaningZh": "似乎",
+      "definitionEn": "It means to appear to be true."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tuː/",
+      "meaningZh": "到；向；为了",
+      "definitionEn": "It shows direction or purpose."
+    },
+    "share": {
+      "word": "share",
+      "pos": "v.",
+      "ipa": "/ʃɛər/",
+      "meaningZh": "分享；共用",
+      "definitionEn": "It means to give part to others."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "few": {
+      "word": "few",
+      "pos": "adj.",
+      "ipa": "/fjuː/",
+      "meaningZh": "很少的；几乎没有的",
+      "definitionEn": "It refers to a small number."
+    },
+    "simple": {
+      "word": "simple",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmpəl/",
+      "meaningZh": "简单的",
+      "definitionEn": "It means not hard."
+    },
+    "eating": {
+      "word": "eating",
+      "pos": "v.",
+      "ipa": "/ˈiːtɪŋ/",
+      "meaningZh": "吃",
+      "definitionEn": "It is the present participle of eat."
+    },
+    "habits": {
+      "word": "habits",
+      "pos": "n.",
+      "ipa": "/ˈhæbɪts/",
+      "meaningZh": "习惯",
+      "definitionEn": "They are things done regularly."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to other people or things."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/duː/",
+      "meaningZh": "做；干",
+      "definitionEn": "It means to perform an action."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑːt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "It makes a sentence negative."
+    },
+    "follow": {
+      "word": "follow",
+      "pos": "v.",
+      "ipa": "/ˈfɑːloʊ/",
+      "meaningZh": "跟随；遵循",
+      "definitionEn": "It means to go after or to obey."
+    },
+    "strict": {
+      "word": "strict",
+      "pos": "adj.",
+      "ipa": "/strɪkt/",
+      "meaningZh": "严格的",
+      "definitionEn": "It means demanding exact obedience."
+    },
+    "diets": {
+      "word": "diets",
+      "pos": "n.",
+      "ipa": "/ˈdaɪəts/",
+      "meaningZh": "饮食法；日常饮食",
+      "definitionEn": "They are ways of eating."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔːr/",
+      "meaningZh": "或",
+      "definitionEn": "It shows a choice."
+    },
+    "count": {
+      "word": "count",
+      "pos": "v.",
+      "ipa": "/kaʊnt/",
+      "meaningZh": "数；计数",
+      "definitionEn": "It means to find the number."
+    },
+    "every": {
+      "word": "every",
+      "pos": "adj.",
+      "ipa": "/ˈɛvri/",
+      "meaningZh": "每一个；所有的",
+      "definitionEn": "It means all of a group."
+    },
+    "calorie": {
+      "word": "calorie",
+      "pos": "n.",
+      "ipa": "/ˈkæləri/",
+      "meaningZh": "卡路里",
+      "definitionEn": "It is a unit of energy in food."
+    },
+    "instead": {
+      "word": "instead",
+      "pos": "adv.",
+      "ipa": "/ɪnˈstɛd/",
+      "meaningZh": "代替",
+      "definitionEn": "It means in place of something."
+    },
+    "eat": {
+      "word": "eat",
+      "pos": "v.",
+      "ipa": "/iːt/",
+      "meaningZh": "吃",
+      "definitionEn": "It means to take food into the mouth."
+    },
+    "wide": {
+      "word": "wide",
+      "pos": "adj.",
+      "ipa": "/waɪd/",
+      "meaningZh": "宽的；广泛的",
+      "definitionEn": "It means large from side to side."
+    },
+    "range": {
+      "word": "range",
+      "pos": "n.",
+      "ipa": "/reɪndʒ/",
+      "meaningZh": "范围；幅度",
+      "definitionEn": "It is the limits between two points."
+    },
+    "foods": {
+      "word": "foods",
+      "pos": "n.",
+      "ipa": "/fuːdz/",
+      "meaningZh": "食物",
+      "definitionEn": "They are things eaten."
+    },
+    "choose": {
+      "word": "choose",
+      "pos": "v.",
+      "ipa": "/tʃuːz/",
+      "meaningZh": "选择",
+      "definitionEn": "It means to pick one thing."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么",
+      "definitionEn": "It asks about a thing or an idea."
+    },
+    "grows": {
+      "word": "grows",
+      "pos": "v.",
+      "ipa": "/ɡroʊz/",
+      "meaningZh": "生长",
+      "definitionEn": "It is the third-person form of grow."
+    },
+    "nearby": {
+      "word": "nearby",
+      "pos": "adv.",
+      "ipa": "/ˈnɪərbaɪ/",
+      "meaningZh": "在附近",
+      "definitionEn": "It means not far away."
+    },
+    "walk": {
+      "word": "walk",
+      "pos": "v.",
+      "ipa": "/wɔːk/",
+      "meaningZh": "走；步行",
+      "definitionEn": "It means to move on foot."
+    },
+    "lot": {
+      "word": "lot",
+      "pos": "n.",
+      "ipa": "/lɑːt/",
+      "meaningZh": "许多；大量",
+      "definitionEn": "It means a large amount."
+    },
+    "each": {
+      "word": "each",
+      "pos": "pron.",
+      "ipa": "/iːtʃ/",
+      "meaningZh": "每个；各自",
+      "definitionEn": "It refers to every one of a group."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "天；日",
+      "definitionEn": "It is a period of 24 hours."
+    },
+    "these": {
+      "word": "these",
+      "pos": "pron.",
+      "ipa": "/ðiːz/",
+      "meaningZh": "这些",
+      "definitionEn": "It points to things near."
+    },
+    "look": {
+      "word": "look",
+      "pos": "v.",
+      "ipa": "/lʊk/",
+      "meaningZh": "看；看起来",
+      "definitionEn": "It means to use the eyes."
+    },
+    "plain": {
+      "word": "plain",
+      "pos": "adj.",
+      "ipa": "/pleɪn/",
+      "meaningZh": "简单的；朴素的",
+      "definitionEn": "It means not fancy."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "但是；然而",
+      "definitionEn": "It shows a contrast."
+    },
+    "doctors": {
+      "word": "doctors",
+      "pos": "n.",
+      "ipa": "/ˈdɑːktərz/",
+      "meaningZh": "医生",
+      "definitionEn": "They are people who treat the sick."
+    },
+    "say": {
+      "word": "say",
+      "pos": "v.",
+      "ipa": "/seɪ/",
+      "meaningZh": "说",
+      "definitionEn": "It means to speak words."
+    },
+    "may": {
+      "word": "may",
+      "pos": "aux.",
+      "ipa": "/meɪ/",
+      "meaningZh": "可能；可以",
+      "definitionEn": "It shows possibility or permission."
+    },
+    "matter": {
+      "word": "matter",
+      "pos": "v.",
+      "ipa": "/ˈmætər/",
+      "meaningZh": "要紧；有关系",
+      "definitionEn": "It means to be important."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔːr/",
+      "meaningZh": "更多地",
+      "definitionEn": "It shows a larger amount."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "比",
+      "definitionEn": "It is used in comparisons."
+    },
+    "any": {
+      "word": "any",
+      "pos": "pron.",
+      "ipa": "/ˈɛni/",
+      "meaningZh": "任何；一些",
+      "definitionEn": "It refers to one or more things."
+    },
+    "single": {
+      "word": "single",
+      "pos": "adj.",
+      "ipa": "/ˈsɪŋɡəl/",
+      "meaningZh": "单一的；单个的",
+      "definitionEn": "It means only one."
+    },
+    "food": {
+      "word": "food",
+      "pos": "n.",
+      "ipa": "/fuːd/",
+      "meaningZh": "食物；食品",
+      "definitionEn": "It is what people eat."
+    },
+    "villages": {
+      "word": "villages",
+      "pos": "n.",
+      "ipa": "/ˈvɪlɪdʒɪz/",
+      "meaningZh": "村庄",
+      "definitionEn": "They are small groups of houses."
+    },
+    "southern": {
+      "word": "southern",
+      "pos": "adj.",
+      "ipa": "/ˈsʌðərn/",
+      "meaningZh": "南部的",
+      "definitionEn": "It means in the south."
+    },
+    "italy": {
+      "word": "italy",
+      "pos": "n.",
+      "ipa": "/ˈɪtəli/",
+      "meaningZh": "意大利",
+      "definitionEn": "It is a country in Europe."
+    },
+    "for": {
+      "word": "for",
+      "pos": "conj.",
+      "ipa": "/fɔːr/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "example": {
+      "word": "example",
+      "pos": "n.",
+      "ipa": "/ɪɡˈzæmpəl/",
+      "meaningZh": "例子；榜样",
+      "definitionEn": "It is a case that shows a general rule."
+    },
+    "meals": {
+      "word": "meals",
+      "pos": "n.",
+      "ipa": "/miːlz/",
+      "meaningZh": "餐",
+      "definitionEn": "They are foods eaten at times."
+    },
+    "are": {
+      "word": "are",
+      "pos": "v.",
+      "ipa": "/ɑːr/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "built": {
+      "word": "built",
+      "pos": "v.",
+      "ipa": "/bɪlt/",
+      "meaningZh": "建造（过去式）",
+      "definitionEn": "It is the past form of build."
+    },
+    "around": {
+      "word": "around",
+      "pos": "adv.",
+      "ipa": "/əˈraʊnd/",
+      "meaningZh": "在周围",
+      "definitionEn": "It means in a circle."
+    },
+    "beans": {
+      "word": "beans",
+      "pos": "n.",
+      "ipa": "/biːnz/",
+      "meaningZh": "豆类",
+      "definitionEn": "They are seeds eaten as food."
+    },
+    "grains": {
+      "word": "grains",
+      "pos": "n.",
+      "ipa": "/ɡreɪnz/",
+      "meaningZh": "谷物",
+      "definitionEn": "They are seeds of plants like wheat."
+    },
+    "olive": {
+      "word": "olive",
+      "pos": "n.",
+      "ipa": "/ˈɑːlɪv/",
+      "meaningZh": "橄榄",
+      "definitionEn": "It is a small fruit used for oil."
+    },
+    "oil": {
+      "word": "oil",
+      "pos": "n.",
+      "ipa": "/ɔɪl/",
+      "meaningZh": "油",
+      "definitionEn": "It is a thick liquid used in cooking."
+    },
+    "fresh": {
+      "word": "fresh",
+      "pos": "adj.",
+      "ipa": "/frɛʃ/",
+      "meaningZh": "新鲜的",
+      "definitionEn": "It means newly made or gathered."
+    },
+    "vegetables": {
+      "word": "vegetables",
+      "pos": "n.",
+      "ipa": "/ˈvɛdʒtəbəlz/",
+      "meaningZh": "蔬菜",
+      "definitionEn": "They are plants eaten as food."
+    },
+    "fish": {
+      "word": "fish",
+      "pos": "n.",
+      "ipa": "/fɪʃ/",
+      "meaningZh": "鱼",
+      "definitionEn": "It is an animal living in water."
+    },
+    "appears": {
+      "word": "appears",
+      "pos": "v.",
+      "ipa": "/əˈpɪərz/",
+      "meaningZh": "出现",
+      "definitionEn": "It is the third-person form of appear."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔːfən/",
+      "meaningZh": "经常",
+      "definitionEn": "It means many times."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It shows a contrast."
+    },
+    "meat": {
+      "word": "meat",
+      "pos": "n.",
+      "ipa": "/miːt/",
+      "meaningZh": "肉",
+      "definitionEn": "It is animal flesh eaten as food."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "saved": {
+      "word": "saved",
+      "pos": "v.",
+      "ipa": "/seɪvd/",
+      "meaningZh": "节省（过去式）",
+      "definitionEn": "It is the past form of save."
+    },
+    "special": {
+      "word": "special",
+      "pos": "adj.",
+      "ipa": "/ˈspɛʃəl/",
+      "meaningZh": "特别的；专门的",
+      "definitionEn": "It means different from usual."
+    },
+    "days": {
+      "word": "days",
+      "pos": "n.",
+      "ipa": "/deɪz/",
+      "meaningZh": "天",
+      "definitionEn": "They are periods of 24 hours."
+    },
+    "slowly": {
+      "word": "slowly",
+      "pos": "adv.",
+      "ipa": "/ˈsloʊli/",
+      "meaningZh": "缓慢地",
+      "definitionEn": "It means in a slow way."
+    },
+    "talk": {
+      "word": "talk",
+      "pos": "v.",
+      "ipa": "/tɔːk/",
+      "meaningZh": "谈话；说话",
+      "definitionEn": "It means to speak to someone."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "和；用；带有",
+      "definitionEn": "It shows togetherness or a tool."
+    },
+    "family": {
+      "word": "family",
+      "pos": "n.",
+      "ipa": "/ˈfæməli/",
+      "meaningZh": "家庭；家人",
+      "definitionEn": "It is a group of related people."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在；向；以",
+      "definitionEn": "It shows a place, a time or a rate."
+    },
+    "table": {
+      "word": "table",
+      "pos": "n.",
+      "ipa": "/ˈteɪbəl/",
+      "meaningZh": "桌子；表格",
+      "definitionEn": "It is a flat surface or a list."
+    },
+    "stop": {
+      "word": "stop",
+      "pos": "v.",
+      "ipa": "/stɑːp/",
+      "meaningZh": "停止",
+      "definitionEn": "It means to come to a halt."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It shows a time."
+    },
+    "feel": {
+      "word": "feel",
+      "pos": "v.",
+      "ipa": "/fiːl/",
+      "meaningZh": "感觉；觉得",
+      "definitionEn": "It means to sense something."
+    },
+    "full": {
+      "word": "full",
+      "pos": "adj.",
+      "ipa": "/fʊl/",
+      "meaningZh": "满的；充满的",
+      "definitionEn": "It means holding as much as possible."
+    },
+    "researchers": {
+      "word": "researchers",
+      "pos": "n.",
+      "ipa": "/rɪˈsɜːrtʃərz/",
+      "meaningZh": "研究者",
+      "definitionEn": "They are people who do research."
+    },
+    "studied": {
+      "word": "studied",
+      "pos": "v.",
+      "ipa": "/ˈstʌdid/",
+      "meaningZh": "研究（过去式）",
+      "definitionEn": "It is the past form of study."
+    },
+    "found": {
+      "word": "found",
+      "pos": "v.",
+      "ipa": "/faʊnd/",
+      "meaningZh": "发现（过去式）",
+      "definitionEn": "It is the past form of find."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个",
+      "definitionEn": "It points to something farther away."
+    },
+    "heart": {
+      "word": "heart",
+      "pos": "n.",
+      "ipa": "/hɑːrt/",
+      "meaningZh": "心脏；心",
+      "definitionEn": "It is the organ that pumps blood."
+    },
+    "disease": {
+      "word": "disease",
+      "pos": "n.",
+      "ipa": "/dɪˈziːz/",
+      "meaningZh": "疾病",
+      "definitionEn": "It is an illness."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It is the past form of be."
+    },
+    "far": {
+      "word": "far",
+      "pos": "adj.",
+      "ipa": "/fɑːr/",
+      "meaningZh": "远的",
+      "definitionEn": "It means a long distance away."
+    },
+    "less": {
+      "word": "less",
+      "pos": "adv.",
+      "ipa": "/lɛs/",
+      "meaningZh": "更少地",
+      "definitionEn": "It shows a smaller amount."
+    },
+    "common": {
+      "word": "common",
+      "pos": "adj.",
+      "ipa": "/ˈkɑːmən/",
+      "meaningZh": "常见的；普通的",
+      "definitionEn": "It means usual or shared."
+    },
+    "there": {
+      "word": "there",
+      "pos": "adv.",
+      "ipa": "/ðɛər/",
+      "meaningZh": "那里",
+      "definitionEn": "It points to that place."
+    },
+    "places": {
+      "word": "places",
+      "pos": "n.",
+      "ipa": "/ˈpleɪsɪz/",
+      "meaningZh": "地方",
+      "definitionEn": "They are spots or areas."
+    },
+    "where": {
+      "word": "where",
+      "pos": "conj.",
+      "ipa": "/wɛər/",
+      "meaningZh": "在……地方",
+      "definitionEn": "It shows a place."
+    },
+    "ate": {
+      "word": "ate",
+      "pos": "v.",
+      "ipa": "/eɪt/",
+      "meaningZh": "吃（过去式）",
+      "definitionEn": "It is the past form of eat."
+    },
+    "fast": {
+      "word": "fast",
+      "pos": "adj.",
+      "ipa": "/fæst/",
+      "meaningZh": "快的",
+      "definitionEn": "It means moving at speed."
+    },
+    "similar": {
+      "word": "similar",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmələr/",
+      "meaningZh": "相似的",
+      "definitionEn": "It means almost the same."
+    },
+    "pattern": {
+      "word": "pattern",
+      "pos": "n.",
+      "ipa": "/ˈpætərn/",
+      "meaningZh": "模式；规律",
+      "definitionEn": "It is a repeated way of doing things."
+    },
+    "shows": {
+      "word": "shows",
+      "pos": "v.",
+      "ipa": "/ʃoʊz/",
+      "meaningZh": "显示",
+      "definitionEn": "It is the third-person form of show."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "向上",
+      "definitionEn": "It means to a higher place."
+    },
+    "japan": {
+      "word": "japan",
+      "pos": "n.",
+      "ipa": "/dʒəˈpæn/",
+      "meaningZh": "日本",
+      "definitionEn": "It is a country in East Asia."
+    },
+    "island": {
+      "word": "island",
+      "pos": "n.",
+      "ipa": "/ˈaɪlənd/",
+      "meaningZh": "岛",
+      "definitionEn": "It is land with water all around."
+    },
+    "okinawa": {
+      "word": "okinawa",
+      "pos": "n.",
+      "ipa": "/ˌoʊkɪˈnɑːwə/",
+      "meaningZh": "冲绳",
+      "definitionEn": "It is an island in Japan."
+    },
+    "known": {
+      "word": "known",
+      "pos": "v.",
+      "ipa": "/noʊn/",
+      "meaningZh": "知道（过去分词）",
+      "definitionEn": "It is the past participle of know."
+    },
+    "its": {
+      "word": "its",
+      "pos": "pron.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "It shows that something belongs to a thing."
+    },
+    "large": {
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑːrdʒ/",
+      "meaningZh": "大的；大量的",
+      "definitionEn": "It means great in size."
+    },
+    "number": {
+      "word": "number",
+      "pos": "n.",
+      "ipa": "/ˈnʌmbər/",
+      "meaningZh": "数字；数量",
+      "definitionEn": "It is a count of things."
+    },
+    "over": {
+      "word": "over",
+      "pos": "adv.",
+      "ipa": "/ˈoʊvər/",
+      "meaningZh": "结束；越过",
+      "definitionEn": "It means finished or across."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It refers to a single person or thing."
+    },
+    "hundred": {
+      "word": "hundred",
+      "pos": "n.",
+      "ipa": "/ˈhʌndrəd/",
+      "meaningZh": "一百",
+      "definitionEn": "It is the number 100."
+    },
+    "years": {
+      "word": "years",
+      "pos": "n.",
+      "ipa": "/jɪərz/",
+      "meaningZh": "年",
+      "definitionEn": "They are periods of twelve months."
+    },
+    "old": {
+      "word": "old",
+      "pos": "adj.",
+      "ipa": "/oʊld/",
+      "meaningZh": "老的；旧的",
+      "definitionEn": "It means not young or not new."
+    },
+    "their": {
+      "word": "their",
+      "pos": "pron.",
+      "ipa": "/ðɛər/",
+      "meaningZh": "他们的；它们的",
+      "definitionEn": "It shows that something belongs to them."
+    },
+    "include": {
+      "word": "include",
+      "pos": "v.",
+      "ipa": "/ɪnˈkluːd/",
+      "meaningZh": "包括；包含",
+      "definitionEn": "It means to have something as a part."
+    },
+    "sweet": {
+      "word": "sweet",
+      "pos": "adj.",
+      "ipa": "/swiːt/",
+      "meaningZh": "甜的；甘薯的",
+      "definitionEn": "It means tasting like sugar."
+    },
+    "potatoes": {
+      "word": "potatoes",
+      "pos": "n.",
+      "ipa": "/pəˈteɪtoʊz/",
+      "meaningZh": "土豆；薯类",
+      "definitionEn": "They are round vegetables grown underground."
+    },
+    "green": {
+      "word": "green",
+      "pos": "adj.",
+      "ipa": "/ɡriːn/",
+      "meaningZh": "绿色的",
+      "definitionEn": "It means the color of grass."
+    },
+    "tofu": {
+      "word": "tofu",
+      "pos": "n.",
+      "ipa": "/ˈtoʊfuː/",
+      "meaningZh": "豆腐",
+      "definitionEn": "It is food made from soybeans."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔːl/",
+      "meaningZh": "小的",
+      "definitionEn": "It means little in size."
+    },
+    "amounts": {
+      "word": "amounts",
+      "pos": "n.",
+      "ipa": "/əˈmaʊnts/",
+      "meaningZh": "数量；金额",
+      "definitionEn": "They are how much of things there are."
+    },
+    "until": {
+      "word": "until",
+      "pos": "conj.",
+      "ipa": "/ʌnˈtɪl/",
+      "meaningZh": "直到……为止",
+      "definitionEn": "It shows a time limit."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "It means nearly."
+    },
+    "eighty": {
+      "word": "eighty",
+      "pos": "n.",
+      "ipa": "/ˈeɪti/",
+      "meaningZh": "八十",
+      "definitionEn": "It is the number 80."
+    },
+    "percent": {
+      "word": "percent",
+      "pos": "n.",
+      "ipa": "/pərˈsɛnt/",
+      "meaningZh": "百分比",
+      "definitionEn": "It is a part in a hundred."
+    },
+    "habit": {
+      "word": "habit",
+      "pos": "n.",
+      "ipa": "/ˈhæbɪt/",
+      "meaningZh": "习惯",
+      "definitionEn": "It is something done regularly."
+    },
+    "call": {
+      "word": "call",
+      "pos": "v.",
+      "ipa": "/kɔːl/",
+      "meaningZh": "打电话；称呼",
+      "definitionEn": "It means to phone or to name."
+    },
+    "hara": {
+      "word": "hara",
+      "pos": "n.",
+      "ipa": "/ˈhɑːrə/",
+      "meaningZh": "腹（日语词）",
+      "definitionEn": "It is a Japanese word meaning belly."
+    },
+    "hachi": {
+      "word": "hachi",
+      "pos": "n.",
+      "ipa": "/ˈhɑːtʃi/",
+      "meaningZh": "八（日语词）",
+      "definitionEn": "It is a Japanese word meaning eight."
+    },
+    "bu": {
+      "word": "bu",
+      "pos": "n.",
+      "ipa": "/buː/",
+      "meaningZh": "分（日语词）",
+      "definitionEn": "It is a Japanese word meaning part."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔːlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds information."
+    },
+    "grow": {
+      "word": "grow",
+      "pos": "v.",
+      "ipa": "/ɡroʊ/",
+      "meaningZh": "生长；增长",
+      "definitionEn": "It means to become larger."
+    },
+    "much": {
+      "word": "much",
+      "pos": "adj.",
+      "ipa": "/mʌtʃ/",
+      "meaningZh": "许多的；大量的",
+      "definitionEn": "It refers to a large amount."
+    },
+    "own": {
+      "word": "own",
+      "pos": "adj.",
+      "ipa": "/oʊn/",
+      "meaningZh": "自己的",
+      "definitionEn": "It shows that something belongs to someone."
+    },
+    "gardens": {
+      "word": "gardens",
+      "pos": "n.",
+      "ipa": "/ˈɡɑːrdənz/",
+      "meaningZh": "花园；菜园",
+      "definitionEn": "They are pieces of land for plants."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪一个；哪个",
+      "definitionEn": "It asks about or refers to a thing."
+    },
+    "keeps": {
+      "word": "keeps",
+      "pos": "v.",
+      "ipa": "/kiːps/",
+      "meaningZh": "保持",
+      "definitionEn": "It is the third-person form of keep."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "active": {
+      "word": "active",
+      "pos": "adj.",
+      "ipa": "/ˈæktɪv/",
+      "meaningZh": "活跃的；积极的",
+      "definitionEn": "It means doing things with energy."
+    },
+    "well": {
+      "word": "well",
+      "pos": "adv.",
+      "ipa": "/wɛl/",
+      "meaningZh": "好地",
+      "definitionEn": "It means in a good way."
+    },
+    "into": {
+      "word": "into",
+      "pos": "prep.",
+      "ipa": "/ˈɪntuː/",
+      "meaningZh": "进入；成为",
+      "definitionEn": "It shows movement to the inside."
+    },
+    "age": {
+      "word": "age",
+      "pos": "n.",
+      "ipa": "/eɪdʒ/",
+      "meaningZh": "年龄；时代",
+      "definitionEn": "It is how old someone is."
+    },
+    "neighbors": {
+      "word": "neighbors",
+      "pos": "n.",
+      "ipa": "/ˈneɪbərz/",
+      "meaningZh": "邻居",
+      "definitionEn": "They are people living near you."
+    },
+    "friends": {
+      "word": "friends",
+      "pos": "n.",
+      "ipa": "/frɛndz/",
+      "meaningZh": "朋友",
+      "definitionEn": "They are people you like and trust."
+    },
+    "so": {
+      "word": "so",
+      "pos": "conj.",
+      "ipa": "/soʊ/",
+      "meaningZh": "所以",
+      "definitionEn": "It shows a result."
+    },
+    "social": {
+      "word": "social",
+      "pos": "adj.",
+      "ipa": "/ˈsoʊʃəl/",
+      "meaningZh": "社会的；社交的",
+      "definitionEn": "It relates to people living together."
+    },
+    "event": {
+      "word": "event",
+      "pos": "n.",
+      "ipa": "/ɪˈvɛnt/",
+      "meaningZh": "事件；活动",
+      "definitionEn": "It is something that happens."
+    },
+    "scientists": {
+      "word": "scientists",
+      "pos": "n.",
+      "ipa": "/ˈsaɪəntɪsts/",
+      "meaningZh": "科学家",
+      "definitionEn": "They are people who study science."
+    },
+    "warn": {
+      "word": "warn",
+      "pos": "v.",
+      "ipa": "/wɔːrn/",
+      "meaningZh": "提醒；警告",
+      "definitionEn": "It means to tell of a danger."
+    },
+    "no": {
+      "word": "no",
+      "pos": "adj.",
+      "ipa": "/noʊ/",
+      "meaningZh": "没有；不",
+      "definitionEn": "It means not any."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能；可以",
+      "definitionEn": "It shows ability or permission."
+    },
+    "explain": {
+      "word": "explain",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪn/",
+      "meaningZh": "解释；说明",
+      "definitionEn": "It means to make something clear."
+    },
+    "such": {
+      "word": "such",
+      "pos": "adv.",
+      "ipa": "/sʌtʃ/",
+      "meaningZh": "如此；这么",
+      "definitionEn": "It shows a degree."
+    },
+    "real": {
+      "word": "real",
+      "pos": "adj.",
+      "ipa": "/ˈriːəl/",
+      "meaningZh": "真实的；真正的",
+      "definitionEn": "It means actually existing."
+    },
+    "lesson": {
+      "word": "lesson",
+      "pos": "n.",
+      "ipa": "/ˈlɛsən/",
+      "meaningZh": "教训；启示；课程",
+      "definitionEn": "It is something learned."
+    },
+    "whole": {
+      "word": "whole",
+      "pos": "adj.",
+      "ipa": "/hoʊl/",
+      "meaningZh": "整个的；全部的",
+      "definitionEn": "It means all of something."
+    },
+    "varied": {
+      "word": "varied",
+      "pos": "adj.",
+      "ipa": "/ˈvɛərid/",
+      "meaningZh": "多样的",
+      "definitionEn": "It means of many different kinds."
+    },
+    "local": {
+      "word": "local",
+      "pos": "adj.",
+      "ipa": "/ˈloʊkəl/",
+      "meaningZh": "当地的；地方的",
+      "definitionEn": "It relates to a nearby area."
+    },
+    "produce": {
+      "word": "produce",
+      "pos": "v.",
+      "ipa": "/prəˈduːs/",
+      "meaningZh": "生产；产生",
+      "definitionEn": "It means to make or to cause."
+    },
+    "modest": {
+      "word": "modest",
+      "pos": "adj.",
+      "ipa": "/ˈmɑːdɪst/",
+      "meaningZh": "适度的；不大的",
+      "definitionEn": "It means not too large."
+    },
+    "portions": {
+      "word": "portions",
+      "pos": "n.",
+      "ipa": "/ˈpɔːrʃənz/",
+      "meaningZh": "分量；份",
+      "definitionEn": "They are amounts served."
+    },
+    "daily": {
+      "word": "daily",
+      "pos": "adj.",
+      "ipa": "/ˈdeɪli/",
+      "meaningZh": "每天的；日常的",
+      "definitionEn": "It means happening every day."
+    },
+    "movement": {
+      "word": "movement",
+      "pos": "n.",
+      "ipa": "/ˈmuːvmənt/",
+      "meaningZh": "运动；活动",
+      "definitionEn": "It is the act of moving."
+    },
+    "diet": {
+      "word": "diet",
+      "pos": "n.",
+      "ipa": "/ˈdaɪət/",
+      "meaningZh": "饮食；日常饮食",
+      "definitionEn": "It is the food a person usually eats."
+    },
+    "list": {
+      "word": "list",
+      "pos": "n.",
+      "ipa": "/lɪst/",
+      "meaningZh": "清单；列表",
+      "definitionEn": "It is a set of names written down."
+    },
+    "rules": {
+      "word": "rules",
+      "pos": "n.",
+      "ipa": "/ruːlz/",
+      "meaningZh": "规则",
+      "definitionEn": "They are guides for behavior."
+    },
+    "obey": {
+      "word": "obey",
+      "pos": "v.",
+      "ipa": "/oʊˈbeɪ/",
+      "meaningZh": "遵守；服从",
+      "definitionEn": "It means to follow rules."
+    },
+    "weeks": {
+      "word": "weeks",
+      "pos": "n.",
+      "ipa": "/wiːks/",
+      "meaningZh": "周",
+      "definitionEn": "They are periods of seven days."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "It refers to a thing or an idea."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "方式；方法；道路",
+      "definitionEn": "It is how something is done."
+    },
+    "life": {
+      "word": "life",
+      "pos": "n.",
+      "ipa": "/laɪf/",
+      "meaningZh": "生活；生命",
+      "definitionEn": "It is the time when you are alive."
+    },
+    "fits": {
+      "word": "fits",
+      "pos": "v.",
+      "ipa": "/fɪts/",
+      "meaningZh": "适合；符合",
+      "definitionEn": "It is the third-person form of fit."
+    },
+    "place": {
+      "word": "place",
+      "pos": "v.",
+      "ipa": "/pleɪs/",
+      "meaningZh": "放置；安排",
+      "definitionEn": "It means to put something somewhere."
+    },
+    "works": {
+      "word": "works",
+      "pos": "v.",
+      "ipa": "/wɜːrks/",
+      "meaningZh": "工作",
+      "definitionEn": "It is the third-person form of work."
+    },
+    "best": {
+      "word": "best",
+      "pos": "adj.",
+      "ipa": "/bɛst/",
+      "meaningZh": "最好的",
+      "definitionEn": "It means the most good."
+    },
+    "shared": {
+      "word": "shared",
+      "pos": "v.",
+      "ipa": "/ʃɛərd/",
+      "meaningZh": "分享（过去式）",
+      "definitionEn": "It is the past form of share."
+    },
+    "others": {
+      "word": "others",
+      "pos": "pron.",
+      "ipa": "/ˈʌðərz/",
+      "meaningZh": "其他人；其他东西",
+      "definitionEn": "It refers to different people or things."
+    },
+    "even": {
+      "word": "even",
+      "pos": "conj.",
+      "ipa": "/ˈiːvən/",
+      "meaningZh": "即使",
+      "definitionEn": "It adds a surprising condition."
+    },
+    "changes": {
+      "word": "changes",
+      "pos": "v.",
+      "ipa": "/ˈtʃeɪndʒɪz/",
+      "meaningZh": "改变",
+      "definitionEn": "It is the third-person form of change."
+    },
+    "help": {
+      "word": "help",
+      "pos": "v.",
+      "ipa": "/hɛlp/",
+      "meaningZh": "帮助",
+      "definitionEn": "It means to make something easier."
+    },
+    "after": {
+      "word": "after",
+      "pos": "conj.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "It shows a later time."
+    },
+    "dinner": {
+      "word": "dinner",
+      "pos": "n.",
+      "ipa": "/ˈdɪnər/",
+      "meaningZh": "晚餐",
+      "definitionEn": "It is the main evening meal."
+    },
+    "vegetable": {
+      "word": "vegetable",
+      "pos": "n.",
+      "ipa": "/ˈvɛdʒtəbəl/",
+      "meaningZh": "蔬菜",
+      "definitionEn": "It is a plant eaten as food."
+    },
+    "on": {
+      "word": "on",
+      "pos": "adv.",
+      "ipa": "/ɑːn/",
+      "meaningZh": "继续；开着",
+      "definitionEn": "It means continuing."
+    },
+    "plate": {
+      "word": "plate",
+      "pos": "n.",
+      "ipa": "/pleɪt/",
+      "meaningZh": "盘子；板块",
+      "definitionEn": "It is a flat dish."
+    },
+    "little": {
+      "word": "little",
+      "pos": "adj.",
+      "ipa": "/ˈlɪtəl/",
+      "meaningZh": "很少的；小的",
+      "definitionEn": "It refers to a small amount."
+    },
+    "salt": {
+      "word": "salt",
+      "pos": "n.",
+      "ipa": "/sɔːlt/",
+      "meaningZh": "盐",
+      "definitionEn": "It is a white mineral for food."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "根据文章，意大利南部村庄的人们有什么饮食特点？",
+      "options": [
+        "他们每天吃大量肉类和快餐。",
+        "他们以豆类、谷物、橄榄油和新鲜蔬菜为主食，肉只在特殊日子吃。",
+        "他们严格计算每一餐的卡路里。",
+        "他们只吃鱼，从不吃蔬菜。"
+      ],
+      "answer": 1,
+      "explanation": "第二段写道，当地饭菜以豆类、谷物、橄榄油和新鲜蔬菜为主，鱼经常出现，但肉只留到特殊的日子吃，因此 B 正确。"
+    },
+    {
+      "prompt": "冲绳人的“腹八分”习惯指的是什么？",
+      "options": [
+        "每餐只吃八种食物。",
+        "每天只吃八顿饭。",
+        "吃到大约八分饱就停下来。",
+        "八十岁以后才开始注意饮食。"
+      ],
+      "answer": 2,
+      "explanation": "第三段写道，他们吃到大约八成饱（about eighty percent full）就停下，这种习惯叫 hara hachi bu，因此 C 正确。"
+    },
+    {
+      "prompt": "文章的主旨是什么？",
+      "options": [
+        "长寿的关键在于找到一种神奇的食物。",
+        "健康饮食的核心是整体生活方式：食物多样、本地新鲜、量适度、每天运动。",
+        "严格节食几周就能获得长期健康。",
+        "只有住在意大利或日本才能健康长寿。"
+      ],
+      "answer": 1,
+      "explanation": "最后一段总结说，真正的启示是整体模式——多样的食物、新鲜的本地农产品、适度的分量和每天的运动，健康饮食是一种生活方式，因此 B 正确。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "habit",
+      "pos": "n.",
+      "meaningZh": "习惯",
+      "exampleEn": "Reading before bed is a good habit for many people."
+    },
+    {
+      "word": "varied",
+      "pos": "adj.",
+      "meaningZh": "多样的；各种各样的",
+      "exampleEn": "A varied diet gives the body many different nutrients."
+    },
+    {
+      "word": "local",
+      "pos": "adj.",
+      "meaningZh": "当地的；本地的",
+      "exampleEn": "The market sells local fruit from farms near the town."
+    },
+    {
+      "word": "portion",
+      "pos": "n.",
+      "meaningZh": "一份；分量",
+      "exampleEn": "She asked for a small portion of rice at lunch."
+    },
+    {
+      "word": "modest",
+      "pos": "adj.",
+      "meaningZh": "适度的；不大的",
+      "exampleEn": "He made a modest start by saving a little money each week."
+    },
+    {
+      "word": "pattern",
+      "pos": "n.",
+      "meaningZh": "模式；规律",
+      "exampleEn": "The study found a clear pattern in how people sleep."
+    },
+    {
+      "word": "produce",
+      "pos": "n.",
+      "meaningZh": "农产品",
+      "exampleEn": "Fresh produce from the garden tastes better than store food."
+    },
+    {
+      "word": "obey",
+      "pos": "v.",
+      "meaningZh": "遵守；服从",
+      "exampleEn": "Drivers must obey the traffic rules on the road."
+    },
+    {
+      "word": "explain",
+      "pos": "v.",
+      "meaningZh": "解释；说明",
+      "exampleEn": "The teacher used a simple story to explain the idea."
+    },
+    {
+      "word": "common",
+      "pos": "adj.",
+      "meaningZh": "常见的；普通的",
+      "exampleEn": "It is common for students to feel nervous before an exam."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 2022年12月 Section C Passage 1 改编"
+  }
+}

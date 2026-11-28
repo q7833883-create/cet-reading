@@ -1,0 +1,1336 @@
+{
+  "id": "cet4-202312-p2",
+  "level": "CET-4",
+  "collection": "papers",
+  "day": null,
+  "session": "2023-12",
+  "passage": 2,
+  "type": "真题改编",
+  "title": "Why Women Pay Less for Business Flights",
+  "topic": "经济",
+  "bodyEn": [
+    "When men and women fly for business in the same cabin on the same route, women pay less on average. A large study of company travel records found that female employees paid about 18 dollars less per ticket than their male colleagues. The study covered thousands of trips made by workers at large firms over several years. The gap is small, but it is steady, and it has puzzled researchers for years. Why would the same seat cost a different price?",
+    "The main answer is timing. The study found that women booked their flights about 1.8 days earlier than men on average. Airline prices rise as the travel date comes near, so an earlier booking usually means a cheaper ticket. Booking early explains most of the gap: careful planners pay less, and women in the study planned further ahead.",
+    "Yet timing does not explain everything. Even after the researchers accounted for how early each ticket was booked, a small difference remained. To explain the rest, they turned to an idea from psychology called negative reciprocity. The idea is simple: when a person feels they have been treated unfairly, they may answer with a small act that costs the other side something.",
+    "In the case of air travel, the researchers argue, women may feel that the market has long favored men, from higher pay to better seats in meetings. Booking a cheaper ticket, or choosing a less costly flight, can be a quiet way to push back. The researchers stress that this is only a possible explanation, not a proven fact. Still, the study shows how small habits, like booking a day or two earlier, can add up to real money over a year of travel. Over a full year, the small savings on each ticket can reach hundreds of dollars, which is real money for any traveler."
+  ],
+  "translationZh": [
+    "当男女同乘同一航线的同一舱位出差时，女性平均付的钱更少。一项针对公司差旅记录的大型研究发现，女性员工每张机票比男同事平均少付约 18 美元。这项研究涵盖了大公司员工在几年内进行的数千次旅行。差距不大，但很稳定，多年来一直让研究人员困惑。为什么同一个座位价格会不同？",
+    "主要答案是时间。研究发现，女性平均比男性大约提前 1.8 天预订机票。机票价格随着出行日期临近而上涨，所以提前预订通常意味着更便宜的票。提前预订解释了大部分差距：细心规划的人付得更少，而研究中的女性规划得更靠前。",
+    "然而，时间并不能解释一切。即使研究人员考虑了每张票的预订早晚，仍剩下一个小的差异。为了解释剩余部分，他们转向心理学中一个叫“消极互惠”的概念。这个概念很简单：当一个人觉得自己受到不公平对待时，可能会用一个让对方付出一点代价的小举动来回应。",
+    "就航空旅行而言，研究人员认为，女性可能觉得市场长期以来偏袒男性，从更高的薪酬到会议上更好的座位。预订更便宜的机票，或选择成本更低的航班，可能是悄悄回击的一种方式。研究人员强调，这只是一种可能的解释，并非已被证实的事实。不过，这项研究表明，像提前一两天预订这样的小习惯，在一年的旅行中累积起来会变成实实在在的钱。在整整一年里，每张票上省下的小钱可以累积到几百美元，对任何旅行者来说都是实实在在的钱。"
+  ],
+  "glossary": {
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It shows a time."
+    },
+    "men": {
+      "word": "men",
+      "pos": "n.",
+      "ipa": "/mɛn/",
+      "meaningZh": "男人们",
+      "definitionEn": "They are adult males."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和",
+      "definitionEn": "It joins words or ideas."
+    },
+    "women": {
+      "word": "women",
+      "pos": "n.",
+      "ipa": "/ˈwɪmɪn/",
+      "meaningZh": "女人们",
+      "definitionEn": "They are adult females."
+    },
+    "fly": {
+      "word": "fly",
+      "pos": "v.",
+      "ipa": "/flaɪ/",
+      "meaningZh": "乘飞机；飞",
+      "definitionEn": "It means to travel by air."
+    },
+    "for": {
+      "word": "for",
+      "pos": "conj.",
+      "ipa": "/fɔːr/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "business": {
+      "word": "business",
+      "pos": "n.",
+      "ipa": "/ˈbɪznəs/",
+      "meaningZh": "商业；生意",
+      "definitionEn": "It is the activity of buying and selling."
+    },
+    "in": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进来；在内",
+      "definitionEn": "It means inside."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的；同样的",
+      "definitionEn": "It means not different."
+    },
+    "cabin": {
+      "word": "cabin",
+      "pos": "n.",
+      "ipa": "/ˈkæbɪn/",
+      "meaningZh": "客舱；小屋",
+      "definitionEn": "It is the inside of a plane."
+    },
+    "on": {
+      "word": "on",
+      "pos": "adv.",
+      "ipa": "/ɑːn/",
+      "meaningZh": "继续；开着",
+      "definitionEn": "It means continuing."
+    },
+    "route": {
+      "word": "route",
+      "pos": "n.",
+      "ipa": "/ruːt/",
+      "meaningZh": "路线；航线",
+      "definitionEn": "It is the way taken."
+    },
+    "pay": {
+      "word": "pay",
+      "pos": "v.",
+      "ipa": "/peɪ/",
+      "meaningZh": "支付；付出",
+      "definitionEn": "It means to give money for something."
+    },
+    "less": {
+      "word": "less",
+      "pos": "adv.",
+      "ipa": "/lɛs/",
+      "meaningZh": "更少地",
+      "definitionEn": "It shows a smaller amount."
+    },
+    "average": {
+      "word": "average",
+      "pos": "adj.",
+      "ipa": "/ˈævrɪdʒ/",
+      "meaningZh": "平均的",
+      "definitionEn": "It means usual or middle."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "large": {
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑːrdʒ/",
+      "meaningZh": "大的；大量的",
+      "definitionEn": "It means great in size."
+    },
+    "study": {
+      "word": "study",
+      "pos": "n.",
+      "ipa": "/ˈstʌdi/",
+      "meaningZh": "研究；学习",
+      "definitionEn": "It is careful work to learn."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "的；关于",
+      "definitionEn": "It shows a relation between things."
+    },
+    "company": {
+      "word": "company",
+      "pos": "n.",
+      "ipa": "/ˈkʌmpəni/",
+      "meaningZh": "公司",
+      "definitionEn": "It is a business organization."
+    },
+    "travel": {
+      "word": "travel",
+      "pos": "n.",
+      "ipa": "/ˈtrævəl/",
+      "meaningZh": "旅行",
+      "definitionEn": "It is going to places."
+    },
+    "records": {
+      "word": "records",
+      "pos": "n.",
+      "ipa": "/ˈrɛkərdz/",
+      "meaningZh": "记录",
+      "definitionEn": "They are written facts."
+    },
+    "found": {
+      "word": "found",
+      "pos": "v.",
+      "ipa": "/faʊnd/",
+      "meaningZh": "发现（过去式）",
+      "definitionEn": "It is the past form of find."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个",
+      "definitionEn": "It points to something farther away."
+    },
+    "female": {
+      "word": "female",
+      "pos": "adj.",
+      "ipa": "/ˈfiːmeɪl/",
+      "meaningZh": "女性的",
+      "definitionEn": "It relates to women."
+    },
+    "employees": {
+      "word": "employees",
+      "pos": "n.",
+      "ipa": "/ɪmˈplɔɪiːz/",
+      "meaningZh": "雇员",
+      "definitionEn": "They are people who work for pay."
+    },
+    "paid": {
+      "word": "paid",
+      "pos": "v.",
+      "ipa": "/peɪd/",
+      "meaningZh": "支付（过去式）",
+      "definitionEn": "It is the past form of pay."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "It means nearly."
+    },
+    "dollars": {
+      "word": "dollars",
+      "pos": "n.",
+      "ipa": "/ˈdɑːlərz/",
+      "meaningZh": "美元",
+      "definitionEn": "They are units of money."
+    },
+    "per": {
+      "word": "per",
+      "pos": "prep.",
+      "ipa": "/pɜːr/",
+      "meaningZh": "每",
+      "definitionEn": "It means for each unit."
+    },
+    "ticket": {
+      "word": "ticket",
+      "pos": "n.",
+      "ipa": "/ˈtɪkɪt/",
+      "meaningZh": "票；机票",
+      "definitionEn": "It is a paper allowing travel."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "比",
+      "definitionEn": "It is used in comparisons."
+    },
+    "their": {
+      "word": "their",
+      "pos": "pron.",
+      "ipa": "/ðɛər/",
+      "meaningZh": "他们的；它们的",
+      "definitionEn": "It shows that something belongs to them."
+    },
+    "male": {
+      "word": "male",
+      "pos": "adj.",
+      "ipa": "/meɪl/",
+      "meaningZh": "男性的",
+      "definitionEn": "It relates to men."
+    },
+    "colleagues": {
+      "word": "colleagues",
+      "pos": "n.",
+      "ipa": "/ˈkɑːliːɡz/",
+      "meaningZh": "同事",
+      "definitionEn": "They are people working together."
+    },
+    "covered": {
+      "word": "covered",
+      "pos": "v.",
+      "ipa": "/ˈkʌvərd/",
+      "meaningZh": "涵盖（过去式）",
+      "definitionEn": "It is the past form of cover."
+    },
+    "thousands": {
+      "word": "thousands",
+      "pos": "n.",
+      "ipa": "/ˈθaʊzəndz/",
+      "meaningZh": "数千",
+      "definitionEn": "It means several thousand."
+    },
+    "trips": {
+      "word": "trips",
+      "pos": "n.",
+      "ipa": "/trɪps/",
+      "meaningZh": "旅行",
+      "definitionEn": "They are journeys."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "做（过去式）",
+      "definitionEn": "It is the past form of make."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "由；被；通过",
+      "definitionEn": "It shows the doer or a method."
+    },
+    "workers": {
+      "word": "workers",
+      "pos": "n.",
+      "ipa": "/ˈwɜːrkərz/",
+      "meaningZh": "工人",
+      "definitionEn": "They are people who work."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在；向；以",
+      "definitionEn": "It shows a place, a time or a rate."
+    },
+    "firms": {
+      "word": "firms",
+      "pos": "n.",
+      "ipa": "/fɜːrmz/",
+      "meaningZh": "公司；企业",
+      "definitionEn": "They are business organizations."
+    },
+    "over": {
+      "word": "over",
+      "pos": "adv.",
+      "ipa": "/ˈoʊvər/",
+      "meaningZh": "结束；越过",
+      "definitionEn": "It means finished or across."
+    },
+    "several": {
+      "word": "several",
+      "pos": "adj.",
+      "ipa": "/ˈsɛvrəl/",
+      "meaningZh": "几个；若干",
+      "definitionEn": "It means more than two but not many."
+    },
+    "years": {
+      "word": "years",
+      "pos": "n.",
+      "ipa": "/jɪərz/",
+      "meaningZh": "年",
+      "definitionEn": "They are periods of twelve months."
+    },
+    "gap": {
+      "word": "gap",
+      "pos": "n.",
+      "ipa": "/ɡæp/",
+      "meaningZh": "差距",
+      "definitionEn": "It is a space between things."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔːl/",
+      "meaningZh": "小的",
+      "definitionEn": "It means little in size."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It shows a contrast."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "It refers to a thing or an idea."
+    },
+    "steady": {
+      "word": "steady",
+      "pos": "adj.",
+      "ipa": "/ˈstɛdi/",
+      "meaningZh": "稳定的",
+      "definitionEn": "It means not changing much."
+    },
+    "has": {
+      "word": "has",
+      "pos": "v.",
+      "ipa": "/hæz/",
+      "meaningZh": "有（第三人称单数）",
+      "definitionEn": "It is the third-person form of have."
+    },
+    "puzzled": {
+      "word": "puzzled",
+      "pos": "v.",
+      "ipa": "/ˈpʌzəld/",
+      "meaningZh": "使困惑（过去式）",
+      "definitionEn": "It is the past form of puzzle."
+    },
+    "researchers": {
+      "word": "researchers",
+      "pos": "n.",
+      "ipa": "/rɪˈsɜːrtʃərz/",
+      "meaningZh": "研究者",
+      "definitionEn": "They are people who do research."
+    },
+    "why": {
+      "word": "why",
+      "pos": "adv.",
+      "ipa": "/waɪ/",
+      "meaningZh": "为什么",
+      "definitionEn": "It asks about a reason."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "会；愿意",
+      "definitionEn": "It shows a possible action or a wish."
+    },
+    "seat": {
+      "word": "seat",
+      "pos": "n.",
+      "ipa": "/siːt/",
+      "meaningZh": "座位",
+      "definitionEn": "It is a place to sit."
+    },
+    "cost": {
+      "word": "cost",
+      "pos": "n.",
+      "ipa": "/kɔːst/",
+      "meaningZh": "成本；费用",
+      "definitionEn": "It is the money needed for something."
+    },
+    "different": {
+      "word": "different",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfrənt/",
+      "meaningZh": "不同的",
+      "definitionEn": "It means not the same."
+    },
+    "price": {
+      "word": "price",
+      "pos": "n.",
+      "ipa": "/praɪs/",
+      "meaningZh": "价格",
+      "definitionEn": "It is the money asked for something."
+    },
+    "main": {
+      "word": "main",
+      "pos": "adj.",
+      "ipa": "/meɪn/",
+      "meaningZh": "主要的",
+      "definitionEn": "It means most important."
+    },
+    "answer": {
+      "word": "answer",
+      "pos": "n.",
+      "ipa": "/ˈænsər/",
+      "meaningZh": "答案；回答",
+      "definitionEn": "It is a reply to a question."
+    },
+    "timing": {
+      "word": "timing",
+      "pos": "n.",
+      "ipa": "/ˈtaɪmɪŋ/",
+      "meaningZh": "时机；时间安排",
+      "definitionEn": "It is choosing the right time."
+    },
+    "booked": {
+      "word": "booked",
+      "pos": "v.",
+      "ipa": "/bʊkt/",
+      "meaningZh": "预订（过去式）",
+      "definitionEn": "It is the past form of book."
+    },
+    "flights": {
+      "word": "flights",
+      "pos": "n.",
+      "ipa": "/flaɪts/",
+      "meaningZh": "航班",
+      "definitionEn": "They are journeys by air."
+    },
+    "days": {
+      "word": "days",
+      "pos": "n.",
+      "ipa": "/deɪz/",
+      "meaningZh": "天",
+      "definitionEn": "They are periods of 24 hours."
+    },
+    "earlier": {
+      "word": "earlier",
+      "pos": "adv.",
+      "ipa": "/ˈɜːrliər/",
+      "meaningZh": "更早地",
+      "definitionEn": "It means before the usual time."
+    },
+    "airline": {
+      "word": "airline",
+      "pos": "n.",
+      "ipa": "/ˈɛərlaɪn/",
+      "meaningZh": "航空公司",
+      "definitionEn": "It is a company that flies planes."
+    },
+    "prices": {
+      "word": "prices",
+      "pos": "n.",
+      "ipa": "/ˈpraɪsɪz/",
+      "meaningZh": "价格",
+      "definitionEn": "They are the money asked."
+    },
+    "rise": {
+      "word": "rise",
+      "pos": "v.",
+      "ipa": "/raɪz/",
+      "meaningZh": "上升；上涨",
+      "definitionEn": "It means to go up."
+    },
+    "as": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "当；因为",
+      "definitionEn": "It shows a time or a reason."
+    },
+    "date": {
+      "word": "date",
+      "pos": "n.",
+      "ipa": "/deɪt/",
+      "meaningZh": "日期",
+      "definitionEn": "It is a day in the calendar."
+    },
+    "comes": {
+      "word": "comes",
+      "pos": "v.",
+      "ipa": "/kʌmz/",
+      "meaningZh": "来",
+      "definitionEn": "It is the third-person form of come."
+    },
+    "near": {
+      "word": "near",
+      "pos": "adj.",
+      "ipa": "/nɪər/",
+      "meaningZh": "近的",
+      "definitionEn": "It means close in place or time."
+    },
+    "so": {
+      "word": "so",
+      "pos": "conj.",
+      "ipa": "/soʊ/",
+      "meaningZh": "所以",
+      "definitionEn": "It shows a result."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "booking": {
+      "word": "booking",
+      "pos": "n.",
+      "ipa": "/ˈbʊkɪŋ/",
+      "meaningZh": "预订",
+      "definitionEn": "It is arranging something in advance."
+    },
+    "usually": {
+      "word": "usually",
+      "pos": "adv.",
+      "ipa": "/ˈjuːʒuəli/",
+      "meaningZh": "通常",
+      "definitionEn": "It means in most cases."
+    },
+    "means": {
+      "word": "means",
+      "pos": "v.",
+      "ipa": "/miːnz/",
+      "meaningZh": "意味着",
+      "definitionEn": "It is the third-person form of mean."
+    },
+    "cheaper": {
+      "word": "cheaper",
+      "pos": "adj.",
+      "ipa": "/ˈtʃiːpər/",
+      "meaningZh": "更便宜的",
+      "definitionEn": "It means costing less."
+    },
+    "early": {
+      "word": "early",
+      "pos": "adv.",
+      "ipa": "/ˈɜːrli/",
+      "meaningZh": "早地",
+      "definitionEn": "It means before the usual time."
+    },
+    "explains": {
+      "word": "explains",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪnz/",
+      "meaningZh": "解释",
+      "definitionEn": "It is the third-person form of explain."
+    },
+    "most": {
+      "word": "most",
+      "pos": "adv.",
+      "ipa": "/moʊst/",
+      "meaningZh": "最；最多",
+      "definitionEn": "It shows the largest amount."
+    },
+    "careful": {
+      "word": "careful",
+      "pos": "adj.",
+      "ipa": "/ˈkɛərfəl/",
+      "meaningZh": "仔细的；小心的",
+      "definitionEn": "It means paying attention."
+    },
+    "planners": {
+      "word": "planners",
+      "pos": "n.",
+      "ipa": "/ˈplænərz/",
+      "meaningZh": "规划者",
+      "definitionEn": "They are people who plan."
+    },
+    "planned": {
+      "word": "planned",
+      "pos": "v.",
+      "ipa": "/plænd/",
+      "meaningZh": "规划（过去式）",
+      "definitionEn": "It is the past form of plan."
+    },
+    "further": {
+      "word": "further",
+      "pos": "adj.",
+      "ipa": "/ˈfɜːrðər/",
+      "meaningZh": "更远的；进一步的",
+      "definitionEn": "It means more distant."
+    },
+    "ahead": {
+      "word": "ahead",
+      "pos": "adv.",
+      "ipa": "/əˈhɛd/",
+      "meaningZh": "在前；提前",
+      "definitionEn": "It means in front or early."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "但是；然而",
+      "definitionEn": "It shows a contrast."
+    },
+    "does": {
+      "word": "does",
+      "pos": "v.",
+      "ipa": "/dʌz/",
+      "meaningZh": "做（第三人称单数）",
+      "definitionEn": "It is the third-person form of do."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑːt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "It makes a sentence negative."
+    },
+    "explain": {
+      "word": "explain",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪn/",
+      "meaningZh": "解释；说明",
+      "definitionEn": "It means to make something clear."
+    },
+    "everything": {
+      "word": "everything",
+      "pos": "pron.",
+      "ipa": "/ˈɛvriθɪŋ/",
+      "meaningZh": "一切；每件事",
+      "definitionEn": "It means all things."
+    },
+    "even": {
+      "word": "even",
+      "pos": "conj.",
+      "ipa": "/ˈiːvən/",
+      "meaningZh": "即使",
+      "definitionEn": "It adds a surprising condition."
+    },
+    "after": {
+      "word": "after",
+      "pos": "conj.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "It shows a later time."
+    },
+    "accounted": {
+      "word": "accounted",
+      "pos": "v.",
+      "ipa": "/əˈkaʊntɪd/",
+      "meaningZh": "解释（过去式）",
+      "definitionEn": "It is the past form of account."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何；怎么",
+      "definitionEn": "It asks about a way or a degree."
+    },
+    "each": {
+      "word": "each",
+      "pos": "pron.",
+      "ipa": "/iːtʃ/",
+      "meaningZh": "每个；各自",
+      "definitionEn": "It refers to every one of a group."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It is the past form of be."
+    },
+    "difference": {
+      "word": "difference",
+      "pos": "n.",
+      "ipa": "/ˈdɪfrəns/",
+      "meaningZh": "差异；差别",
+      "definitionEn": "It is the way things differ."
+    },
+    "remained": {
+      "word": "remained",
+      "pos": "v.",
+      "ipa": "/rɪˈmeɪnd/",
+      "meaningZh": "保持（过去式）",
+      "definitionEn": "It is the past form of remain."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tuː/",
+      "meaningZh": "到；向；为了",
+      "definitionEn": "It shows direction or purpose."
+    },
+    "rest": {
+      "word": "rest",
+      "pos": "v.",
+      "ipa": "/rɛst/",
+      "meaningZh": "休息",
+      "definitionEn": "It means to stop work and relax."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to other people or things."
+    },
+    "turned": {
+      "word": "turned",
+      "pos": "v.",
+      "ipa": "/tɜːrnd/",
+      "meaningZh": "转向（过去式）",
+      "definitionEn": "It is the past form of turn."
+    },
+    "idea": {
+      "word": "idea",
+      "pos": "n.",
+      "ipa": "/aɪˈdiːə/",
+      "meaningZh": "想法；主意",
+      "definitionEn": "It is a thought or a plan."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "从；来自",
+      "definitionEn": "It shows a starting point."
+    },
+    "psychology": {
+      "word": "psychology",
+      "pos": "n.",
+      "ipa": "/saɪˈkɑːlədʒi/",
+      "meaningZh": "心理学",
+      "definitionEn": "It is the study of the mind."
+    },
+    "called": {
+      "word": "called",
+      "pos": "v.",
+      "ipa": "/kɔːld/",
+      "meaningZh": "打电话（过去式）",
+      "definitionEn": "It is the past form of call."
+    },
+    "negative": {
+      "word": "negative",
+      "pos": "adj.",
+      "ipa": "/ˈnɛɡətɪv/",
+      "meaningZh": "消极的；负面的",
+      "definitionEn": "It means bad or opposite."
+    },
+    "reciprocity": {
+      "word": "reciprocity",
+      "pos": "n.",
+      "ipa": "/ˌrɛsəˈprɑːsəti/",
+      "meaningZh": "互惠；相互性",
+      "definitionEn": "It is giving back what was given."
+    },
+    "simple": {
+      "word": "simple",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmpəl/",
+      "meaningZh": "简单的",
+      "definitionEn": "It means not hard."
+    },
+    "person": {
+      "word": "person",
+      "pos": "n.",
+      "ipa": "/ˈpɜːrsən/",
+      "meaningZh": "人；个人",
+      "definitionEn": "It is a human being."
+    },
+    "feels": {
+      "word": "feels",
+      "pos": "v.",
+      "ipa": "/fiːlz/",
+      "meaningZh": "感觉",
+      "definitionEn": "It is the third-person form of feel."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "有；拥有",
+      "definitionEn": "It means to own or to hold something."
+    },
+    "been": {
+      "word": "been",
+      "pos": "v.",
+      "ipa": "/bɪn/",
+      "meaningZh": "是（过去分词）",
+      "definitionEn": "It is the past participle of be."
+    },
+    "treated": {
+      "word": "treated",
+      "pos": "v.",
+      "ipa": "/ˈtriːtɪd/",
+      "meaningZh": "对待（过去式）",
+      "definitionEn": "It is the past form of treat."
+    },
+    "unfairly": {
+      "word": "unfairly",
+      "pos": "adv.",
+      "ipa": "/ʌnˈfɛərli/",
+      "meaningZh": "不公平地",
+      "definitionEn": "It means in an unjust way."
+    },
+    "may": {
+      "word": "may",
+      "pos": "aux.",
+      "ipa": "/meɪ/",
+      "meaningZh": "可能；可以",
+      "definitionEn": "It shows possibility or permission."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "和；用；带有",
+      "definitionEn": "It shows togetherness or a tool."
+    },
+    "act": {
+      "word": "act",
+      "pos": "n.",
+      "ipa": "/ækt/",
+      "meaningZh": "行为；举动",
+      "definitionEn": "It is something done."
+    },
+    "costs": {
+      "word": "costs",
+      "pos": "n.",
+      "ipa": "/kɔːsts/",
+      "meaningZh": "成本",
+      "definitionEn": "They are the money needed."
+    },
+    "other": {
+      "word": "other",
+      "pos": "adj.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "其他的；另外的",
+      "definitionEn": "It means different from the one mentioned."
+    },
+    "side": {
+      "word": "side",
+      "pos": "n.",
+      "ipa": "/saɪd/",
+      "meaningZh": "一边；方面",
+      "definitionEn": "It is one part of something."
+    },
+    "something": {
+      "word": "something",
+      "pos": "pron.",
+      "ipa": "/ˈsʌmθɪŋ/",
+      "meaningZh": "某事；某物",
+      "definitionEn": "It refers to a thing not named."
+    },
+    "case": {
+      "word": "case",
+      "pos": "n.",
+      "ipa": "/keɪs/",
+      "meaningZh": "情况；案例",
+      "definitionEn": "It is an example of something."
+    },
+    "air": {
+      "word": "air",
+      "pos": "n.",
+      "ipa": "/ɛər/",
+      "meaningZh": "空气",
+      "definitionEn": "It is the gas people breathe."
+    },
+    "argue": {
+      "word": "argue",
+      "pos": "v.",
+      "ipa": "/ˈɑːrɡjuː/",
+      "meaningZh": "争论；论证",
+      "definitionEn": "It means to give reasons for an idea."
+    },
+    "feel": {
+      "word": "feel",
+      "pos": "v.",
+      "ipa": "/fiːl/",
+      "meaningZh": "感觉；觉得",
+      "definitionEn": "It means to sense something."
+    },
+    "market": {
+      "word": "market",
+      "pos": "n.",
+      "ipa": "/ˈmɑːrkɪt/",
+      "meaningZh": "市场",
+      "definitionEn": "It is a place where things are bought and sold."
+    },
+    "long": {
+      "word": "long",
+      "pos": "adj.",
+      "ipa": "/lɔːŋ/",
+      "meaningZh": "长的；长久的",
+      "definitionEn": "It means great in length or time."
+    },
+    "favored": {
+      "word": "favored",
+      "pos": "v.",
+      "ipa": "/ˈfeɪvərd/",
+      "meaningZh": "偏袒（过去式）",
+      "definitionEn": "It is the past form of favor."
+    },
+    "higher": {
+      "word": "higher",
+      "pos": "adj.",
+      "ipa": "/ˈhaɪər/",
+      "meaningZh": "更高的",
+      "definitionEn": "It means more high."
+    },
+    "better": {
+      "word": "better",
+      "pos": "adj.",
+      "ipa": "/ˈbɛtər/",
+      "meaningZh": "更好的",
+      "definitionEn": "It means more good."
+    },
+    "seats": {
+      "word": "seats",
+      "pos": "n.",
+      "ipa": "/siːts/",
+      "meaningZh": "座位",
+      "definitionEn": "They are places to sit."
+    },
+    "meetings": {
+      "word": "meetings",
+      "pos": "n.",
+      "ipa": "/ˈmiːtɪŋz/",
+      "meaningZh": "会议",
+      "definitionEn": "They are gatherings of people."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔːr/",
+      "meaningZh": "或",
+      "definitionEn": "It shows a choice."
+    },
+    "choosing": {
+      "word": "choosing",
+      "pos": "v.",
+      "ipa": "/ˈtʃuːzɪŋ/",
+      "meaningZh": "选择",
+      "definitionEn": "It is the present participle of choose."
+    },
+    "costly": {
+      "word": "costly",
+      "pos": "adj.",
+      "ipa": "/ˈkɔːstli/",
+      "meaningZh": "昂贵的",
+      "definitionEn": "It means costing a lot."
+    },
+    "flight": {
+      "word": "flight",
+      "pos": "n.",
+      "ipa": "/flaɪt/",
+      "meaningZh": "航班；飞行",
+      "definitionEn": "It is a journey by air."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能；可以",
+      "definitionEn": "It shows ability or permission."
+    },
+    "be": {
+      "word": "be",
+      "pos": "v.",
+      "ipa": "/biː/",
+      "meaningZh": "是；成为",
+      "definitionEn": "It means to exist or to have a quality."
+    },
+    "quiet": {
+      "word": "quiet",
+      "pos": "adj.",
+      "ipa": "/ˈkwaɪət/",
+      "meaningZh": "安静的",
+      "definitionEn": "It means making little noise."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "方式；方法；道路",
+      "definitionEn": "It is how something is done."
+    },
+    "push": {
+      "word": "push",
+      "pos": "v.",
+      "ipa": "/pʊʃ/",
+      "meaningZh": "推动；促使",
+      "definitionEn": "It means to press or to cause."
+    },
+    "back": {
+      "word": "back",
+      "pos": "adv.",
+      "ipa": "/bæk/",
+      "meaningZh": "回来；返回",
+      "definitionEn": "It means to the place before."
+    },
+    "stress": {
+      "word": "stress",
+      "pos": "n.",
+      "ipa": "/strɛs/",
+      "meaningZh": "压力；重音",
+      "definitionEn": "It is worry caused by problems."
+    },
+    "this": {
+      "word": "this",
+      "pos": "pron.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这；这个",
+      "definitionEn": "It points to something near."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "只；仅仅",
+      "definitionEn": "It means no more than."
+    },
+    "possible": {
+      "word": "possible",
+      "pos": "adj.",
+      "ipa": "/ˈpɑːsəbəl/",
+      "meaningZh": "可能的",
+      "definitionEn": "It means able to happen."
+    },
+    "explanation": {
+      "word": "explanation",
+      "pos": "n.",
+      "ipa": "/ˌɛkspləˈneɪʃən/",
+      "meaningZh": "解释；说明",
+      "definitionEn": "It is a reason given."
+    },
+    "proven": {
+      "word": "proven",
+      "pos": "adj.",
+      "ipa": "/ˈpruːvən/",
+      "meaningZh": "被证实的",
+      "definitionEn": "It means shown to be true."
+    },
+    "fact": {
+      "word": "fact",
+      "pos": "n.",
+      "ipa": "/fækt/",
+      "meaningZh": "事实",
+      "definitionEn": "It is something known to be true."
+    },
+    "still": {
+      "word": "still",
+      "pos": "adv.",
+      "ipa": "/stɪl/",
+      "meaningZh": "仍然",
+      "definitionEn": "It means continuing."
+    },
+    "shows": {
+      "word": "shows",
+      "pos": "v.",
+      "ipa": "/ʃoʊz/",
+      "meaningZh": "显示",
+      "definitionEn": "It is the third-person form of show."
+    },
+    "habits": {
+      "word": "habits",
+      "pos": "n.",
+      "ipa": "/ˈhæbɪts/",
+      "meaningZh": "习惯",
+      "definitionEn": "They are things done regularly."
+    },
+    "like": {
+      "word": "like",
+      "pos": "v.",
+      "ipa": "/laɪk/",
+      "meaningZh": "喜欢；像",
+      "definitionEn": "It means to enjoy something."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "天；日",
+      "definitionEn": "It is a period of 24 hours."
+    },
+    "two": {
+      "word": "two",
+      "pos": "n.",
+      "ipa": "/tuː/",
+      "meaningZh": "二；两",
+      "definitionEn": "It is the number 2."
+    },
+    "add": {
+      "word": "add",
+      "pos": "v.",
+      "ipa": "/æd/",
+      "meaningZh": "添加；增加",
+      "definitionEn": "It means to put something more."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "向上",
+      "definitionEn": "It means to a higher place."
+    },
+    "real": {
+      "word": "real",
+      "pos": "adj.",
+      "ipa": "/ˈriːəl/",
+      "meaningZh": "真实的；真正的",
+      "definitionEn": "It means actually existing."
+    },
+    "money": {
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "meaningZh": "钱；货币",
+      "definitionEn": "It is what people use to buy things."
+    },
+    "year": {
+      "word": "year",
+      "pos": "n.",
+      "ipa": "/jɪər/",
+      "meaningZh": "年",
+      "definitionEn": "It is a period of twelve months."
+    },
+    "full": {
+      "word": "full",
+      "pos": "adj.",
+      "ipa": "/fʊl/",
+      "meaningZh": "满的；充满的",
+      "definitionEn": "It means holding as much as possible."
+    },
+    "savings": {
+      "word": "savings",
+      "pos": "n.",
+      "ipa": "/ˈseɪvɪŋz/",
+      "meaningZh": "节省的钱",
+      "definitionEn": "It is money saved."
+    },
+    "reach": {
+      "word": "reach",
+      "pos": "v.",
+      "ipa": "/riːtʃ/",
+      "meaningZh": "达到",
+      "definitionEn": "It means to get to a level."
+    },
+    "hundreds": {
+      "word": "hundreds",
+      "pos": "n.",
+      "ipa": "/ˈhʌndrədz/",
+      "meaningZh": "数百",
+      "definitionEn": "It means several hundred."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪一个；哪个",
+      "definitionEn": "It asks about or refers to a thing."
+    },
+    "any": {
+      "word": "any",
+      "pos": "pron.",
+      "ipa": "/ˈɛni/",
+      "meaningZh": "任何；一些",
+      "definitionEn": "It refers to one or more things."
+    },
+    "traveler": {
+      "word": "traveler",
+      "pos": "n.",
+      "ipa": "/ˈtrævələr/",
+      "meaningZh": "旅行者",
+      "definitionEn": "It is a person who travels."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "研究发现，女性商务机票比男性便宜多少？",
+      "options": [
+        "每张平均少付约 18 美元。",
+        "每张平均少付约 180 美元。",
+        "每张平均多付约 18 美元。",
+        "男女机票价格完全相同。"
+      ],
+      "answer": 0,
+      "explanation": "第一段写道，女性员工每张机票比男同事平均少付约 18 美元，因此 A 正确。"
+    },
+    {
+      "prompt": "造成票价差距的主要原因是什么？",
+      "options": [
+        "女性选择的舱位更低。",
+        "女性平均提前约 1.8 天预订机票，而临近出行机票更贵。",
+        "航空公司给女性打折。",
+        "男性出差次数更多。"
+      ],
+      "answer": 1,
+      "explanation": "第二段写道，女性平均比男性提前约 1.8 天预订，机票价格随出行日期临近而上涨，提前预订解释了大部分差距，因此 B 正确。"
+    },
+    {
+      "prompt": "研究人员用什么概念解释剩余的价格差异？",
+      "options": [
+        "积极互惠：受到优待后主动回报。",
+        "消极互惠：感到不公平对待时以小举动让对方付出代价。",
+        "供需规律：需求越低价格越低。",
+        "规模效应：买得越多越便宜。"
+      ],
+      "answer": 1,
+      "explanation": "第三段写道，研究人员转向“消极互惠”的概念：觉得受到不公平对待时，会以让对方付出代价的小举动回应，因此 B 正确。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "average",
+      "pos": "n.",
+      "meaningZh": "平均数；平均水平",
+      "exampleEn": "The average of 4 and 6 is 5."
+    },
+    {
+      "word": "colleague",
+      "pos": "n.",
+      "meaningZh": "同事",
+      "exampleEn": "She asked a colleague for help with the report."
+    },
+    {
+      "word": "gap",
+      "pos": "n.",
+      "meaningZh": "差距；缺口",
+      "exampleEn": "There is a big gap between rich and poor in the city."
+    },
+    {
+      "word": "steady",
+      "pos": "adj.",
+      "meaningZh": "稳定的；持续的",
+      "exampleEn": "The old clock keeps steady time after many years."
+    },
+    {
+      "word": "puzzle",
+      "pos": "v.",
+      "meaningZh": "使困惑",
+      "exampleEn": "The strange noise puzzled the whole family."
+    },
+    {
+      "word": "account",
+      "pos": "v.",
+      "meaningZh": "解释；说明（原因）",
+      "exampleEn": "Early booking accounts for most of the price gap."
+    },
+    {
+      "word": "favor",
+      "pos": "v.",
+      "meaningZh": "偏袒；有利于",
+      "exampleEn": "The new rule seems to favor large companies."
+    },
+    {
+      "word": "reciprocity",
+      "pos": "n.",
+      "meaningZh": "互惠；相互性",
+      "exampleEn": "Good neighbors help each other out of reciprocity."
+    },
+    {
+      "word": "habit",
+      "pos": "n.",
+      "meaningZh": "习惯",
+      "exampleEn": "Booking early is a habit that saves money."
+    },
+    {
+      "word": "unfair",
+      "pos": "adj.",
+      "meaningZh": "不公平的",
+      "exampleEn": "It is unfair to judge people by their looks."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 2023年12月 Section C Passage 2 改编"
+  }
+}

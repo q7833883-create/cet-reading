@@ -1,0 +1,1716 @@
+{
+  "id": "cet6-202312-p1",
+  "level": "CET-6",
+  "collection": "papers",
+  "day": null,
+  "session": "2023-12",
+  "passage": 1,
+  "type": "真题改编",
+  "title": "What Really Drives Economic Growth?",
+  "topic": "经济",
+  "bodyEn": [
+    "For forty years, one idea has ruled economic policy in much of the West: cut taxes on the rich, and growth will follow. The rich, the story goes, will invest their savings, build new firms, and create jobs for everyone else. Yet the record of those forty years tells a different story. In country after country, tax cuts for the wealthy made the rich richer, while wages for ordinary workers barely moved and growth stayed slow.",
+    "The author argues that this formula gets cause and effect the wrong way round. Businesses do not hire workers because they have spare cash; they hire because customers have money to spend. A factory owner with full order books will find the money to expand, with or without a tax cut. A factory owner with empty order books will not hire a single worker, however much tax she saves. Demand, not spare cash, is what drives growth. A shop that sells more can hire more, and a shop that sells little must cut staff, whatever the tax rate.",
+    "History offers a striking example. In 1914, the car maker Henry Ford doubled the pay of his workers to five dollars a day, a huge sum at the time. Other business leaders called him a fool: paying workers more would only raise costs. Ford disagreed. He believed that workers who earned more would buy more, including the very cars they built. Within a few years, his sales soared, his costs per car fell, and other firms followed his lead. Ford's workers soon bought cars, houses, and goods, and the whole town around his factory grew richer with them.",
+    "The lesson, the author writes, is that higher wages can be an engine of growth, not a burden on it. When ordinary people earn more, they spend more, and their spending creates the demand that firms need to grow. Tax cuts for the rich, by contrast, often end up saved or spent on assets that create few jobs. A fairer share of income for workers is therefore not only a matter of justice; it is also good economics.",
+    "Critics reply that raising wages by law can hurt small firms that cannot afford it. The author accepts the warning but insists on the larger point: an economy in which most people cannot afford what the economy produces cannot grow for long. Growth begins, he argues, not in the boardroom but in the pay packet. The debate will go on, but the author asks readers to judge ideas by results, not by slogans."
+  ],
+  "translationZh": [
+    "四十年来，一个观念主导了西方大部分地区的经济政策：给富人减税，增长就会随之而来。按照这种说法，富人会把储蓄拿去投资、建立新公司，并为其他人创造就业。然而，这四十年的记录讲述了另一个故事。在一个又一个国家，给富人减税让富人更富，而普通工人的工资几乎没动，增长依然缓慢。",
+    "作者认为，这个公式把因果关系弄反了。企业雇人不是因为手头有闲钱，而是因为顾客有钱花。订单满满的工厂主会想办法找到扩张的资金，无论有没有减税。订单空空的工厂主则一个工人也不会雇，无论她省下多少税。驱动增长的是需求，而不是闲钱。卖得多的商店可以多雇人，卖得少的商店必须裁员，无论税率高低。",
+    "历史提供了一个引人注目的例子。1914 年，汽车制造商亨利·福特把工人的工资翻倍，涨到每天五美元，在当时是一笔巨款。其他商界领袖称他为傻瓜：给工人涨工资只会提高成本。福特不这么认为。他相信，赚得更多的工人会买得更多，包括他们亲手制造的汽车。几年之内，他的销量飙升，每辆车的成本下降，其他公司也纷纷效仿。福特的工人很快买了汽车、房子和商品，他工厂周围的整个城镇也随他们一起富裕起来。",
+    "作者写道，教训是，提高工资可以成为增长的引擎，而不是负担。当普通人赚得更多，他们花得更多，他们的消费创造了企业增长所需的市场需求。相比之下，给富人的减税常常最终被存起来，或花在创造就业很少的资产上。因此，让工人获得更公平的收入份额不仅是正义问题，也是好的经济学。",
+    "批评者回应说，依法提高工资可能伤害负担不起的小企业。作者接受这一提醒，但坚持更大的观点：一个大多数人买不起经济所生产的东西的经济，是无法长期增长的。他认为，增长始于工资袋，而不是董事会会议室。争论还会继续，但作者请读者用结果而非口号来评判观点。"
+  ],
+  "glossary": {
+    "for": {
+      "word": "for",
+      "pos": "conj.",
+      "ipa": "/fɔːr/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "forty": {
+      "word": "forty",
+      "pos": "n.",
+      "ipa": "/ˈfɔːrti/",
+      "meaningZh": "四十",
+      "definitionEn": "It is the number 40."
+    },
+    "years": {
+      "word": "years",
+      "pos": "n.",
+      "ipa": "/jɪərz/",
+      "meaningZh": "年",
+      "definitionEn": "They are periods of twelve months."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It refers to a single person or thing."
+    },
+    "idea": {
+      "word": "idea",
+      "pos": "n.",
+      "ipa": "/aɪˈdiːə/",
+      "meaningZh": "想法；主意",
+      "definitionEn": "It is a thought or a plan."
+    },
+    "has": {
+      "word": "has",
+      "pos": "v.",
+      "ipa": "/hæz/",
+      "meaningZh": "有（第三人称单数）",
+      "definitionEn": "It is the third-person form of have."
+    },
+    "ruled": {
+      "word": "ruled",
+      "pos": "v.",
+      "ipa": "/ruːld/",
+      "meaningZh": "主导；统治（过去式）",
+      "definitionEn": "It is the past form of rule."
+    },
+    "economic": {
+      "word": "economic",
+      "pos": "adj.",
+      "ipa": "/ˌiːkəˈnɑːmɪk/",
+      "meaningZh": "经济的",
+      "definitionEn": "It relates to money and trade."
+    },
+    "policy": {
+      "word": "policy",
+      "pos": "n.",
+      "ipa": "/ˈpɑːləsi/",
+      "meaningZh": "政策",
+      "definitionEn": "It is a plan of action."
+    },
+    "in": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进来；在内",
+      "definitionEn": "It means inside."
+    },
+    "much": {
+      "word": "much",
+      "pos": "adj.",
+      "ipa": "/mʌtʃ/",
+      "meaningZh": "许多的；大量的",
+      "definitionEn": "It refers to a large amount."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "的；关于",
+      "definitionEn": "It shows a relation between things."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "west": {
+      "word": "west",
+      "pos": "n.",
+      "ipa": "/wɛst/",
+      "meaningZh": "西；西方",
+      "definitionEn": "It is where the sun sets."
+    },
+    "cut": {
+      "word": "cut",
+      "pos": "v.",
+      "ipa": "/kʌt/",
+      "meaningZh": "削减；切割",
+      "definitionEn": "It means to make less."
+    },
+    "taxes": {
+      "word": "taxes",
+      "pos": "n.",
+      "ipa": "/ˈtæksɪz/",
+      "meaningZh": "税；税款",
+      "definitionEn": "They are money paid to the government."
+    },
+    "on": {
+      "word": "on",
+      "pos": "adv.",
+      "ipa": "/ɑːn/",
+      "meaningZh": "继续；开着",
+      "definitionEn": "It means continuing."
+    },
+    "rich": {
+      "word": "rich",
+      "pos": "adj.",
+      "ipa": "/rɪtʃ/",
+      "meaningZh": "富有的；丰富的",
+      "definitionEn": "It means having much money."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和",
+      "definitionEn": "It joins words or ideas."
+    },
+    "growth": {
+      "word": "growth",
+      "pos": "n.",
+      "ipa": "/ɡroʊθ/",
+      "meaningZh": "增长；生长",
+      "definitionEn": "It is an increase in size."
+    },
+    "will": {
+      "word": "will",
+      "pos": "aux.",
+      "ipa": "/wɪl/",
+      "meaningZh": "将；会",
+      "definitionEn": "It shows a future action."
+    },
+    "follow": {
+      "word": "follow",
+      "pos": "v.",
+      "ipa": "/ˈfɑːloʊ/",
+      "meaningZh": "跟随",
+      "definitionEn": "It means to come after."
+    },
+    "story": {
+      "word": "story",
+      "pos": "n.",
+      "ipa": "/ˈstɔːri/",
+      "meaningZh": "故事",
+      "definitionEn": "It is a telling of events."
+    },
+    "goes": {
+      "word": "goes",
+      "pos": "v.",
+      "ipa": "/ɡoʊz/",
+      "meaningZh": "去",
+      "definitionEn": "It is the third-person form of go."
+    },
+    "invest": {
+      "word": "invest",
+      "pos": "v.",
+      "ipa": "/ɪnˈvɛst/",
+      "meaningZh": "投资；投入",
+      "definitionEn": "It means to put money into something."
+    },
+    "their": {
+      "word": "their",
+      "pos": "pron.",
+      "ipa": "/ðɛər/",
+      "meaningZh": "他们的；它们的",
+      "definitionEn": "It shows that something belongs to them."
+    },
+    "savings": {
+      "word": "savings",
+      "pos": "n.",
+      "ipa": "/ˈseɪvɪŋz/",
+      "meaningZh": "节省的钱",
+      "definitionEn": "It is money saved."
+    },
+    "build": {
+      "word": "build",
+      "pos": "v.",
+      "ipa": "/bɪld/",
+      "meaningZh": "建造；建立",
+      "definitionEn": "It means to make something by joining parts."
+    },
+    "new": {
+      "word": "new",
+      "pos": "adj.",
+      "ipa": "/nuː/",
+      "meaningZh": "新的",
+      "definitionEn": "It means recently made."
+    },
+    "firms": {
+      "word": "firms",
+      "pos": "n.",
+      "ipa": "/fɜːrmz/",
+      "meaningZh": "公司；企业",
+      "definitionEn": "They are business organizations."
+    },
+    "create": {
+      "word": "create",
+      "pos": "v.",
+      "ipa": "/kriˈeɪt/",
+      "meaningZh": "创造；创建",
+      "definitionEn": "It means to make something new."
+    },
+    "jobs": {
+      "word": "jobs",
+      "pos": "n.",
+      "ipa": "/dʒɑːbz/",
+      "meaningZh": "工作",
+      "definitionEn": "They are paid positions."
+    },
+    "everyone": {
+      "word": "everyone",
+      "pos": "pron.",
+      "ipa": "/ˈɛvriwʌn/",
+      "meaningZh": "每个人",
+      "definitionEn": "It means all people."
+    },
+    "else": {
+      "word": "else",
+      "pos": "adv.",
+      "ipa": "/ɛls/",
+      "meaningZh": "另外；其他",
+      "definitionEn": "It means different or more."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "但是；然而",
+      "definitionEn": "It shows a contrast."
+    },
+    "record": {
+      "word": "record",
+      "pos": "n.",
+      "ipa": "/ˈrɛkərd/",
+      "meaningZh": "记录",
+      "definitionEn": "It is the known facts."
+    },
+    "those": {
+      "word": "those",
+      "pos": "pron.",
+      "ipa": "/ðoʊz/",
+      "meaningZh": "那些",
+      "definitionEn": "It points to things farther away."
+    },
+    "tells": {
+      "word": "tells",
+      "pos": "v.",
+      "ipa": "/tɛlz/",
+      "meaningZh": "告诉",
+      "definitionEn": "It is the third-person form of tell."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "different": {
+      "word": "different",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfrənt/",
+      "meaningZh": "不同的",
+      "definitionEn": "It means not the same."
+    },
+    "country": {
+      "word": "country",
+      "pos": "n.",
+      "ipa": "/ˈkʌntri/",
+      "meaningZh": "国家；乡村",
+      "definitionEn": "It is a land with its own government."
+    },
+    "after": {
+      "word": "after",
+      "pos": "conj.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "It shows a later time."
+    },
+    "tax": {
+      "word": "tax",
+      "pos": "n.",
+      "ipa": "/tæks/",
+      "meaningZh": "税",
+      "definitionEn": "It is money paid to the government."
+    },
+    "cuts": {
+      "word": "cuts",
+      "pos": "n.",
+      "ipa": "/kʌts/",
+      "meaningZh": "削减",
+      "definitionEn": "They are acts of making less."
+    },
+    "wealthy": {
+      "word": "wealthy",
+      "pos": "adj.",
+      "ipa": "/ˈwɛlθi/",
+      "meaningZh": "富有的",
+      "definitionEn": "It means having much money."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "做（过去式）",
+      "definitionEn": "It is the past form of make."
+    },
+    "richer": {
+      "word": "richer",
+      "pos": "adj.",
+      "ipa": "/ˈrɪtʃər/",
+      "meaningZh": "更富有的",
+      "definitionEn": "It means more rich."
+    },
+    "while": {
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "meaningZh": "当……时；而",
+      "definitionEn": "It shows a time or a contrast."
+    },
+    "wages": {
+      "word": "wages",
+      "pos": "n.",
+      "ipa": "/ˈweɪdʒɪz/",
+      "meaningZh": "工资",
+      "definitionEn": "They are money paid for work."
+    },
+    "ordinary": {
+      "word": "ordinary",
+      "pos": "adj.",
+      "ipa": "/ˈɔːrdnɛri/",
+      "meaningZh": "普通的",
+      "definitionEn": "It means usual, not special."
+    },
+    "workers": {
+      "word": "workers",
+      "pos": "n.",
+      "ipa": "/ˈwɜːrkərz/",
+      "meaningZh": "工人",
+      "definitionEn": "They are people who work."
+    },
+    "barely": {
+      "word": "barely",
+      "pos": "adv.",
+      "ipa": "/ˈbɛərli/",
+      "meaningZh": "几乎不；勉强",
+      "definitionEn": "It means almost not."
+    },
+    "moved": {
+      "word": "moved",
+      "pos": "v.",
+      "ipa": "/muːvd/",
+      "meaningZh": "移动（过去式）",
+      "definitionEn": "It is the past form of move."
+    },
+    "stayed": {
+      "word": "stayed",
+      "pos": "v.",
+      "ipa": "/steɪd/",
+      "meaningZh": "停留（过去式）",
+      "definitionEn": "It is the past form of stay."
+    },
+    "slow": {
+      "word": "slow",
+      "pos": "adj.",
+      "ipa": "/sloʊ/",
+      "meaningZh": "慢的；缓慢的",
+      "definitionEn": "It means not fast."
+    },
+    "author": {
+      "word": "author",
+      "pos": "n.",
+      "ipa": "/ˈɔːθər/",
+      "meaningZh": "作者",
+      "definitionEn": "It is a person who writes a book."
+    },
+    "argues": {
+      "word": "argues",
+      "pos": "v.",
+      "ipa": "/ˈɑːrɡjuːz/",
+      "meaningZh": "论证",
+      "definitionEn": "It is the third-person form of argue."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个",
+      "definitionEn": "It points to something farther away."
+    },
+    "this": {
+      "word": "this",
+      "pos": "pron.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这；这个",
+      "definitionEn": "It points to something near."
+    },
+    "formula": {
+      "word": "formula",
+      "pos": "n.",
+      "ipa": "/ˈfɔːrmjələ/",
+      "meaningZh": "公式；方案",
+      "definitionEn": "It is a fixed method."
+    },
+    "gets": {
+      "word": "gets",
+      "pos": "v.",
+      "ipa": "/ɡɛts/",
+      "meaningZh": "得到；变得",
+      "definitionEn": "It is the third-person form of get."
+    },
+    "cause": {
+      "word": "cause",
+      "pos": "n.",
+      "ipa": "/kɔːz/",
+      "meaningZh": "原因；起因",
+      "definitionEn": "It is what makes something happen."
+    },
+    "effect": {
+      "word": "effect",
+      "pos": "n.",
+      "ipa": "/ɪˈfɛkt/",
+      "meaningZh": "效果",
+      "definitionEn": "It is a change caused by something."
+    },
+    "wrong": {
+      "word": "wrong",
+      "pos": "adj.",
+      "ipa": "/rɔːŋ/",
+      "meaningZh": "错误的",
+      "definitionEn": "It means not correct."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "方式；方法；道路",
+      "definitionEn": "It is how something is done."
+    },
+    "round": {
+      "word": "round",
+      "pos": "adv.",
+      "ipa": "/raʊnd/",
+      "meaningZh": "反过来；周围",
+      "definitionEn": "It means in the opposite way."
+    },
+    "businesses": {
+      "word": "businesses",
+      "pos": "n.",
+      "ipa": "/ˈbɪznəsɪz/",
+      "meaningZh": "企业",
+      "definitionEn": "They are companies."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/duː/",
+      "meaningZh": "做；干",
+      "definitionEn": "It means to perform an action."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑːt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "It makes a sentence negative."
+    },
+    "hire": {
+      "word": "hire",
+      "pos": "v.",
+      "ipa": "/haɪər/",
+      "meaningZh": "雇佣",
+      "definitionEn": "It means to give a job."
+    },
+    "because": {
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkɔːz/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to other people or things."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "有；拥有",
+      "definitionEn": "It means to own or to hold something."
+    },
+    "spare": {
+      "word": "spare",
+      "pos": "adj.",
+      "ipa": "/spɛər/",
+      "meaningZh": "多余的；闲置的",
+      "definitionEn": "It means extra."
+    },
+    "cash": {
+      "word": "cash",
+      "pos": "n.",
+      "ipa": "/kæʃ/",
+      "meaningZh": "现金",
+      "definitionEn": "It is money in coins or notes."
+    },
+    "customers": {
+      "word": "customers",
+      "pos": "n.",
+      "ipa": "/ˈkʌstəmərz/",
+      "meaningZh": "顾客",
+      "definitionEn": "They are people who buy things."
+    },
+    "money": {
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "meaningZh": "钱；货币",
+      "definitionEn": "It is what people use to buy things."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tuː/",
+      "meaningZh": "到；向；为了",
+      "definitionEn": "It shows direction or purpose."
+    },
+    "spend": {
+      "word": "spend",
+      "pos": "v.",
+      "ipa": "/spɛnd/",
+      "meaningZh": "花费",
+      "definitionEn": "It means to use money or time."
+    },
+    "factory": {
+      "word": "factory",
+      "pos": "n.",
+      "ipa": "/ˈfæktəri/",
+      "meaningZh": "工厂",
+      "definitionEn": "It is a place making goods."
+    },
+    "owner": {
+      "word": "owner",
+      "pos": "n.",
+      "ipa": "/ˈoʊnər/",
+      "meaningZh": "所有者；业主",
+      "definitionEn": "It is a person who owns something."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "和；用；带有",
+      "definitionEn": "It shows togetherness or a tool."
+    },
+    "full": {
+      "word": "full",
+      "pos": "adj.",
+      "ipa": "/fʊl/",
+      "meaningZh": "满的；充满的",
+      "definitionEn": "It means holding as much as possible."
+    },
+    "order": {
+      "word": "order",
+      "pos": "n.",
+      "ipa": "/ˈɔːrdər/",
+      "meaningZh": "定制；订单；顺序",
+      "definitionEn": "It is a request for something made."
+    },
+    "books": {
+      "word": "books",
+      "pos": "n.",
+      "ipa": "/bʊks/",
+      "meaningZh": "书",
+      "definitionEn": "They are sets of printed pages."
+    },
+    "find": {
+      "word": "find",
+      "pos": "n.",
+      "ipa": "/faɪnd/",
+      "meaningZh": "发现",
+      "definitionEn": "It is something found."
+    },
+    "expand": {
+      "word": "expand",
+      "pos": "v.",
+      "ipa": "/ɪkˈspænd/",
+      "meaningZh": "扩张；扩大",
+      "definitionEn": "It means to grow larger."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔːr/",
+      "meaningZh": "或",
+      "definitionEn": "It shows a choice."
+    },
+    "without": {
+      "word": "without",
+      "pos": "adv.",
+      "ipa": "/wɪˈðaʊt/",
+      "meaningZh": "没有",
+      "definitionEn": "It means not having something."
+    },
+    "empty": {
+      "word": "empty",
+      "pos": "adj.",
+      "ipa": "/ˈɛmpti/",
+      "meaningZh": "空的",
+      "definitionEn": "It means holding nothing."
+    },
+    "single": {
+      "word": "single",
+      "pos": "adj.",
+      "ipa": "/ˈsɪŋɡəl/",
+      "meaningZh": "单一的；单个的",
+      "definitionEn": "It means only one."
+    },
+    "worker": {
+      "word": "worker",
+      "pos": "n.",
+      "ipa": "/ˈwɜːrkər/",
+      "meaningZh": "工人；工作者",
+      "definitionEn": "It is a person who works."
+    },
+    "however": {
+      "word": "however",
+      "pos": "adv.",
+      "ipa": "/haʊˈɛvər/",
+      "meaningZh": "然而",
+      "definitionEn": "It shows a contrast."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃiː/",
+      "meaningZh": "她",
+      "definitionEn": "It refers to a female person."
+    },
+    "saves": {
+      "word": "saves",
+      "pos": "v.",
+      "ipa": "/seɪvz/",
+      "meaningZh": "节省",
+      "definitionEn": "It is the third-person form of save."
+    },
+    "demand": {
+      "word": "demand",
+      "pos": "n.",
+      "ipa": "/dɪˈmænd/",
+      "meaningZh": "需求",
+      "definitionEn": "It is the wish to buy things."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么",
+      "definitionEn": "It asks about a thing or an idea."
+    },
+    "drives": {
+      "word": "drives",
+      "pos": "v.",
+      "ipa": "/draɪvz/",
+      "meaningZh": "驱动",
+      "definitionEn": "It is the third-person form of drive."
+    },
+    "shop": {
+      "word": "shop",
+      "pos": "n.",
+      "ipa": "/ʃɑːp/",
+      "meaningZh": "商店",
+      "definitionEn": "It is a place selling things."
+    },
+    "sells": {
+      "word": "sells",
+      "pos": "v.",
+      "ipa": "/sɛlz/",
+      "meaningZh": "卖",
+      "definitionEn": "It is the third-person form of sell."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔːr/",
+      "meaningZh": "更多地",
+      "definitionEn": "It shows a larger amount."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能；可以",
+      "definitionEn": "It shows ability or permission."
+    },
+    "little": {
+      "word": "little",
+      "pos": "adj.",
+      "ipa": "/ˈlɪtəl/",
+      "meaningZh": "很少的；小的",
+      "definitionEn": "It refers to a small amount."
+    },
+    "must": {
+      "word": "must",
+      "pos": "aux.",
+      "ipa": "/mʌst/",
+      "meaningZh": "必须；一定",
+      "definitionEn": "It shows duty or strong belief."
+    },
+    "staff": {
+      "word": "staff",
+      "pos": "n.",
+      "ipa": "/stæf/",
+      "meaningZh": "员工；全体职员",
+      "definitionEn": "They are the workers of a place."
+    },
+    "whatever": {
+      "word": "whatever",
+      "pos": "pron.",
+      "ipa": "/wʌtˈɛvər/",
+      "meaningZh": "无论什么",
+      "definitionEn": "It means no matter what."
+    },
+    "rate": {
+      "word": "rate",
+      "pos": "n.",
+      "ipa": "/reɪt/",
+      "meaningZh": "比率；税率",
+      "definitionEn": "It is a measure."
+    },
+    "history": {
+      "word": "history",
+      "pos": "n.",
+      "ipa": "/ˈhɪstəri/",
+      "meaningZh": "历史",
+      "definitionEn": "It is the study of past events."
+    },
+    "offers": {
+      "word": "offers",
+      "pos": "v.",
+      "ipa": "/ˈɔːfərz/",
+      "meaningZh": "提供",
+      "definitionEn": "It is the third-person form of offer."
+    },
+    "striking": {
+      "word": "striking",
+      "pos": "adj.",
+      "ipa": "/ˈstraɪkɪŋ/",
+      "meaningZh": "惊人的；显著的",
+      "definitionEn": "It means very noticeable."
+    },
+    "example": {
+      "word": "example",
+      "pos": "n.",
+      "ipa": "/ɪɡˈzæmpəl/",
+      "meaningZh": "例子；榜样",
+      "definitionEn": "It is a case that shows a general rule."
+    },
+    "car": {
+      "word": "car",
+      "pos": "n.",
+      "ipa": "/kɑːr/",
+      "meaningZh": "汽车；小汽车",
+      "definitionEn": "It is a road vehicle."
+    },
+    "maker": {
+      "word": "maker",
+      "pos": "n.",
+      "ipa": "/ˈmeɪkər/",
+      "meaningZh": "制造商",
+      "definitionEn": "It is a person or a firm that makes."
+    },
+    "henry": {
+      "word": "henry",
+      "pos": "n.",
+      "ipa": "/ˈhɛnri/",
+      "meaningZh": "亨利（人名）",
+      "definitionEn": "It is a man's name."
+    },
+    "ford": {
+      "word": "ford",
+      "pos": "n.",
+      "ipa": "/fɔːrd/",
+      "meaningZh": "福特（人名）",
+      "definitionEn": "It is a family name."
+    },
+    "doubled": {
+      "word": "doubled",
+      "pos": "v.",
+      "ipa": "/ˈdʌbəld/",
+      "meaningZh": "加倍（过去式）",
+      "definitionEn": "It is the past form of double."
+    },
+    "pay": {
+      "word": "pay",
+      "pos": "v.",
+      "ipa": "/peɪ/",
+      "meaningZh": "支付；付出",
+      "definitionEn": "It means to give money for something."
+    },
+    "his": {
+      "word": "his",
+      "pos": "pron.",
+      "ipa": "/hɪz/",
+      "meaningZh": "他的",
+      "definitionEn": "It shows that something belongs to a man."
+    },
+    "five": {
+      "word": "five",
+      "pos": "n.",
+      "ipa": "/faɪv/",
+      "meaningZh": "五",
+      "definitionEn": "It is the number 5."
+    },
+    "dollars": {
+      "word": "dollars",
+      "pos": "n.",
+      "ipa": "/ˈdɑːlərz/",
+      "meaningZh": "美元",
+      "definitionEn": "They are units of money."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "天；日",
+      "definitionEn": "It is a period of 24 hours."
+    },
+    "huge": {
+      "word": "huge",
+      "pos": "adj.",
+      "ipa": "/hjuːdʒ/",
+      "meaningZh": "巨大的",
+      "definitionEn": "It means very large."
+    },
+    "sum": {
+      "word": "sum",
+      "pos": "n.",
+      "ipa": "/sʌm/",
+      "meaningZh": "金额；总数",
+      "definitionEn": "It is an amount of money."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在；向；以",
+      "definitionEn": "It shows a place, a time or a rate."
+    },
+    "time": {
+      "word": "time",
+      "pos": "n.",
+      "ipa": "/taɪm/",
+      "meaningZh": "时间；时候",
+      "definitionEn": "It is the passing of hours and days."
+    },
+    "other": {
+      "word": "other",
+      "pos": "adj.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "其他的；另外的",
+      "definitionEn": "It means different from the one mentioned."
+    },
+    "business": {
+      "word": "business",
+      "pos": "n.",
+      "ipa": "/ˈbɪznəs/",
+      "meaningZh": "商业；生意",
+      "definitionEn": "It is the activity of buying and selling."
+    },
+    "leaders": {
+      "word": "leaders",
+      "pos": "n.",
+      "ipa": "/ˈliːdərz/",
+      "meaningZh": "领导者",
+      "definitionEn": "They are people who guide others."
+    },
+    "called": {
+      "word": "called",
+      "pos": "v.",
+      "ipa": "/kɔːld/",
+      "meaningZh": "打电话（过去式）",
+      "definitionEn": "It is the past form of call."
+    },
+    "him": {
+      "word": "him",
+      "pos": "pron.",
+      "ipa": "/hɪm/",
+      "meaningZh": "他",
+      "definitionEn": "It refers to a man as an object."
+    },
+    "fool": {
+      "word": "fool",
+      "pos": "n.",
+      "ipa": "/fuːl/",
+      "meaningZh": "傻瓜",
+      "definitionEn": "It is a foolish person."
+    },
+    "paying": {
+      "word": "paying",
+      "pos": "v.",
+      "ipa": "/ˈpeɪɪŋ/",
+      "meaningZh": "支付",
+      "definitionEn": "It is the present participle of pay."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "会；愿意",
+      "definitionEn": "It shows a possible action or a wish."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "只；仅仅",
+      "definitionEn": "It means no more than."
+    },
+    "raise": {
+      "word": "raise",
+      "pos": "v.",
+      "ipa": "/reɪz/",
+      "meaningZh": "引起；提出；提高",
+      "definitionEn": "It means to bring up a question."
+    },
+    "costs": {
+      "word": "costs",
+      "pos": "n.",
+      "ipa": "/kɔːsts/",
+      "meaningZh": "成本",
+      "definitionEn": "They are the money needed."
+    },
+    "disagreed": {
+      "word": "disagreed",
+      "pos": "v.",
+      "ipa": "/ˌdɪsəˈɡriːd/",
+      "meaningZh": "不同意（过去式）",
+      "definitionEn": "It is the past form of disagree."
+    },
+    "he": {
+      "word": "he",
+      "pos": "pron.",
+      "ipa": "/hiː/",
+      "meaningZh": "他",
+      "definitionEn": "It refers to a male person."
+    },
+    "believed": {
+      "word": "believed",
+      "pos": "v.",
+      "ipa": "/bɪˈliːvd/",
+      "meaningZh": "相信（过去式）",
+      "definitionEn": "It is the past form of believe."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/huː/",
+      "meaningZh": "谁",
+      "definitionEn": "It asks about or refers to a person."
+    },
+    "earned": {
+      "word": "earned",
+      "pos": "v.",
+      "ipa": "/ɜːrnd/",
+      "meaningZh": "赚（过去式）",
+      "definitionEn": "It is the past form of earn."
+    },
+    "buy": {
+      "word": "buy",
+      "pos": "v.",
+      "ipa": "/baɪ/",
+      "meaningZh": "买；购买",
+      "definitionEn": "It means to get something for money."
+    },
+    "including": {
+      "word": "including",
+      "pos": "v.",
+      "ipa": "/ɪnˈkluːdɪŋ/",
+      "meaningZh": "包括",
+      "definitionEn": "It is the present participle of include."
+    },
+    "very": {
+      "word": "very",
+      "pos": "adv.",
+      "ipa": "/ˈvɛri/",
+      "meaningZh": "非常",
+      "definitionEn": "It makes an adjective stronger."
+    },
+    "cars": {
+      "word": "cars",
+      "pos": "n.",
+      "ipa": "/kɑːrz/",
+      "meaningZh": "汽车",
+      "definitionEn": "They are road vehicles."
+    },
+    "built": {
+      "word": "built",
+      "pos": "v.",
+      "ipa": "/bɪlt/",
+      "meaningZh": "建立（过去式）",
+      "definitionEn": "It is the past form of build."
+    },
+    "within": {
+      "word": "within",
+      "pos": "prep.",
+      "ipa": "/wɪˈðɪn/",
+      "meaningZh": "在……之内",
+      "definitionEn": "It means inside a limit."
+    },
+    "few": {
+      "word": "few",
+      "pos": "adj.",
+      "ipa": "/fjuː/",
+      "meaningZh": "很少的；几乎没有的",
+      "definitionEn": "It refers to a small number."
+    },
+    "sales": {
+      "word": "sales",
+      "pos": "n.",
+      "ipa": "/seɪlz/",
+      "meaningZh": "销售额；销售",
+      "definitionEn": "They are amounts sold."
+    },
+    "soared": {
+      "word": "soared",
+      "pos": "v.",
+      "ipa": "/sɔːrd/",
+      "meaningZh": "飙升（过去式）",
+      "definitionEn": "It is the past form of soar."
+    },
+    "per": {
+      "word": "per",
+      "pos": "prep.",
+      "ipa": "/pɜːr/",
+      "meaningZh": "每",
+      "definitionEn": "It means for each unit."
+    },
+    "fell": {
+      "word": "fell",
+      "pos": "v.",
+      "ipa": "/fɛl/",
+      "meaningZh": "落下；下降（过去式）",
+      "definitionEn": "It is the past form of fall."
+    },
+    "followed": {
+      "word": "followed",
+      "pos": "v.",
+      "ipa": "/ˈfɑːloʊd/",
+      "meaningZh": "跟随（过去式）",
+      "definitionEn": "It is the past form of follow."
+    },
+    "lead": {
+      "word": "lead",
+      "pos": "v.",
+      "ipa": "/liːd/",
+      "meaningZh": "导致；领导",
+      "definitionEn": "It means to cause or to guide."
+    },
+    "ford's": {
+      "word": "ford's",
+      "pos": "n.",
+      "ipa": "/fɔːrdz/",
+      "meaningZh": "福特的",
+      "definitionEn": "It shows possession by Ford."
+    },
+    "soon": {
+      "word": "soon",
+      "pos": "adv.",
+      "ipa": "/suːn/",
+      "meaningZh": "很快；不久",
+      "definitionEn": "It means in a short time."
+    },
+    "bought": {
+      "word": "bought",
+      "pos": "v.",
+      "ipa": "/bɔːt/",
+      "meaningZh": "买（过去式）",
+      "definitionEn": "It is the past form of buy."
+    },
+    "houses": {
+      "word": "houses",
+      "pos": "n.",
+      "ipa": "/ˈhaʊsɪz/",
+      "meaningZh": "房子",
+      "definitionEn": "They are buildings where people live."
+    },
+    "goods": {
+      "word": "goods",
+      "pos": "n.",
+      "ipa": "/ɡʊdz/",
+      "meaningZh": "商品；货物",
+      "definitionEn": "They are things made for sale."
+    },
+    "whole": {
+      "word": "whole",
+      "pos": "adj.",
+      "ipa": "/hoʊl/",
+      "meaningZh": "整个的；全部的",
+      "definitionEn": "It means all of something."
+    },
+    "town": {
+      "word": "town",
+      "pos": "n.",
+      "ipa": "/taʊn/",
+      "meaningZh": "城镇",
+      "definitionEn": "It is a place smaller than a city."
+    },
+    "around": {
+      "word": "around",
+      "pos": "adv.",
+      "ipa": "/əˈraʊnd/",
+      "meaningZh": "在周围",
+      "definitionEn": "It means in a circle."
+    },
+    "grew": {
+      "word": "grew",
+      "pos": "v.",
+      "ipa": "/ɡruː/",
+      "meaningZh": "增长（过去式）",
+      "definitionEn": "It is the past form of grow."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "lesson": {
+      "word": "lesson",
+      "pos": "n.",
+      "ipa": "/ˈlɛsən/",
+      "meaningZh": "教训；启示；课程",
+      "definitionEn": "It is something learned."
+    },
+    "writes": {
+      "word": "writes",
+      "pos": "v.",
+      "ipa": "/raɪts/",
+      "meaningZh": "写",
+      "definitionEn": "It is the third-person form of write."
+    },
+    "higher": {
+      "word": "higher",
+      "pos": "adj.",
+      "ipa": "/ˈhaɪər/",
+      "meaningZh": "更高的",
+      "definitionEn": "It means more high."
+    },
+    "be": {
+      "word": "be",
+      "pos": "v.",
+      "ipa": "/biː/",
+      "meaningZh": "是；成为",
+      "definitionEn": "It means to exist or to have a quality."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "engine": {
+      "word": "engine",
+      "pos": "n.",
+      "ipa": "/ˈɛndʒɪn/",
+      "meaningZh": "发动机；动力",
+      "definitionEn": "It is a machine that gives power."
+    },
+    "burden": {
+      "word": "burden",
+      "pos": "n.",
+      "ipa": "/ˈbɜːrdən/",
+      "meaningZh": "负担",
+      "definitionEn": "It is a heavy load or duty."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "It refers to a thing or an idea."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It shows a time."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpiːpəl/",
+      "meaningZh": "人们；人民",
+      "definitionEn": "They are human beings."
+    },
+    "earn": {
+      "word": "earn",
+      "pos": "v.",
+      "ipa": "/ɜːrn/",
+      "meaningZh": "赚；获得",
+      "definitionEn": "It means to get money by work."
+    },
+    "spending": {
+      "word": "spending",
+      "pos": "v.",
+      "ipa": "/ˈspɛndɪŋ/",
+      "meaningZh": "花费",
+      "definitionEn": "It is the present participle of spend."
+    },
+    "creates": {
+      "word": "creates",
+      "pos": "v.",
+      "ipa": "/kriˈeɪts/",
+      "meaningZh": "创造",
+      "definitionEn": "It is the third-person form of create."
+    },
+    "need": {
+      "word": "need",
+      "pos": "v.",
+      "ipa": "/niːd/",
+      "meaningZh": "需要",
+      "definitionEn": "It means to require something."
+    },
+    "grow": {
+      "word": "grow",
+      "pos": "v.",
+      "ipa": "/ɡroʊ/",
+      "meaningZh": "生长；增长",
+      "definitionEn": "It means to become larger."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "由；被；通过",
+      "definitionEn": "It shows the doer or a method."
+    },
+    "contrast": {
+      "word": "contrast",
+      "pos": "n.",
+      "ipa": "/ˈkɑːntræst/",
+      "meaningZh": "对比；对照",
+      "definitionEn": "It is a clear difference."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔːfən/",
+      "meaningZh": "经常",
+      "definitionEn": "It means many times."
+    },
+    "end": {
+      "word": "end",
+      "pos": "v.",
+      "ipa": "/ɛnd/",
+      "meaningZh": "结束",
+      "definitionEn": "It means to come to a stop."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "向上",
+      "definitionEn": "It means to a higher place."
+    },
+    "saved": {
+      "word": "saved",
+      "pos": "v.",
+      "ipa": "/seɪvd/",
+      "meaningZh": "节省（过去式）",
+      "definitionEn": "It is the past form of save."
+    },
+    "spent": {
+      "word": "spent",
+      "pos": "v.",
+      "ipa": "/spɛnt/",
+      "meaningZh": "花费（过去式）",
+      "definitionEn": "It is the past form of spend."
+    },
+    "assets": {
+      "word": "assets",
+      "pos": "n.",
+      "ipa": "/ˈæsɛts/",
+      "meaningZh": "资产",
+      "definitionEn": "They are things owned of value."
+    },
+    "fairer": {
+      "word": "fairer",
+      "pos": "adj.",
+      "ipa": "/ˈfɛərər/",
+      "meaningZh": "更公平的",
+      "definitionEn": "It means more fair."
+    },
+    "share": {
+      "word": "share",
+      "pos": "v.",
+      "ipa": "/ʃɛər/",
+      "meaningZh": "分享",
+      "definitionEn": "It means to give part to others."
+    },
+    "income": {
+      "word": "income",
+      "pos": "n.",
+      "ipa": "/ˈɪnkʌm/",
+      "meaningZh": "收入",
+      "definitionEn": "It is money received regularly."
+    },
+    "therefore": {
+      "word": "therefore",
+      "pos": "adv.",
+      "ipa": "/ˈðɛərfɔːr/",
+      "meaningZh": "因此",
+      "definitionEn": "It shows a result."
+    },
+    "matter": {
+      "word": "matter",
+      "pos": "v.",
+      "ipa": "/ˈmætər/",
+      "meaningZh": "要紧；有关系",
+      "definitionEn": "It means to be important."
+    },
+    "justice": {
+      "word": "justice",
+      "pos": "n.",
+      "ipa": "/ˈdʒʌstɪs/",
+      "meaningZh": "正义；公平",
+      "definitionEn": "It is being fair."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔːlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds information."
+    },
+    "good": {
+      "word": "good",
+      "pos": "adj.",
+      "ipa": "/ɡʊd/",
+      "meaningZh": "好的",
+      "definitionEn": "It means of high quality."
+    },
+    "economics": {
+      "word": "economics",
+      "pos": "n.",
+      "ipa": "/ˌiːkəˈnɑːmɪks/",
+      "meaningZh": "经济学",
+      "definitionEn": "It is the study of money and trade."
+    },
+    "critics": {
+      "word": "critics",
+      "pos": "n.",
+      "ipa": "/ˈkrɪtɪks/",
+      "meaningZh": "批评者",
+      "definitionEn": "They are people who judge things."
+    },
+    "reply": {
+      "word": "reply",
+      "pos": "v.",
+      "ipa": "/rɪˈplaɪ/",
+      "meaningZh": "回应；回答",
+      "definitionEn": "It means to answer."
+    },
+    "raising": {
+      "word": "raising",
+      "pos": "v.",
+      "ipa": "/ˈreɪzɪŋ/",
+      "meaningZh": "提高",
+      "definitionEn": "It is the present participle of raise."
+    },
+    "law": {
+      "word": "law",
+      "pos": "n.",
+      "ipa": "/lɔː/",
+      "meaningZh": "法律",
+      "definitionEn": "It is a rule made by a government."
+    },
+    "hurt": {
+      "word": "hurt",
+      "pos": "v.",
+      "ipa": "/hɜːrt/",
+      "meaningZh": "伤害",
+      "definitionEn": "It means to cause pain."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔːl/",
+      "meaningZh": "小的",
+      "definitionEn": "It means little in size."
+    },
+    "cannot": {
+      "word": "cannot",
+      "pos": "aux.",
+      "ipa": "/ˈkænɑːt/",
+      "meaningZh": "不能；无法",
+      "definitionEn": "It means not able to do something."
+    },
+    "afford": {
+      "word": "afford",
+      "pos": "v.",
+      "ipa": "/əˈfɔːrd/",
+      "meaningZh": "买得起；负担得起",
+      "definitionEn": "It means to have enough money."
+    },
+    "accepts": {
+      "word": "accepts",
+      "pos": "v.",
+      "ipa": "/əkˈsɛpts/",
+      "meaningZh": "接受",
+      "definitionEn": "It is the third-person form of accept."
+    },
+    "warning": {
+      "word": "warning",
+      "pos": "n.",
+      "ipa": "/ˈwɔːrnɪŋ/",
+      "meaningZh": "警告",
+      "definitionEn": "It is a message of danger."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It shows a contrast."
+    },
+    "insists": {
+      "word": "insists",
+      "pos": "v.",
+      "ipa": "/ɪnˈsɪsts/",
+      "meaningZh": "坚持",
+      "definitionEn": "It is the third-person form of insist."
+    },
+    "larger": {
+      "word": "larger",
+      "pos": "adj.",
+      "ipa": "/ˈlɑːrdʒər/",
+      "meaningZh": "更大的",
+      "definitionEn": "It means more large."
+    },
+    "point": {
+      "word": "point",
+      "pos": "n.",
+      "ipa": "/pɔɪnt/",
+      "meaningZh": "点；观点",
+      "definitionEn": "It is a place or an idea."
+    },
+    "economy": {
+      "word": "economy",
+      "pos": "n.",
+      "ipa": "/ɪˈkɑːnəmi/",
+      "meaningZh": "经济",
+      "definitionEn": "It is the system of money and trade."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪一个；哪个",
+      "definitionEn": "It asks about or refers to a thing."
+    },
+    "most": {
+      "word": "most",
+      "pos": "adv.",
+      "ipa": "/moʊst/",
+      "meaningZh": "最；最多",
+      "definitionEn": "It shows the largest amount."
+    },
+    "produces": {
+      "word": "produces",
+      "pos": "v.",
+      "ipa": "/prəˈduːsɪz/",
+      "meaningZh": "生产",
+      "definitionEn": "It is the third-person form of produce."
+    },
+    "long": {
+      "word": "long",
+      "pos": "adj.",
+      "ipa": "/lɔːŋ/",
+      "meaningZh": "长的；长久的",
+      "definitionEn": "It means great in length or time."
+    },
+    "begins": {
+      "word": "begins",
+      "pos": "v.",
+      "ipa": "/bɪˈɡɪnz/",
+      "meaningZh": "开始",
+      "definitionEn": "It is the third-person form of begin."
+    },
+    "boardroom": {
+      "word": "boardroom",
+      "pos": "n.",
+      "ipa": "/ˈbɔːrdruːm/",
+      "meaningZh": "董事会会议室",
+      "definitionEn": "It is a room for board meetings."
+    },
+    "packet": {
+      "word": "packet",
+      "pos": "n.",
+      "ipa": "/ˈpækɪt/",
+      "meaningZh": "袋；包",
+      "definitionEn": "It is a small container."
+    },
+    "debate": {
+      "word": "debate",
+      "pos": "n.",
+      "ipa": "/dɪˈbeɪt/",
+      "meaningZh": "争论；辩论",
+      "definitionEn": "It is a discussion of ideas."
+    },
+    "go": {
+      "word": "go",
+      "pos": "v.",
+      "ipa": "/ɡoʊ/",
+      "meaningZh": "去；走",
+      "definitionEn": "It means to move away."
+    },
+    "asks": {
+      "word": "asks",
+      "pos": "v.",
+      "ipa": "/æsks/",
+      "meaningZh": "问",
+      "definitionEn": "It is the third-person form of ask."
+    },
+    "readers": {
+      "word": "readers",
+      "pos": "n.",
+      "ipa": "/ˈriːdərz/",
+      "meaningZh": "读者",
+      "definitionEn": "They are people who read."
+    },
+    "judge": {
+      "word": "judge",
+      "pos": "v.",
+      "ipa": "/dʒʌdʒ/",
+      "meaningZh": "评判；判断",
+      "definitionEn": "It means to form an opinion."
+    },
+    "ideas": {
+      "word": "ideas",
+      "pos": "n.",
+      "ipa": "/aɪˈdiːəz/",
+      "meaningZh": "想法",
+      "definitionEn": "They are thoughts or plans."
+    },
+    "results": {
+      "word": "results",
+      "pos": "v.",
+      "ipa": "/rɪˈzʌlts/",
+      "meaningZh": "导致",
+      "definitionEn": "It is the third-person form of result."
+    },
+    "slogans": {
+      "word": "slogans",
+      "pos": "n.",
+      "ipa": "/ˈsloʊɡənz/",
+      "meaningZh": "口号",
+      "definitionEn": "They are short phrases of belief."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "根据文章，过去四十年减税政策的实际记录是什么？",
+      "options": [
+        "富人更富，普通工人工资几乎没动，增长依然缓慢。",
+        "所有人的工资都大幅上涨。",
+        "减税让小企业迅速扩张。",
+        "经济增长速度创下历史新高。"
+      ],
+      "answer": 0,
+      "explanation": "第一段写道，在一个又一个国家，减税让富人更富，而普通工人工资几乎没动，增长依然缓慢，因此 A 正确。"
+    },
+    {
+      "prompt": "作者认为企业雇人的真正原因是什么？",
+      "options": [
+        "企业手头有闲钱。",
+        "政府给了减税优惠。",
+        "顾客有钱花，市场需求旺盛。",
+        "企业主想做好事。"
+      ],
+      "answer": 2,
+      "explanation": "第二段写道，企业雇人是因为顾客有钱花，订单满满的工厂主会找到扩张资金，需求而非闲钱驱动增长，因此 C 正确。"
+    },
+    {
+      "prompt": "亨利·福特 1914 年涨工资的例子说明了什么？",
+      "options": [
+        "涨工资只会提高成本，损害企业。",
+        "工人赚得更多、买得更多，可以成为增长的引擎，福特销量飙升、成本下降。",
+        "福特的决定让其他公司破产。",
+        "工资翻倍后工人不再买车。"
+      ],
+      "answer": 1,
+      "explanation": "第三段写道，福特把工资涨到每天五美元后，销量飙升、每辆车成本下降，其他公司纷纷效仿，因此 B 正确。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "formula",
+      "pos": "n.",
+      "meaningZh": "公式；方案",
+      "exampleEn": "There is no simple formula for success."
+    },
+    {
+      "word": "invest",
+      "pos": "v.",
+      "meaningZh": "投资",
+      "exampleEn": "She decided to invest her savings in a small shop."
+    },
+    {
+      "word": "demand",
+      "pos": "n.",
+      "meaningZh": "需求",
+      "exampleEn": "Demand for warm coats rises in winter."
+    },
+    {
+      "word": "expand",
+      "pos": "v.",
+      "meaningZh": "扩张；扩大",
+      "exampleEn": "The shop plans to expand into a second town."
+    },
+    {
+      "word": "striking",
+      "pos": "adj.",
+      "meaningZh": "引人注目的；显著的",
+      "exampleEn": "The change in the town was striking."
+    },
+    {
+      "word": "soar",
+      "pos": "v.",
+      "meaningZh": "飙升；猛涨",
+      "exampleEn": "House prices soared in the city last year."
+    },
+    {
+      "word": "burden",
+      "pos": "n.",
+      "meaningZh": "负担",
+      "exampleEn": "Debt is a heavy burden for the family."
+    },
+    {
+      "word": "justice",
+      "pos": "n.",
+      "meaningZh": "正义；公平",
+      "exampleEn": "The court exists to serve justice."
+    },
+    {
+      "word": "critic",
+      "pos": "n.",
+      "meaningZh": "批评者",
+      "exampleEn": "Critics of the plan say it costs too much."
+    },
+    {
+      "word": "boardroom",
+      "pos": "n.",
+      "meaningZh": "董事会会议室",
+      "exampleEn": "The plan was approved in the boardroom."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 2023年12月 Section C Passage 1 改编"
+  }
+}

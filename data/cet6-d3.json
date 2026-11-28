@@ -1,0 +1,1271 @@
+{
+  "id": "cet6-d3",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 3,
+  "type": "真题改编",
+  "title": "Making Flood Risk Visible",
+  "topic": "环境",
+  "bodyEn": [
+    "Before voting on a flood plan, a river district circulated a map showing which streets might be underwater during a severe storm. The darkest shading marked places where water would be deepest, yet residents assumed that it indicated where flooding was most likely. Several shopkeepers therefore opposed spending money on drainage near the market, where the predicted water depth was modest. In fact, the market was among the places that flooded most often.",
+    "At a second meeting, a hydrologist displayed two maps side by side, one for depth and another for frequency. She then asked residents to mark the routes they used to reach clinics and bus stops. The exercise revealed that even shallow flooding could isolate a large housing complex by cutting off access to the only road with a bus service. The council revised its priorities and funded drainage along that route before raising a riverside wall.",
+    "The maps had been accurate from the start. What changed was the ability of residents to connect the information with decisions that affected them. A forecast whose assumptions are obvious to specialists can leave everyone else guessing, particularly when multiple kinds of risk are compressed into one image. Public consultation is more productive when scientists explain what each measure represents and invite residents to test its relevance against their daily experience."
+  ],
+  "translationZh": [
+    "在对一项防洪方案进行表决之前，一个沿河区分发了一张地图，标出暴风雨来袭时可能被淹的街道。颜色最深的区域表示预计积水最深的地方，居民却以为那是最容易发生洪涝的地方。于是，几位店主反对花钱改善市场附近的排水，因为那里预计积水不深。实际上，市场是最常被淹的地方之一。",
+    "在第二次会议上，一名水文学家并排展示了两张地图，一张表示积水深度，另一张表示受淹频率。接着，她请居民标出前往诊所和公交站的路线。这项活动表明，即使积水不深，也可能阻断通往唯一一条有公交服务的道路，使一个大型住宅区与外界隔绝。区议会调整了优先事项，在加高河畔防洪墙之前，先拨款改善了这条线路沿线的排水。",
+    "这些地图一开始就是准确的。改变的是居民把图上的信息与切身相关的决策联系起来的能力。预测所依据的假设对专家而言可能显而易见，但其他人却可能只能猜测，尤其是多类风险被压缩到同一张图中时。如果科学家解释各项指标代表什么，并邀请居民用日常经验检验它们是否切合实际，公众协商就能更有效地开展。"
+  ],
+  "glossary": {
+    "before": {
+      "word": "before",
+      "pos": "prep.",
+      "ipa": "/bɪˈfɔɹ/",
+      "meaningZh": "在……之前",
+      "definitionEn": "indicates an earlier action."
+    },
+    "voting": {
+      "word": "voting",
+      "pos": "v.",
+      "ipa": "/ˈvoʊtɪŋ/",
+      "meaningZh": "投票",
+      "definitionEn": "expressing a choice in a formal decision."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "就……（表决）",
+      "definitionEn": "indicates the matter being voted on."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；某个",
+      "definitionEn": "introduces one member of a group."
+    },
+    "flood": {
+      "word": "flood",
+      "pos": "n.",
+      "ipa": "/flʌd/",
+      "meaningZh": "洪水；洪涝",
+      "definitionEn": "water covering land that is usually dry."
+    },
+    "plan": {
+      "word": "plan",
+      "pos": "n.",
+      "ipa": "/plæn/",
+      "meaningZh": "方案",
+      "definitionEn": "a proposal for how to deal with a situation."
+    },
+    "river": {
+      "word": "river",
+      "pos": "n.",
+      "ipa": "/ˈɹɪvɚ/",
+      "meaningZh": "河流",
+      "definitionEn": "a large natural stream of water."
+    },
+    "district": {
+      "word": "district",
+      "pos": "n.",
+      "ipa": "/ˈdɪstɹɪkt/",
+      "meaningZh": "区",
+      "definitionEn": "an area with defined boundaries."
+    },
+    "circulated": {
+      "word": "circulated",
+      "pos": "v.",
+      "ipa": "/ˈsɝkjəˌleɪtɪd/",
+      "meaningZh": "分发",
+      "definitionEn": "distributed something among a group."
+    },
+    "map": {
+      "word": "map",
+      "pos": "n.",
+      "ipa": "/mæp/",
+      "meaningZh": "地图",
+      "definitionEn": "a representation showing the features of an area."
+    },
+    "showing": {
+      "word": "showing",
+      "pos": "v.",
+      "ipa": "/ˈʃoʊɪŋ/",
+      "meaningZh": "显示",
+      "definitionEn": "making information visible."
+    },
+    "which": {
+      "word": "which",
+      "pos": "det.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪些",
+      "definitionEn": "identifies particular members of a set."
+    },
+    "streets": {
+      "word": "streets",
+      "pos": "n.",
+      "ipa": "/stɹits/",
+      "meaningZh": "街道",
+      "definitionEn": "public roads in a built-up area."
+    },
+    "might": {
+      "word": "might",
+      "pos": "aux.",
+      "ipa": "/maɪt/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possibility."
+    },
+    "be": {
+      "word": "be",
+      "pos": "v.",
+      "ipa": "/bi/",
+      "meaningZh": "是；处于",
+      "definitionEn": "expresses a state or identity."
+    },
+    "underwater": {
+      "word": "underwater",
+      "pos": "adj.",
+      "ipa": "/ˌʌndɚˈwɔtɚ/",
+      "meaningZh": "被水淹没的",
+      "definitionEn": "covered with water."
+    },
+    "during": {
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊɹɪŋ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "indicates a time within an event."
+    },
+    "severe": {
+      "word": "severe",
+      "pos": "adj.",
+      "ipa": "/səˈvɪɹ/",
+      "meaningZh": "剧烈的",
+      "definitionEn": "very strong or intense."
+    },
+    "storm": {
+      "word": "storm",
+      "pos": "n.",
+      "ipa": "/stɔɹm/",
+      "meaningZh": "暴风雨",
+      "definitionEn": "an episode of severe weather with strong wind or rain."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "该；这个",
+      "definitionEn": "identifies something specific."
+    },
+    "darkest": {
+      "word": "darkest",
+      "pos": "adj.",
+      "ipa": "/ˈdɑɹkəst/",
+      "meaningZh": "颜色最深的",
+      "definitionEn": "having the deepest shade."
+    },
+    "shading": {
+      "word": "shading",
+      "pos": "n.",
+      "ipa": "/ˈʃeɪdɪŋ/",
+      "meaningZh": "色块；着色",
+      "definitionEn": "areas of color used to convey information."
+    },
+    "marked": {
+      "word": "marked",
+      "pos": "v.",
+      "ipa": "/mɑɹkt/",
+      "meaningZh": "标出了",
+      "definitionEn": "indicated the location of something."
+    },
+    "places": {
+      "word": "places",
+      "pos": "n.",
+      "ipa": "/ˈpleɪsɪz/",
+      "meaningZh": "地方",
+      "definitionEn": "particular areas or locations."
+    },
+    "where": {
+      "word": "where",
+      "pos": "adv.",
+      "ipa": "/wɛɹ/",
+      "meaningZh": "在……的地方",
+      "definitionEn": "introduces a clause describing a location."
+    },
+    "water": {
+      "word": "water",
+      "pos": "n.",
+      "ipa": "/ˈwɔtɚ/",
+      "meaningZh": "水；积水",
+      "definitionEn": "the liquid that makes up rainfall and floods."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "将会；会",
+      "definitionEn": "expresses an expected or hypothetical result."
+    },
+    "deepest": {
+      "word": "deepest",
+      "pos": "adj.",
+      "ipa": "/ˈdipəst/",
+      "meaningZh": "最深的",
+      "definitionEn": "extending farthest below the surface."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "然而",
+      "definitionEn": "introduces a contrast."
+    },
+    "residents": {
+      "word": "residents",
+      "pos": "n.",
+      "ipa": "/ˈɹɛzɪdənts/",
+      "meaningZh": "居民",
+      "definitionEn": "people who live in a place."
+    },
+    "assumed": {
+      "word": "assumed",
+      "pos": "v.",
+      "ipa": "/əˈsumd/",
+      "meaningZh": "以为",
+      "definitionEn": "accepted something as true without checking."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引出从句",
+      "definitionEn": "introduces a clause."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "refers to a thing or situation."
+    },
+    "indicated": {
+      "word": "indicated",
+      "pos": "v.",
+      "ipa": "/ˈɪndəˌkeɪtɪd/",
+      "meaningZh": "表示",
+      "definitionEn": "showed what something meant."
+    },
+    "flooding": {
+      "word": "flooding",
+      "pos": "n.",
+      "ipa": "/ˈflʌdɪŋ/",
+      "meaningZh": "洪涝；积水",
+      "definitionEn": "the covering of normally dry land by water."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "expresses a past state or identity."
+    },
+    "most": {
+      "word": "most",
+      "pos": "adv.",
+      "ipa": "/moʊst/",
+      "meaningZh": "最",
+      "definitionEn": "indicates the highest degree."
+    },
+    "likely": {
+      "word": "likely",
+      "pos": "adj.",
+      "ipa": "/ˈlaɪkli/",
+      "meaningZh": "可能发生的",
+      "definitionEn": "expected to happen."
+    },
+    "several": {
+      "word": "several",
+      "pos": "det.",
+      "ipa": "/ˈsɛvɹəl/",
+      "meaningZh": "几个",
+      "definitionEn": "indicates more than two but not many."
+    },
+    "shopkeepers": {
+      "word": "shopkeepers",
+      "pos": "n.",
+      "ipa": "/ˈʃɑpˌkipɚz/",
+      "meaningZh": "店主",
+      "definitionEn": "people who own or run small shops."
+    },
+    "therefore": {
+      "word": "therefore",
+      "pos": "adv.",
+      "ipa": "/ˈðɛɹˌfɔɹ/",
+      "meaningZh": "因此",
+      "definitionEn": "introduces a consequence."
+    },
+    "opposed": {
+      "word": "opposed",
+      "pos": "v.",
+      "ipa": "/əˈpoʊzd/",
+      "meaningZh": "反对",
+      "definitionEn": "expressed disagreement with an action."
+    },
+    "spending": {
+      "word": "spending",
+      "pos": "v.",
+      "ipa": "/ˈspɛndɪŋ/",
+      "meaningZh": "花费",
+      "definitionEn": "using money to pay for something."
+    },
+    "money": {
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "meaningZh": "钱",
+      "definitionEn": "what people use to pay for things."
+    },
+    "drainage": {
+      "word": "drainage",
+      "pos": "n.",
+      "ipa": "/ˈdɹeɪnɪdʒ/",
+      "meaningZh": "排水；排水设施",
+      "definitionEn": "the removal of excess water or the system that removes it."
+    },
+    "near": {
+      "word": "near",
+      "pos": "prep.",
+      "ipa": "/nɪɹ/",
+      "meaningZh": "在……附近",
+      "definitionEn": "indicates a short distance from something."
+    },
+    "market": {
+      "word": "market",
+      "pos": "n.",
+      "ipa": "/ˈmɑɹkət/",
+      "meaningZh": "市场",
+      "definitionEn": "a place where goods are sold."
+    },
+    "predicted": {
+      "word": "predicted",
+      "pos": "adj.",
+      "ipa": "/pɹɪˈdɪktɪd/",
+      "meaningZh": "预测的",
+      "definitionEn": "estimated in advance."
+    },
+    "depth": {
+      "word": "depth",
+      "pos": "n.",
+      "ipa": "/dɛpθ/",
+      "meaningZh": "深度",
+      "definitionEn": "distance from the surface to the bottom."
+    },
+    "modest": {
+      "word": "modest",
+      "pos": "adj.",
+      "ipa": "/ˈmɑdəst/",
+      "meaningZh": "不大的；有限的",
+      "definitionEn": "relatively small in amount."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "indicates location within something."
+    },
+    "fact": {
+      "word": "fact",
+      "pos": "n.",
+      "ipa": "/fækt/",
+      "meaningZh": "事实（in fact 表示实际上）",
+      "definitionEn": "something known to be true."
+    },
+    "among": {
+      "word": "among",
+      "pos": "prep.",
+      "ipa": "/əˈmʌŋ/",
+      "meaningZh": "在……之中",
+      "definitionEn": "indicates membership in a group."
+    },
+    "flooded": {
+      "word": "flooded",
+      "pos": "v.",
+      "ipa": "/ˈflʌdɪd/",
+      "meaningZh": "被水淹没",
+      "definitionEn": "became covered with water."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔfən/",
+      "meaningZh": "经常",
+      "definitionEn": "on many occasions."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在",
+      "definitionEn": "indicates a particular point."
+    },
+    "second": {
+      "word": "second",
+      "pos": "adj.",
+      "ipa": "/ˈsɛkənd/",
+      "meaningZh": "第二次的",
+      "definitionEn": "coming immediately after the first."
+    },
+    "meeting": {
+      "word": "meeting",
+      "pos": "n.",
+      "ipa": "/ˈmitɪŋ/",
+      "meaningZh": "会议",
+      "definitionEn": "an event at which people gather to discuss something."
+    },
+    "hydrologist": {
+      "word": "hydrologist",
+      "pos": "n.",
+      "ipa": "/haɪˈdɹɑlədʒɪst/",
+      "meaningZh": "水文学家",
+      "definitionEn": "a scientist who studies water and how it moves."
+    },
+    "displayed": {
+      "word": "displayed",
+      "pos": "v.",
+      "ipa": "/dɪˈspleɪd/",
+      "meaningZh": "展示",
+      "definitionEn": "showed something for others to see."
+    },
+    "two": {
+      "word": "two",
+      "pos": "num.",
+      "ipa": "/tu/",
+      "meaningZh": "二；两个",
+      "definitionEn": "the number after one."
+    },
+    "maps": {
+      "word": "maps",
+      "pos": "n.",
+      "ipa": "/mæps/",
+      "meaningZh": "地图",
+      "definitionEn": "representations showing features of an area."
+    },
+    "side": {
+      "word": "side",
+      "pos": "n.",
+      "ipa": "/saɪd/",
+      "meaningZh": "一侧（side by side 表示并排）",
+      "definitionEn": "a position next to something."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "在旁边（side by side）",
+      "definitionEn": "indicates proximity in the phrase side by side."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "其中一张",
+      "definitionEn": "stands for one member of a group."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "为；给",
+      "definitionEn": "indicates a purpose or intended recipient."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "joins related words or ideas."
+    },
+    "another": {
+      "word": "another",
+      "pos": "pron.",
+      "ipa": "/əˈnʌðɚ/",
+      "meaningZh": "另一个",
+      "definitionEn": "an additional member of a set."
+    },
+    "frequency": {
+      "word": "frequency",
+      "pos": "n.",
+      "ipa": "/ˈfɹikwənsi/",
+      "meaningZh": "频率",
+      "definitionEn": "how often something happens."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃi/",
+      "meaningZh": "她",
+      "definitionEn": "refers to a female person."
+    },
+    "then": {
+      "word": "then",
+      "pos": "adv.",
+      "ipa": "/ðɛn/",
+      "meaningZh": "接着",
+      "definitionEn": "indicates what happened next."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "请求",
+      "definitionEn": "requested that someone do something."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词不定式",
+      "definitionEn": "introduces the base form of a verb."
+    },
+    "mark": {
+      "word": "mark",
+      "pos": "v.",
+      "ipa": "/mɑɹk/",
+      "meaningZh": "标出",
+      "definitionEn": "indicate the location of something."
+    },
+    "routes": {
+      "word": "routes",
+      "pos": "n.",
+      "ipa": "/ɹuts/",
+      "meaningZh": "路线",
+      "definitionEn": "paths taken to get from one place to another."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "refers to people or things already mentioned."
+    },
+    "used": {
+      "word": "used",
+      "pos": "v.",
+      "ipa": "/juzd/",
+      "meaningZh": "使用",
+      "definitionEn": "followed or made use of something."
+    },
+    "reach": {
+      "word": "reach",
+      "pos": "v.",
+      "ipa": "/ɹitʃ/",
+      "meaningZh": "到达",
+      "definitionEn": "arrive at a place."
+    },
+    "clinics": {
+      "word": "clinics",
+      "pos": "n.",
+      "ipa": "/ˈklɪnɪks/",
+      "meaningZh": "诊所",
+      "definitionEn": "places where people receive medical care."
+    },
+    "bus": {
+      "word": "bus",
+      "pos": "n.",
+      "ipa": "/bʌs/",
+      "meaningZh": "公交车",
+      "definitionEn": "a large road vehicle carrying passengers."
+    },
+    "stops": {
+      "word": "stops",
+      "pos": "n.",
+      "ipa": "/stɑps/",
+      "meaningZh": "站点",
+      "definitionEn": "places where passengers can board or leave a vehicle."
+    },
+    "exercise": {
+      "word": "exercise",
+      "pos": "n.",
+      "ipa": "/ˈɛksɚˌsaɪz/",
+      "meaningZh": "活动；练习",
+      "definitionEn": "an organized activity for a specific purpose."
+    },
+    "revealed": {
+      "word": "revealed",
+      "pos": "v.",
+      "ipa": "/ɹɪˈvild/",
+      "meaningZh": "揭示了",
+      "definitionEn": "made a fact known."
+    },
+    "even": {
+      "word": "even",
+      "pos": "adv.",
+      "ipa": "/ˈivən/",
+      "meaningZh": "甚至；即使",
+      "definitionEn": "emphasizes an unexpected case."
+    },
+    "shallow": {
+      "word": "shallow",
+      "pos": "adj.",
+      "ipa": "/ˈʃæloʊ/",
+      "meaningZh": "浅的",
+      "definitionEn": "having little depth."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "isolate": {
+      "word": "isolate",
+      "pos": "v.",
+      "ipa": "/ˈaɪsəˌleɪt/",
+      "meaningZh": "使隔绝",
+      "definitionEn": "separate something from its surroundings."
+    },
+    "large": {
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑɹdʒ/",
+      "meaningZh": "大型的",
+      "definitionEn": "of considerable size."
+    },
+    "housing": {
+      "word": "housing",
+      "pos": "n.",
+      "ipa": "/ˈhaʊzɪŋ/",
+      "meaningZh": "住宅",
+      "definitionEn": "buildings where people live."
+    },
+    "complex": {
+      "word": "complex",
+      "pos": "n.",
+      "ipa": "/ˈkɑmˌplɛks/",
+      "meaningZh": "建筑群",
+      "definitionEn": "a group of buildings with a shared purpose."
+    },
+    "cutting": {
+      "word": "cutting",
+      "pos": "v.",
+      "ipa": "/ˈkʌtɪŋ/",
+      "meaningZh": "切断（cutting off）",
+      "definitionEn": "interrupting a connection when used with off."
+    },
+    "off": {
+      "word": "off",
+      "pos": "adv.",
+      "ipa": "/ɔf/",
+      "meaningZh": "断开（cut off）",
+      "definitionEn": "indicates disconnection in the phrase cut off."
+    },
+    "access": {
+      "word": "access",
+      "pos": "n.",
+      "ipa": "/ˈækˌsɛs/",
+      "meaningZh": "通行；到达的途径",
+      "definitionEn": "the ability to enter or reach a place."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "仅仅；只",
+      "definitionEn": "limits the statement to what is specified."
+    },
+    "road": {
+      "word": "road",
+      "pos": "n.",
+      "ipa": "/ɹoʊd/",
+      "meaningZh": "道路",
+      "definitionEn": "a surface for vehicles to travel on."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "与；带有",
+      "definitionEn": "indicates accompaniment or association."
+    },
+    "service": {
+      "word": "service",
+      "pos": "n.",
+      "ipa": "/ˈsɝvɪs/",
+      "meaningZh": "公共交通服务",
+      "definitionEn": "transport provided to passengers."
+    },
+    "council": {
+      "word": "council",
+      "pos": "n.",
+      "ipa": "/ˈkaʊnsəl/",
+      "meaningZh": "议会",
+      "definitionEn": "a group responsible for local decisions."
+    },
+    "revised": {
+      "word": "revised",
+      "pos": "v.",
+      "ipa": "/ɹɪˈvaɪzd/",
+      "meaningZh": "调整了",
+      "definitionEn": "changed something after reviewing it."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "indicates possession by a thing."
+    },
+    "priorities": {
+      "word": "priorities",
+      "pos": "n.",
+      "ipa": "/pɹaɪˈɔɹətiz/",
+      "meaningZh": "优先事项",
+      "definitionEn": "matters considered more important than others."
+    },
+    "funded": {
+      "word": "funded",
+      "pos": "v.",
+      "ipa": "/ˈfʌndɪd/",
+      "meaningZh": "拨款资助",
+      "definitionEn": "provided money for an activity or project."
+    },
+    "along": {
+      "word": "along",
+      "pos": "prep.",
+      "ipa": "/əˈlɔŋ/",
+      "meaningZh": "沿着",
+      "definitionEn": "indicates position following the length of something."
+    },
+    "route": {
+      "word": "route",
+      "pos": "n.",
+      "ipa": "/ɹut/",
+      "meaningZh": "路线",
+      "definitionEn": "a path connecting places."
+    },
+    "raising": {
+      "word": "raising",
+      "pos": "v.",
+      "ipa": "/ˈɹeɪzɪŋ/",
+      "meaningZh": "加高",
+      "definitionEn": "making something higher."
+    },
+    "riverside": {
+      "word": "riverside",
+      "pos": "adj.",
+      "ipa": "/ˈɹɪvɚˌsaɪd/",
+      "meaningZh": "河畔的",
+      "definitionEn": "located next to a river."
+    },
+    "wall": {
+      "word": "wall",
+      "pos": "n.",
+      "ipa": "/wɔl/",
+      "meaningZh": "墙",
+      "definitionEn": "an upright structure that forms a barrier."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "与过去分词构成过去完成时",
+      "definitionEn": "marks an event earlier than another past event."
+    },
+    "been": {
+      "word": "been",
+      "pos": "v.",
+      "ipa": "/bɪn/",
+      "meaningZh": "处于（be 的过去分词）",
+      "definitionEn": "expresses a state in the perfect aspect."
+    },
+    "accurate": {
+      "word": "accurate",
+      "pos": "adj.",
+      "ipa": "/ˈækjɚət/",
+      "meaningZh": "准确的",
+      "definitionEn": "correct and free from significant error."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/fɹʌm/",
+      "meaningZh": "从；来自",
+      "definitionEn": "indicates a source."
+    },
+    "start": {
+      "word": "start",
+      "pos": "n.",
+      "ipa": "/stɑɹt/",
+      "meaningZh": "开始",
+      "definitionEn": "the beginning of something."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "……的事物；什么",
+      "definitionEn": "refers to an unspecified thing."
+    },
+    "changed": {
+      "word": "changed",
+      "pos": "v.",
+      "ipa": "/tʃeɪndʒd/",
+      "meaningZh": "改变了",
+      "definitionEn": "became different."
+    },
+    "ability": {
+      "word": "ability",
+      "pos": "n.",
+      "ipa": "/əˈbɪləti/",
+      "meaningZh": "能力",
+      "definitionEn": "the capacity to do something."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "links something to what it belongs to or concerns."
+    },
+    "connect": {
+      "word": "connect",
+      "pos": "v.",
+      "ipa": "/kəˈnɛkt/",
+      "meaningZh": "联系",
+      "definitionEn": "show or establish a relationship between things."
+    },
+    "information": {
+      "word": "information",
+      "pos": "n.",
+      "ipa": "/ˌɪnfɚˈmeɪʃən/",
+      "meaningZh": "信息",
+      "definitionEn": "facts or details about something."
+    },
+    "decisions": {
+      "word": "decisions",
+      "pos": "n.",
+      "ipa": "/dɪˈsɪʒənz/",
+      "meaningZh": "决策",
+      "definitionEn": "choices made after consideration."
+    },
+    "affected": {
+      "word": "affected",
+      "pos": "v.",
+      "ipa": "/əˈfɛktɪd/",
+      "meaningZh": "影响了",
+      "definitionEn": "had an effect on someone or something."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们（宾格）",
+      "definitionEn": "refers to people or things as an object."
+    },
+    "forecast": {
+      "word": "forecast",
+      "pos": "n.",
+      "ipa": "/ˈfɔɹˌkæst/",
+      "meaningZh": "预测",
+      "definitionEn": "an estimate of what is likely to happen."
+    },
+    "whose": {
+      "word": "whose",
+      "pos": "det.",
+      "ipa": "/huz/",
+      "meaningZh": "其；……的",
+      "definitionEn": "introduces something belonging to the preceding noun."
+    },
+    "assumptions": {
+      "word": "assumptions",
+      "pos": "n.",
+      "ipa": "/əˈsʌmpʃənz/",
+      "meaningZh": "假设",
+      "definitionEn": "ideas accepted as a basis for reasoning."
+    },
+    "are": {
+      "word": "are",
+      "pos": "v.",
+      "ipa": "/ɑɹ/",
+      "meaningZh": "是；处于",
+      "definitionEn": "expresses a present state or identity."
+    },
+    "obvious": {
+      "word": "obvious",
+      "pos": "adj.",
+      "ipa": "/ˈɑbviəs/",
+      "meaningZh": "显而易见的",
+      "definitionEn": "easy to see or understand."
+    },
+    "specialists": {
+      "word": "specialists",
+      "pos": "n.",
+      "ipa": "/ˈspɛʃələsts/",
+      "meaningZh": "专家",
+      "definitionEn": "people with extensive knowledge in a field."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "leave": {
+      "word": "leave",
+      "pos": "v.",
+      "ipa": "/liv/",
+      "meaningZh": "使处于某种状态",
+      "definitionEn": "cause someone to remain in a particular state."
+    },
+    "everyone": {
+      "word": "everyone",
+      "pos": "pron.",
+      "ipa": "/ˈɛvɹiˌwʌn/",
+      "meaningZh": "每个人",
+      "definitionEn": "all people in the group being discussed."
+    },
+    "else": {
+      "word": "else",
+      "pos": "adv.",
+      "ipa": "/ɛls/",
+      "meaningZh": "其他的",
+      "definitionEn": "indicates people or things apart from those mentioned."
+    },
+    "guessing": {
+      "word": "guessing",
+      "pos": "v.",
+      "ipa": "/ˈɡɛsɪŋ/",
+      "meaningZh": "猜测",
+      "definitionEn": "forming an opinion without enough information."
+    },
+    "particularly": {
+      "word": "particularly",
+      "pos": "adv.",
+      "ipa": "/pɚˈtɪkjəlɚli/",
+      "meaningZh": "尤其",
+      "definitionEn": "emphasizes a specific situation."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "introduces the time of an event."
+    },
+    "multiple": {
+      "word": "multiple",
+      "pos": "adj.",
+      "ipa": "/ˈmʌltəpəl/",
+      "meaningZh": "多种的",
+      "definitionEn": "consisting of several parts or types."
+    },
+    "kinds": {
+      "word": "kinds",
+      "pos": "n.",
+      "ipa": "/kaɪndz/",
+      "meaningZh": "种类",
+      "definitionEn": "groups of things sharing characteristics."
+    },
+    "risk": {
+      "word": "risk",
+      "pos": "n.",
+      "ipa": "/ɹɪsk/",
+      "meaningZh": "风险",
+      "definitionEn": "the possibility of harm or loss."
+    },
+    "compressed": {
+      "word": "compressed",
+      "pos": "v.",
+      "ipa": "/kəmˈpɹɛst/",
+      "meaningZh": "被压缩；被挤在一起",
+      "definitionEn": "combined or packed into a smaller space."
+    },
+    "into": {
+      "word": "into",
+      "pos": "prep.",
+      "ipa": "/ˈɪntu/",
+      "meaningZh": "进入",
+      "definitionEn": "indicates movement to the inside."
+    },
+    "image": {
+      "word": "image",
+      "pos": "n.",
+      "ipa": "/ˈɪmɪdʒ/",
+      "meaningZh": "图像",
+      "definitionEn": "a visual representation."
+    },
+    "public": {
+      "word": "public",
+      "pos": "adj.",
+      "ipa": "/ˈpʌblɪk/",
+      "meaningZh": "公众的",
+      "definitionEn": "involving people in the community."
+    },
+    "consultation": {
+      "word": "consultation",
+      "pos": "n.",
+      "ipa": "/ˌkɑnsəlˈteɪʃən/",
+      "meaningZh": "协商；征询意见",
+      "definitionEn": "a process of seeking views before deciding."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是；处于",
+      "definitionEn": "expresses a present state or identity."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔɹ/",
+      "meaningZh": "更；更多地",
+      "definitionEn": "indicates a greater degree."
+    },
+    "productive": {
+      "word": "productive",
+      "pos": "adj.",
+      "ipa": "/pɹəˈdʌktɪv/",
+      "meaningZh": "有效的",
+      "definitionEn": "producing worthwhile results."
+    },
+    "scientists": {
+      "word": "scientists",
+      "pos": "n.",
+      "ipa": "/ˈsaɪəntɪsts/",
+      "meaningZh": "科学家",
+      "definitionEn": "people who study the natural world systematically."
+    },
+    "explain": {
+      "word": "explain",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪn/",
+      "meaningZh": "解释",
+      "definitionEn": "make something clear or understandable."
+    },
+    "each": {
+      "word": "each",
+      "pos": "det.",
+      "ipa": "/itʃ/",
+      "meaningZh": "每个",
+      "definitionEn": "considers members of a group individually."
+    },
+    "measure": {
+      "word": "measure",
+      "pos": "n.",
+      "ipa": "/ˈmɛʒɚ/",
+      "meaningZh": "衡量指标",
+      "definitionEn": "a quantity used to describe or evaluate something."
+    },
+    "represents": {
+      "word": "represents",
+      "pos": "v.",
+      "ipa": "/ˌɹɛpɹɪˈzɛnts/",
+      "meaningZh": "代表",
+      "definitionEn": "stands for or expresses something."
+    },
+    "invite": {
+      "word": "invite",
+      "pos": "v.",
+      "ipa": "/ɪnˈvaɪt/",
+      "meaningZh": "邀请",
+      "definitionEn": "ask someone to take part."
+    },
+    "test": {
+      "word": "test",
+      "pos": "v.",
+      "ipa": "/tɛst/",
+      "meaningZh": "检验",
+      "definitionEn": "check something against evidence."
+    },
+    "relevance": {
+      "word": "relevance",
+      "pos": "n.",
+      "ipa": "/ˈɹɛləvəns/",
+      "meaningZh": "相关性；切合实际的程度",
+      "definitionEn": "the degree to which something applies to the situation."
+    },
+    "against": {
+      "word": "against",
+      "pos": "prep.",
+      "ipa": "/əˈɡɛnst/",
+      "meaningZh": "以……为参照",
+      "definitionEn": "indicates a standard for comparison."
+    },
+    "their": {
+      "word": "their",
+      "pos": "det.",
+      "ipa": "/ðɛɹ/",
+      "meaningZh": "他们的；它们的",
+      "definitionEn": "indicates that something belongs to them."
+    },
+    "daily": {
+      "word": "daily",
+      "pos": "adj.",
+      "ipa": "/ˈdeɪli/",
+      "meaningZh": "日常的",
+      "definitionEn": "happening or experienced every day."
+    },
+    "experience": {
+      "word": "experience",
+      "pos": "n.",
+      "ipa": "/ɪkˈspɪɹiəns/",
+      "meaningZh": "经验；经历",
+      "definitionEn": "knowledge gained from what happens in life."
+    },
+    "on@1.50": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "把钱花在……上",
+      "definitionEn": "indicates what a payment buys."
+    },
+    "that@1.70": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "that@2.70": {
+      "word": "that",
+      "pos": "det.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那条",
+      "definitionEn": "points to a specific thing previously mentioned."
+    },
+    "that@3.22": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "by@2.49": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "通过",
+      "definitionEn": "indicates the means by which something happens."
+    },
+    "one@3.47": {
+      "word": "one",
+      "pos": "num.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一张",
+      "definitionEn": "the number before two."
+    },
+    "to@2.53": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "通向",
+      "definitionEn": "indicates what can be reached."
+    },
+    "to@3.31": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "对……来说",
+      "definitionEn": "indicates who perceives something."
+    },
+    "are@3.44": {
+      "word": "are",
+      "pos": "aux.",
+      "ipa": "/ɑɹ/",
+      "meaningZh": "构成一般现在时被动",
+      "definitionEn": "helps form the present passive."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "一些店主为什么反对改善市场附近的排水？",
+      "options": [
+        "他们认为市场已经有足够的排水设施。",
+        "他们把预计积水较浅误解为受淹的可能性较低。",
+        "他们以为新排水设施会阻断公交线路。",
+        "他们认为应该先加高河畔防洪墙。"
+      ],
+      "answer": 1,
+      "explanation": "第一段说居民以为颜色表示“where flooding was most likely”，接着说店主因为市场的“predicted water depth was modest”而反对拨款。他们把积水深度误当成了受淹可能性。"
+    },
+    {
+      "prompt": "区议会为什么优先改善通往住宅区的线路沿线排水？",
+      "options": [
+        "地图显示那里预计积水最深。",
+        "区议会希望扩大住宅区的公交覆盖面。",
+        "店主指出这里比市场更常受淹。",
+        "即便积水很浅，也可能切断居民通往唯一一条有公交服务的道路的通道。"
+      ],
+      "answer": 3,
+      "explanation": "第二段说“even shallow flooding could isolate a large housing complex”，并指出积水会阻断通往唯一一条有公交服务的道路的通道。这解释了区议会为何调整拨款顺序。"
+    },
+    {
+      "prompt": "这一事例主要说明了什么？",
+      "options": [
+        "让公众看懂风险指标并联系自身经历，有助于改善决策。",
+        "准确的预测应尽可能把所有风险合成一个指标。",
+        "在有专业预测的情况下，居民的经验对防洪决策作用有限。",
+        "防洪项目应依据积水深度确定拨款顺序。"
+      ],
+      "answer": 0,
+      "explanation": "第三段指出地图原本就准确，改变的是居民能否“connect the information with decisions that affected them”。第二次会议区分了深度与频率，也让居民说明实际出行需要，因此帮助区议会改善了决策。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "drainage",
+      "pos": "n.",
+      "meaningZh": "排水；排水设施",
+      "exampleEn": "The architect improved drainage around the entrance to the building."
+    },
+    {
+      "word": "modest",
+      "pos": "adj.",
+      "meaningZh": "不大的；有限的",
+      "exampleEn": "The grant allowed the laboratory to make a modest expansion."
+    },
+    {
+      "word": "frequency",
+      "pos": "n.",
+      "meaningZh": "频率",
+      "exampleEn": "The survey measured the frequency of interruptions during meetings."
+    },
+    {
+      "word": "isolate",
+      "pos": "v.",
+      "meaningZh": "使隔绝",
+      "exampleEn": "A damaged bridge can isolate a mountain village for several days."
+    },
+    {
+      "word": "priorities",
+      "pos": "n.",
+      "meaningZh": "优先事项",
+      "exampleEn": "The committee revised its priorities after consulting volunteers."
+    },
+    {
+      "word": "forecast",
+      "pos": "n.",
+      "meaningZh": "预测",
+      "exampleEn": "The airline canceled several flights after reviewing the snowfall forecast."
+    },
+    {
+      "word": "assumptions",
+      "pos": "n.",
+      "meaningZh": "假设",
+      "exampleEn": "The final estimate depended on assumptions about future demand."
+    },
+    {
+      "word": "consultation",
+      "pos": "n.",
+      "meaningZh": "协商；征询意见",
+      "exampleEn": "The college opened a public consultation before changing its admissions policy."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 历年真题·环境类阅读改编"
+  }
+}

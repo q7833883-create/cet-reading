@@ -1,0 +1,1427 @@
+{
+ "id": "cet4-202112-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-12",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "The Price of Curiosity",
+ "topic": "教育",
+ "bodyEn": [
+  "Human beings are born curious. A baby reaches for a bright object. A child asks why the sky is blue, why dogs bark, and why grown-ups go to work. Adults are not very different. We open articles with surprising titles, we try new foods, and we wonder what lies behind a closed door. Curiosity, the wish to know what we do not know, drives much of learning.",
+  "Scientists say this love of the new has deep roots. Animals also explore strange objects in their world, even when there is no food to gain. A young monkey will touch an unknown fruit. A mouse will enter a new tunnel. In most cases, exploring pays off: the animal finds food, a safe hiding place, or a new path. But exploring can also be dangerous. The same monkey may bite into a poisonous fruit. The same mouse may walk into a trap. Curiosity helps animals survive, yet it can also kill them.",
+  "People face the same trade-off. History is full of curious minds who took great risks. Early sailors crossed unknown seas. Early doctors tasted strange plants to learn their effects, and some of them died. Even today, a child who touches a hot stove learns a painful lesson about heat. Curiosity pushes us into the unknown, and the unknown does not always treat us kindly. That is the price of wanting to know.",
+  "The answer is not to stop being curious. Science, art, and invention all begin with a simple question: what if? A world without curiosity would be a world without discovery. What we need instead is curiosity with care: to ask questions, to test ideas in safe ways, and to learn from the mistakes of others before we make our own. Curiosity is a gift, but like any gift, it must be used wisely."
+ ],
+ "translationZh": [
+  "人类生来就好奇。婴儿会伸手去抓明亮的东西。孩子会问天空为什么是蓝的、狗为什么叫、大人为什么要上班。成人也差不多。我们会点开标题惊人的文章，尝试新的食物，好奇一扇关着的门后面是什么。好奇心——想要知道自己不知道的事物的愿望——推动着大部分学习。",
+  "科学家说，这种对新事物的喜爱有着深厚的根源。动物也会探索它们世界里的陌生东西，哪怕得不到食物。一只小猴子会去摸一个不认识的果子，一只老鼠会钻进一条新的隧道。在多数情况下，探索是有回报的：动物找到了食物、安全的藏身处或一条新的路。但探索也可能很危险。同一只猴子可能咬到有毒的果子，同一只老鼠可能走进陷阱。好奇心帮助动物生存，却也可能害死它们。",
+  "人类面临同样的权衡。历史上有许多好奇心强的人冒了巨大的风险。早期的水手横渡未知的海洋，早期的医生品尝陌生的植物以了解其药效，其中一些人因此丧命。即使在今天，一个摸到滚烫炉灶的孩子也会就此领教关于热的痛苦一课。好奇心把我们推向未知，而未知并不总是善待我们。这就是求知的代价。",
+  "答案不是停止好奇。科学、艺术和发明都始于一个简单的问题：如果会怎样？一个没有好奇心的世界将是一个没有发现的世界。我们真正需要的是带着小心的好奇心：提出问题，用安全的方式检验想法，并在犯自己的错误之前先从别人的错误中学习。好奇心是一份礼物，但和任何礼物一样，它必须被明智地使用。"
+ ],
+ "glossary": {
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  },
+  "beings": {
+   "definitionEn": "They are living creatures.",
+   "ipa": "/ˈbiɪŋz/",
+   "meaningZh": "生物；人",
+   "pos": "n.",
+   "word": "beings"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "born": {
+   "word": "born",
+   "pos": "adj.",
+   "ipa": "/bɔrn/",
+   "meaningZh": "天生的；出生的",
+   "definitionEn": "brought into life; having a quality from birth."
+  },
+  "curious": {
+   "definitionEn": "It describes someone who wants to know something.",
+   "ipa": "/ˈkjʊriəs/",
+   "meaningZh": "好奇的",
+   "pos": "adj.",
+   "word": "curious"
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "baby": {
+   "definitionEn": "It is a very young child.",
+   "ipa": "/ˈbeɪbi/",
+   "meaningZh": "婴儿",
+   "pos": "n.",
+   "word": "baby"
+  },
+  "reaches": {
+   "definitionEn": "It is the third-person singular of reach.",
+   "ipa": "/ˈritʃɪz/",
+   "meaningZh": "伸手去够（reach 的第三人称单数）",
+   "pos": "v.",
+   "word": "reaches"
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "bright": {
+   "definitionEn": "It describes something giving out strong light.",
+   "ipa": "/braɪt/",
+   "meaningZh": "明亮的",
+   "pos": "adj.",
+   "word": "bright"
+  },
+  "object": {
+   "word": "object",
+   "pos": "n.",
+   "ipa": "/ˈɑbdʒɛkt/",
+   "meaningZh": "物件；展品",
+   "definitionEn": "a physical item on display."
+  },
+  "child": {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "/tʃaɪld/",
+   "meaningZh": "孩子",
+   "definitionEn": "a young person."
+  },
+  "asks": {
+   "definitionEn": "It is the third-person singular of ask.",
+   "ipa": "/æsks/",
+   "meaningZh": "问（ask 的第三人称单数）",
+   "pos": "v.",
+   "word": "asks"
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "sky": {
+   "definitionEn": "It is the space above the earth.",
+   "ipa": "/skaɪ/",
+   "meaningZh": "天空",
+   "pos": "n.",
+   "word": "sky"
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "blue": {
+   "word": "blue",
+   "pos": "adj.",
+   "ipa": "/blu/",
+   "meaningZh": "蓝色的",
+   "definitionEn": "having the color of a clear sky."
+  },
+  "dogs": {
+   "definitionEn": "They are animals often kept as pets.",
+   "ipa": "/dɔɡz/",
+   "meaningZh": "狗（复数）",
+   "pos": "n.",
+   "word": "dogs"
+  },
+  "bark": {
+   "definitionEn": "It means to make the sharp sound of a dog.",
+   "ipa": "/bɑrk/",
+   "meaningZh": "（狗）叫",
+   "pos": "v.",
+   "word": "bark"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "grown-ups": {
+   "definitionEn": "They are adult people.",
+   "ipa": "/ˈɡroʊnˌʌps/",
+   "meaningZh": "成年人",
+   "pos": "n.",
+   "word": "grown-ups"
+  },
+  "go": {
+   "word": "go",
+   "pos": "v.",
+   "ipa": "/ɡoʊ/",
+   "meaningZh": "相伴（与 together 连用）",
+   "definitionEn": "to occur alongside something else."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "adults": {
+   "word": "adults",
+   "pos": "n.",
+   "ipa": "/əˈdʌlts/",
+   "meaningZh": "成年人",
+   "definitionEn": "fully grown people."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "very": {
+   "word": "very",
+   "pos": "adv.",
+   "ipa": "/ˈvɛɹi/",
+   "meaningZh": "很；非常",
+   "definitionEn": "intensifies the following expression."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "we": {
+   "word": "we",
+   "pos": "pron.",
+   "ipa": "/wi/",
+   "meaningZh": "我们",
+   "definitionEn": "the people speaking."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "articles": {
+   "definitionEn": "They are pieces of writing in a paper or magazine.",
+   "ipa": "/ˈɑrtɪkəlz/",
+   "meaningZh": "文章（复数）",
+   "pos": "n.",
+   "word": "articles"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "surprising": {
+   "definitionEn": "It describes something unexpected.",
+   "ipa": "/sərˈpraɪzɪŋ/",
+   "meaningZh": "令人惊讶的",
+   "pos": "adj.",
+   "word": "surprising"
+  },
+  "titles": {
+   "definitionEn": "They are the names of articles or books.",
+   "ipa": "/ˈtaɪtəlz/",
+   "meaningZh": "标题（复数）",
+   "pos": "n.",
+   "word": "titles"
+  },
+  "try": {
+   "word": "try",
+   "pos": "v.",
+   "ipa": "/traɪ/",
+   "meaningZh": "试验；尝试",
+   "definitionEn": "It means to test something to see how it works."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "foods": {
+   "definitionEn": "They are things that people eat.",
+   "ipa": "/fudz/",
+   "meaningZh": "食物（复数）",
+   "pos": "n.",
+   "word": "foods"
+  },
+  "wonder": {
+   "definitionEn": "It means to ask yourself about something.",
+   "ipa": "/ˈwʌndər/",
+   "meaningZh": "好奇；想知道",
+   "pos": "v.",
+   "word": "wonder"
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "lies": {
+   "word": "lies",
+   "pos": "v.",
+   "ipa": "/laɪz/",
+   "meaningZh": "在于",
+   "definitionEn": "exists or is found in something."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "closed": {
+   "definitionEn": "It describes something shut.",
+   "ipa": "/kloʊzd/",
+   "meaningZh": "关着的",
+   "pos": "adj.",
+   "word": "closed"
+  },
+  "door": {
+   "word": "door",
+   "pos": "n.",
+   "ipa": "/dɔr/",
+   "meaningZh": "门",
+   "definitionEn": "an entrance to a room or building."
+  },
+  "curiosity": {
+   "definitionEn": "It is the wish to know or learn something.",
+   "ipa": "/ˌkjʊriˈɑsəti/",
+   "meaningZh": "好奇心",
+   "pos": "n.",
+   "word": "curiosity"
+  },
+  "wish": {
+   "word": "wish",
+   "pos": "v.",
+   "ipa": "/wɪʃ/",
+   "meaningZh": "祝愿",
+   "definitionEn": "to express a hope for someone's good fortune."
+  },
+  "know": {
+   "word": "know",
+   "pos": "v.",
+   "ipa": "/noʊ/",
+   "meaningZh": "知道",
+   "definitionEn": "to have information about something."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "drives": {
+   "definitionEn": "It means causes something to happen.",
+   "ipa": "/draɪvz/",
+   "meaningZh": "驱使；推动",
+   "pos": "v.",
+   "word": "drives"
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "learning": {
+   "definitionEn": "It is the act of gaining knowledge.",
+   "ipa": "/ˈlɝnɪŋ/",
+   "meaningZh": "学习",
+   "pos": "n.",
+   "word": "learning"
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "love": {
+   "definitionEn": "It is a strong liking for something.",
+   "ipa": "/lʌv/",
+   "meaningZh": "喜爱",
+   "pos": "n.",
+   "word": "love"
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "deep": {
+   "word": "deep",
+   "pos": "adj.",
+   "ipa": "/dip/",
+   "meaningZh": "厚的，深的",
+   "definitionEn": "extending far down from the surface."
+  },
+  "roots": {
+   "word": "roots",
+   "pos": "n.",
+   "ipa": "/ruts/",
+   "meaningZh": "根源",
+   "definitionEn": "origins of something."
+  },
+  "animals": {
+   "definitionEn": "They are living creatures that are not plants.",
+   "ipa": "/ˈænɪməlz/",
+   "meaningZh": "动物（复数）",
+   "pos": "n.",
+   "word": "animals"
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "explore": {
+   "definitionEn": "It means to look into something unknown.",
+   "ipa": "/ɪkˈsplɔr/",
+   "meaningZh": "探索",
+   "pos": "v.",
+   "word": "explore"
+  },
+  "strange": {
+   "definitionEn": "It describes something unusual or unknown.",
+   "ipa": "/streɪndʒ/",
+   "meaningZh": "陌生的；奇怪的",
+   "pos": "adj.",
+   "word": "strange"
+  },
+  "objects": {
+   "definitionEn": "They are things that can be seen or touched.",
+   "ipa": "/ˈɑbdʒɪkts/",
+   "meaningZh": "物体；东西（复数）",
+   "pos": "n.",
+   "word": "objects"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "gain": {
+   "definitionEn": "It means to get something useful.",
+   "ipa": "/ɡeɪn/",
+   "meaningZh": "获得",
+   "pos": "v.",
+   "word": "gain"
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "monkey": {
+   "definitionEn": "It is an animal with a long tail that lives in trees.",
+   "ipa": "/ˈmʌŋki/",
+   "meaningZh": "猴子",
+   "pos": "n.",
+   "word": "monkey"
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "touch": {
+   "word": "touch",
+   "pos": "n.",
+   "ipa": "/tʌtʃ/",
+   "meaningZh": "联系",
+   "definitionEn": "contact with someone."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "unknown": {
+   "definitionEn": "It describes something not known.",
+   "ipa": "/ʌnˈnoʊn/",
+   "meaningZh": "未知的",
+   "pos": "adj.",
+   "word": "unknown"
+  },
+  "fruit": {
+   "definitionEn": "It is the part of a plant that holds seeds.",
+   "ipa": "/frut/",
+   "meaningZh": "果实；水果",
+   "pos": "n.",
+   "word": "fruit"
+  },
+  "mouse": {
+   "definitionEn": "It is a small animal with a long tail.",
+   "ipa": "/maʊs/",
+   "meaningZh": "老鼠",
+   "pos": "n.",
+   "word": "mouse"
+  },
+  "enter": {
+   "definitionEn": "It means to go into a place.",
+   "ipa": "/ˈɛntər/",
+   "meaningZh": "进入",
+   "pos": "v.",
+   "word": "enter"
+  },
+  "tunnel": {
+   "definitionEn": "It is a passage under the ground.",
+   "ipa": "/ˈtʌnəl/",
+   "meaningZh": "隧道",
+   "pos": "n.",
+   "word": "tunnel"
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "cases": {
+   "definitionEn": "They are particular situations.",
+   "ipa": "/ˈkeɪsɪz/",
+   "meaningZh": "情况（复数）",
+   "pos": "n.",
+   "word": "cases"
+  },
+  "exploring": {
+   "definitionEn": "It means looking into something unknown.",
+   "ipa": "/ɪkˈsplɔrɪŋ/",
+   "meaningZh": "探索",
+   "pos": "v.",
+   "word": "exploring"
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "off": {
+   "word": "off",
+   "pos": "adv.",
+   "ipa": "/ɔf/",
+   "meaningZh": "处于某种境况",
+   "definitionEn": "indicates a state of well-being in better off."
+  },
+  "animal": {
+   "definitionEn": "It is a living creature that is not a plant.",
+   "ipa": "/ˈænɪməl/",
+   "meaningZh": "动物",
+   "pos": "n.",
+   "word": "animal"
+  },
+  "finds": {
+   "definitionEn": "It is the third-person singular of find.",
+   "ipa": "/faɪndz/",
+   "meaningZh": "找到（find 的第三人称单数）",
+   "pos": "v.",
+   "word": "finds"
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "hiding": {
+   "definitionEn": "It is a place where someone can hide.",
+   "ipa": "/ˈhaɪdɪŋ/",
+   "meaningZh": "藏身处",
+   "pos": "n.",
+   "word": "hiding"
+  },
+  "place": {
+   "word": "place",
+   "pos": "n.",
+   "ipa": "/pleɪs/",
+   "meaningZh": "生效（in place）",
+   "definitionEn": "In this phrase, it means established and still operating."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "path": {
+   "word": "path",
+   "pos": "n.",
+   "ipa": "/pæθ/",
+   "meaningZh": "行进路线",
+   "definitionEn": "It is the course along which something moves."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "dangerous": {
+   "definitionEn": "It describes something that can cause harm.",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "meaningZh": "危险的",
+   "pos": "adj.",
+   "word": "dangerous"
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "bite": {
+   "word": "bite",
+   "pos": "n.",
+   "ipa": "/baɪt/",
+   "meaningZh": "少量食物（grab a bite）",
+   "definitionEn": "In this phrase, it means a small amount of food eaten quickly."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "poisonous": {
+   "definitionEn": "It describes something that can cause death if eaten.",
+   "ipa": "/ˈpɔɪzənəs/",
+   "meaningZh": "有毒的",
+   "pos": "adj.",
+   "word": "poisonous"
+  },
+  "walk": {
+   "word": "walk",
+   "pos": "v.",
+   "ipa": "/wɔk/",
+   "meaningZh": "步行",
+   "definitionEn": "move on foot at a regular pace."
+  },
+  "trap": {
+   "definitionEn": "It is a device used to catch an animal.",
+   "ipa": "/træp/",
+   "meaningZh": "陷阱",
+   "pos": "n.",
+   "word": "trap"
+  },
+  "helps": {
+   "word": "helps",
+   "pos": "v.",
+   "ipa": "/hɛlps/",
+   "meaningZh": "帮助",
+   "definitionEn": "third person singular of help."
+  },
+  "survive": {
+   "word": "survive",
+   "pos": "v.",
+   "ipa": "/sərˈvaɪv/",
+   "meaningZh": "存活；生存",
+   "definitionEn": "to continue to live."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "kill": {
+   "definitionEn": "It means to cause death.",
+   "ipa": "/kɪl/",
+   "meaningZh": "杀死；致死",
+   "pos": "v.",
+   "word": "kill"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "face": {
+   "word": "face",
+   "pos": "v.",
+   "ipa": "/feɪs/",
+   "meaningZh": "面对；应对",
+   "definitionEn": "It means to deal with something difficult."
+  },
+  "trade-off": {
+   "definitionEn": "It is a balance between two things.",
+   "ipa": "/ˈtreɪdˌɔf/",
+   "meaningZh": "权衡；取舍",
+   "pos": "n.",
+   "word": "trade-off"
+  },
+  "history": {
+   "word": "history",
+   "pos": "n.",
+   "ipa": "/ˈhɪstəri/",
+   "meaningZh": "历史",
+   "definitionEn": "It is the record of past events."
+  },
+  "full": {
+   "word": "full",
+   "pos": "adj.",
+   "ipa": "/fʊl/",
+   "meaningZh": "满的；充满的",
+   "definitionEn": "holding as much as possible."
+  },
+  "minds": {
+   "definitionEn": "They are the parts of people that think.",
+   "ipa": "/maɪndz/",
+   "meaningZh": "头脑；心智（复数）",
+   "pos": "n.",
+   "word": "minds"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "took": {
+   "word": "took",
+   "pos": "v.",
+   "ipa": "/tʊk/",
+   "meaningZh": "耗费（时间）",
+   "definitionEn": "required a certain amount of time."
+  },
+  "great": {
+   "word": "great",
+   "pos": "adj.",
+   "ipa": "/ɡreɪt/",
+   "meaningZh": "伟大的；巨大的",
+   "definitionEn": "very large or important."
+  },
+  "risks": {
+   "word": "risks",
+   "pos": "n.",
+   "ipa": "/rɪsks/",
+   "meaningZh": "风险",
+   "definitionEn": "chances of harm."
+  },
+  "early": {
+   "word": "early",
+   "pos": "adv.",
+   "ipa": "/ˈɝli/",
+   "meaningZh": "提前",
+   "definitionEn": "before the usual or expected time."
+  },
+  "sailors": {
+   "definitionEn": "They are people who work on ships.",
+   "ipa": "/ˈseɪlərz/",
+   "meaningZh": "水手（复数）",
+   "pos": "n.",
+   "word": "sailors"
+  },
+  "crossed": {
+   "word": "crossed",
+   "pos": "v.",
+   "ipa": "/kɹɔst/",
+   "meaningZh": "穿过",
+   "definitionEn": "went from one side of something to the other."
+  },
+  "seas": {
+   "definitionEn": "They are large areas of salt water.",
+   "ipa": "/siz/",
+   "meaningZh": "海洋（复数）",
+   "pos": "n.",
+   "word": "seas"
+  },
+  "doctors": {
+   "word": "doctors",
+   "pos": "n.",
+   "ipa": "/ˈdɑktərz/",
+   "meaningZh": "医生",
+   "definitionEn": "people who treat sick people."
+  },
+  "tasted": {
+   "definitionEn": "It is the past form of taste.",
+   "ipa": "/ˈteɪstɪd/",
+   "meaningZh": "品尝（taste 的过去式）",
+   "pos": "v.",
+   "word": "tasted"
+  },
+  "plants": {
+   "definitionEn": "They are living things that grow in soil.",
+   "ipa": "/plænts/",
+   "meaningZh": "植物（复数）",
+   "pos": "n.",
+   "word": "plants"
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "effects": {
+   "word": "effects",
+   "pos": "n.",
+   "ipa": "/ɪˈfɛkts/",
+   "meaningZh": "效果；影响",
+   "definitionEn": "results or changes caused by something."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "died": {
+   "definitionEn": "It is the past form of die.",
+   "ipa": "/daɪd/",
+   "meaningZh": "死去（die 的过去式）",
+   "pos": "v.",
+   "word": "died"
+  },
+  "today": {
+   "word": "today",
+   "pos": "adv.",
+   "ipa": "/təˈdeɪ/",
+   "meaningZh": "今天；如今",
+   "definitionEn": "on this day; at the present time."
+  },
+  "touches": {
+   "definitionEn": "It is the third-person singular of touch.",
+   "ipa": "/ˈtʌtʃɪz/",
+   "meaningZh": "触摸（touch 的第三人称单数）",
+   "pos": "v.",
+   "word": "touches"
+  },
+  "hot": {
+   "definitionEn": "It describes something with a high temperature.",
+   "ipa": "/hɑt/",
+   "meaningZh": "热的；滚烫的",
+   "pos": "adj.",
+   "word": "hot"
+  },
+  "stove": {
+   "definitionEn": "It is a device used for cooking or heating.",
+   "ipa": "/stoʊv/",
+   "meaningZh": "炉灶",
+   "pos": "n.",
+   "word": "stove"
+  },
+  "learns": {
+   "definitionEn": "It is the third-person singular of learn.",
+   "ipa": "/lɝnz/",
+   "meaningZh": "学会；得知（learn 的第三人称单数）",
+   "pos": "v.",
+   "word": "learns"
+  },
+  "painful": {
+   "definitionEn": "It describes something that causes pain.",
+   "ipa": "/ˈpeɪnfəl/",
+   "meaningZh": "痛苦的",
+   "pos": "adj.",
+   "word": "painful"
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "heat": {
+   "definitionEn": "It is warmth from a heater or fire.",
+   "ipa": "/hit/",
+   "meaningZh": "暖气；热量",
+   "pos": "n.",
+   "word": "heat"
+  },
+  "pushes": {
+   "word": "pushes",
+   "pos": "v.",
+   "ipa": "/ˈpʊʃɪz/",
+   "meaningZh": "推动",
+   "definitionEn": "moves something forward."
+  },
+  "us": {
+   "word": "us",
+   "pos": "pron.",
+   "ipa": "/ʌs/",
+   "meaningZh": "我们（宾格）",
+   "definitionEn": "the object form of we."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "always": {
+   "word": "always",
+   "pos": "adv.",
+   "ipa": "/ˈɔlweɪz/",
+   "meaningZh": "总是",
+   "definitionEn": "on every occasion."
+  },
+  "treat": {
+   "definitionEn": "It means to deal with something in a certain way.",
+   "ipa": "/trit/",
+   "meaningZh": "对待；看待",
+   "pos": "v.",
+   "word": "treat"
+  },
+  "kindly": {
+   "definitionEn": "It means in a kind way.",
+   "ipa": "/ˈkaɪndli/",
+   "meaningZh": "善意地；温和地",
+   "pos": "adv.",
+   "word": "kindly"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "price": {
+   "word": "price",
+   "pos": "n.",
+   "ipa": "/praɪs/",
+   "meaningZh": "价格",
+   "definitionEn": "the amount of money something costs."
+  },
+  "wanting": {
+   "definitionEn": "It means wishing to know or have something.",
+   "ipa": "/ˈwɑntɪŋ/",
+   "meaningZh": "想要知道",
+   "pos": "v.",
+   "word": "wanting"
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "being": {
+   "word": "being",
+   "pos": "n.",
+   "ipa": "/ˈbiɪŋ/",
+   "meaningZh": "存在；作为",
+   "definitionEn": "the state of existing."
+  },
+  "science": {
+   "word": "science",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəns/",
+   "meaningZh": "科学",
+   "definitionEn": "It is the study of the natural world through evidence and testing."
+  },
+  "art": {
+   "definitionEn": "It is the making of beautiful or expressive things.",
+   "ipa": "/ɑrt/",
+   "meaningZh": "艺术",
+   "pos": "n.",
+   "word": "art"
+  },
+  "invention": {
+   "definitionEn": "It is a new thing that someone has made.",
+   "ipa": "/ɪnˈvɛnʃən/",
+   "meaningZh": "发明",
+   "pos": "n.",
+   "word": "invention"
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "begin": {
+   "definitionEn": "It means to start doing something.",
+   "ipa": "/bɪˈɡɪn/",
+   "meaningZh": "开始",
+   "pos": "v.",
+   "word": "begin"
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "discovery": {
+   "definitionEn": "It is the act of finding something new.",
+   "ipa": "/dɪˈskʌvəri/",
+   "meaningZh": "发现",
+   "pos": "n.",
+   "word": "discovery"
+  },
+  "need": {
+   "word": "need",
+   "pos": "v.",
+   "ipa": "/nid/",
+   "meaningZh": "需要",
+   "definitionEn": "It means to require something."
+  },
+  "instead": {
+   "word": "instead",
+   "pos": "adv.",
+   "ipa": "/ɪnˈstɛd/",
+   "meaningZh": "反而；却",
+   "definitionEn": "It introduces what happened in place of something else."
+  },
+  "care": {
+   "word": "care",
+   "pos": "n.",
+   "ipa": "/kɛɹ/",
+   "meaningZh": "照护",
+   "definitionEn": "help given to someone who needs looking after."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "questions": {
+   "word": "questions",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃənz/",
+   "meaningZh": "疑问",
+   "definitionEn": "things people want to find out."
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "ideas": {
+   "definitionEn": "They are thoughts or plans.",
+   "ipa": "/aɪˈdiəz/",
+   "meaningZh": "想法（复数）",
+   "pos": "n.",
+   "word": "ideas"
+  },
+  "ways": {
+   "word": "ways",
+   "pos": "n.",
+   "ipa": "/weɪz/",
+   "meaningZh": "方式；方法",
+   "definitionEn": "methods of doing something."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "mistakes": {
+   "word": "mistakes",
+   "pos": "n.",
+   "ipa": "/mɪˈsteɪks/",
+   "meaningZh": "错误",
+   "definitionEn": "instances of something being done incorrectly."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "our": {
+   "word": "our",
+   "pos": "det.",
+   "ipa": "/ˈaʊər/",
+   "meaningZh": "我们的",
+   "definitionEn": "belonging to us."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "gift": {
+   "definitionEn": "It is something given to someone.",
+   "ipa": "/ɡɪft/",
+   "meaningZh": "礼物",
+   "pos": "n.",
+   "word": "gift"
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "any": {
+   "word": "any",
+   "pos": "det.",
+   "ipa": "/ˈɛni/",
+   "meaningZh": "任何；一些",
+   "definitionEn": "some, no matter which one."
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "used": {
+   "word": "used",
+   "pos": "v.",
+   "ipa": "/juzd/",
+   "meaningZh": "利用",
+   "definitionEn": "made use of something for a purpose."
+  },
+  "wisely": {
+   "word": "wisely",
+   "pos": "adv.",
+   "ipa": "/ˈwaɪzli/",
+   "meaningZh": "明智地",
+   "definitionEn": "in a sensible way."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据文章，好奇心主要推动着什么？",
+   "options": [
+    "大部分学习。",
+    "动物的进食。",
+    "成人的工作。",
+    "儿童的游戏。"
+   ],
+   "answer": 0,
+   "explanation": "第一段末句说“Curiosity ... drives much of learning”，即好奇心推动着大部分学习。"
+  },
+  {
+   "prompt": "文中提到猴子咬到有毒果实、老鼠走进陷阱，目的是什么？",
+   "options": [
+    "说明动物比人类更聪明。",
+    "说明探索新事物也可能带来危险，好奇心是有代价的。",
+    "说明动物不喜欢探索新环境。",
+    "说明有毒的果实味道更好。"
+   ],
+   "answer": 1,
+   "explanation": "第二段在讲探索的回报后转折：“But exploring can also be dangerous”，举猴子和老鼠的例子说明好奇心可能致命。"
+  },
+  {
+   "prompt": "文章最后认为，我们应当如何对待好奇心？",
+   "options": [
+    "彻底抛弃好奇心，避免一切风险。",
+    "只让科学家保持好奇心，普通人不必好奇。",
+    "带着小心保持好奇：提问、用安全方式检验想法、从别人的错误中学习。",
+    "只在有确定回报时才满足好奇心。"
+   ],
+   "answer": 2,
+   "explanation": "第四段说需要的是“curiosity with care”，要提问、用安全方式检验想法、从别人的错误中学习。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "curious",
+   "pos": "adj.",
+   "meaningZh": "好奇的",
+   "exampleEn": "The curious child asked many questions about the stars."
+  },
+  {
+   "word": "explore",
+   "pos": "v.",
+   "meaningZh": "探索",
+   "exampleEn": "They plan to explore the old town this weekend."
+  },
+  {
+   "word": "strange",
+   "pos": "adj.",
+   "meaningZh": "陌生的；奇怪的",
+   "exampleEn": "We heard a strange sound in the forest."
+  },
+  {
+   "word": "gain",
+   "pos": "v.",
+   "meaningZh": "获得",
+   "exampleEn": "You can gain much knowledge from reading."
+  },
+  {
+   "word": "poisonous",
+   "pos": "adj.",
+   "meaningZh": "有毒的",
+   "exampleEn": "Do not eat these wild mushrooms; they are poisonous."
+  },
+  {
+   "word": "trap",
+   "pos": "n.",
+   "meaningZh": "陷阱",
+   "exampleEn": "The hunter set a trap near the river."
+  },
+  {
+   "word": "unknown",
+   "pos": "adj.",
+   "meaningZh": "未知的",
+   "exampleEn": "They sailed into unknown waters long ago."
+  },
+  {
+   "word": "invention",
+   "pos": "n.",
+   "meaningZh": "发明",
+   "exampleEn": "The telephone was a great invention."
+  },
+  {
+   "word": "discovery",
+   "pos": "n.",
+   "meaningZh": "发现",
+   "exampleEn": "The discovery of the new star excited scientists."
+  },
+  {
+   "word": "wisely",
+   "pos": "adv.",
+   "meaningZh": "明智地",
+   "exampleEn": "Use your time wisely and you will learn more."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2021年12月 Section C Passage 2 改编"
+ }
+}

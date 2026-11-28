@@ -1,0 +1,1560 @@
+{
+ "id": "cet4-202512-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-12",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Still Working at Seventy-Four",
+ "topic": "社会",
+ "bodyEn": [
+  "At 74, Robert Hale still walks to the same high school where he has taught history for more than forty years. He grades papers each morning, coaches the debate club each afternoon, and has no plan to stop. \"My students keep me young,\" he says with a smile. \"Retirement sounds quiet, and I am not ready for quiet.\" Hale is part of a growing group: Americans in their seventies who keep working long after most people once retired.",
+  "Twenty years ago, fewer than one in ten Americans aged 70 and older had a job. Today the share is close to one in seven, and it keeps rising. The change is easy to see in offices, shops, and schools. Some work because they need the money. Wages have grown slowly, and pensions — the monthly payments workers once counted on after retirement — have become smaller or harder to get. For these people, a paycheck is still a necessity, not a choice.",
+  "But money is only part of the story. People live longer and stay healthier, so many seventy-year-olds feel able to work. Work itself has also changed: fewer jobs demand heavy lifting, and more reward knowledge and experience. At the same time, better-educated workers are the most likely to stay. Surveys show that college graduates often keep working because they enjoy the company of colleagues and the sense of purpose a job gives. For them, work is as much about friendship as income.",
+  "The picture is very different for people in physical jobs. Maria Lopez, 71, spent thirty years cleaning hotel rooms in Chicago before her knees forced her to slow down. \"I loved my work, but my body did not,\" she says. \"Standing all day hurts now.\" Unlike Hale, she counts the days until she can afford to retire. Experts say this gap matters: while office workers can choose to stay, manual workers often cannot. As more Americans work into their seventies, the question is no longer whether older people can work, but whether all of them get a fair chance to stop."
+ ],
+ "translationZh": [
+  "74 岁的罗伯特·黑尔仍然每天步行去他任教四十多年的那所高中。上午批改作业，下午指导辩论社，他说自己没打算停下来。“学生们让我保持年轻，”他笑着说，“退休听起来太安静了，我还没准备好迎接安静。”黑尔是正在壮大的一个群体中的一员：七十多岁的美国人，在大多数人早已退休的年纪仍在工作。",
+  "二十年前，70 岁及以上的美国人中拥有工作的还不到十分之一。如今这一比例接近七分之一，而且还在不断上升。这种变化在办公室、商店和学校里随处可见，年长的工作者已不再罕见。有些人工作是因为需要钱。许多人工资增长缓慢，而养老金——人们退休后曾经指望的按月发放的收入——变得越来越少，也越来越难拿到。对这些人来说，工资仍然是必需品，而不是选择。",
+  "但金钱只是故事的一部分。人们活得更久、身体更健康，因此许多七十岁的人觉得自己还能工作。工作的性质也变了：需要重体力劳动的岗位越来越少，更多岗位看重知识与经验。与此同时，受教育程度更高的人最可能留下来。调查显示，拥有大学学位的人常常因为喜欢同事的陪伴和工作带来的使命感而继续工作。对他们来说，工作既关乎友谊，也关乎收入。",
+  "对体力劳动者来说，情况却大不相同。71 岁的玛丽亚·洛佩斯在芝加哥打扫酒店客房三十年，直到膝盖迫使她慢下来。“我热爱我的工作，但我的身体不这么想，”她说，“现在整天站着很疼。”与黑尔不同，她数着日子盼望攒够钱退休。专家表示这种差距很重要：办公室工作者可以选择留下来，而体力劳动者往往别无选择。随着越来越多的美国人工作到七十多岁，问题不再是老年人能不能工作，而是他们是否都有公平的机会停下来。"
+ ],
+ "glossary": {
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "robert": {
+   "word": "robert",
+   "pos": "n.",
+   "ipa": "/ˈrɑbərt/",
+   "meaningZh": "罗伯特（人名）",
+   "definitionEn": "a man's first name."
+  },
+  "hale": {
+   "word": "hale",
+   "pos": "n.",
+   "ipa": "/heɪl/",
+   "meaningZh": "黑尔（人名）",
+   "definitionEn": "a family name."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "walks": {
+   "word": "walks",
+   "pos": "v.",
+   "ipa": "/wɔks/",
+   "meaningZh": "步行",
+   "definitionEn": "goes on foot."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "high": {
+   "word": "high",
+   "pos": "adj.",
+   "ipa": "/haɪ/",
+   "meaningZh": "多的，高的",
+   "definitionEn": "large in amount or number."
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "he": {
+   "word": "he",
+   "pos": "pron.",
+   "ipa": "/hi/",
+   "meaningZh": "他",
+   "definitionEn": "It refers to a male person already mentioned."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "taught": {
+   "word": "taught",
+   "pos": "v.",
+   "ipa": "/tɔt/",
+   "meaningZh": "教过",
+   "definitionEn": "past tense of teach."
+  },
+  "history": {
+   "word": "history",
+   "pos": "n.",
+   "ipa": "/ˈhɪstəri/",
+   "meaningZh": "历史",
+   "definitionEn": "It is the record of past events."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "forty": {
+   "word": "forty",
+   "pos": "num.",
+   "ipa": "/ˈfɔrti/",
+   "meaningZh": "四十",
+   "definitionEn": "the number 40."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "grades": {
+   "word": "grades",
+   "pos": "v.",
+   "ipa": "/ɡreɪdz/",
+   "meaningZh": "批改；评分",
+   "definitionEn": "marks students' work."
+  },
+  "papers": {
+   "word": "papers",
+   "pos": "n.",
+   "ipa": "/ˈpeɪpərz/",
+   "meaningZh": "试卷；论文",
+   "definitionEn": "written work by students."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "morning": {
+   "word": "morning",
+   "pos": "n.",
+   "ipa": "/ˈmɔrnɪŋ/",
+   "meaningZh": "早晨",
+   "definitionEn": "It is the early part of the day."
+  },
+  "coaches": {
+   "word": "coaches",
+   "pos": "v.",
+   "ipa": "/ˈkoʊtʃɪz/",
+   "meaningZh": "指导；执教",
+   "definitionEn": "trains or teaches a team."
+  },
+  "debate": {
+   "word": "debate",
+   "pos": "n.",
+   "ipa": "/dɪˈbeɪt/",
+   "meaningZh": "讨论",
+   "definitionEn": "an exchange of views on an issue."
+  },
+  "club": {
+   "word": "club",
+   "pos": "n.",
+   "ipa": "/klʌb/",
+   "meaningZh": "社团；俱乐部",
+   "definitionEn": "a group of people with a shared interest."
+  },
+  "afternoon": {
+   "word": "afternoon",
+   "pos": "n.",
+   "ipa": "/ˌæftərˈnun/",
+   "meaningZh": "下午",
+   "definitionEn": "the part of the day after noon and before evening."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "plan": {
+   "word": "plan",
+   "pos": "n.",
+   "ipa": "/plæn/",
+   "meaningZh": "方案",
+   "definitionEn": "a proposal for how to deal with a situation."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "my": {
+   "word": "my",
+   "pos": "det.",
+   "ipa": "/maɪ/",
+   "meaningZh": "我的",
+   "definitionEn": "belonging to me."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "me": {
+   "word": "me",
+   "pos": "pron.",
+   "ipa": "/mi/",
+   "meaningZh": "我（宾格）",
+   "definitionEn": "the object form of I."
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "says": {
+   "word": "says",
+   "pos": "v.",
+   "ipa": "/sɛz/",
+   "meaningZh": "说",
+   "definitionEn": "third person singular of say."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "smile": {
+   "word": "smile",
+   "pos": "n.",
+   "ipa": "/smaɪl/",
+   "meaningZh": "微笑",
+   "definitionEn": "a happy look on the face."
+  },
+  "retirement": {
+   "word": "retirement",
+   "pos": "n.",
+   "ipa": "/rɪˈtaɪərmənt/",
+   "meaningZh": "退休",
+   "definitionEn": "the time after stopping work."
+  },
+  "sounds": {
+   "word": "sounds",
+   "pos": "v.",
+   "ipa": "/saʊndz/",
+   "meaningZh": "听起来",
+   "definitionEn": "seems a certain way from what is said."
+  },
+  "quiet": {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "/ˈkwaɪət/",
+   "meaningZh": "安静的",
+   "definitionEn": "making little noise."
+  },
+  "i": {
+   "word": "i",
+   "pos": "pron.",
+   "ipa": "/aɪ/",
+   "meaningZh": "我",
+   "definitionEn": "the person speaking."
+  },
+  "am": {
+   "word": "am",
+   "pos": "v.",
+   "ipa": "/æm/",
+   "meaningZh": "是",
+   "definitionEn": "first person singular of be."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "ready": {
+   "word": "ready",
+   "pos": "adj.",
+   "ipa": "/ˈrɛdi/",
+   "meaningZh": "准备好的",
+   "definitionEn": "prepared."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "growing": {
+   "word": "growing",
+   "pos": "v.",
+   "ipa": "/ˈɡroʊɪŋ/",
+   "meaningZh": "种植",
+   "definitionEn": "raising plants."
+  },
+  "group": {
+   "word": "group",
+   "pos": "n.",
+   "ipa": "/ɡrup/",
+   "meaningZh": "小组",
+   "definitionEn": "It is a set of people doing something together."
+  },
+  "americans": {
+   "word": "americans",
+   "pos": "n.",
+   "ipa": "/əˈmɛrɪkənz/",
+   "meaningZh": "美国人",
+   "definitionEn": "people from the United States."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "seventies": {
+   "word": "seventies",
+   "pos": "n.",
+   "ipa": "/ˈsɛvəntiz/",
+   "meaningZh": "七十多岁；七十年代",
+   "definitionEn": "the years from 70 to 79."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "working": {
+   "word": "working",
+   "pos": "adj.",
+   "ipa": "/ˈwɝkɪŋ/",
+   "meaningZh": "仍正常运作的",
+   "definitionEn": "It describes something that continues to serve a practical purpose."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "once": {
+   "word": "once",
+   "pos": "adv.",
+   "ipa": "/wʌns/",
+   "meaningZh": "曾经",
+   "definitionEn": "at some time in the past."
+  },
+  "retired": {
+   "word": "retired",
+   "pos": "adj.",
+   "ipa": "/rɪˈtaɪərd/",
+   "meaningZh": "已退休的",
+   "definitionEn": "having stopped working."
+  },
+  "twenty": {
+   "word": "twenty",
+   "pos": "num.",
+   "ipa": "/ˈtwɛnti/",
+   "meaningZh": "二十",
+   "definitionEn": "the number 20."
+  },
+  "ago": {
+   "word": "ago",
+   "pos": "adv.",
+   "ipa": "/əˈɡoʊ/",
+   "meaningZh": "以前",
+   "definitionEn": "in the past; before now."
+  },
+  "fewer": {
+   "word": "fewer",
+   "pos": "det.",
+   "ipa": "/ˈfjuər/",
+   "meaningZh": "更少的",
+   "definitionEn": "a smaller number of things."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "ten": {
+   "word": "ten",
+   "pos": "num.",
+   "ipa": "/tɛn/",
+   "meaningZh": "十",
+   "definitionEn": "the number 10."
+  },
+  "aged": {
+   "word": "aged",
+   "pos": "adj.",
+   "ipa": "/eɪdʒd/",
+   "meaningZh": "年龄为……的；年老的",
+   "definitionEn": "having a particular age; old."
+  },
+  "older": {
+   "word": "older",
+   "pos": "adj.",
+   "ipa": "/ˈoʊldər/",
+   "meaningZh": "年长的",
+   "definitionEn": "of a greater age."
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "today": {
+   "word": "today",
+   "pos": "adv.",
+   "ipa": "/təˈdeɪ/",
+   "meaningZh": "今天；如今",
+   "definitionEn": "on this day; at the present time."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "close": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "接近的；紧密的",
+   "definitionEn": "near in amount or relationship."
+  },
+  "seven": {
+   "word": "seven",
+   "pos": "num.",
+   "ipa": "/ˈsɛvən/",
+   "meaningZh": "七",
+   "definitionEn": "the number 7."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "keeps": {
+   "word": "keeps",
+   "pos": "v.",
+   "ipa": "/kips/",
+   "meaningZh": "使保持",
+   "definitionEn": "causes something to continue in a state."
+  },
+  "rising": {
+   "word": "rising",
+   "pos": "adj.",
+   "ipa": "/ˈraɪzɪŋ/",
+   "meaningZh": "上升的",
+   "definitionEn": "going up."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "offices": {
+   "word": "offices",
+   "pos": "n.",
+   "ipa": "/ˈɔfɪsɪz/",
+   "meaningZh": "办公室",
+   "definitionEn": "plural of office."
+  },
+  "shops": {
+   "word": "shops",
+   "pos": "n.",
+   "ipa": "/ʃɑps/",
+   "meaningZh": "商店",
+   "definitionEn": "plural of shop."
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "need": {
+   "word": "need",
+   "pos": "v.",
+   "ipa": "/nid/",
+   "meaningZh": "需要",
+   "definitionEn": "It means to require something."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "wages": {
+   "word": "wages",
+   "pos": "n.",
+   "ipa": "/ˈweɪdʒɪz/",
+   "meaningZh": "工资",
+   "definitionEn": "money paid for work."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "grown": {
+   "word": "grown",
+   "pos": "v.",
+   "ipa": "/ɡroʊn/",
+   "meaningZh": "增长了",
+   "definitionEn": "past participle of grow."
+  },
+  "slowly": {
+   "word": "slowly",
+   "pos": "adv.",
+   "ipa": "/ˈsloʊli/",
+   "meaningZh": "慢慢地",
+   "definitionEn": "at a low speed."
+  },
+  "pensions": {
+   "word": "pensions",
+   "pos": "n.",
+   "ipa": "/ˈpɛnʃənz/",
+   "meaningZh": "养老金",
+   "definitionEn": "regular payments after retirement."
+  },
+  "monthly": {
+   "word": "monthly",
+   "pos": "adj.",
+   "ipa": "/ˈmʌnθli/",
+   "meaningZh": "每月的",
+   "definitionEn": "happening once a month."
+  },
+  "payments": {
+   "word": "payments",
+   "pos": "n.",
+   "ipa": "/ˈpeɪmənts/",
+   "meaningZh": "付款",
+   "definitionEn": "amounts of money paid."
+  },
+  "workers": {
+   "word": "workers",
+   "pos": "n.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "工作人员",
+   "definitionEn": "They are people who do a job."
+  },
+  "counted": {
+   "word": "counted",
+   "pos": "v.",
+   "ipa": "/ˈkaʊntɪd/",
+   "meaningZh": "被计入",
+   "definitionEn": "included in an assessment."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "become": {
+   "word": "become",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌm/",
+   "meaningZh": "变得",
+   "definitionEn": "come to be in a particular state."
+  },
+  "smaller": {
+   "word": "smaller",
+   "pos": "adj.",
+   "ipa": "/ˈsmɔlɚ/",
+   "meaningZh": "较小的",
+   "definitionEn": "lower in size or amount."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "harder": {
+   "word": "harder",
+   "pos": "adj.",
+   "ipa": "/ˈhɑrdər/",
+   "meaningZh": "更难的",
+   "definitionEn": "It describes something that takes more effort."
+  },
+  "get": {
+   "word": "get",
+   "pos": "v.",
+   "ipa": "/ɡɛt/",
+   "meaningZh": "获得；得到",
+   "definitionEn": "to receive or obtain something."
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "paycheck": {
+   "word": "paycheck",
+   "pos": "n.",
+   "ipa": "/ˈpeɪˌtʃɛk/",
+   "meaningZh": "工资支票；薪水",
+   "definitionEn": "pay received for work."
+  },
+  "necessity": {
+   "word": "necessity",
+   "pos": "n.",
+   "ipa": "/nəˈsɛsəti/",
+   "meaningZh": "必需品；必要",
+   "definitionEn": "something that is needed."
+  },
+  "choice": {
+   "word": "choice",
+   "pos": "n.",
+   "ipa": "/tʃɔɪs/",
+   "meaningZh": "选择",
+   "definitionEn": "the act of choosing between things."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "story": {
+   "word": "story",
+   "pos": "n.",
+   "ipa": "/ˈstɔri/",
+   "meaningZh": "故事",
+   "definitionEn": "an account of events."
+  },
+  "live": {
+   "word": "live",
+   "pos": "v.",
+   "ipa": "/lɪv/",
+   "meaningZh": "居住；生活",
+   "definitionEn": "reside in a place."
+  },
+  "longer": {
+   "word": "longer",
+   "pos": "adj.",
+   "ipa": "/ˈlɔŋɡɚ/",
+   "meaningZh": "更长的",
+   "definitionEn": "covering a greater distance."
+  },
+  "stay": {
+   "word": "stay",
+   "pos": "v.",
+   "ipa": "/steɪ/",
+   "meaningZh": "留下；停留",
+   "definitionEn": "to remain in a place."
+  },
+  "healthier": {
+   "word": "healthier",
+   "pos": "adj.",
+   "ipa": "/ˈhɛlθiər/",
+   "meaningZh": "更健康的",
+   "definitionEn": "in better health."
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "seventy-year-olds": {
+   "word": "seventy-year-olds",
+   "pos": "n.",
+   "ipa": "/ˈsɛvənti jɪr oʊldz/",
+   "meaningZh": "七十多岁的人",
+   "definitionEn": "people aged 70 to 79."
+  },
+  "feel": {
+   "word": "feel",
+   "pos": "v.",
+   "ipa": "/fil/",
+   "meaningZh": "觉得；感到",
+   "definitionEn": "to think or sense something."
+  },
+  "able": {
+   "word": "able",
+   "pos": "adj.",
+   "ipa": "/ˈeɪbəl/",
+   "meaningZh": "能够的；有能力的",
+   "definitionEn": "having the power or skill to do something."
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "changed": {
+   "word": "changed",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒd/",
+   "meaningZh": "改变了",
+   "definitionEn": "became different."
+  },
+  "jobs": {
+   "word": "jobs",
+   "pos": "n.",
+   "ipa": "/dʒɑbz/",
+   "meaningZh": "工作",
+   "definitionEn": "plural of job."
+  },
+  "demand": {
+   "word": "demand",
+   "pos": "v.",
+   "ipa": "/dɪˈmænd/",
+   "meaningZh": "需要；要求",
+   "definitionEn": "to need something; to ask firmly."
+  },
+  "heavy": {
+   "word": "heavy",
+   "pos": "adj.",
+   "ipa": "/ˈhɛvi/",
+   "meaningZh": "重的；繁重的",
+   "definitionEn": "needing much strength."
+  },
+  "lifting": {
+   "word": "lifting",
+   "pos": "n.",
+   "ipa": "/ˈlɪftɪŋ/",
+   "meaningZh": "举起；搬运",
+   "definitionEn": "raising something heavy."
+  },
+  "reward": {
+   "word": "reward",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrd/",
+   "meaningZh": "回报；奖励",
+   "definitionEn": "something given for good work."
+  },
+  "knowledge": {
+   "word": "knowledge",
+   "pos": "n.",
+   "ipa": "/ˈnɑlɪdʒ/",
+   "meaningZh": "知识",
+   "definitionEn": "information and understanding."
+  },
+  "experience": {
+   "word": "experience",
+   "pos": "n.",
+   "ipa": "/ɪkˈspɪriəns/",
+   "meaningZh": "体验；经历",
+   "definitionEn": "It is something a person takes part in or goes through."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "better-educated": {
+   "word": "better-educated",
+   "pos": "adj.",
+   "ipa": "/ˈbɛtər ˈɛdʒəˌkeɪtəd/",
+   "meaningZh": "受教育程度更高的",
+   "definitionEn": "having had more schooling."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "likely": {
+   "word": "likely",
+   "pos": "adj.",
+   "ipa": "/ˈlaɪkli/",
+   "meaningZh": "可能发生的",
+   "definitionEn": "expected to happen."
+  },
+  "surveys": {
+   "word": "surveys",
+   "pos": "n.",
+   "ipa": "/ˈsɜrveɪz/",
+   "meaningZh": "调查",
+   "definitionEn": "plural of survey."
+  },
+  "show": {
+   "word": "show",
+   "pos": "v.",
+   "ipa": "/ʃoʊ/",
+   "meaningZh": "表明",
+   "definitionEn": "make a fact clear."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "college": {
+   "word": "college",
+   "pos": "n.",
+   "ipa": "/ˈkɑlɪdʒ/",
+   "meaningZh": "大学",
+   "definitionEn": "It is a place where people study after secondary school."
+  },
+  "graduates": {
+   "word": "graduates",
+   "pos": "n.",
+   "ipa": "/ˈɡrædʒuəts/",
+   "meaningZh": "毕业生",
+   "definitionEn": "people who have finished college."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "enjoy": {
+   "word": "enjoy",
+   "pos": "v.",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "meaningZh": "喜欢；享受",
+   "definitionEn": "to get pleasure from something."
+  },
+  "company": {
+   "word": "company",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəni/",
+   "meaningZh": "公司",
+   "definitionEn": "an organization that does business."
+  },
+  "colleagues": {
+   "word": "colleagues",
+   "pos": "n.",
+   "ipa": "/ˈkɑliɡz/",
+   "meaningZh": "同事",
+   "definitionEn": "people you work with."
+  },
+  "sense": {
+   "word": "sense",
+   "pos": "n.",
+   "ipa": "/sɛns/",
+   "meaningZh": "含义；意义",
+   "definitionEn": "a particular way of understanding a word or idea."
+  },
+  "purpose": {
+   "word": "purpose",
+   "pos": "n.",
+   "ipa": "/ˈpɝpəs/",
+   "meaningZh": "用途；作用",
+   "definitionEn": "a reason or function for which something exists."
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "friendship": {
+   "word": "friendship",
+   "pos": "n.",
+   "ipa": "/ˈfrɛndʃɪp/",
+   "meaningZh": "友谊",
+   "definitionEn": "the relationship between friends."
+  },
+  "income": {
+   "word": "income",
+   "pos": "n.",
+   "ipa": "/ˈɪnkʌm/",
+   "meaningZh": "收入",
+   "definitionEn": "money received from work or other sources."
+  },
+  "picture": {
+   "word": "picture",
+   "pos": "n.",
+   "ipa": "/ˈpɪktʃɚ/",
+   "meaningZh": "整体情况",
+   "definitionEn": "the general state of affairs."
+  },
+  "very": {
+   "word": "very",
+   "pos": "adv.",
+   "ipa": "/ˈvɛɹi/",
+   "meaningZh": "很；非常",
+   "definitionEn": "intensifies the following expression."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "physical": {
+   "word": "physical",
+   "pos": "adj.",
+   "ipa": "/ˈfɪzɪkəl/",
+   "meaningZh": "身体的",
+   "definitionEn": "relating to the body."
+  },
+  "maria": {
+   "word": "maria",
+   "pos": "n.",
+   "ipa": "/məˈriə/",
+   "meaningZh": "玛丽亚（人名）",
+   "definitionEn": "a woman's first name."
+  },
+  "lopez": {
+   "word": "lopez",
+   "pos": "n.",
+   "ipa": "/ˈloʊpɛz/",
+   "meaningZh": "洛佩斯（人名）",
+   "definitionEn": "a family name."
+  },
+  "spent": {
+   "word": "spent",
+   "pos": "v.",
+   "ipa": "/spɛnt/",
+   "meaningZh": "度过",
+   "definitionEn": "passed time in a particular way."
+  },
+  "thirty": {
+   "word": "thirty",
+   "pos": "num.",
+   "ipa": "/ˈθɜrti/",
+   "meaningZh": "三十",
+   "definitionEn": "the number 30."
+  },
+  "cleaning": {
+   "word": "cleaning",
+   "pos": "v.",
+   "ipa": "/ˈklinɪŋ/",
+   "meaningZh": "打扫；清洁",
+   "definitionEn": "making a place clean."
+  },
+  "hotel": {
+   "word": "hotel",
+   "pos": "n.",
+   "ipa": "/hoʊˈtɛl/",
+   "meaningZh": "酒店",
+   "definitionEn": "a place where travelers stay and pay."
+  },
+  "rooms": {
+   "word": "rooms",
+   "pos": "n.",
+   "ipa": "/rumz/",
+   "meaningZh": "房间",
+   "definitionEn": "plural of room."
+  },
+  "chicago": {
+   "word": "chicago",
+   "pos": "n.",
+   "ipa": "/ʃɪˈkɑɡoʊ/",
+   "meaningZh": "芝加哥（美国城市）",
+   "definitionEn": "a large city in the US state of Illinois."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "knees": {
+   "word": "knees",
+   "pos": "n.",
+   "ipa": "/niz/",
+   "meaningZh": "膝盖",
+   "definitionEn": "the joints in the middle of the legs."
+  },
+  "forced": {
+   "word": "forced",
+   "pos": "v.",
+   "ipa": "/fɔrst/",
+   "meaningZh": "迫使",
+   "definitionEn": "made someone do something."
+  },
+  "slow": {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "/sloʊ/",
+   "meaningZh": "缓慢的",
+   "definitionEn": "not fast."
+  },
+  "down": {
+   "word": "down",
+   "pos": "adv.",
+   "ipa": "/daʊn/",
+   "meaningZh": "向下；慢下来",
+   "definitionEn": "to a lower speed or level."
+  },
+  "loved": {
+   "word": "loved",
+   "pos": "v.",
+   "ipa": "/lʌvd/",
+   "meaningZh": "很喜欢",
+   "definitionEn": "liked very much."
+  },
+  "body": {
+   "word": "body",
+   "pos": "n.",
+   "ipa": "/ˈbɑdi/",
+   "meaningZh": "身体",
+   "definitionEn": "the physical form of a person."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "standing": {
+   "word": "standing",
+   "pos": "v.",
+   "ipa": "/ˈstændɪŋ/",
+   "meaningZh": "站立",
+   "definitionEn": "being on one's feet."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "hurts": {
+   "word": "hurts",
+   "pos": "v.",
+   "ipa": "/hɜrts/",
+   "meaningZh": "疼痛；使疼痛",
+   "definitionEn": "causes pain."
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "unlike": {
+   "word": "unlike",
+   "pos": "prep.",
+   "ipa": "/ʌnˈlaɪk/",
+   "meaningZh": "不像；与……不同",
+   "definitionEn": "different from."
+  },
+  "counts": {
+   "word": "counts",
+   "pos": "v.",
+   "ipa": "/kaʊnts/",
+   "meaningZh": "算作（counts as）",
+   "definitionEn": "qualifies as a member of a category."
+  },
+  "days": {
+   "word": "days",
+   "pos": "n.",
+   "ipa": "/deɪz/",
+   "meaningZh": "日子；天",
+   "definitionEn": "They are periods of twenty-four hours."
+  },
+  "until": {
+   "word": "until",
+   "pos": "conj.",
+   "ipa": "/ənˈtɪl/",
+   "meaningZh": "直到",
+   "definitionEn": "It marks when a situation or action ends."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "afford": {
+   "word": "afford",
+   "pos": "v.",
+   "ipa": "/əˈfɔrd/",
+   "meaningZh": "负担得起",
+   "definitionEn": "to have enough money or time for something."
+  },
+  "retire": {
+   "word": "retire",
+   "pos": "v.",
+   "ipa": "/rɪˈtaɪər/",
+   "meaningZh": "退休",
+   "definitionEn": "to stop working because of age."
+  },
+  "experts": {
+   "word": "experts",
+   "pos": "n.",
+   "ipa": "/ˈɛkspɜrts/",
+   "meaningZh": "专家",
+   "definitionEn": "people with special knowledge."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "matters": {
+   "word": "matters",
+   "pos": "v.",
+   "ipa": "/ˈmætərz/",
+   "meaningZh": "重要；有关系",
+   "definitionEn": "It means is important."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "office": {
+   "word": "office",
+   "pos": "n.",
+   "ipa": "/ˈɔfɪs/",
+   "meaningZh": "办公室",
+   "definitionEn": "a room where people work at desks."
+  },
+  "choose": {
+   "word": "choose",
+   "pos": "v.",
+   "ipa": "/tʃuz/",
+   "meaningZh": "选择",
+   "definitionEn": "to pick one thing from several."
+  },
+  "manual": {
+   "word": "manual",
+   "pos": "adj.",
+   "ipa": "/ˈmænjuəl/",
+   "meaningZh": "体力的；手工的",
+   "definitionEn": "done with the hands or body."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "whether": {
+   "word": "whether",
+   "pos": "conj.",
+   "ipa": "/ˈwɛðər/",
+   "meaningZh": "是否",
+   "definitionEn": "introduces an indirect yes-or-no question."
+  },
+  "fair": {
+   "word": "fair",
+   "pos": "adj.",
+   "ipa": "/fɛr/",
+   "meaningZh": "公平的",
+   "definitionEn": "treating everyone equally."
+  },
+  "chance": {
+   "word": "chance",
+   "pos": "n.",
+   "ipa": "/tʃæns/",
+   "meaningZh": "机会",
+   "definitionEn": "It is an opportunity to do something."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第二段，越来越多七十多岁的美国人继续工作的原因不包括以下哪一项？",
+   "options": [
+    "工资增长缓慢，养老金变少或更难拿到",
+    "人们寿命延长、身体更健康",
+    "办公室工作者喜欢同事陪伴和工作的使命感",
+    "政府强制规定所有人必须工作到 75 岁"
+   ],
+   "answer": 3,
+   "explanation": "第二段提到工资增长缓慢和养老金减少，第三段提到更健康长寿以及高学历者看重同事陪伴与使命感；文中从未提到政府强制工作到 75 岁，因此选 D。"
+  },
+  {
+   "prompt": "黑尔与洛佩斯的例子对比说明了什么？",
+   "options": [
+    "高学历的办公室工作者可以选择继续工作，而体力劳动者往往因身体原因无法选择",
+    "女性比男性更愿意延迟退休",
+    "教师的工资远高于酒店清洁工的工资",
+    "住在芝加哥的人比住在其他城市的人退休更晚"
+   ],
+   "answer": 0,
+   "explanation": "第四段写道，办公室工作者可以选择留下来，而体力劳动者往往不能；洛佩斯因膝盖问题不得不慢下来、盼望退休，与黑尔形成对比，因此选 A。"
+  },
+  {
+   "prompt": "从文章末段可以推断出作者的什么观点？",
+   "options": [
+    "老年人工作到七十多岁对社会只有好处，没有任何问题",
+    "真正的问题在于，不同职业的老年人能否公平地选择停下来",
+    "所有七十多岁的人都应该立即退休",
+    "养老金制度已经完善，不再需要改革"
+   ],
+   "answer": 1,
+   "explanation": "末段指出，问题不再是老年人能不能工作，而是他们是否都有公平的机会停下来，专家也强调这种差距很重要，因此选 B。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "retirement",
+   "pos": "n.",
+   "meaningZh": "退休",
+   "exampleEn": "After his retirement, he spent more time with his grandchildren."
+  },
+  {
+   "word": "pension",
+   "pos": "n.",
+   "meaningZh": "养老金",
+   "exampleEn": "Her pension covers the rent and daily food."
+  },
+  {
+   "word": "wage",
+   "pos": "n.",
+   "meaningZh": "工资（尤指按周/小时计的）",
+   "exampleEn": "Factory workers asked for higher wages this year."
+  },
+  {
+   "word": "necessity",
+   "pos": "n.",
+   "meaningZh": "必需品；必要",
+   "exampleEn": "For many families, a car is a necessity, not a luxury."
+  },
+  {
+   "word": "survey",
+   "pos": "n.",
+   "meaningZh": "调查",
+   "exampleEn": "The survey asked one thousand people about their jobs."
+  },
+  {
+   "word": "colleague",
+   "pos": "n.",
+   "meaningZh": "同事",
+   "exampleEn": "My colleague helped me finish the report on time."
+  },
+  {
+   "word": "purpose",
+   "pos": "n.",
+   "meaningZh": "使命感；目的",
+   "exampleEn": "Volunteering gives her life a strong sense of purpose."
+  },
+  {
+   "word": "manual",
+   "pos": "adj.",
+   "meaningZh": "体力的；手工的",
+   "exampleEn": "Manual work can be very hard on the back and knees."
+  },
+  {
+   "word": "afford",
+   "pos": "v.",
+   "meaningZh": "负担得起",
+   "exampleEn": "They cannot afford a new house at present."
+  },
+  {
+   "word": "gap",
+   "pos": "n.",
+   "meaningZh": "差距",
+   "exampleEn": "There is still a large gap between rich and poor areas."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2025年12月 Section C Passage 2 改编"
+ }
+}

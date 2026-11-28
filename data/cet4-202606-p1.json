@@ -1,0 +1,1504 @@
+{
+ "id": "cet4-202606-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2026-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Is Organic Food Worth the Higher Price?",
+ "topic": "健康",
+ "bodyEn": [
+  "You are standing in a supermarket, holding two boxes of apples. One is marked organic and costs twice as much as the other. Is the higher price worth it? For many shoppers, this is a weekly puzzle. Organic food has become a large business, yet scientists say the answer is less clear than the labels suggest. A careful look at the evidence shows that the choice involves trade-offs, not a simple yes or no.",
+  "Start with nutrition. Several large reviews have compared organic and ordinary food and found little difference in vitamins and minerals. An organic tomato and an ordinary tomato contain almost the same nutrients. Supporters of organic food argue that it tastes better and contains fewer man-made chemicals, but researchers point out that taste depends more on freshness and variety than on the farming method. On nutrition alone, the science gives organic food no clear victory.",
+  "Food safety tells a similar mixed story. Organic farms use fewer man-made pesticides, so many shoppers expect organic food to be cleaner. Yet studies have found that pesticide remains can appear on organic produce too, often carried by wind or water from nearby fields. At the same time, ordinary food in most rich countries is tested strictly, and the remains found on it are usually far below the safety limit. In short, both kinds of food are generally safe to eat, and neither can promise zero risk.",
+  "The environment is where organic farming looks stronger, but even here there is a cost. Organic fields often protect soil and support more insects and birds than ordinary fields. However, because organic farms avoid man-made fertilizer, they usually produce less food from the same area of land. Feeding the same number of people would therefore require more farmland. Supporters say the price is worth paying for a healthier planet; critics reply that using more land could harm nature in other ways. In the end, scientists say, the decision is personal: organic food is not clearly healthier, but it may reflect values that matter to the buyer."
+ ],
+ "translationZh": [
+  "你站在超市里，手里拿着两盒苹果。其中一盒标着“有机”，价格是另一盒的两倍。这更高的价格值得吗？对许多购物者来说，这是每周都会遇到的难题。有机食品已经成为一门大生意，但科学家说，答案并不像标签上暗示的那么明确。仔细查看证据就会发现，这个选择涉及权衡取舍，而不是简单的“是”或“否”。",
+  "先从营养说起。几项大型综述比较了有机食品和普通食品，发现两者在维生素和矿物质方面几乎没有差别。一个有机番茄和一个普通番茄所含的营养几乎相同。有机食品的支持者认为它味道更好、含有人造化学物质更少，但研究者指出，味道更多取决于新鲜度和品种，而不是耕作方式。单就营养而言，科学并没有给有机食品一个明确的胜利。",
+  "食品安全方面也是类似的复杂情况。有机农场使用的人造农药较少，因此许多购物者以为有机食品更干净。然而研究发现，农药残留也可能出现在有机农产品上，常常是被风或水从附近的田地带来的。与此同时，大多数富裕国家的普通食品都经过严格检测，其上发现的残留通常远低于安全限量。简而言之，两种食品总体上吃起来都是安全的，谁也无法承诺零风险。",
+  "环境是看起来有机农业更占优势的方面，但即使在这里也有代价。有机农田常常能保护土壤，养育比普通农田更多的昆虫和鸟类。然而，由于有机农场不用人造化肥，同样面积的土地产量通常更低。因此，要养活同样多的人就需要更多农田。支持者说，为了更健康的地球，这个代价值得付出；批评者则反驳说，占用更多土地可能以其他方式伤害自然。科学家最后说，这个决定是个人化的：有机食品未必明显更健康，但它可能反映了购买者看重的价值观。"
+ ],
+ "glossary": {
+  "you": {
+   "word": "you",
+   "pos": "pron.",
+   "ipa": "/ju/",
+   "meaningZh": "你；你们",
+   "definitionEn": "the person spoken to."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "standing": {
+   "word": "standing",
+   "pos": "v.",
+   "ipa": "/ˈstændɪŋ/",
+   "meaningZh": "站立",
+   "definitionEn": "being on one's feet."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "supermarket": {
+   "word": "supermarket",
+   "pos": "n.",
+   "ipa": "/ˈsupərˌmɑrkət/",
+   "meaningZh": "超市",
+   "definitionEn": "a large shop selling food."
+  },
+  "holding": {
+   "word": "holding",
+   "pos": "v.",
+   "ipa": "/ˈhoʊldɪŋ/",
+   "meaningZh": "拿着",
+   "definitionEn": "carrying in the hands."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "boxes": {
+   "word": "boxes",
+   "pos": "n.",
+   "ipa": "/ˈbɑksɪz/",
+   "meaningZh": "箱子",
+   "definitionEn": "containers with flat sides."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "apples": {
+   "word": "apples",
+   "pos": "n.",
+   "ipa": "/ˈæpəlz/",
+   "meaningZh": "苹果",
+   "definitionEn": "round fruits that grow on trees."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "marked": {
+   "word": "marked",
+   "pos": "v.",
+   "ipa": "/mɑɹkt/",
+   "meaningZh": "标出了",
+   "definitionEn": "indicated the location of something."
+  },
+  "organic": {
+   "word": "organic",
+   "pos": "adj.",
+   "ipa": "/ɔrˈɡænɪk/",
+   "meaningZh": "有机的",
+   "definitionEn": "grown without man-made chemicals."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "costs": {
+   "word": "costs",
+   "pos": "n.",
+   "ipa": "/kɔsts/",
+   "meaningZh": "费用，成本",
+   "definitionEn": "amounts of money paid for something."
+  },
+  "twice": {
+   "word": "twice",
+   "pos": "adv.",
+   "ipa": "/twaɪs/",
+   "meaningZh": "两次",
+   "definitionEn": "two times."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "higher": {
+   "word": "higher",
+   "pos": "adj.",
+   "ipa": "/ˈhaɪɚ/",
+   "meaningZh": "较高的",
+   "definitionEn": "greater in amount or level."
+  },
+  "price": {
+   "word": "price",
+   "pos": "n.",
+   "ipa": "/praɪs/",
+   "meaningZh": "价格",
+   "definitionEn": "the amount of money something costs."
+  },
+  "worth": {
+   "word": "worth",
+   "pos": "adj.",
+   "ipa": "/wɝθ/",
+   "meaningZh": "值……的",
+   "definitionEn": "having a specified value."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "shoppers": {
+   "word": "shoppers",
+   "pos": "n.",
+   "ipa": "/ˈʃɑpərz/",
+   "meaningZh": "购物者",
+   "definitionEn": "people who buy things in shops."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "weekly": {
+   "word": "weekly",
+   "pos": "adj.",
+   "ipa": "/ˈwikli/",
+   "meaningZh": "每周的",
+   "definitionEn": "applying to each week."
+  },
+  "puzzle": {
+   "word": "puzzle",
+   "pos": "n.",
+   "ipa": "/ˈpʌzəl/",
+   "meaningZh": "难题；谜",
+   "definitionEn": "a difficult problem."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "become": {
+   "word": "become",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌm/",
+   "meaningZh": "变得",
+   "definitionEn": "come to be in a particular state."
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "business": {
+   "word": "business",
+   "pos": "n.",
+   "ipa": "/ˈbɪznəs/",
+   "meaningZh": "生意；商业",
+   "definitionEn": "the activity of buying and selling."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "labels": {
+   "word": "labels",
+   "pos": "n.",
+   "ipa": "/ˈleɪbəlz/",
+   "meaningZh": "标签",
+   "definitionEn": "pieces of paper giving information about a product."
+  },
+  "suggest": {
+   "word": "suggest",
+   "pos": "v.",
+   "ipa": "/səˈdʒɛst/",
+   "meaningZh": "提出",
+   "definitionEn": "offer an idea for consideration."
+  },
+  "careful": {
+   "word": "careful",
+   "pos": "adj.",
+   "ipa": "/ˈkɛrfəl/",
+   "meaningZh": "仔细的",
+   "definitionEn": "It describes something done with close attention."
+  },
+  "look": {
+   "word": "look",
+   "pos": "v.",
+   "ipa": "/lʊk/",
+   "meaningZh": "显得",
+   "definitionEn": "seem to be a certain way."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "evidence": {
+   "word": "evidence",
+   "pos": "n.",
+   "ipa": "/ˈɛvɪdəns/",
+   "meaningZh": "证据",
+   "definitionEn": "information supporting a conclusion."
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "choice": {
+   "word": "choice",
+   "pos": "n.",
+   "ipa": "/tʃɔɪs/",
+   "meaningZh": "选择",
+   "definitionEn": "the act of choosing between things."
+  },
+  "involves": {
+   "word": "involves",
+   "pos": "v.",
+   "ipa": "/ɪnˈvɑlvz/",
+   "meaningZh": "涉及；包含",
+   "definitionEn": "includes something as a part."
+  },
+  "trade-offs": {
+   "word": "trade-offs",
+   "pos": "n.",
+   "ipa": "/ˈtɹeɪdˌɔfs/",
+   "meaningZh": "取舍",
+   "definitionEn": "exchanges in which a gain comes at a cost."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "yes": {
+   "word": "yes",
+   "pos": "adv.",
+   "ipa": "/jɛs/",
+   "meaningZh": "是；对",
+   "definitionEn": "used to give a positive answer."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "start": {
+   "word": "start",
+   "pos": "n.",
+   "ipa": "/stɑɹt/",
+   "meaningZh": "开始",
+   "definitionEn": "the beginning of something."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "nutrition": {
+   "word": "nutrition",
+   "pos": "n.",
+   "ipa": "/nuˈtrɪʃən/",
+   "meaningZh": "营养",
+   "definitionEn": "the process of taking in food for health."
+  },
+  "several": {
+   "word": "several",
+   "pos": "det.",
+   "ipa": "/ˈsɛvərəl/",
+   "meaningZh": "几次；若干",
+   "definitionEn": "It means more than two but not many."
+  },
+  "reviews": {
+   "word": "reviews",
+   "pos": "v.",
+   "ipa": "/rɪˈvjuz/",
+   "meaningZh": "审查",
+   "definitionEn": "examines something to see whether it needs changes."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "compared": {
+   "word": "compared",
+   "pos": "v.",
+   "ipa": "/kəmˈpɛrd/",
+   "meaningZh": "比较",
+   "definitionEn": "It means looked at things to see how they differ or match."
+  },
+  "ordinary": {
+   "word": "ordinary",
+   "pos": "adj.",
+   "ipa": "/ˈɔrdəˌnɛri/",
+   "meaningZh": "普通的",
+   "definitionEn": "It describes something common rather than special."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "little": {
+   "word": "little",
+   "pos": "pron.",
+   "ipa": "/ˈlɪtəl/",
+   "meaningZh": "很少的信息",
+   "definitionEn": "a small amount."
+  },
+  "difference": {
+   "word": "difference",
+   "pos": "n.",
+   "ipa": "/ˈdɪfərəns/",
+   "meaningZh": "影响；效果（make a difference）",
+   "definitionEn": "In this phrase, it means a noticeable effect."
+  },
+  "vitamins": {
+   "word": "vitamins",
+   "pos": "n.",
+   "ipa": "/ˈvaɪtəmɪnz/",
+   "meaningZh": "维生素",
+   "definitionEn": "plural of vitamin."
+  },
+  "minerals": {
+   "word": "minerals",
+   "pos": "n.",
+   "ipa": "/ˈmɪnərəlz/",
+   "meaningZh": "矿物质",
+   "definitionEn": "natural substances such as iron or calcium."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "tomato": {
+   "word": "tomato",
+   "pos": "n.",
+   "ipa": "/təˈmeɪtoʊ/",
+   "meaningZh": "番茄",
+   "definitionEn": "a round red fruit eaten as a vegetable."
+  },
+  "contain": {
+   "word": "contain",
+   "pos": "v.",
+   "ipa": "/kənˈteɪn/",
+   "meaningZh": "包含",
+   "definitionEn": "to have something inside."
+  },
+  "almost": {
+   "word": "almost",
+   "pos": "adv.",
+   "ipa": "/ˈɔlmoʊst/",
+   "meaningZh": "几乎；将近",
+   "definitionEn": "means very nearly."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "nutrients": {
+   "word": "nutrients",
+   "pos": "n.",
+   "ipa": "/ˈnutriənts/",
+   "meaningZh": "营养素",
+   "definitionEn": "substances in food that help the body."
+  },
+  "supporters": {
+   "word": "supporters",
+   "pos": "n.",
+   "ipa": "/səˈpɔrtərz/",
+   "meaningZh": "支持者",
+   "definitionEn": "people who agree with an idea."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "tastes": {
+   "word": "tastes",
+   "pos": "v.",
+   "ipa": "/teɪsts/",
+   "meaningZh": "尝起来",
+   "definitionEn": "has a flavor."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "contains": {
+   "word": "contains",
+   "pos": "v.",
+   "ipa": "/kənˈteɪnz/",
+   "meaningZh": "包含",
+   "definitionEn": "includes something within it."
+  },
+  "fewer": {
+   "word": "fewer",
+   "pos": "det.",
+   "ipa": "/ˈfjuər/",
+   "meaningZh": "更少的",
+   "definitionEn": "a smaller number of things."
+  },
+  "man-made": {
+   "word": "man-made",
+   "pos": "adj.",
+   "ipa": "/ˈmæn ˈmeɪd/",
+   "meaningZh": "人造的",
+   "definitionEn": "made by people, not by nature."
+  },
+  "chemicals": {
+   "word": "chemicals",
+   "pos": "n.",
+   "ipa": "/ˈkɛmɪkəlz/",
+   "meaningZh": "化学物质",
+   "definitionEn": "substances used in science or industry."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "researchers": {
+   "word": "researchers",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃərz/",
+   "meaningZh": "研究者",
+   "definitionEn": "plural of researcher."
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "taste": {
+   "word": "taste",
+   "pos": "n.",
+   "ipa": "/teɪst/",
+   "meaningZh": "味道",
+   "definitionEn": "the flavor of food in the mouth."
+  },
+  "depends": {
+   "word": "depends",
+   "pos": "v.",
+   "ipa": "/dɪˈpɛndz/",
+   "meaningZh": "取决于",
+   "definitionEn": "third person singular of depend."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "freshness": {
+   "word": "freshness",
+   "pos": "n.",
+   "ipa": "/ˈfrɛʃnəs/",
+   "meaningZh": "新鲜",
+   "definitionEn": "the quality of being fresh."
+  },
+  "variety": {
+   "word": "variety",
+   "pos": "n.",
+   "ipa": "/vəˈraɪəti/",
+   "meaningZh": "品种；多样性",
+   "definitionEn": "different kinds of the same thing."
+  },
+  "farming": {
+   "word": "farming",
+   "pos": "n.",
+   "ipa": "/ˈfɑrmɪŋ/",
+   "meaningZh": "耕作；务农",
+   "definitionEn": "the work of growing crops or raising animals."
+  },
+  "method": {
+   "word": "method",
+   "pos": "n.",
+   "ipa": "/ˈmɛθəd/",
+   "meaningZh": "方法",
+   "definitionEn": "It is a particular way of doing something."
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "science": {
+   "word": "science",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəns/",
+   "meaningZh": "科学",
+   "definitionEn": "It is the study of the natural world through evidence and testing."
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "victory": {
+   "word": "victory",
+   "pos": "n.",
+   "ipa": "/ˈvɪktəri/",
+   "meaningZh": "胜利",
+   "definitionEn": "success in a contest or struggle."
+  },
+  "safety": {
+   "word": "safety",
+   "pos": "n.",
+   "ipa": "/ˈseɪfti/",
+   "meaningZh": "安全",
+   "definitionEn": "It is the condition of being protected from harm."
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "similar": {
+   "word": "similar",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmələr/",
+   "meaningZh": "类似的",
+   "definitionEn": "alike in important ways."
+  },
+  "mixed": {
+   "word": "mixed",
+   "pos": "adj.",
+   "ipa": "/mɪkst/",
+   "meaningZh": "混合的；复杂的",
+   "definitionEn": "having both good and bad parts."
+  },
+  "story": {
+   "word": "story",
+   "pos": "n.",
+   "ipa": "/ˈstɔri/",
+   "meaningZh": "故事",
+   "definitionEn": "an account of events."
+  },
+  "farms": {
+   "word": "farms",
+   "pos": "n.",
+   "ipa": "/fɑrmz/",
+   "meaningZh": "农场",
+   "definitionEn": "plural of farm."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "pesticides": {
+   "word": "pesticides",
+   "pos": "n.",
+   "ipa": "/ˈpɛstəˌsaɪdz/",
+   "meaningZh": "农药",
+   "definitionEn": "plural of pesticide."
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "expect": {
+   "word": "expect",
+   "pos": "v.",
+   "ipa": "/ɪkˈspɛkt/",
+   "meaningZh": "预期；以为",
+   "definitionEn": "to think something will happen."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "cleaner": {
+   "word": "cleaner",
+   "pos": "adj.",
+   "ipa": "/ˈklinər/",
+   "meaningZh": "更干净的",
+   "definitionEn": "It describes something with less dirt or pollution."
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "pesticide": {
+   "word": "pesticide",
+   "pos": "n.",
+   "ipa": "/ˈpɛstəˌsaɪd/",
+   "meaningZh": "农药；杀虫剂",
+   "definitionEn": "a chemical used to kill insects."
+  },
+  "remains": {
+   "word": "remains",
+   "pos": "n.",
+   "ipa": "/rɪˈmeɪnz/",
+   "meaningZh": "残留物",
+   "definitionEn": "substances left after something."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "appear": {
+   "word": "appear",
+   "pos": "v.",
+   "ipa": "/əˈpɪr/",
+   "meaningZh": "出现",
+   "definitionEn": "to become able to be seen."
+  },
+  "produce": {
+   "word": "produce",
+   "pos": "n.",
+   "ipa": "/ˈprɑdus/",
+   "meaningZh": "农产品",
+   "definitionEn": "fresh fruit and vegetables."
+  },
+  "too": {
+   "word": "too",
+   "pos": "adv.",
+   "ipa": "/tu/",
+   "meaningZh": "也；太",
+   "definitionEn": "as well; more than enough."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "carried": {
+   "word": "carried",
+   "pos": "v.",
+   "ipa": "/ˈkærid/",
+   "meaningZh": "运送",
+   "definitionEn": "It means transported people or things."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "wind": {
+   "word": "wind",
+   "pos": "n.",
+   "ipa": "/wɪnd/",
+   "meaningZh": "风",
+   "definitionEn": "moving air."
+  },
+  "water": {
+   "word": "water",
+   "pos": "n.",
+   "ipa": "/ˈwɔtər/",
+   "meaningZh": "水；河水",
+   "definitionEn": "It is the liquid found in rivers and lakes."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "nearby": {
+   "word": "nearby",
+   "pos": "adj.",
+   "ipa": "/ˌnɪɹˈbaɪ/",
+   "meaningZh": "附近的",
+   "definitionEn": "located close to a place."
+  },
+  "fields": {
+   "word": "fields",
+   "pos": "n.",
+   "ipa": "/fildz/",
+   "meaningZh": "田地",
+   "definitionEn": "areas of open land for farming."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "rich": {
+   "word": "rich",
+   "pos": "adj.",
+   "ipa": "/rɪtʃ/",
+   "meaningZh": "富裕的；富有的",
+   "definitionEn": "having much money."
+  },
+  "countries": {
+   "word": "countries",
+   "pos": "n.",
+   "ipa": "/ˈkʌntɹiz/",
+   "meaningZh": "国家",
+   "definitionEn": "nations or states."
+  },
+  "tested": {
+   "word": "tested",
+   "pos": "v.",
+   "ipa": "/ˈtɛstɪd/",
+   "meaningZh": "试用",
+   "definitionEn": "It means tried something to see how it worked."
+  },
+  "strictly": {
+   "word": "strictly",
+   "pos": "adv.",
+   "ipa": "/ˈstrɪktli/",
+   "meaningZh": "严格地",
+   "definitionEn": "in a careful and exact way."
+  },
+  "usually": {
+   "word": "usually",
+   "pos": "adv.",
+   "ipa": "/ˈjuʒuəli/",
+   "meaningZh": "通常",
+   "definitionEn": "It means on most occasions."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "below": {
+   "word": "below",
+   "pos": "prep.",
+   "ipa": "/bɪˈloʊ/",
+   "meaningZh": "低于",
+   "definitionEn": "on the lower side of a stated level."
+  },
+  "limit": {
+   "word": "limit",
+   "pos": "n.",
+   "ipa": "/ˈlɪmɪt/",
+   "meaningZh": "限度；限制",
+   "definitionEn": "the greatest amount allowed."
+  },
+  "short": {
+   "word": "short",
+   "pos": "adj.",
+   "ipa": "/ʃɔrt/",
+   "meaningZh": "简短的",
+   "definitionEn": "It describes something lasting little time."
+  },
+  "both": {
+   "word": "both",
+   "pos": "det.",
+   "ipa": "/boʊθ/",
+   "meaningZh": "两者都",
+   "definitionEn": "It includes each of two things."
+  },
+  "kinds": {
+   "word": "kinds",
+   "pos": "n.",
+   "ipa": "/kaɪndz/",
+   "meaningZh": "种类",
+   "definitionEn": "groups of things sharing characteristics."
+  },
+  "generally": {
+   "word": "generally",
+   "pos": "adv.",
+   "ipa": "/ˈdʒɛnərəli/",
+   "meaningZh": "通常；总体上",
+   "definitionEn": "It means in most cases."
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "eat": {
+   "word": "eat",
+   "pos": "v.",
+   "ipa": "/it/",
+   "meaningZh": "吃",
+   "definitionEn": "to take food into the mouth."
+  },
+  "neither": {
+   "word": "neither",
+   "pos": "pron.",
+   "ipa": "/ˈniðər/",
+   "meaningZh": "两者都不",
+   "definitionEn": "refers to not one and not the other."
+  },
+  "promise": {
+   "word": "promise",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪs/",
+   "meaningZh": "承诺；保证",
+   "definitionEn": "to say something will happen."
+  },
+  "zero": {
+   "word": "zero",
+   "pos": "num.",
+   "ipa": "/ˈzɪroʊ/",
+   "meaningZh": "零",
+   "definitionEn": "the number 0."
+  },
+  "risk": {
+   "word": "risk",
+   "pos": "n.",
+   "ipa": "/rɪsk/",
+   "meaningZh": "风险",
+   "definitionEn": "It is the possibility of harm or loss."
+  },
+  "environment": {
+   "word": "environment",
+   "pos": "n.",
+   "ipa": "/ɪnˈvaɪrənmənt/",
+   "meaningZh": "环境",
+   "definitionEn": "the natural world around us."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "looks": {
+   "word": "looks",
+   "pos": "v.",
+   "ipa": "/lʊks/",
+   "meaningZh": "看起来",
+   "definitionEn": "third person singular of look."
+  },
+  "stronger": {
+   "word": "stronger",
+   "pos": "adj.",
+   "ipa": "/ˈstrɔŋɡər/",
+   "meaningZh": "更强的",
+   "definitionEn": "having more strength."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "here": {
+   "word": "here",
+   "pos": "adv.",
+   "ipa": "/hɪɹ/",
+   "meaningZh": "在这里",
+   "definitionEn": "in the place or situation just described."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "protect": {
+   "word": "protect",
+   "pos": "v.",
+   "ipa": "/prəˈtɛkt/",
+   "meaningZh": "保护",
+   "definitionEn": "to keep safe from harm."
+  },
+  "soil": {
+   "word": "soil",
+   "pos": "n.",
+   "ipa": "/sɔɪl/",
+   "meaningZh": "土壤",
+   "definitionEn": "the earth in which plants grow."
+  },
+  "support": {
+   "word": "support",
+   "pos": "v.",
+   "ipa": "/səˈpɔrt/",
+   "meaningZh": "支撑",
+   "definitionEn": "It means to bear the weight of something."
+  },
+  "insects": {
+   "word": "insects",
+   "pos": "n.",
+   "ipa": "/ˈɪnsɛkts/",
+   "meaningZh": "昆虫",
+   "definitionEn": "small animals with six legs."
+  },
+  "birds": {
+   "word": "birds",
+   "pos": "n.",
+   "ipa": "/bɜrdz/",
+   "meaningZh": "鸟",
+   "definitionEn": "animals with feathers and wings."
+  },
+  "however": {
+   "word": "however",
+   "pos": "adv.",
+   "ipa": "/haʊˈɛvər/",
+   "meaningZh": "然而",
+   "definitionEn": "It signals a contrast."
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "avoid": {
+   "word": "avoid",
+   "pos": "v.",
+   "ipa": "/əˈvɔɪd/",
+   "meaningZh": "避免",
+   "definitionEn": "to stay away from something."
+  },
+  "fertilizer": {
+   "word": "fertilizer",
+   "pos": "n.",
+   "ipa": "/ˈfɜrtəˌlaɪzər/",
+   "meaningZh": "化肥；肥料",
+   "definitionEn": "a substance added to soil to help plants grow."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "area": {
+   "word": "area",
+   "pos": "n.",
+   "ipa": "/ˈɛriə/",
+   "meaningZh": "面积；地区",
+   "definitionEn": "a part of a place; the size of a surface."
+  },
+  "land": {
+   "word": "land",
+   "pos": "n.",
+   "ipa": "/lænd/",
+   "meaningZh": "土地",
+   "definitionEn": "the ground; an area of ground."
+  },
+  "feeding": {
+   "word": "feeding",
+   "pos": "v.",
+   "ipa": "/ˈfidɪŋ/",
+   "meaningZh": "喂养；供养",
+   "definitionEn": "giving food to people or animals."
+  },
+  "number": {
+   "word": "number",
+   "pos": "n.",
+   "ipa": "/ˈnʌmbər/",
+   "meaningZh": "数量",
+   "definitionEn": "the count of things."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "therefore": {
+   "word": "therefore",
+   "pos": "adv.",
+   "ipa": "/ˈðɛrˌfɔr/",
+   "meaningZh": "因此",
+   "definitionEn": "It introduces a result or conclusion."
+  },
+  "require": {
+   "word": "require",
+   "pos": "v.",
+   "ipa": "/ɹɪˈkwaɪɚ/",
+   "meaningZh": "需要",
+   "definitionEn": "need something for a particular purpose."
+  },
+  "farmland": {
+   "word": "farmland",
+   "pos": "n.",
+   "ipa": "/ˈfɑrmlænd/",
+   "meaningZh": "农田",
+   "definitionEn": "land used for farming."
+  },
+  "paying": {
+   "word": "paying",
+   "pos": "v.",
+   "ipa": "/ˈpeɪɪŋ/",
+   "meaningZh": "支付",
+   "definitionEn": "giving money for something."
+  },
+  "healthier": {
+   "word": "healthier",
+   "pos": "adj.",
+   "ipa": "/ˈhɛlθiər/",
+   "meaningZh": "更健康的",
+   "definitionEn": "in better health."
+  },
+  "planet": {
+   "word": "planet",
+   "pos": "n.",
+   "ipa": "/ˈplænət/",
+   "meaningZh": "行星；地球",
+   "definitionEn": "a large round body in space; the Earth."
+  },
+  "critics": {
+   "word": "critics",
+   "pos": "n.",
+   "ipa": "/ˈkrɪtɪks/",
+   "meaningZh": "批评者",
+   "definitionEn": "people who judge and point out faults."
+  },
+  "reply": {
+   "word": "reply",
+   "pos": "n.",
+   "ipa": "/ɹɪˈplaɪ/",
+   "meaningZh": "回复",
+   "definitionEn": "an answer to a message or remark."
+  },
+  "using": {
+   "word": "using",
+   "pos": "v.",
+   "ipa": "/ˈjuzɪŋ/",
+   "meaningZh": "使用",
+   "definitionEn": "doing something with a tool."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "harm": {
+   "word": "harm",
+   "pos": "v.",
+   "ipa": "/hɑrm/",
+   "meaningZh": "伤害",
+   "definitionEn": "to cause damage."
+  },
+  "nature": {
+   "word": "nature",
+   "pos": "n.",
+   "ipa": "/ˈneɪtʃər/",
+   "meaningZh": "自然；本性",
+   "definitionEn": "the physical world; the basic quality of something."
+  },
+  "ways": {
+   "word": "ways",
+   "pos": "n.",
+   "ipa": "/weɪz/",
+   "meaningZh": "方式；方法",
+   "definitionEn": "methods of doing something."
+  },
+  "end": {
+   "word": "end",
+   "pos": "n.",
+   "ipa": "/ɛnd/",
+   "meaningZh": "结束；末尾",
+   "definitionEn": "It is the last part of a period or activity."
+  },
+  "decision": {
+   "word": "decision",
+   "pos": "n.",
+   "ipa": "/dɪˈsɪʒən/",
+   "meaningZh": "决定",
+   "definitionEn": "a choice that is made."
+  },
+  "personal": {
+   "word": "personal",
+   "pos": "adj.",
+   "ipa": "/ˈpɝsənəl/",
+   "meaningZh": "个人的",
+   "definitionEn": "relating to a particular person."
+  },
+  "clearly": {
+   "word": "clearly",
+   "pos": "adv.",
+   "ipa": "/ˈklɪrli/",
+   "meaningZh": "明显地；清楚地",
+   "definitionEn": "in a way that is easy to see or understand."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "reflect": {
+   "word": "reflect",
+   "pos": "v.",
+   "ipa": "/ɹɪˈflɛkt/",
+   "meaningZh": "反映；体现",
+   "definitionEn": "show or express an underlying idea."
+  },
+  "values": {
+   "word": "values",
+   "pos": "n.",
+   "ipa": "/ˈvæljuːz/",
+   "meaningZh": "价值观",
+   "definitionEn": "beliefs about what matters."
+  },
+  "matter": {
+   "word": "matter",
+   "pos": "n.",
+   "ipa": "/ˈmætər/",
+   "meaningZh": "事情；问题",
+   "definitionEn": "a subject or situation."
+  },
+  "buyer": {
+   "word": "buyer",
+   "pos": "n.",
+   "ipa": "/ˈbaɪər/",
+   "meaningZh": "购买者",
+   "definitionEn": "a person who buys something."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第二段，科学研究在营养方面得出了什么结论？",
+   "options": [
+    "有机食品和普通食品在维生素和矿物质方面几乎没有差别",
+    "有机番茄的维生素含量是普通番茄的两倍",
+    "有机食品的味道明显更好，因此营养也更高",
+    "普通食品完全没有营养，只能提供热量"
+   ],
+   "answer": 0,
+   "explanation": "第二段指出，几项大型综述比较后发现有机食品与普通食品在维生素和矿物质方面几乎没有差别，有机番茄与普通番茄所含营养几乎相同，因此选 A。"
+  },
+  {
+   "prompt": "根据第三段，为什么有机食品上也可能出现农药残留？",
+   "options": [
+    "因为有机农场会偷偷使用大量人造农药",
+    "因为残留常被风或水从附近的田地带过来",
+    "因为有机食品在运输途中被喷洒了农药",
+    "因为有机食品的保质期更长，容易滋生农药"
+   ],
+   "answer": 1,
+   "explanation": "第三段说，研究发现农药残留也可能出现在有机农产品上，常常是被风或水从附近的田地带来的，因此选 B。"
+  },
+  {
+   "prompt": "从文章末段可以推断出作者对购买有机食品的什么看法？",
+   "options": [
+    "有机食品明显更健康，所有人都应该购买",
+    "有机食品在环境方面的代价为零，是完美选择",
+    "是否购买有机食品取决于个人价值观，科学没有给出简单答案",
+    "有机食品价格太高，应该被禁止销售"
+   ],
+   "answer": 2,
+   "explanation": "末段指出，科学家认为这个决定是个人化的：有机食品未必明显更健康，但它可能反映购买者看重的价值观；全文也强调科学没有简单答案，因此选 C。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "organic",
+   "pos": "adj.",
+   "meaningZh": "有机的",
+   "exampleEn": "She buys organic vegetables from the farmers' market."
+  },
+  {
+   "word": "nutrition",
+   "pos": "n.",
+   "meaningZh": "营养",
+   "exampleEn": "Good nutrition helps children grow strong."
+  },
+  {
+   "word": "vitamin",
+   "pos": "n.",
+   "meaningZh": "维生素",
+   "exampleEn": "Oranges are a good source of vitamin C."
+  },
+  {
+   "word": "pesticide",
+   "pos": "n.",
+   "meaningZh": "农药；杀虫剂",
+   "exampleEn": "Farmers sprayed pesticide to protect the wheat."
+  },
+  {
+   "word": "remain",
+   "pos": "n.",
+   "meaningZh": "残留物",
+   "exampleEn": "The remains of the old wall can still be seen."
+  },
+  {
+   "word": "fertilizer",
+   "pos": "n.",
+   "meaningZh": "化肥；肥料",
+   "exampleEn": "Too much fertilizer can pollute the river."
+  },
+  {
+   "word": "trade-off",
+   "pos": "n.",
+   "meaningZh": "权衡；取舍",
+   "exampleEn": "Working less means a trade-off between money and free time."
+  },
+  {
+   "word": "supporter",
+   "pos": "n.",
+   "meaningZh": "支持者",
+   "exampleEn": "Supporters of the new library raised money for books."
+  },
+  {
+   "word": "critic",
+   "pos": "n.",
+   "meaningZh": "批评者",
+   "exampleEn": "Critics say the plan will cost too much."
+  },
+  {
+   "word": "reflect",
+   "pos": "v.",
+   "meaningZh": "反映；体现",
+   "exampleEn": "His clothes reflect his love of bright colors."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2026年6月 Section C Passage 1 改编"
+ }
+}

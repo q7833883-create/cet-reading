@@ -1,0 +1,1525 @@
+{
+ "id": "cet4-202412-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2024-12",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "A Garden Brings People Back to Nature",
+ "topic": "环境",
+ "bodyEn": [
+  "Look around any modern city, and you will see the mark of human hands everywhere: roads, towers, cars, and phones. A recent study found that all human made things on Earth, from concrete to plastic, have now passed the weight of all living things put together. At the same time, most of us spend our days indoors, in front of screens. Food arrives in boxes and bags, with no sign of the soil where it grew. Step by step, we are losing touch with nature.",
+  "The loss is easy to see in daily life. Many city children can name cartoon animals, yet they cannot tell wheat from rice in a field. Adults buy fruit in every season and no longer know when apples ripen. We eat food from far away lands, but we have forgotten the rain, the soil, and the hands that grew it. When people lose this link, they also lose a sense of care for nature. A forest becomes a distant picture, not a living place.",
+  "In one crowded neighborhood in Portland, neighbors decided to act. They turned a bare patch of land into a public garden where anyone could grow fruit and vegetables. Retired workers taught children to plant seeds, water the soil, and wait for green shoots. Families took turns caring for the beds, and in autumn they shared the harvest in the open air. The garden gave people fresh food, but it gave them something more: a direct link to the seasons and to the source of every meal.",
+  "The lesson of the garden reaches far beyond one street. When people grow food with their own hands, they learn patience, and they begin to see nature as a partner rather than a background. Children who dig in the soil are more likely to protect rivers and forests when they grow up. Public gardens cannot solve every problem of the modern world, but they offer a simple start. By planting a seed, a city can rebuild its link to nature, one small plot at a time."
+ ],
+ "translationZh": [
+  "环顾任何一座现代城市，你都会看到人类双手的印记无处不在：道路、高楼、汽车和手机。最近一项研究发现，地球上所有人造物品——从混凝土到塑料——如今已经超过了所有生物的重量总和。与此同时，我们大多数人整天待在室内，在屏幕前度过。食物装在盒子和袋子里送来，看不到它生长的那片土壤。一步一步地，我们正在失去与自然的联系。",
+  "这种失去在日常生活中很容易看到。许多城市孩子能说出卡通动物的名字，却分不清田里的麦子与稻子。成年人四季都能买到水果，不再知道苹果何时成熟。我们吃着来自遥远地方的食物，却忘记了雨水、土壤和种出它们的那双手。当人们失去这种联系，也就失去了对自然的关爱之心。森林变成了一幅遥远的图画，而不是一个鲜活之地。",
+  "在波特兰一个拥挤的社区里，邻居们决定采取行动。他们把一块空地变成了一个公共花园，任何人都可以在里面种植水果和蔬菜。退休工人教孩子们播种、浇水，等待绿芽破土。各个家庭轮流照料菜畦，秋天时大家在露天分享收获。花园给了人们新鲜的食物，但它给予的更多：一条直通四季、直通每一餐来源的纽带。",
+  "花园的启示远远超出了这一条街道。当人们亲手种出食物，他们学会了耐心，并开始把自然看作伙伴而非背景。在土壤里挖过土的孩子，长大后更有可能保护河流与森林。公共花园解决不了现代世界的所有问题，但它们提供了一个简单的起点。种下一颗种子，一座城市就能一点一点地重建它与自然的联系。"
+ ],
+ "glossary": {
+  "look": {
+   "word": "look",
+   "pos": "n.",
+   "ipa": "/lʊk/",
+   "meaningZh": "长相；样子",
+   "definitionEn": "It is the way a person or thing appears."
+  },
+  "around": {
+   "word": "around",
+   "pos": "adv.",
+   "ipa": "/əˈɹaʊnd/",
+   "meaningZh": "大约",
+   "definitionEn": "means approximately."
+  },
+  "any": {
+   "word": "any",
+   "pos": "det.",
+   "ipa": "/ˈɛni/",
+   "meaningZh": "任何；一些",
+   "definitionEn": "some, no matter which one."
+  },
+  "modern": {
+   "definitionEn": "It describes things of the present time.",
+   "ipa": "/ˈmɑdərn/",
+   "meaningZh": "现代的",
+   "pos": "adj.",
+   "word": "modern"
+  },
+  "city": {
+   "word": "city",
+   "pos": "n.",
+   "ipa": "/ˈsɪti/",
+   "meaningZh": "市政府",
+   "definitionEn": "It refers to the local government of an urban area."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "you": {
+   "word": "you",
+   "pos": "pron.",
+   "ipa": "/ju/",
+   "meaningZh": "你；你们",
+   "definitionEn": "the person spoken to."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "mark": {
+   "word": "mark",
+   "pos": "v.",
+   "ipa": "/mɑɹk/",
+   "meaningZh": "标出",
+   "definitionEn": "indicate the location of something."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  },
+  "hands": {
+   "word": "hands",
+   "pos": "n.",
+   "ipa": "/hændz/",
+   "meaningZh": "手",
+   "definitionEn": "the parts at the ends of the arms used for holding things."
+  },
+  "everywhere": {
+   "word": "everywhere",
+   "pos": "adv.",
+   "ipa": "/ˈɛvriˌwɛr/",
+   "meaningZh": "到处",
+   "definitionEn": "in every place."
+  },
+  "roads": {
+   "word": "roads",
+   "pos": "n.",
+   "ipa": "/roʊdz/",
+   "meaningZh": "道路",
+   "definitionEn": "plural of road."
+  },
+  "towers": {
+   "definitionEn": "They are tall buildings.",
+   "ipa": "/ˈtaʊərz/",
+   "meaningZh": "高楼",
+   "pos": "n.",
+   "word": "towers"
+  },
+  "cars": {
+   "definitionEn": "They are road vehicles with four wheels.",
+   "ipa": "/kɑrz/",
+   "meaningZh": "汽车（复数）",
+   "pos": "n.",
+   "word": "cars"
+  },
+  "phones": {
+   "definitionEn": "They are devices used to call people.",
+   "ipa": "/foʊnz/",
+   "meaningZh": "手机（复数）",
+   "pos": "n.",
+   "word": "phones"
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "recent": {
+   "word": "recent",
+   "pos": "adj.",
+   "ipa": "/ˈrisənt/",
+   "meaningZh": "最近的",
+   "definitionEn": "happening not long ago."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "made": {
+   "word": "made",
+   "pos": "v.",
+   "ipa": "/meɪd/",
+   "meaningZh": "使得",
+   "definitionEn": "It means caused something to become a certain way."
+  },
+  "things": {
+   "word": "things",
+   "pos": "n.",
+   "ipa": "/θɪŋz/",
+   "meaningZh": "事情；东西",
+   "definitionEn": "plural of thing."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "earth": {
+   "definitionEn": "It is the planet we live on.",
+   "ipa": "/ɝθ/",
+   "meaningZh": "地球",
+   "pos": "n.",
+   "word": "earth"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "concrete": {
+   "definitionEn": "It is a hard building material made of stone and cement.",
+   "ipa": "/ˈkɑnkrit/",
+   "meaningZh": "混凝土",
+   "pos": "n.",
+   "word": "concrete"
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "plastic": {
+   "definitionEn": "It is a light man made material.",
+   "ipa": "/ˈplæstɪk/",
+   "meaningZh": "塑料",
+   "pos": "n.",
+   "word": "plastic"
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "passed": {
+   "word": "passed",
+   "pos": "v.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去了",
+   "definitionEn": "went by."
+  },
+  "weight": {
+   "definitionEn": "It is how heavy something is.",
+   "ipa": "/weɪt/",
+   "meaningZh": "重量",
+   "pos": "n.",
+   "word": "weight"
+  },
+  "living": {
+   "word": "living",
+   "pos": "v.",
+   "ipa": "/ˈlɪvɪŋ/",
+   "meaningZh": "生活；活着",
+   "definitionEn": "being alive."
+  },
+  "put": {
+   "word": "put",
+   "pos": "v.",
+   "ipa": "/pʊt/",
+   "meaningZh": "使处于",
+   "definitionEn": "cause someone or something to be in a situation."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "us": {
+   "word": "us",
+   "pos": "pron.",
+   "ipa": "/ʌs/",
+   "meaningZh": "我们（宾格）",
+   "definitionEn": "the object form of we."
+  },
+  "spend": {
+   "word": "spend",
+   "pos": "v.",
+   "ipa": "/spɛnd/",
+   "meaningZh": "花费（时间）",
+   "definitionEn": "to use time."
+  },
+  "our": {
+   "word": "our",
+   "pos": "det.",
+   "ipa": "/ˈaʊər/",
+   "meaningZh": "我们的",
+   "definitionEn": "belonging to us."
+  },
+  "days": {
+   "word": "days",
+   "pos": "n.",
+   "ipa": "/deɪz/",
+   "meaningZh": "日子；天",
+   "definitionEn": "They are periods of twenty-four hours."
+  },
+  "indoors": {
+   "definitionEn": "It means inside a building.",
+   "ipa": "/ɪnˈdɔrz/",
+   "meaningZh": "在室内",
+   "pos": "adv.",
+   "word": "indoors"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "front": {
+   "definitionEn": "It is the side that faces forward.",
+   "ipa": "/frʌnt/",
+   "meaningZh": "前面",
+   "pos": "n.",
+   "word": "front"
+  },
+  "screens": {
+   "definitionEn": "They are surfaces that show pictures.",
+   "ipa": "/skrinz/",
+   "meaningZh": "屏幕",
+   "pos": "n.",
+   "word": "screens"
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "arrives": {
+   "word": "arrives",
+   "pos": "v.",
+   "ipa": "/əˈraɪvz/",
+   "meaningZh": "到达",
+   "definitionEn": "reaches a place."
+  },
+  "boxes": {
+   "word": "boxes",
+   "pos": "n.",
+   "ipa": "/ˈbɑksɪz/",
+   "meaningZh": "箱子",
+   "definitionEn": "containers with flat sides."
+  },
+  "bags": {
+   "definitionEn": "They are containers made of soft material.",
+   "ipa": "/bæɡz/",
+   "meaningZh": "袋子",
+   "pos": "n.",
+   "word": "bags"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "sign": {
+   "definitionEn": "It is something that shows a fact.",
+   "ipa": "/saɪn/",
+   "meaningZh": "迹象",
+   "pos": "n.",
+   "word": "sign"
+  },
+  "soil": {
+   "word": "soil",
+   "pos": "n.",
+   "ipa": "/sɔɪl/",
+   "meaningZh": "土壤",
+   "definitionEn": "the earth in which plants grow."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "grew": {
+   "definitionEn": "It is the past form of grow.",
+   "ipa": "/ɡru/",
+   "meaningZh": "生长（过去式）",
+   "pos": "v.",
+   "word": "grew"
+  },
+  "step": {
+   "word": "step",
+   "pos": "n.",
+   "ipa": "/stɛp/",
+   "meaningZh": "一步；步骤",
+   "definitionEn": "one action in a series."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "we": {
+   "word": "we",
+   "pos": "pron.",
+   "ipa": "/wi/",
+   "meaningZh": "我们",
+   "definitionEn": "the people speaking."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "losing": {
+   "word": "losing",
+   "pos": "v.",
+   "ipa": "/ˈluzɪŋ/",
+   "meaningZh": "失去",
+   "definitionEn": "not keeping something."
+  },
+  "touch": {
+   "word": "touch",
+   "pos": "n.",
+   "ipa": "/tʌtʃ/",
+   "meaningZh": "联系",
+   "definitionEn": "contact with someone."
+  },
+  "nature": {
+   "word": "nature",
+   "pos": "n.",
+   "ipa": "/ˈneɪtʃər/",
+   "meaningZh": "自然；本性",
+   "definitionEn": "the physical world; the basic quality of something."
+  },
+  "loss": {
+   "definitionEn": "It is the fact of no longer having something.",
+   "ipa": "/lɔs/",
+   "meaningZh": "丧失；失去",
+   "pos": "n.",
+   "word": "loss"
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "daily": {
+   "word": "daily",
+   "pos": "adj.",
+   "ipa": "/ˈdeɪli/",
+   "meaningZh": "日常的",
+   "definitionEn": "happening or experienced every day."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "children": {
+   "word": "children",
+   "pos": "n.",
+   "ipa": "/ˈtʃɪldrən/",
+   "meaningZh": "子女",
+   "definitionEn": "sons and daughters."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "name": {
+   "word": "name",
+   "pos": "v.",
+   "ipa": "/neɪm/",
+   "meaningZh": "说出名称；说出是什么",
+   "definitionEn": "It means to identify something by saying what it is."
+  },
+  "cartoon": {
+   "definitionEn": "It describes drawings made for fun.",
+   "ipa": "/kɑrˈtun/",
+   "meaningZh": "卡通的",
+   "pos": "adj.",
+   "word": "cartoon"
+  },
+  "animals": {
+   "definitionEn": "They are living things that are not plants.",
+   "ipa": "/ˈænəməlz/",
+   "meaningZh": "动物",
+   "pos": "n.",
+   "word": "animals"
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "tell": {
+   "word": "tell",
+   "pos": "v.",
+   "ipa": "/tɛl/",
+   "meaningZh": "告诉",
+   "definitionEn": "to give information in words."
+  },
+  "wheat": {
+   "definitionEn": "It is a grain used to make bread.",
+   "ipa": "/wit/",
+   "meaningZh": "麦子；小麦",
+   "pos": "n.",
+   "word": "wheat"
+  },
+  "rice": {
+   "definitionEn": "It is a grain grown in wet fields.",
+   "ipa": "/raɪs/",
+   "meaningZh": "稻子；大米",
+   "pos": "n.",
+   "word": "rice"
+  },
+  "field": {
+   "definitionEn": "It is an area of open land used for farming.",
+   "ipa": "/fild/",
+   "meaningZh": "田地",
+   "pos": "n.",
+   "word": "field"
+  },
+  "adults": {
+   "word": "adults",
+   "pos": "n.",
+   "ipa": "/əˈdʌlts/",
+   "meaningZh": "成年人",
+   "definitionEn": "fully grown people."
+  },
+  "buy": {
+   "definitionEn": "It means to get something by paying money.",
+   "ipa": "/baɪ/",
+   "meaningZh": "购买",
+   "pos": "v.",
+   "word": "buy"
+  },
+  "fruit": {
+   "definitionEn": "It is the sweet part of a plant that holds seeds.",
+   "ipa": "/frut/",
+   "meaningZh": "水果",
+   "pos": "n.",
+   "word": "fruit"
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "season": {
+   "definitionEn": "It is one of the four parts of the year.",
+   "ipa": "/ˈsizən/",
+   "meaningZh": "季节",
+   "pos": "n.",
+   "word": "season"
+  },
+  "longer": {
+   "word": "longer",
+   "pos": "adj.",
+   "ipa": "/ˈlɔŋɡɚ/",
+   "meaningZh": "更长的",
+   "definitionEn": "covering a greater distance."
+  },
+  "know": {
+   "word": "know",
+   "pos": "v.",
+   "ipa": "/noʊ/",
+   "meaningZh": "知道",
+   "definitionEn": "to have information about something."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "apples": {
+   "word": "apples",
+   "pos": "n.",
+   "ipa": "/ˈæpəlz/",
+   "meaningZh": "苹果",
+   "definitionEn": "round fruits that grow on trees."
+  },
+  "ripen": {
+   "definitionEn": "It means to become ready to eat.",
+   "ipa": "/ˈraɪpən/",
+   "meaningZh": "成熟",
+   "pos": "v.",
+   "word": "ripen"
+  },
+  "eat": {
+   "word": "eat",
+   "pos": "v.",
+   "ipa": "/it/",
+   "meaningZh": "吃",
+   "definitionEn": "to take food into the mouth."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "away": {
+   "word": "away",
+   "pos": "adv.",
+   "ipa": "/əˈweɪ/",
+   "meaningZh": "离开，到外地",
+   "definitionEn": "to a different place."
+  },
+  "lands": {
+   "definitionEn": "They are areas of ground, often far away.",
+   "ipa": "/lændz/",
+   "meaningZh": "地方；土地",
+   "pos": "n.",
+   "word": "lands"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "forgotten": {
+   "definitionEn": "It is the past participle of forget.",
+   "ipa": "/fərˈɡɑtən/",
+   "meaningZh": "忘记（过去分词）",
+   "pos": "v.",
+   "word": "forgotten"
+  },
+  "rain": {
+   "definitionEn": "It is water that falls from clouds.",
+   "ipa": "/reɪn/",
+   "meaningZh": "雨水",
+   "pos": "n.",
+   "word": "rain"
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "lose": {
+   "word": "lose",
+   "pos": "v.",
+   "ipa": "/luz/",
+   "meaningZh": "失去",
+   "definitionEn": "to stop having something."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "link": {
+   "word": "link",
+   "pos": "n.",
+   "ipa": "/lɪŋk/",
+   "meaningZh": "关联；联系",
+   "definitionEn": "a connection between things."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "sense": {
+   "word": "sense",
+   "pos": "n.",
+   "ipa": "/sɛns/",
+   "meaningZh": "含义；意义",
+   "definitionEn": "a particular way of understanding a word or idea."
+  },
+  "care": {
+   "word": "care",
+   "pos": "n.",
+   "ipa": "/kɛɹ/",
+   "meaningZh": "照护",
+   "definitionEn": "help given to someone who needs looking after."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "forest": {
+   "definitionEn": "It is a large area covered with trees.",
+   "ipa": "/ˈfɔrɪst/",
+   "meaningZh": "森林",
+   "pos": "n.",
+   "word": "forest"
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "distant": {
+   "definitionEn": "It describes something far away.",
+   "ipa": "/ˈdɪstənt/",
+   "meaningZh": "遥远的",
+   "pos": "adj.",
+   "word": "distant"
+  },
+  "picture": {
+   "word": "picture",
+   "pos": "n.",
+   "ipa": "/ˈpɪktʃɚ/",
+   "meaningZh": "整体情况",
+   "definitionEn": "the general state of affairs."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "place": {
+   "word": "place",
+   "pos": "n.",
+   "ipa": "/pleɪs/",
+   "meaningZh": "生效（in place）",
+   "definitionEn": "In this phrase, it means established and still operating."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "crowded": {
+   "word": "crowded",
+   "pos": "adj.",
+   "ipa": "/ˈkɹaʊdɪd/",
+   "meaningZh": "满是……的",
+   "definitionEn": "filled with a large number of things."
+  },
+  "neighborhood": {
+   "word": "neighborhood",
+   "pos": "n.",
+   "ipa": "/ˈneɪbərˌhʊd/",
+   "meaningZh": "社区",
+   "definitionEn": "a local area where people live."
+  },
+  "portland": {
+   "definitionEn": "It is a city in the United States.",
+   "ipa": "/ˈpɔrtlənd/",
+   "meaningZh": "波特兰（美国城市名）",
+   "pos": "n.",
+   "word": "Portland"
+  },
+  "neighbors": {
+   "word": "neighbors",
+   "pos": "n.",
+   "ipa": "/ˈneɪbɚz/",
+   "meaningZh": "邻居",
+   "definitionEn": "people who live nearby."
+  },
+  "decided": {
+   "word": "decided",
+   "pos": "v.",
+   "ipa": "/dɪˈsaɪdɪd/",
+   "meaningZh": "决定",
+   "definitionEn": "made a choice after thinking."
+  },
+  "act": {
+   "word": "act",
+   "pos": "v.",
+   "ipa": "/ækt/",
+   "meaningZh": "起作用；行动",
+   "definitionEn": "to have an effect; to do something."
+  },
+  "turned": {
+   "word": "turned",
+   "pos": "v.",
+   "ipa": "/tɝnd/",
+   "meaningZh": "转动",
+   "definitionEn": "moved something around."
+  },
+  "bare": {
+   "definitionEn": "It describes land with nothing growing on it.",
+   "ipa": "/bɛr/",
+   "meaningZh": "空旷的；光秃的",
+   "pos": "adj.",
+   "word": "bare"
+  },
+  "patch": {
+   "definitionEn": "It is a small area of ground.",
+   "ipa": "/pætʃ/",
+   "meaningZh": "小块地",
+   "pos": "n.",
+   "word": "patch"
+  },
+  "land": {
+   "word": "land",
+   "pos": "n.",
+   "ipa": "/lænd/",
+   "meaningZh": "土地",
+   "definitionEn": "the ground; an area of ground."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "garden": {
+   "definitionEn": "It is a place where plants are grown.",
+   "ipa": "/ˈɡɑrdən/",
+   "meaningZh": "花园",
+   "pos": "n.",
+   "word": "garden"
+  },
+  "anyone": {
+   "definitionEn": "It refers to any person.",
+   "ipa": "/ˈɛniwʌn/",
+   "meaningZh": "任何人",
+   "pos": "pron.",
+   "word": "anyone"
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "grow": {
+   "word": "grow",
+   "pos": "v.",
+   "ipa": "/ɡroʊ/",
+   "meaningZh": "成长；变得",
+   "definitionEn": "to become larger or to develop."
+  },
+  "vegetables": {
+   "word": "vegetables",
+   "pos": "n.",
+   "ipa": "/ˈvɛdʒtəbəlz/",
+   "meaningZh": "蔬菜",
+   "definitionEn": "plants or plant parts eaten as food."
+  },
+  "retired": {
+   "word": "retired",
+   "pos": "adj.",
+   "ipa": "/rɪˈtaɪərd/",
+   "meaningZh": "已退休的",
+   "definitionEn": "having stopped working."
+  },
+  "workers": {
+   "word": "workers",
+   "pos": "n.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "工作人员",
+   "definitionEn": "They are people who do a job."
+  },
+  "taught": {
+   "word": "taught",
+   "pos": "v.",
+   "ipa": "/tɔt/",
+   "meaningZh": "教过",
+   "definitionEn": "past tense of teach."
+  },
+  "plant": {
+   "definitionEn": "It means to put seeds in soil so they grow.",
+   "ipa": "/plænt/",
+   "meaningZh": "种植",
+   "pos": "v.",
+   "word": "plant"
+  },
+  "seeds": {
+   "definitionEn": "They are parts of plants that can grow into new plants.",
+   "ipa": "/sidz/",
+   "meaningZh": "种子（复数）",
+   "pos": "n.",
+   "word": "seeds"
+  },
+  "water": {
+   "word": "water",
+   "pos": "n.",
+   "ipa": "/ˈwɔtər/",
+   "meaningZh": "水；河水",
+   "definitionEn": "It is the liquid found in rivers and lakes."
+  },
+  "wait": {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "/weɪt/",
+   "meaningZh": "等待",
+   "definitionEn": "It means to stay or delay acting until something happens."
+  },
+  "green": {
+   "definitionEn": "It is the color of grass and leaves.",
+   "ipa": "/ɡrin/",
+   "meaningZh": "绿色的",
+   "pos": "adj.",
+   "word": "green"
+  },
+  "shoots": {
+   "definitionEn": "They are young parts of plants that grow upward.",
+   "ipa": "/ʃuts/",
+   "meaningZh": "嫩芽",
+   "pos": "n.",
+   "word": "shoots"
+  },
+  "families": {
+   "word": "families",
+   "pos": "n.",
+   "ipa": "/ˈfæməliz/",
+   "meaningZh": "家庭，家人",
+   "definitionEn": "groups of related people."
+  },
+  "took": {
+   "word": "took",
+   "pos": "v.",
+   "ipa": "/tʊk/",
+   "meaningZh": "耗费（时间）",
+   "definitionEn": "required a certain amount of time."
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "caring": {
+   "definitionEn": "It is the present participle of care.",
+   "ipa": "/ˈkɛrɪŋ/",
+   "meaningZh": "照料（现在分词）",
+   "pos": "v.",
+   "word": "caring"
+  },
+  "beds": {
+   "definitionEn": "They are small areas of soil for growing plants.",
+   "ipa": "/bɛdz/",
+   "meaningZh": "菜畦；苗床",
+   "pos": "n.",
+   "word": "beds"
+  },
+  "autumn": {
+   "definitionEn": "It is the season after summer.",
+   "ipa": "/ˈɔtəm/",
+   "meaningZh": "秋天",
+   "pos": "n.",
+   "word": "autumn"
+  },
+  "shared": {
+   "word": "shared",
+   "pos": "v.",
+   "ipa": "/ʃɛrd/",
+   "meaningZh": "分享；分着吃",
+   "definitionEn": "It means divided something among people."
+  },
+  "harvest": {
+   "definitionEn": "It is the crops gathered in a season.",
+   "ipa": "/ˈhɑrvɪst/",
+   "meaningZh": "收获；收成",
+   "pos": "n.",
+   "word": "harvest"
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "air": {
+   "definitionEn": "It is the gas around the Earth, or the open sky.",
+   "ipa": "/ɛr/",
+   "meaningZh": "空气；露天",
+   "pos": "n.",
+   "word": "air"
+  },
+  "gave": {
+   "word": "gave",
+   "pos": "v.",
+   "ipa": "/ɡeɪv/",
+   "meaningZh": "给了",
+   "definitionEn": "It means handed or provided something to someone."
+  },
+  "fresh": {
+   "definitionEn": "It describes something newly made or recently done.",
+   "ipa": "/frɛʃ/",
+   "meaningZh": "新的；新鲜的",
+   "pos": "adj.",
+   "word": "fresh"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "something": {
+   "word": "something",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "meaningZh": "某些话，某事",
+   "definitionEn": "a thing of an unspecified kind."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "direct": {
+   "definitionEn": "It describes something with no middle step.",
+   "ipa": "/dəˈrɛkt/",
+   "meaningZh": "直接的",
+   "pos": "adj.",
+   "word": "direct"
+  },
+  "seasons": {
+   "definitionEn": "They are the four parts of the year.",
+   "ipa": "/ˈsizənz/",
+   "meaningZh": "季节（复数）",
+   "pos": "n.",
+   "word": "seasons"
+  },
+  "source": {
+   "word": "source",
+   "pos": "n.",
+   "ipa": "/sɔrs/",
+   "meaningZh": "源泉；来源",
+   "definitionEn": "the place something comes from."
+  },
+  "meal": {
+   "definitionEn": "It is food eaten at one time.",
+   "ipa": "/mil/",
+   "meaningZh": "一餐",
+   "pos": "n.",
+   "word": "meal"
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "reaches": {
+   "definitionEn": "It is the third-person singular of reach.",
+   "ipa": "/ˈritʃɪz/",
+   "meaningZh": "伸手去够（reach 的第三人称单数）",
+   "pos": "v.",
+   "word": "reaches"
+  },
+  "beyond": {
+   "definitionEn": "It marks something farther than a limit.",
+   "ipa": "/bɪˈjɑnd/",
+   "meaningZh": "超出；之外",
+   "pos": "prep.",
+   "word": "beyond"
+  },
+  "street": {
+   "word": "street",
+   "pos": "n.",
+   "ipa": "/stɹit/",
+   "meaningZh": "街道",
+   "definitionEn": "a public road in a town or city."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "patience": {
+   "definitionEn": "It is the ability to wait calmly.",
+   "ipa": "/ˈpeɪʃəns/",
+   "meaningZh": "耐心",
+   "pos": "n.",
+   "word": "patience"
+  },
+  "begin": {
+   "definitionEn": "It means to start doing something.",
+   "ipa": "/bɪˈɡɪn/",
+   "meaningZh": "开始",
+   "pos": "v.",
+   "word": "begin"
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "partner": {
+   "definitionEn": "It is a person who shares an activity.",
+   "ipa": "/ˈpɑrtnər/",
+   "meaningZh": "伙伴",
+   "pos": "n.",
+   "word": "partner"
+  },
+  "rather": {
+   "word": "rather",
+   "pos": "adv.",
+   "ipa": "/ˈɹæðɚ/",
+   "meaningZh": "而不是（rather than）",
+   "definitionEn": "with than, introduces a rejected alternative."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "background": {
+   "definitionEn": "It is the setting behind the main subject.",
+   "ipa": "/ˈbækɡraʊnd/",
+   "meaningZh": "背景",
+   "pos": "n.",
+   "word": "background"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "dig": {
+   "definitionEn": "It means to move soil with a tool or the hands.",
+   "ipa": "/dɪɡ/",
+   "meaningZh": "挖（土）",
+   "pos": "v.",
+   "word": "dig"
+  },
+  "likely": {
+   "word": "likely",
+   "pos": "adj.",
+   "ipa": "/ˈlaɪkli/",
+   "meaningZh": "可能发生的",
+   "definitionEn": "expected to happen."
+  },
+  "protect": {
+   "word": "protect",
+   "pos": "v.",
+   "ipa": "/prəˈtɛkt/",
+   "meaningZh": "保护",
+   "definitionEn": "to keep safe from harm."
+  },
+  "rivers": {
+   "definitionEn": "They are wide flows of water across land.",
+   "ipa": "/ˈrɪvərz/",
+   "meaningZh": "河流",
+   "pos": "n.",
+   "word": "rivers"
+  },
+  "forests": {
+   "definitionEn": "They are large areas covered with trees.",
+   "ipa": "/ˈfɔrɪsts/",
+   "meaningZh": "森林（复数）",
+   "pos": "n.",
+   "word": "forests"
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "gardens": {
+   "definitionEn": "They are places where plants are grown.",
+   "ipa": "/ˈɡɑrdənz/",
+   "meaningZh": "花园（复数）",
+   "pos": "n.",
+   "word": "gardens"
+  },
+  "solve": {
+   "definitionEn": "It means to find an answer to a problem.",
+   "ipa": "/sɑlv/",
+   "meaningZh": "解决",
+   "pos": "v.",
+   "word": "solve"
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "offer": {
+   "word": "offer",
+   "pos": "v.",
+   "ipa": "/ˈɔfər/",
+   "meaningZh": "提供",
+   "definitionEn": "It means to make something available."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "start": {
+   "word": "start",
+   "pos": "n.",
+   "ipa": "/stɑɹt/",
+   "meaningZh": "开始",
+   "definitionEn": "the beginning of something."
+  },
+  "planting": {
+   "definitionEn": "It is the act of putting seeds in soil.",
+   "ipa": "/ˈplæntɪŋ/",
+   "meaningZh": "种植",
+   "pos": "n.",
+   "word": "planting"
+  },
+  "seed": {
+   "definitionEn": "It is the part of a plant that can grow into a new plant.",
+   "ipa": "/sid/",
+   "meaningZh": "种子",
+   "pos": "n.",
+   "word": "seed"
+  },
+  "rebuild": {
+   "word": "rebuild",
+   "pos": "v.",
+   "ipa": "/ˌriˈbɪld/",
+   "meaningZh": "重建",
+   "definitionEn": "to build again."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "plot": {
+   "definitionEn": "It is a small piece of land.",
+   "ipa": "/plɑt/",
+   "meaningZh": "小块地",
+   "pos": "n.",
+   "word": "plot"
+  },
+  "look@1.1": {
+   "word": "look",
+   "pos": "v.",
+   "ipa": "/lʊk/",
+   "meaningZh": "环顾；看",
+   "definitionEn": "It means to direct the eyes around a place."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "文章开头提到的研究发现了什么？",
+   "options": [
+    "城市人口已经超过了农村人口",
+    "人造物品的总重量已超过所有生物的重量总和",
+    "现代人每天使用手机的时间大幅增加",
+    "地球上的森林面积正在迅速恢复"
+   ],
+   "answer": 1,
+   "explanation": "第一段指出，研究发现所有人造物品的总重量已经超过了所有生物的重量总和。"
+  },
+  {
+   "prompt": "波特兰社区的邻居们做了什么？",
+   "options": [
+    "他们关闭了社区里的所有商店",
+    "他们把一块闲置空地变成了公共花园",
+    "他们组织了一次保护森林的游行",
+    "他们要求政府禁止进口外地食物"
+   ],
+   "answer": 1,
+   "explanation": "第三段写道，邻居们把一块闲置的空地变成了一个公共花园，任何人都可以在里面种植水果和蔬菜。"
+  },
+  {
+   "prompt": "文章的主旨是什么？",
+   "options": [
+    "现代城市应该拆除高楼以恢复自然",
+    "公共花园能帮助人们重建与自然和食物来源的联系",
+    "儿童应该远离卡通，多去田野劳动",
+    "进口食物是人们失去自然联系的唯一原因"
+   ],
+   "answer": 1,
+   "explanation": "全文围绕人与自然联系的弱化展开，最后一段总结说，种下一颗种子、看着它生长，城市就能重建与自然的联系，公共花园正是这一重建的起点。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "concrete",
+   "pos": "n.",
+   "meaningZh": "混凝土",
+   "exampleEn": "The workers poured concrete for the new bridge."
+  },
+  {
+   "word": "soil",
+   "pos": "n.",
+   "meaningZh": "土壤",
+   "exampleEn": "Rich soil helps the vegetables grow fast."
+  },
+  {
+   "word": "distant",
+   "pos": "adj.",
+   "meaningZh": "遥远的",
+   "exampleEn": "They could see distant mountains through the mist."
+  },
+  {
+   "word": "bare",
+   "pos": "adj.",
+   "meaningZh": "空旷的；光秃的",
+   "exampleEn": "The bare hill had no trees at all."
+  },
+  {
+   "word": "harvest",
+   "pos": "n.",
+   "meaningZh": "收获；收成",
+   "exampleEn": "Farmers celebrated a good harvest this year."
+  },
+  {
+   "word": "fresh",
+   "pos": "adj.",
+   "meaningZh": "新鲜的",
+   "exampleEn": "We bought fresh bread this morning."
+  },
+  {
+   "word": "patience",
+   "pos": "n.",
+   "meaningZh": "耐心",
+   "exampleEn": "Teaching young children takes great patience."
+  },
+  {
+   "word": "partner",
+   "pos": "n.",
+   "meaningZh": "伙伴",
+   "exampleEn": "She found a reliable partner for the long hike."
+  },
+  {
+   "word": "plot",
+   "pos": "n.",
+   "meaningZh": "小块地",
+   "exampleEn": "Each family tended its own plot in the garden."
+  },
+  {
+   "word": "ripen",
+   "pos": "v.",
+   "meaningZh": "成熟",
+   "exampleEn": "The peaches will ripen in the warm sun."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2024年12月（第1套）Section C Passage 1 改编"
+ }
+}

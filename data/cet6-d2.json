@@ -1,0 +1,1229 @@
+{
+  "id": "cet6-d2",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 2,
+  "type": "真题改编",
+  "title": "Who Checks the Machine?",
+  "topic": "科技",
+  "bodyEn": [
+    "A public library tested artificial intelligence as a way to make its archive easier to search. The system transcribed handwritten letters that had previously been available only as images. A visitor who remembered a street name could suddenly locate dozens of relevant documents without knowing which collection contained them. Yet the software routinely misread unfamiliar surnames, making entire families hard to trace.",
+    "The library invited historians, engineers, and neighborhood volunteers to examine errors before expanding the service. The engineers initially proposed ranking results by how confident the system was in each transcription. The historians pointed out that this approach would push some of the most valuable letters down the list, since older handwriting was especially difficult to interpret. Volunteers also found that a missing surname was much easier to spot when the original image appeared beside the transcript.",
+    "The library kept the tool but made uncertain passages visible and gave readers a way to suggest corrections. Such safeguards added work, which was precisely the point. When a machine makes information easier to find, its mistakes can become harder to notice because users stop looking elsewhere. The challenge is to preserve the convenience of automated search while ensuring that decisions about what counts as a reliable record remain open to scrutiny by the people who use it."
+  ],
+  "translationZh": [
+    "一家公共图书馆试用人工智能，以便让馆藏档案更容易检索。该系统把过去只能以图像形式查看的手写信件转写成文字。访客只要记得一个街道名，如今就能找到几十份相关文档，无须知道它们属于哪个馆藏系列。然而，软件经常识别错不熟悉的姓氏，导致某些家族的资料很难查到。",
+    "在扩大服务范围之前，图书馆邀请历史学家、工程师和社区志愿者一起检查错误。工程师起初建议按照系统对每份转写结果的置信程度来排列搜索结果。历史学家指出，这做法会把一些最有价值的信件排到列表后面，因为年代较早的手写字迹尤其难辨认。志愿者还发现，当原图与转写文本并排呈现时，漏掉的姓氏更容易被发现。",
+    "图书馆保留了这项工具，但明确显示识别结果中存疑的段落，并让读者可以提出更正建议。这些保障措施增加了工作量，而那恰恰是必须做的。当机器让资料更容易找到时，用户会停止去别处查找，机器的错误也就可能更难被察觉。难点在于保留自动检索的便利，同时确保用户仍能审查什么样的记录被视为可靠。"
+  ],
+  "glossary": {
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；某个",
+      "definitionEn": "introduces one member of a group."
+    },
+    "public": {
+      "word": "public",
+      "pos": "adj.",
+      "ipa": "/ˈpʌblɪk/",
+      "meaningZh": "面向公众的",
+      "definitionEn": "open or available to everyone."
+    },
+    "library": {
+      "word": "library",
+      "pos": "n.",
+      "ipa": "/ˈlaɪˌbɹɛɹi/",
+      "meaningZh": "图书馆",
+      "definitionEn": "an institution that provides access to books and records."
+    },
+    "tested": {
+      "word": "tested",
+      "pos": "v.",
+      "ipa": "/ˈtɛstɪd/",
+      "meaningZh": "试用",
+      "definitionEn": "tried something to assess its performance."
+    },
+    "artificial": {
+      "word": "artificial",
+      "pos": "adj.",
+      "ipa": "/ˌɑɹtəˈfɪʃəl/",
+      "meaningZh": "人工的",
+      "definitionEn": "created by people rather than occurring naturally."
+    },
+    "intelligence": {
+      "word": "intelligence",
+      "pos": "n.",
+      "ipa": "/ɪnˈtɛlədʒəns/",
+      "meaningZh": "智能",
+      "definitionEn": "the ability to learn or solve problems."
+    },
+    "as": {
+      "word": "as",
+      "pos": "prep.",
+      "ipa": "/æz/",
+      "meaningZh": "以……形式；作为",
+      "definitionEn": "indicates a role or form."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "方法；途径",
+      "definitionEn": "a method of doing something."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词不定式",
+      "definitionEn": "introduces the base form of a verb."
+    },
+    "make": {
+      "word": "make",
+      "pos": "v.",
+      "ipa": "/meɪk/",
+      "meaningZh": "使得",
+      "definitionEn": "cause something to have a particular quality."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "indicates possession by a thing."
+    },
+    "archive": {
+      "word": "archive",
+      "pos": "n.",
+      "ipa": "/ˈɑɹkaɪv/",
+      "meaningZh": "档案；档案馆藏",
+      "definitionEn": "a collection of historical records."
+    },
+    "easier": {
+      "word": "easier",
+      "pos": "adj.",
+      "ipa": "/ˈiziɚ/",
+      "meaningZh": "更容易的",
+      "definitionEn": "requiring less effort."
+    },
+    "search": {
+      "word": "search",
+      "pos": "v.",
+      "ipa": "/sɝtʃ/",
+      "meaningZh": "检索；搜索",
+      "definitionEn": "look through material to find information."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "该；这个",
+      "definitionEn": "identifies something specific."
+    },
+    "system": {
+      "word": "system",
+      "pos": "n.",
+      "ipa": "/ˈsɪstəm/",
+      "meaningZh": "系统",
+      "definitionEn": "a set of components operating together."
+    },
+    "transcribed": {
+      "word": "transcribed",
+      "pos": "v.",
+      "ipa": "/tɹænˈskɹaɪbd/",
+      "meaningZh": "转写",
+      "definitionEn": "converted writing into a new text format."
+    },
+    "handwritten": {
+      "word": "handwritten",
+      "pos": "adj.",
+      "ipa": "/ˌhændˈɹɪtən/",
+      "meaningZh": "手写的",
+      "definitionEn": "written by hand."
+    },
+    "letters": {
+      "word": "letters",
+      "pos": "n.",
+      "ipa": "/ˈlɛtɚz/",
+      "meaningZh": "信件",
+      "definitionEn": "written messages sent to someone."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引出从句",
+      "definitionEn": "introduces a clause."
+    },
+    "that@1.22": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "与过去分词构成过去完成时",
+      "definitionEn": "marks an event earlier than another past event."
+    },
+    "previously": {
+      "word": "previously",
+      "pos": "adv.",
+      "ipa": "/ˈpɹiviəsli/",
+      "meaningZh": "先前",
+      "definitionEn": "at an earlier time."
+    },
+    "been": {
+      "word": "been",
+      "pos": "v.",
+      "ipa": "/bɪn/",
+      "meaningZh": "曾处于（be 的过去分词）",
+      "definitionEn": "expresses a state in the perfect aspect."
+    },
+    "available": {
+      "word": "available",
+      "pos": "adj.",
+      "ipa": "/əˈveɪləbəl/",
+      "meaningZh": "可获取的",
+      "definitionEn": "able to be obtained or used."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "仅仅；只",
+      "definitionEn": "limits the statement to what is specified."
+    },
+    "images": {
+      "word": "images",
+      "pos": "n.",
+      "ipa": "/ˈɪmɪdʒɪz/",
+      "meaningZh": "图像",
+      "definitionEn": "visual reproductions of objects or documents."
+    },
+    "visitor": {
+      "word": "visitor",
+      "pos": "n.",
+      "ipa": "/ˈvɪzɪtɚ/",
+      "meaningZh": "访客",
+      "definitionEn": "a person visiting a place or using a service."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "……的人",
+      "definitionEn": "introduces a clause describing a person."
+    },
+    "remembered": {
+      "word": "remembered",
+      "pos": "v.",
+      "ipa": "/ɹɪˈmɛmbɚd/",
+      "meaningZh": "记得",
+      "definitionEn": "recalled information from memory."
+    },
+    "street": {
+      "word": "street",
+      "pos": "n.",
+      "ipa": "/stɹit/",
+      "meaningZh": "街道",
+      "definitionEn": "a public road in a town or city."
+    },
+    "name": {
+      "word": "name",
+      "pos": "n.",
+      "ipa": "/neɪm/",
+      "meaningZh": "名称",
+      "definitionEn": "a word used to identify someone or something."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "suddenly": {
+      "word": "suddenly",
+      "pos": "adv.",
+      "ipa": "/ˈsʌdənli/",
+      "meaningZh": "突然；一下子",
+      "definitionEn": "quickly and unexpectedly."
+    },
+    "locate": {
+      "word": "locate",
+      "pos": "v.",
+      "ipa": "/ˈloʊkeɪt/",
+      "meaningZh": "找到",
+      "definitionEn": "find the position or whereabouts of something."
+    },
+    "dozens": {
+      "word": "dozens",
+      "pos": "n.",
+      "ipa": "/ˈdʌzənz/",
+      "meaningZh": "几十",
+      "definitionEn": "several groups of twelve."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "links something to what it belongs to or concerns."
+    },
+    "relevant": {
+      "word": "relevant",
+      "pos": "adj.",
+      "ipa": "/ˈɹɛləvənt/",
+      "meaningZh": "相关的",
+      "definitionEn": "directly connected with the subject."
+    },
+    "documents": {
+      "word": "documents",
+      "pos": "n.",
+      "ipa": "/ˈdɑkjəmənts/",
+      "meaningZh": "文档",
+      "definitionEn": "written records containing information."
+    },
+    "without": {
+      "word": "without",
+      "pos": "prep.",
+      "ipa": "/wɪˈðaʊt/",
+      "meaningZh": "无需；没有",
+      "definitionEn": "indicates that another action does not occur."
+    },
+    "knowing": {
+      "word": "knowing",
+      "pos": "v.",
+      "ipa": "/ˈnoʊɪŋ/",
+      "meaningZh": "知道",
+      "definitionEn": "having information about something."
+    },
+    "which": {
+      "word": "which",
+      "pos": "det.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪个",
+      "definitionEn": "identifies a choice from a set."
+    },
+    "collection": {
+      "word": "collection",
+      "pos": "n.",
+      "ipa": "/kəˈlɛkʃən/",
+      "meaningZh": "馆藏系列",
+      "definitionEn": "a group of related items kept together."
+    },
+    "contained": {
+      "word": "contained",
+      "pos": "v.",
+      "ipa": "/kənˈteɪnd/",
+      "meaningZh": "包含",
+      "definitionEn": "had something as part of its contents."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们（宾格）",
+      "definitionEn": "refers to people or things as an object."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "然而",
+      "definitionEn": "introduces a contrast."
+    },
+    "software": {
+      "word": "software",
+      "pos": "n.",
+      "ipa": "/ˈsɔftˌwɛɹ/",
+      "meaningZh": "软件",
+      "definitionEn": "programs that run on a computer."
+    },
+    "routinely": {
+      "word": "routinely",
+      "pos": "adv.",
+      "ipa": "/ɹuˈtinli/",
+      "meaningZh": "经常",
+      "definitionEn": "as a regular occurrence."
+    },
+    "misread": {
+      "word": "misread",
+      "pos": "v.",
+      "ipa": "/mɪsˈɹɛd/",
+      "meaningZh": "读错了；误识别",
+      "definitionEn": "read or interpreted something incorrectly."
+    },
+    "unfamiliar": {
+      "word": "unfamiliar",
+      "pos": "adj.",
+      "ipa": "/ˌʌnfəˈmɪljɚ/",
+      "meaningZh": "不熟悉的",
+      "definitionEn": "not known or recognized."
+    },
+    "surnames": {
+      "word": "surnames",
+      "pos": "n.",
+      "ipa": "/ˈsɝˌneɪmz/",
+      "meaningZh": "姓氏",
+      "definitionEn": "names that identify families."
+    },
+    "making": {
+      "word": "making",
+      "pos": "v.",
+      "ipa": "/ˈmeɪkɪŋ/",
+      "meaningZh": "使得",
+      "definitionEn": "causing something to become a certain way."
+    },
+    "entire": {
+      "word": "entire",
+      "pos": "adj.",
+      "ipa": "/ɪnˈtaɪɚ/",
+      "meaningZh": "整个的",
+      "definitionEn": "including every part."
+    },
+    "families": {
+      "word": "families",
+      "pos": "n.",
+      "ipa": "/ˈfæməliz/",
+      "meaningZh": "家族",
+      "definitionEn": "groups of people related by descent."
+    },
+    "hard": {
+      "word": "hard",
+      "pos": "adj.",
+      "ipa": "/hɑɹd/",
+      "meaningZh": "困难的",
+      "definitionEn": "requiring considerable effort."
+    },
+    "trace": {
+      "word": "trace",
+      "pos": "v.",
+      "ipa": "/tɹeɪs/",
+      "meaningZh": "追查",
+      "definitionEn": "find information about the origin or history of something."
+    },
+    "invited": {
+      "word": "invited",
+      "pos": "v.",
+      "ipa": "/ɪnˈvaɪtɪd/",
+      "meaningZh": "邀请",
+      "definitionEn": "asked someone to take part."
+    },
+    "historians": {
+      "word": "historians",
+      "pos": "n.",
+      "ipa": "/hɪˈstɔɹiənz/",
+      "meaningZh": "历史学家",
+      "definitionEn": "people who study and interpret the past."
+    },
+    "engineers": {
+      "word": "engineers",
+      "pos": "n.",
+      "ipa": "/ˌɛndʒəˈnɪɹz/",
+      "meaningZh": "工程师",
+      "definitionEn": "people who design or maintain technical systems."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "joins related words or ideas."
+    },
+    "neighborhood": {
+      "word": "neighborhood",
+      "pos": "adj.",
+      "ipa": "/ˈneɪbɚˌhʊd/",
+      "meaningZh": "社区的",
+      "definitionEn": "relating to a local area and its residents."
+    },
+    "volunteers": {
+      "word": "volunteers",
+      "pos": "n.",
+      "ipa": "/ˌvɑlənˈtɪɹz/",
+      "meaningZh": "志愿者",
+      "definitionEn": "people who offer to help without being paid."
+    },
+    "examine": {
+      "word": "examine",
+      "pos": "v.",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "meaningZh": "检查；审视",
+      "definitionEn": "look at something closely."
+    },
+    "errors": {
+      "word": "errors",
+      "pos": "n.",
+      "ipa": "/ˈɛɹɚz/",
+      "meaningZh": "错误",
+      "definitionEn": "instances of something being incorrect."
+    },
+    "before": {
+      "word": "before",
+      "pos": "prep.",
+      "ipa": "/bɪˈfɔɹ/",
+      "meaningZh": "在……之前",
+      "definitionEn": "indicates an earlier time or action."
+    },
+    "expanding": {
+      "word": "expanding",
+      "pos": "v.",
+      "ipa": "/ɪkˈspændɪŋ/",
+      "meaningZh": "扩大",
+      "definitionEn": "increasing the scope of something."
+    },
+    "service": {
+      "word": "service",
+      "pos": "n.",
+      "ipa": "/ˈsɝvɪs/",
+      "meaningZh": "服务",
+      "definitionEn": "an activity or facility provided to users."
+    },
+    "initially": {
+      "word": "initially",
+      "pos": "adv.",
+      "ipa": "/ɪˈnɪʃəli/",
+      "meaningZh": "起初",
+      "definitionEn": "at the beginning."
+    },
+    "proposed": {
+      "word": "proposed",
+      "pos": "v.",
+      "ipa": "/pɹəˈpoʊzd/",
+      "meaningZh": "提议",
+      "definitionEn": "suggested a course of action."
+    },
+    "ranking": {
+      "word": "ranking",
+      "pos": "v.",
+      "ipa": "/ˈɹæŋkɪŋ/",
+      "meaningZh": "排序",
+      "definitionEn": "arranging things according to a criterion."
+    },
+    "results": {
+      "word": "results",
+      "pos": "n.",
+      "ipa": "/ɹɪˈzʌlts/",
+      "meaningZh": "检索结果",
+      "definitionEn": "items returned by a search."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "由；通过",
+      "definitionEn": "indicates an agent or means."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何",
+      "definitionEn": "introduces the manner in which something happens."
+    },
+    "confident": {
+      "word": "confident",
+      "pos": "adj.",
+      "ipa": "/ˈkɑnfədənt/",
+      "meaningZh": "有把握的",
+      "definitionEn": "sure about the accuracy of something."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "expresses a past state or identity."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "对……有把握（confident in）",
+      "definitionEn": "indicates the object of confidence."
+    },
+    "each": {
+      "word": "each",
+      "pos": "det.",
+      "ipa": "/itʃ/",
+      "meaningZh": "每个",
+      "definitionEn": "considers members of a group individually."
+    },
+    "transcription": {
+      "word": "transcription",
+      "pos": "n.",
+      "ipa": "/tɹænˈskɹɪpʃən/",
+      "meaningZh": "转写文本",
+      "definitionEn": "a written rendering of source material."
+    },
+    "pointed": {
+      "word": "pointed",
+      "pos": "v.",
+      "ipa": "/ˈpɔɪntɪd/",
+      "meaningZh": "指出（pointed out）",
+      "definitionEn": "drew attention to a fact when used with out."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "明示（point out）",
+      "definitionEn": "marks making something known in the phrase point out."
+    },
+    "this": {
+      "word": "this",
+      "pos": "det.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这个",
+      "definitionEn": "points to something currently being discussed."
+    },
+    "approach": {
+      "word": "approach",
+      "pos": "n.",
+      "ipa": "/əˈpɹoʊtʃ/",
+      "meaningZh": "做法",
+      "definitionEn": "a method of dealing with a problem."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "将会；会",
+      "definitionEn": "expresses an expected or hypothetical result."
+    },
+    "push": {
+      "word": "push",
+      "pos": "v.",
+      "ipa": "/pʊʃ/",
+      "meaningZh": "使移到",
+      "definitionEn": "move something to a different position."
+    },
+    "some": {
+      "word": "some",
+      "pos": "det.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些",
+      "definitionEn": "indicates an unspecified number or amount."
+    },
+    "most": {
+      "word": "most",
+      "pos": "adv.",
+      "ipa": "/moʊst/",
+      "meaningZh": "最",
+      "definitionEn": "indicates the highest degree."
+    },
+    "valuable": {
+      "word": "valuable",
+      "pos": "adj.",
+      "ipa": "/ˈvæljuəbəl/",
+      "meaningZh": "有价值的",
+      "definitionEn": "important or useful."
+    },
+    "down": {
+      "word": "down",
+      "pos": "prep.",
+      "ipa": "/daʊn/",
+      "meaningZh": "沿……往下",
+      "definitionEn": "indicates movement toward a lower position."
+    },
+    "list": {
+      "word": "list",
+      "pos": "n.",
+      "ipa": "/lɪst/",
+      "meaningZh": "列表",
+      "definitionEn": "an ordered series of entries."
+    },
+    "since": {
+      "word": "since",
+      "pos": "conj.",
+      "ipa": "/sɪns/",
+      "meaningZh": "因为",
+      "definitionEn": "introduces a reason."
+    },
+    "older": {
+      "word": "older",
+      "pos": "adj.",
+      "ipa": "/ˈoʊldɚ/",
+      "meaningZh": "年代较早的",
+      "definitionEn": "dating from an earlier time."
+    },
+    "handwriting": {
+      "word": "handwriting",
+      "pos": "n.",
+      "ipa": "/ˈhændˌɹaɪtɪŋ/",
+      "meaningZh": "手写字迹",
+      "definitionEn": "writing produced by hand."
+    },
+    "especially": {
+      "word": "especially",
+      "pos": "adv.",
+      "ipa": "/ɪˈspɛʃəli/",
+      "meaningZh": "尤其",
+      "definitionEn": "to a particularly high degree."
+    },
+    "difficult": {
+      "word": "difficult",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfəkəlt/",
+      "meaningZh": "困难的",
+      "definitionEn": "requiring considerable effort."
+    },
+    "interpret": {
+      "word": "interpret",
+      "pos": "v.",
+      "ipa": "/ɪnˈtɝpɹət/",
+      "meaningZh": "辨读；解读",
+      "definitionEn": "work out the meaning of something."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "adds another fact."
+    },
+    "found": {
+      "word": "found",
+      "pos": "v.",
+      "ipa": "/faʊnd/",
+      "meaningZh": "发现",
+      "definitionEn": "learned something through observation."
+    },
+    "missing": {
+      "word": "missing",
+      "pos": "adj.",
+      "ipa": "/ˈmɪsɪŋ/",
+      "meaningZh": "缺失的",
+      "definitionEn": "absent from where it should appear."
+    },
+    "surname": {
+      "word": "surname",
+      "pos": "n.",
+      "ipa": "/ˈsɝˌneɪm/",
+      "meaningZh": "姓氏",
+      "definitionEn": "a name that identifies a family."
+    },
+    "much": {
+      "word": "much",
+      "pos": "adv.",
+      "ipa": "/mʌtʃ/",
+      "meaningZh": "……得多",
+      "definitionEn": "emphasizes the extent of a difference."
+    },
+    "spot": {
+      "word": "spot",
+      "pos": "v.",
+      "ipa": "/spɑt/",
+      "meaningZh": "察觉；发现",
+      "definitionEn": "notice something."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "introduces the time of an event."
+    },
+    "original": {
+      "word": "original",
+      "pos": "adj.",
+      "ipa": "/əˈɹɪdʒənəl/",
+      "meaningZh": "原始的",
+      "definitionEn": "coming directly from the source."
+    },
+    "image": {
+      "word": "image",
+      "pos": "n.",
+      "ipa": "/ˈɪmɪdʒ/",
+      "meaningZh": "图像",
+      "definitionEn": "a visual reproduction of something."
+    },
+    "appeared": {
+      "word": "appeared",
+      "pos": "v.",
+      "ipa": "/əˈpɪɹd/",
+      "meaningZh": "出现在",
+      "definitionEn": "became visible."
+    },
+    "beside": {
+      "word": "beside",
+      "pos": "prep.",
+      "ipa": "/bɪˈsaɪd/",
+      "meaningZh": "在……旁边",
+      "definitionEn": "next to something."
+    },
+    "transcript": {
+      "word": "transcript",
+      "pos": "n.",
+      "ipa": "/ˈtɹænˌskɹɪpt/",
+      "meaningZh": "转写文本",
+      "definitionEn": "a written copy made from another form of material."
+    },
+    "kept": {
+      "word": "kept",
+      "pos": "v.",
+      "ipa": "/kɛpt/",
+      "meaningZh": "保留了",
+      "definitionEn": "continued to have or use something."
+    },
+    "tool": {
+      "word": "tool",
+      "pos": "n.",
+      "ipa": "/tul/",
+      "meaningZh": "工具",
+      "definitionEn": "something that helps perform a task."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "introduces a contrast."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "使得",
+      "definitionEn": "caused something to have a particular quality."
+    },
+    "uncertain": {
+      "word": "uncertain",
+      "pos": "adj.",
+      "ipa": "/ʌnˈsɝtən/",
+      "meaningZh": "存疑的",
+      "definitionEn": "not known to be correct."
+    },
+    "passages": {
+      "word": "passages",
+      "pos": "n.",
+      "ipa": "/ˈpæsɪdʒɪz/",
+      "meaningZh": "段落；片段",
+      "definitionEn": "sections of a written text."
+    },
+    "visible": {
+      "word": "visible",
+      "pos": "adj.",
+      "ipa": "/ˈvɪzəbəl/",
+      "meaningZh": "可见的",
+      "definitionEn": "able to be seen."
+    },
+    "gave": {
+      "word": "gave",
+      "pos": "v.",
+      "ipa": "/ɡeɪv/",
+      "meaningZh": "给予；提供",
+      "definitionEn": "provided something to someone."
+    },
+    "readers": {
+      "word": "readers",
+      "pos": "n.",
+      "ipa": "/ˈɹidɚz/",
+      "meaningZh": "读者",
+      "definitionEn": "people who read written material."
+    },
+    "suggest": {
+      "word": "suggest",
+      "pos": "v.",
+      "ipa": "/səˈdʒɛst/",
+      "meaningZh": "提出",
+      "definitionEn": "offer an idea for consideration."
+    },
+    "corrections": {
+      "word": "corrections",
+      "pos": "n.",
+      "ipa": "/kəˈɹɛkʃənz/",
+      "meaningZh": "更正",
+      "definitionEn": "changes that fix errors."
+    },
+    "such": {
+      "word": "such",
+      "pos": "det.",
+      "ipa": "/sʌtʃ/",
+      "meaningZh": "这样的",
+      "definitionEn": "of the kind just mentioned."
+    },
+    "safeguards": {
+      "word": "safeguards",
+      "pos": "n.",
+      "ipa": "/ˈseɪfˌɡɑɹdz/",
+      "meaningZh": "保障措施",
+      "definitionEn": "measures that reduce the risk of harm or error."
+    },
+    "added": {
+      "word": "added",
+      "pos": "v.",
+      "ipa": "/ˈædɪd/",
+      "meaningZh": "增加了",
+      "definitionEn": "increased the amount of something."
+    },
+    "work": {
+      "word": "work",
+      "pos": "n.",
+      "ipa": "/wɝk/",
+      "meaningZh": "工作量",
+      "definitionEn": "effort required to do something."
+    },
+    "precisely": {
+      "word": "precisely",
+      "pos": "adv.",
+      "ipa": "/pɹɪˈsaɪsli/",
+      "meaningZh": "恰恰；正是",
+      "definitionEn": "exactly."
+    },
+    "point": {
+      "word": "point",
+      "pos": "n.",
+      "ipa": "/pɔɪnt/",
+      "meaningZh": "要点；用意",
+      "definitionEn": "the main purpose or reason."
+    },
+    "machine": {
+      "word": "machine",
+      "pos": "n.",
+      "ipa": "/məˈʃin/",
+      "meaningZh": "机器",
+      "definitionEn": "a device that performs tasks."
+    },
+    "makes": {
+      "word": "makes",
+      "pos": "v.",
+      "ipa": "/meɪks/",
+      "meaningZh": "使得",
+      "definitionEn": "causes something to have a particular quality."
+    },
+    "information": {
+      "word": "information",
+      "pos": "n.",
+      "ipa": "/ˌɪnfɚˈmeɪʃən/",
+      "meaningZh": "信息；资料",
+      "definitionEn": "facts or details about something."
+    },
+    "find": {
+      "word": "find",
+      "pos": "v.",
+      "ipa": "/faɪnd/",
+      "meaningZh": "找到",
+      "definitionEn": "discover the location of something."
+    },
+    "mistakes": {
+      "word": "mistakes",
+      "pos": "n.",
+      "ipa": "/mɪˈsteɪks/",
+      "meaningZh": "错误",
+      "definitionEn": "instances of something being done incorrectly."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "become": {
+      "word": "become",
+      "pos": "v.",
+      "ipa": "/bɪˈkʌm/",
+      "meaningZh": "变得",
+      "definitionEn": "come to be in a particular state."
+    },
+    "harder": {
+      "word": "harder",
+      "pos": "adj.",
+      "ipa": "/ˈhɑɹdɚ/",
+      "meaningZh": "更难的",
+      "definitionEn": "requiring more effort."
+    },
+    "notice": {
+      "word": "notice",
+      "pos": "v.",
+      "ipa": "/ˈnoʊtɪs/",
+      "meaningZh": "注意到",
+      "definitionEn": "become aware of something."
+    },
+    "because": {
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkʌz/",
+      "meaningZh": "因为",
+      "definitionEn": "introduces a reason."
+    },
+    "users": {
+      "word": "users",
+      "pos": "n.",
+      "ipa": "/ˈjuzɚz/",
+      "meaningZh": "用户",
+      "definitionEn": "people who use a tool or service."
+    },
+    "stop": {
+      "word": "stop",
+      "pos": "v.",
+      "ipa": "/stɑp/",
+      "meaningZh": "停止",
+      "definitionEn": "cease doing something."
+    },
+    "looking": {
+      "word": "looking",
+      "pos": "v.",
+      "ipa": "/ˈlʊkɪŋ/",
+      "meaningZh": "查找",
+      "definitionEn": "trying to locate something."
+    },
+    "elsewhere": {
+      "word": "elsewhere",
+      "pos": "adv.",
+      "ipa": "/ˈɛlsˌwɛɹ/",
+      "meaningZh": "在别处",
+      "definitionEn": "in another place."
+    },
+    "challenge": {
+      "word": "challenge",
+      "pos": "n.",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "meaningZh": "难题",
+      "definitionEn": "a task that is difficult to accomplish."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是；处于",
+      "definitionEn": "expresses a present state or identity."
+    },
+    "preserve": {
+      "word": "preserve",
+      "pos": "v.",
+      "ipa": "/pɹɪˈzɝv/",
+      "meaningZh": "保留",
+      "definitionEn": "keep something in existence."
+    },
+    "convenience": {
+      "word": "convenience",
+      "pos": "n.",
+      "ipa": "/kənˈvinjəns/",
+      "meaningZh": "便利",
+      "definitionEn": "ease of use or access."
+    },
+    "automated": {
+      "word": "automated",
+      "pos": "adj.",
+      "ipa": "/ˈɔtəˌmeɪtɪd/",
+      "meaningZh": "自动化的",
+      "definitionEn": "operated by a machine with limited human involvement."
+    },
+    "search@3.57": {
+      "word": "search",
+      "pos": "n.",
+      "ipa": "/sɝtʃ/",
+      "meaningZh": "检索",
+      "definitionEn": "the process of looking for information."
+    },
+    "while": {
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "meaningZh": "同时",
+      "definitionEn": "links actions that take place together."
+    },
+    "ensuring": {
+      "word": "ensuring",
+      "pos": "v.",
+      "ipa": "/ɪnˈʃʊɹɪŋ/",
+      "meaningZh": "确保",
+      "definitionEn": "making certain that something happens."
+    },
+    "decisions": {
+      "word": "decisions",
+      "pos": "n.",
+      "ipa": "/dɪˈsɪʒənz/",
+      "meaningZh": "判断；决定",
+      "definitionEn": "conclusions reached after consideration."
+    },
+    "about": {
+      "word": "about",
+      "pos": "prep.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "关于",
+      "definitionEn": "indicates a subject."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "……的事物；什么",
+      "definitionEn": "refers to an unspecified thing."
+    },
+    "counts": {
+      "word": "counts",
+      "pos": "v.",
+      "ipa": "/kaʊnts/",
+      "meaningZh": "算作（counts as）",
+      "definitionEn": "qualifies as a member of a category."
+    },
+    "reliable": {
+      "word": "reliable",
+      "pos": "adj.",
+      "ipa": "/ɹɪˈlaɪəbəl/",
+      "meaningZh": "可靠的",
+      "definitionEn": "worthy of trust."
+    },
+    "record": {
+      "word": "record",
+      "pos": "n.",
+      "ipa": "/ˈɹɛkɚd/",
+      "meaningZh": "记录",
+      "definitionEn": "documented information kept for future reference."
+    },
+    "remain": {
+      "word": "remain",
+      "pos": "v.",
+      "ipa": "/ɹɪˈmeɪn/",
+      "meaningZh": "仍然处于",
+      "definitionEn": "continue in a particular state."
+    },
+    "open": {
+      "word": "open",
+      "pos": "adj.",
+      "ipa": "/ˈoʊpən/",
+      "meaningZh": "可接受……的",
+      "definitionEn": "available or subject to something."
+    },
+    "to@3.71": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "接受；面向",
+      "definitionEn": "indicates what something is subject to."
+    },
+    "scrutiny": {
+      "word": "scrutiny",
+      "pos": "n.",
+      "ipa": "/ˈskɹutəni/",
+      "meaningZh": "仔细审查",
+      "definitionEn": "close and critical examination."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "human beings considered as a group."
+    },
+    "use": {
+      "word": "use",
+      "pos": "v.",
+      "ipa": "/juz/",
+      "meaningZh": "使用",
+      "definitionEn": "put something to a particular purpose."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "refers to a thing or situation."
+    },
+    "which@3.23": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "这件事（引出补充说明）",
+      "definitionEn": "introduces more information about what was just stated."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "志愿者发现，什么办法有助于发现漏掉的姓氏？",
+      "options": [
+        "根据转写结果的置信度排序。",
+        "让年代较早的信件排在首位。",
+        "按街道名把转写文本归类。",
+        "把信件原图摆在转写文本旁边。"
+      ],
+      "answer": 3,
+      "explanation": "第二段说，漏掉的姓氏在“the original image appeared beside the transcript”时更容易发现，即原图与转写文本并排呈现时。"
+    },
+    {
+      "prompt": "从图书馆的做法可以推断出什么？",
+      "options": [
+        "自动检索的便利可以与用户核查并存。",
+        "只要系统对转写足够有把握，就可以省去核查。",
+        "档案搜索的主要目标是减少志愿者的工作。",
+        "历史价值最高的信件通常最容易转写。"
+      ],
+      "answer": 0,
+      "explanation": "末段先说图书馆“kept the tool”，又说它公开显示存疑段落、允许读者提出更正。这些做法说明检索便利和人工核查可以同时保留。"
+    },
+    {
+      "prompt": "为什么作者说增加的工作量“恰恰是必须做的”？",
+      "options": [
+        "档案原件的保存工作比转写更费时。",
+        "缺少额外核查时，便捷的搜索可能反而使错误更难被察觉。",
+        "读者提出的更正可以代替历史学家判断信件的价值。",
+        "按置信度排序必须由志愿者逐份完成。"
+      ],
+      "answer": 1,
+      "explanation": "末段说“its mistakes can become harder to notice because users stop looking elsewhere”，表明使用便利的搜索工具后，人们可能不再对照其他材料，因此有必要投入额外精力让错误更容易被发现。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "archive",
+      "pos": "n.",
+      "meaningZh": "档案；档案馆藏",
+      "exampleEn": "The museum digitized its archive of local newspapers."
+    },
+    {
+      "word": "transcription",
+      "pos": "n.",
+      "meaningZh": "转写文本",
+      "exampleEn": "The researcher checked the transcription against the original recording."
+    },
+    {
+      "word": "routinely",
+      "pos": "adv.",
+      "meaningZh": "经常",
+      "exampleEn": "The team routinely verifies references before publication."
+    },
+    {
+      "word": "interpret",
+      "pos": "v.",
+      "meaningZh": "辨读；解读",
+      "exampleEn": "A trained linguist helped interpret the inscription."
+    },
+    {
+      "word": "safeguards",
+      "pos": "n.",
+      "meaningZh": "保障措施",
+      "exampleEn": "The new procedure adds safeguards against accidental data loss."
+    },
+    {
+      "word": "automated",
+      "pos": "adj.",
+      "meaningZh": "自动化的",
+      "exampleEn": "An automated reminder appears the day before each appointment."
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaningZh": "可靠的",
+      "exampleEn": "A single observation is rarely a reliable basis for a forecast."
+    },
+    {
+      "word": "scrutiny",
+      "pos": "n.",
+      "meaningZh": "仔细审查",
+      "exampleEn": "The spending plan came under public scrutiny."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 历年真题·科技类阅读改编"
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "id": "cet4-d7",
+  "level": "CET-4",
+  "collection": "daily",
+  "day": 7,
+  "type": "真题改编",
+  "title": "The Cost of Waiting",
+  "topic": "经济",
+  "bodyEn": [
+    "Two branches of a furniture company used the same delivery service, but one branch regularly paid less to ship similar orders. The company checked whether the cheaper branch was sending lighter boxes or getting a special rate. Neither explained the difference. The cheaper branch simply booked its deliveries earlier, before most of the space on the trucks had been sold.",
+    "The manager wanted to know why the other branch waited. Workers there had to ask a supervisor to approve each order before they could book a truck. Approval often took two days. At the cheaper branch, workers could book a delivery as soon as a customer confirmed the order. When both branches were allowed to do this, the gap in shipping costs nearly disappeared.",
+    "The manager calculated that booking early could save about four dollars per order. That sounds small, but a branch sending several hundred orders a month would soon notice the difference. The company now reviews its approval rules to see where else a delay might be adding to costs."
+  ],
+  "translationZh": [
+    "一家家具公司的两个分店使用同一家配送服务商，但其中一家寄送类似订单的费用通常更低。公司调查了运费较低的分店是否寄的是较轻的箱子，或者拿到了优惠费率。两个因素都无法解释差异。运费较低的分店只是更早预订配送服务，赶在货车上的大部分货位售出之前就订好了。",
+    "经理想知道另一家分店为什么要等。那里的员工必须先请主管批准每一笔订单，然后才能订车。审批通常要两天。在运费较低的分店，顾客一确认订单，员工就可以预订配送。两家分店都获准这么做后，运费差距几乎消失了。",
+    "经理算出，提前预订每笔订单大约能省四美元。这个数目听起来不大，但一家每月寄送几百笔订单的分店很快就能感受到差别。公司现在正在审查审批规定，看看还有哪些环节的延误可能在增加成本。"
+  ],
+  "glossary": {
+    "two": {
+      "word": "two",
+      "pos": "num.",
+      "ipa": "/tu/",
+      "meaningZh": "两个",
+      "definitionEn": "the number after one."
+    },
+    "branches": {
+      "word": "branches",
+      "pos": "n.",
+      "ipa": "/ˈbræntʃɪz/",
+      "meaningZh": "分店",
+      "definitionEn": "local offices or stores of a larger organization."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/əv/",
+      "meaningZh": "……的",
+      "definitionEn": "shows a connection between two things."
+    },
+    "a": {
+      "word": "a",
+      "pos": "det.",
+      "ipa": "/ə/",
+      "meaningZh": "一个",
+      "definitionEn": "used before a nonspecific singular noun."
+    },
+    "furniture": {
+      "word": "furniture",
+      "pos": "n.",
+      "ipa": "/ˈfɝnɪtʃər/",
+      "meaningZh": "家具",
+      "definitionEn": "movable items such as tables and chairs."
+    },
+    "company": {
+      "word": "company",
+      "pos": "n.",
+      "ipa": "/ˈkʌmpəni/",
+      "meaningZh": "公司",
+      "definitionEn": "an organization that does business."
+    },
+    "used": {
+      "word": "used",
+      "pos": "v.",
+      "ipa": "/juzd/",
+      "meaningZh": "使用",
+      "definitionEn": "made use of a service or tool."
+    },
+    "the": {
+      "word": "the",
+      "pos": "det.",
+      "ipa": "/ðə/",
+      "meaningZh": "该，这些",
+      "definitionEn": "refers to a specific person or thing."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的",
+      "definitionEn": "identical or shared."
+    },
+    "delivery": {
+      "word": "delivery",
+      "pos": "n.",
+      "ipa": "/dɪˈlɪvəri/",
+      "meaningZh": "配送",
+      "definitionEn": "the act or service of taking goods to a customer."
+    },
+    "service": {
+      "word": "service",
+      "pos": "n.",
+      "ipa": "/ˈsɝvɪs/",
+      "meaningZh": "服务",
+      "definitionEn": "work offered to help or serve someone."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "introduces a contrast."
+    },
+    "one": {
+      "word": "one",
+      "pos": "num.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一家",
+      "definitionEn": "a single one of the things mentioned."
+    },
+    "branch": {
+      "word": "branch",
+      "pos": "n.",
+      "ipa": "/bræntʃ/",
+      "meaningZh": "分店",
+      "definitionEn": "a local office or store of a larger company."
+    },
+    "regularly": {
+      "word": "regularly",
+      "pos": "adv.",
+      "ipa": "/ˈrɛɡjələrli/",
+      "meaningZh": "经常，通常",
+      "definitionEn": "on a repeated or consistent basis."
+    },
+    "paid": {
+      "word": "paid",
+      "pos": "v.",
+      "ipa": "/peɪd/",
+      "meaningZh": "付费",
+      "definitionEn": "gave money in exchange for something."
+    },
+    "less": {
+      "word": "less",
+      "pos": "pron.",
+      "ipa": "/lɛs/",
+      "meaningZh": "较少的钱",
+      "definitionEn": "a smaller amount."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "ship": {
+      "word": "ship",
+      "pos": "v.",
+      "ipa": "/ʃɪp/",
+      "meaningZh": "寄送，运输",
+      "definitionEn": "to send goods to a destination."
+    },
+    "similar": {
+      "word": "similar",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmələr/",
+      "meaningZh": "类似的",
+      "definitionEn": "alike in important ways."
+    },
+    "orders": {
+      "word": "orders",
+      "pos": "n.",
+      "ipa": "/ˈɔrdərz/",
+      "meaningZh": "订单",
+      "definitionEn": "requests to buy goods or services."
+    },
+    "checked": {
+      "word": "checked",
+      "pos": "v.",
+      "ipa": "/tʃɛkt/",
+      "meaningZh": "核查",
+      "definitionEn": "looked into something to find out the facts."
+    },
+    "whether": {
+      "word": "whether",
+      "pos": "conj.",
+      "ipa": "/ˈwɛðər/",
+      "meaningZh": "是否",
+      "definitionEn": "introduces an indirect yes-or-no question."
+    },
+    "cheaper": {
+      "word": "cheaper",
+      "pos": "adj.",
+      "ipa": "/ˈtʃipər/",
+      "meaningZh": "运费更低的",
+      "definitionEn": "costing less for the service discussed."
+    },
+    "was": {
+      "word": "was",
+      "pos": "aux.",
+      "ipa": "/wɑz/",
+      "meaningZh": "构成过去进行时",
+      "definitionEn": "used with an -ing form for an ongoing past action."
+    },
+    "sending": {
+      "word": "sending",
+      "pos": "v.",
+      "ipa": "/ˈsɛndɪŋ/",
+      "meaningZh": "寄送",
+      "definitionEn": "having goods taken to another place."
+    },
+    "lighter": {
+      "word": "lighter",
+      "pos": "adj.",
+      "ipa": "/ˈlaɪtər/",
+      "meaningZh": "较轻的",
+      "definitionEn": "weighing less."
+    },
+    "boxes": {
+      "word": "boxes",
+      "pos": "n.",
+      "ipa": "/ˈbɑksɪz/",
+      "meaningZh": "箱子",
+      "definitionEn": "containers with flat sides."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔr/",
+      "meaningZh": "或者",
+      "definitionEn": "introduces an alternative."
+    },
+    "getting": {
+      "word": "getting",
+      "pos": "v.",
+      "ipa": "/ˈɡɛtɪŋ/",
+      "meaningZh": "获得",
+      "definitionEn": "receiving or obtaining something."
+    },
+    "special": {
+      "word": "special",
+      "pos": "adj.",
+      "ipa": "/ˈspɛʃəl/",
+      "meaningZh": "优惠的，特别的",
+      "definitionEn": "different from what is normally offered."
+    },
+    "rate": {
+      "word": "rate",
+      "pos": "n.",
+      "ipa": "/reɪt/",
+      "meaningZh": "费率",
+      "definitionEn": "the price charged for a service."
+    },
+    "neither": {
+      "word": "neither",
+      "pos": "pron.",
+      "ipa": "/ˈniðər/",
+      "meaningZh": "两者都不",
+      "definitionEn": "refers to not one and not the other."
+    },
+    "explained": {
+      "word": "explained",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪnd/",
+      "meaningZh": "解释了",
+      "definitionEn": "showed why something happened."
+    },
+    "difference": {
+      "word": "difference",
+      "pos": "n.",
+      "ipa": "/ˈdɪfərəns/",
+      "meaningZh": "差异",
+      "definitionEn": "the amount or way in which things differ."
+    },
+    "simply": {
+      "word": "simply",
+      "pos": "adv.",
+      "ipa": "/ˈsɪmpli/",
+      "meaningZh": "只是",
+      "definitionEn": "used to emphasize a straightforward explanation."
+    },
+    "booked": {
+      "word": "booked",
+      "pos": "v.",
+      "ipa": "/bʊkt/",
+      "meaningZh": "预订了",
+      "definitionEn": "reserved a service in advance."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "belonging to the thing or group mentioned."
+    },
+    "deliveries": {
+      "word": "deliveries",
+      "pos": "n.",
+      "ipa": "/dɪˈlɪvəriz/",
+      "meaningZh": "配送服务",
+      "definitionEn": "arrangements to take goods to a destination."
+    },
+    "earlier": {
+      "word": "earlier",
+      "pos": "adv.",
+      "ipa": "/ˈɝliər/",
+      "meaningZh": "更早地",
+      "definitionEn": "before another time or event."
+    },
+    "before": {
+      "word": "before",
+      "pos": "conj.",
+      "ipa": "/bɪˈfɔr/",
+      "meaningZh": "在……之前",
+      "definitionEn": "earlier than the time when something happens."
+    },
+    "most": {
+      "word": "most",
+      "pos": "pron.",
+      "ipa": "/moʊst/",
+      "meaningZh": "大部分",
+      "definitionEn": "the greatest part of something."
+    },
+    "space": {
+      "word": "space",
+      "pos": "n.",
+      "ipa": "/speɪs/",
+      "meaningZh": "空间，货位",
+      "definitionEn": "room available for goods."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates where something is located."
+    },
+    "trucks": {
+      "word": "trucks",
+      "pos": "n.",
+      "ipa": "/trʌks/",
+      "meaningZh": "货车",
+      "definitionEn": "large road vehicles for carrying goods."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "used with a past participle for an earlier past action."
+    },
+    "been": {
+      "word": "been",
+      "pos": "aux.",
+      "ipa": "/bɪn/",
+      "meaningZh": "构成完成时的被动语态",
+      "definitionEn": "used after have with a past participle to form a passive."
+    },
+    "sold": {
+      "word": "sold",
+      "pos": "v.",
+      "ipa": "/soʊld/",
+      "meaningZh": "售出",
+      "definitionEn": "provided in exchange for payment."
+    },
+    "manager": {
+      "word": "manager",
+      "pos": "n.",
+      "ipa": "/ˈmænɪdʒər/",
+      "meaningZh": "经理",
+      "definitionEn": "a person responsible for running part or all of a business."
+    },
+    "wanted": {
+      "word": "wanted",
+      "pos": "v.",
+      "ipa": "/ˈwɑntɪd/",
+      "meaningZh": "想要",
+      "definitionEn": "wished for something to happen."
+    },
+    "know": {
+      "word": "know",
+      "pos": "v.",
+      "ipa": "/noʊ/",
+      "meaningZh": "知道",
+      "definitionEn": "to have information about something."
+    },
+    "why": {
+      "word": "why",
+      "pos": "adv.",
+      "ipa": "/waɪ/",
+      "meaningZh": "为什么",
+      "definitionEn": "for what reason."
+    },
+    "other": {
+      "word": "other",
+      "pos": "adj.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "另外的",
+      "definitionEn": "refers to the second of two things."
+    },
+    "waited": {
+      "word": "waited",
+      "pos": "v.",
+      "ipa": "/ˈweɪtɪd/",
+      "meaningZh": "等待，晚些行动",
+      "definitionEn": "delayed an action until a later time."
+    },
+    "workers": {
+      "word": "workers",
+      "pos": "n.",
+      "ipa": "/ˈwɝkərz/",
+      "meaningZh": "员工",
+      "definitionEn": "people employed to do a job."
+    },
+    "there": {
+      "word": "there",
+      "pos": "adv.",
+      "ipa": "/ðɛr/",
+      "meaningZh": "在那里",
+      "definitionEn": "in the place mentioned."
+    },
+    "ask": {
+      "word": "ask",
+      "pos": "v.",
+      "ipa": "/æsk/",
+      "meaningZh": "请求",
+      "definitionEn": "to request that someone do something."
+    },
+    "supervisor": {
+      "word": "supervisor",
+      "pos": "n.",
+      "ipa": "/ˈsupərˌvaɪzər/",
+      "meaningZh": "主管",
+      "definitionEn": "a person who oversees other workers."
+    },
+    "approve": {
+      "word": "approve",
+      "pos": "v.",
+      "ipa": "/əˈpruv/",
+      "meaningZh": "批准",
+      "definitionEn": "to give official permission for something."
+    },
+    "each": {
+      "word": "each",
+      "pos": "det.",
+      "ipa": "/itʃ/",
+      "meaningZh": "每一个",
+      "definitionEn": "refers to every member of a group individually."
+    },
+    "order": {
+      "word": "order",
+      "pos": "n.",
+      "ipa": "/ˈɔrdər/",
+      "meaningZh": "订单",
+      "definitionEn": "a request to buy goods or services."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们，她们",
+      "definitionEn": "the people already mentioned."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够，有机会",
+      "definitionEn": "expresses past ability or opportunity."
+    },
+    "book": {
+      "word": "book",
+      "pos": "v.",
+      "ipa": "/bʊk/",
+      "meaningZh": "预订",
+      "definitionEn": "to reserve a service in advance."
+    },
+    "truck": {
+      "word": "truck",
+      "pos": "n.",
+      "ipa": "/trʌk/",
+      "meaningZh": "货车",
+      "definitionEn": "a road vehicle used to carry goods."
+    },
+    "approval": {
+      "word": "approval",
+      "pos": "n.",
+      "ipa": "/əˈpruvəl/",
+      "meaningZh": "批准，审批",
+      "definitionEn": "official permission for something to go ahead."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔfən/",
+      "meaningZh": "常常",
+      "definitionEn": "many times."
+    },
+    "took": {
+      "word": "took",
+      "pos": "v.",
+      "ipa": "/tʊk/",
+      "meaningZh": "耗费（时间）",
+      "definitionEn": "required a certain amount of time."
+    },
+    "days": {
+      "word": "days",
+      "pos": "n.",
+      "ipa": "/deɪz/",
+      "meaningZh": "天",
+      "definitionEn": "periods of twenty-four hours."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在（某机构）",
+      "definitionEn": "indicates a place or organization."
+    },
+    "as": {
+      "word": "as",
+      "pos": "adv.",
+      "ipa": "/æz/",
+      "meaningZh": "同样（与 soon 连用）",
+      "definitionEn": "modifies soon in the expression as soon as."
+    },
+    "soon": {
+      "word": "soon",
+      "pos": "adv.",
+      "ipa": "/sun/",
+      "meaningZh": "立即，很快",
+      "definitionEn": "after a short time or without delay."
+    },
+    "customer": {
+      "word": "customer",
+      "pos": "n.",
+      "ipa": "/ˈkʌstəmər/",
+      "meaningZh": "顾客",
+      "definitionEn": "a person who buys goods or services."
+    },
+    "confirmed": {
+      "word": "confirmed",
+      "pos": "v.",
+      "ipa": "/kənˈfɝmd/",
+      "meaningZh": "确认了",
+      "definitionEn": "said officially that something would go ahead."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "at the time something happens."
+    },
+    "both": {
+      "word": "both",
+      "pos": "det.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两者都",
+      "definitionEn": "includes each of two things."
+    },
+    "were": {
+      "word": "were",
+      "pos": "aux.",
+      "ipa": "/wɝ/",
+      "meaningZh": "构成过去时的被动语态",
+      "definitionEn": "used before a past participle to form a past passive."
+    },
+    "allowed": {
+      "word": "allowed",
+      "pos": "v.",
+      "ipa": "/əˈlaʊd/",
+      "meaningZh": "获准",
+      "definitionEn": "given permission to do something."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/du/",
+      "meaningZh": "做，采取",
+      "definitionEn": "to carry out an action."
+    },
+    "this": {
+      "word": "this",
+      "pos": "pron.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这件事，这种做法",
+      "definitionEn": "refers to the action just mentioned."
+    },
+    "gap": {
+      "word": "gap",
+      "pos": "n.",
+      "ipa": "/ɡæp/",
+      "meaningZh": "差距",
+      "definitionEn": "a difference between amounts or levels."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……方面",
+      "definitionEn": "introduces the amount or area in which a difference occurs."
+    },
+    "shipping": {
+      "word": "shipping",
+      "pos": "n.",
+      "ipa": "/ˈʃɪpɪŋ/",
+      "meaningZh": "运输，配送",
+      "definitionEn": "the business or process of sending goods."
+    },
+    "costs": {
+      "word": "costs",
+      "pos": "n.",
+      "ipa": "/kɔsts/",
+      "meaningZh": "费用，成本",
+      "definitionEn": "amounts of money paid for something."
+    },
+    "nearly": {
+      "word": "nearly",
+      "pos": "adv.",
+      "ipa": "/ˈnɪrli/",
+      "meaningZh": "几乎",
+      "definitionEn": "almost but not quite."
+    },
+    "disappeared": {
+      "word": "disappeared",
+      "pos": "v.",
+      "ipa": "/ˌdɪsəˈpɪrd/",
+      "meaningZh": "消失",
+      "definitionEn": "ceased to exist or be noticeable."
+    },
+    "calculated": {
+      "word": "calculated",
+      "pos": "v.",
+      "ipa": "/ˈkælkjəˌleɪtɪd/",
+      "meaningZh": "算出",
+      "definitionEn": "worked out a number using arithmetic."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引出所说或所想的内容",
+      "definitionEn": "introduces a clause stating a fact or idea."
+    },
+    "booking": {
+      "word": "booking",
+      "pos": "v.",
+      "ipa": "/ˈbʊkɪŋ/",
+      "meaningZh": "预订",
+      "definitionEn": "reserving a service in advance."
+    },
+    "early": {
+      "word": "early",
+      "pos": "adv.",
+      "ipa": "/ˈɝli/",
+      "meaningZh": "提前",
+      "definitionEn": "before the usual or expected time."
+    },
+    "save": {
+      "word": "save",
+      "pos": "v.",
+      "ipa": "/seɪv/",
+      "meaningZh": "节省",
+      "definitionEn": "to avoid spending some money."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "approximately."
+    },
+    "four": {
+      "word": "four",
+      "pos": "num.",
+      "ipa": "/fɔr/",
+      "meaningZh": "四",
+      "definitionEn": "the number after three."
+    },
+    "dollars": {
+      "word": "dollars",
+      "pos": "n.",
+      "ipa": "/ˈdɑlərz/",
+      "meaningZh": "美元",
+      "definitionEn": "units of money used in the United States."
+    },
+    "per": {
+      "word": "per",
+      "pos": "prep.",
+      "ipa": "/pɝ/",
+      "meaningZh": "每",
+      "definitionEn": "for each one."
+    },
+    "sounds": {
+      "word": "sounds",
+      "pos": "v.",
+      "ipa": "/saʊndz/",
+      "meaningZh": "听起来",
+      "definitionEn": "seems a certain way from what is said."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔl/",
+      "meaningZh": "少的，小的",
+      "definitionEn": "limited in amount or size."
+    },
+    "several": {
+      "word": "several",
+      "pos": "det.",
+      "ipa": "/ˈsɛvərəl/",
+      "meaningZh": "若干，几个",
+      "definitionEn": "more than two but not many."
+    },
+    "hundred": {
+      "word": "hundred",
+      "pos": "num.",
+      "ipa": "/ˈhʌndrəd/",
+      "meaningZh": "百",
+      "definitionEn": "ten groups of ten."
+    },
+    "month": {
+      "word": "month",
+      "pos": "n.",
+      "ipa": "/mʌnθ/",
+      "meaningZh": "月",
+      "definitionEn": "one of the twelve divisions of a year."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "将会（表示假设结果）",
+      "definitionEn": "expresses the expected result of a possible situation."
+    },
+    "notice": {
+      "word": "notice",
+      "pos": "v.",
+      "ipa": "/ˈnoʊtɪs/",
+      "meaningZh": "察觉",
+      "definitionEn": "to become aware of something."
+    },
+    "now": {
+      "word": "now",
+      "pos": "adv.",
+      "ipa": "/naʊ/",
+      "meaningZh": "现在",
+      "definitionEn": "at the present time."
+    },
+    "reviews": {
+      "word": "reviews",
+      "pos": "v.",
+      "ipa": "/rɪˈvjuz/",
+      "meaningZh": "审查",
+      "definitionEn": "examines something to see whether it needs changes."
+    },
+    "rules": {
+      "word": "rules",
+      "pos": "n.",
+      "ipa": "/rulz/",
+      "meaningZh": "规定",
+      "definitionEn": "instructions that say what people must or may do."
+    },
+    "see": {
+      "word": "see",
+      "pos": "v.",
+      "ipa": "/si/",
+      "meaningZh": "查明",
+      "definitionEn": "to find out."
+    },
+    "where": {
+      "word": "where",
+      "pos": "adv.",
+      "ipa": "/wɛr/",
+      "meaningZh": "在哪些地方或环节",
+      "definitionEn": "at what point or in what place."
+    },
+    "else": {
+      "word": "else",
+      "pos": "adv.",
+      "ipa": "/ɛls/",
+      "meaningZh": "其他",
+      "definitionEn": "in addition to what is already mentioned."
+    },
+    "delay": {
+      "word": "delay",
+      "pos": "n.",
+      "ipa": "/dɪˈleɪ/",
+      "meaningZh": "延误",
+      "definitionEn": "a wait that makes something happen later than expected."
+    },
+    "might": {
+      "word": "might",
+      "pos": "aux.",
+      "ipa": "/maɪt/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possibility."
+    },
+    "be": {
+      "word": "be",
+      "pos": "aux.",
+      "ipa": "/bi/",
+      "meaningZh": "与现在分词连用表示过程",
+      "definitionEn": "used before an -ing form for an ongoing action."
+    },
+    "adding": {
+      "word": "adding",
+      "pos": "v.",
+      "ipa": "/ˈædɪŋ/",
+      "meaningZh": "增加（与 to 连用）",
+      "definitionEn": "increasing an amount."
+    },
+    "as@2.44": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "一……就……（与 as soon 连用）",
+      "definitionEn": "introduces the event that triggers another action immediately."
+    },
+    "had@2.13": {
+      "word": "had",
+      "pos": "v.",
+      "ipa": "/hæd/",
+      "meaningZh": "必须（与 to 连用）",
+      "definitionEn": "was required to do something in the expression had to."
+    },
+    "to@2.14": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "与 had 连用表示必须",
+      "definitionEn": "follows had and introduces a required action."
+    },
+    "to@3.47": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "向……增加（与 add 连用）",
+      "definitionEn": "introduces the amount that is increasing."
+    },
+    "that@3.14": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那个数目",
+      "definitionEn": "refers to the amount just mentioned."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "两家分店最初出现运费差异的直接原因是什么？",
+      "options": [
+        "运费较低的分店寄出的箱子更轻。",
+        "运费较低的分店预订配送的时间更早。",
+        "运费较高的分店使用了不同的配送服务商。",
+        "运费较高的分店无法拿到专门给另一家的优惠费率。"
+      ],
+      "answer": 1,
+      "explanation": "首段指出 “The cheaper branch simply booked its deliveries earlier”，并排除了箱子重量和特殊费率这两个解释。"
+    },
+    {
+      "prompt": "从两家分店调整后的结果可以推断出什么？",
+      "options": [
+        "只要使用同一家配送服务商，两家分店的运费就会相同。",
+        "顾客越晚确认订单，主管审批的速度就越快。",
+        "两家分店需要合并订单才能显著降低运费。",
+        "原先的审批流程很可能是推迟预订、抬高运费的原因。"
+      ],
+      "answer": 3,
+      "explanation": "第二段说 “Approval often took two days.” 允许两家分店在顾客确认后立刻预订，运费差距就几乎消失了。由此可推断，等待审批可能让员工错过了更便宜的预订时机。"
+    },
+    {
+      "prompt": "为什么作者在最后一段提到每月寄送几百笔订单？",
+      "options": [
+        "说明单笔节省虽少，累积起来却可能相当可观。",
+        "说明只有寄送大量订单才有资格提前预订。",
+        "说明订单增加以后，单笔运费必然下降。",
+        "说明分店以往每个月只在月底集中寄送订单。"
+      ],
+      "answer": 0,
+      "explanation": "末段说 “a branch sending several hundred orders a month would soon notice the difference”。每笔大约节省四美元，一月几百笔订单的节省额加总后就很明显。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "branches",
+      "pos": "n.",
+      "meaningZh": "分店",
+      "exampleEn": "The bank opened two branches near the train station."
+    },
+    {
+      "word": "delivery",
+      "pos": "n.",
+      "meaningZh": "配送",
+      "exampleEn": "The store offers free delivery on large purchases."
+    },
+    {
+      "word": "rate",
+      "pos": "n.",
+      "meaningZh": "费率",
+      "exampleEn": "The hotel offered a lower rate in winter."
+    },
+    {
+      "word": "booked",
+      "pos": "v.",
+      "meaningZh": "预订了",
+      "exampleEn": "We booked a meeting room for Tuesday afternoon."
+    },
+    {
+      "word": "supervisor",
+      "pos": "n.",
+      "meaningZh": "主管",
+      "exampleEn": "Please report any missing equipment to your supervisor."
+    },
+    {
+      "word": "approve",
+      "pos": "v.",
+      "meaningZh": "批准",
+      "exampleEn": "The committee will approve the budget next week."
+    },
+    {
+      "word": "confirmed",
+      "pos": "v.",
+      "meaningZh": "确认了",
+      "exampleEn": "The clinic confirmed my appointment by text."
+    },
+    {
+      "word": "gap",
+      "pos": "n.",
+      "meaningZh": "差距",
+      "exampleEn": "Extra practice helped close the gap between the two teams."
+    },
+    {
+      "word": "delay",
+      "pos": "n.",
+      "meaningZh": "延误",
+      "exampleEn": "A delay at the station made us miss lunch."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 历年真题·经济类阅读改编"
+  }
+}

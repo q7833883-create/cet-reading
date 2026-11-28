@@ -1,0 +1,1539 @@
+{
+ "id": "cet4-202506-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Too Comfortable to Leave Home",
+ "topic": "环境",
+ "bodyEn": [
+  "Giant pandas live a quiet life in the bamboo forests of central China. In reserves, they enjoy rich food, safe shelter, and few enemies. Yet this easy life has a hidden cost. Pandas seldom leave the valley where they were born, and they rarely meet mates from far away. Over time, close relatives mate with each other, and the gene pool of the group grows narrow. A species that looks safe may slowly lose the variety it needs to survive disease and change.",
+  "A team at Michigan State University spent years tracking wild pandas with radio collars. They found a clear pattern: pandas in the richest valleys almost never moved. When food was easy to find, the animals saw no reason to cross a ridge or swim a river. In poorer valleys, by contrast, pandas roamed much farther in search of food and mates. The study suggests that comfort itself can trap a panda at home, while a harder life can push it to travel.",
+  "Scientists call this the Goldilocks rule: not too good, not too bad. If food is just enough, a panda must roam to eat well, and may meet a mate from another group on the way. An Oxford professor says the finding turns old wisdom on its head. For years, people believed the best way to save pandas was to make their home as rich as possible. The study shows that a perfect home can weaken a group by cutting off the travel that keeps genes fresh.",
+  "The lesson reaches beyond pandas. Wildlife teams now think twice before they turn a reserve into a land of food and comfort. A better plan may link valleys with green corridors, so that pandas can travel safely from one group to another. A little hardship, in the right amount, can keep a species moving, mixing genes, and staying strong. For the giant panda, the path to survival may run not through the richest valley, but through the one that is just right."
+ ],
+ "translationZh": [
+  "大熊猫在中国中部的竹林里过着安静的生活。在保护区里，它们享受着丰富的食物、安全的栖所和很少的天敌。然而这种安逸的生活有一个隐藏的代价。大熊猫很少离开出生的山谷，也很少遇到远方的配偶。久而久之，近亲之间相互交配，群体的基因库变得狭窄。一个看起来安全的物种，可能正在慢慢失去抵御疾病和变化所需要的多样性。",
+  "密歇根州立大学的一个团队花了多年时间，用无线电项圈追踪野生大熊猫。他们发现了一个清晰的规律：生活在竹子最丰富的山谷里的大熊猫几乎从不搬家。当食物容易找到时，这些动物看不到翻越山脊或游过河流的理由。相比之下，在较贫瘠的山谷里，大熊猫为了寻找食物和配偶会走得远得多。这项研究表明，舒适本身会把大熊猫困在家里，而较艰苦的生活反而会推动它出行。",
+  "科学家把这称为金凤花原则：不太好，也不太差。如果食物刚刚够吃，大熊猫必须四处走动才能吃饱，途中还可能遇到来自另一个群体的配偶。一位牛津大学教授说，这一发现颠覆了旧的观念。多年来，人们一直认为拯救大熊猫的最好办法是把它们的家园变得尽可能富足。这项研究表明，一个完美的家园反而会切断保持基因新鲜的迁徙，从而削弱一个群体。",
+  "这一启示超越了大熊猫本身。野生动物保护团队现在在把保护区变成食物与舒适之地之前会三思。更好的方案可能是用绿色廊道连接山谷，让大熊猫安全地从一个群体前往另一个群体。适度的艰苦，反而能让一个物种保持迁徙、基因交流和强壮。对大熊猫来说，通往生存的道路可能不在最富足的山谷，而在那个恰到好处的山谷。"
+ ],
+ "glossary": {
+  "giant": {
+   "definitionEn": "It describes something very large.",
+   "ipa": "/ˈdʒaɪənt/",
+   "meaningZh": "巨大的",
+   "pos": "adj.",
+   "word": "giant"
+  },
+  "pandas": {
+   "definitionEn": "They are large black and white bears from China.",
+   "ipa": "/ˈpændəz/",
+   "meaningZh": "熊猫（复数）",
+   "pos": "n.",
+   "word": "pandas"
+  },
+  "live": {
+   "word": "live",
+   "pos": "v.",
+   "ipa": "/lɪv/",
+   "meaningZh": "居住；生活",
+   "definitionEn": "reside in a place."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "quiet": {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "/ˈkwaɪət/",
+   "meaningZh": "安静的",
+   "definitionEn": "making little noise."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "bamboo": {
+   "definitionEn": "It is a tall plant with hard stems.",
+   "ipa": "/bæmˈbu/",
+   "meaningZh": "竹子",
+   "pos": "n.",
+   "word": "bamboo"
+  },
+  "forests": {
+   "definitionEn": "They are large areas covered with trees.",
+   "ipa": "/ˈfɔrɪsts/",
+   "meaningZh": "森林（复数）",
+   "pos": "n.",
+   "word": "forests"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "central": {
+   "definitionEn": "It describes the middle part of a place.",
+   "ipa": "/ˈsɛntrəl/",
+   "meaningZh": "中部的",
+   "pos": "adj.",
+   "word": "central"
+  },
+  "china": {
+   "definitionEn": "It is a country in East Asia.",
+   "ipa": "/ˈtʃaɪnə/",
+   "meaningZh": "中国",
+   "pos": "n.",
+   "word": "China"
+  },
+  "reserves": {
+   "definitionEn": "They are areas kept safe for nature.",
+   "ipa": "/rɪˈzɝvz/",
+   "meaningZh": "保护区",
+   "pos": "n.",
+   "word": "reserves"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "enjoy": {
+   "word": "enjoy",
+   "pos": "v.",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "meaningZh": "喜欢；享受",
+   "definitionEn": "to get pleasure from something."
+  },
+  "rich": {
+   "word": "rich",
+   "pos": "adj.",
+   "ipa": "/rɪtʃ/",
+   "meaningZh": "富裕的；富有的",
+   "definitionEn": "having much money."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "shelter": {
+   "definitionEn": "It is a safe place to live.",
+   "ipa": "/ˈʃɛltər/",
+   "meaningZh": "栖所；庇护处",
+   "pos": "n.",
+   "word": "shelter"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "enemies": {
+   "definitionEn": "They are animals or people that threaten another.",
+   "ipa": "/ˈɛnəmiz/",
+   "meaningZh": "天敌；敌人",
+   "pos": "n.",
+   "word": "enemies"
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "hidden": {
+   "definitionEn": "It describes something not easy to see.",
+   "ipa": "/ˈhɪdən/",
+   "meaningZh": "隐藏的",
+   "pos": "adj.",
+   "word": "hidden"
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "seldom": {
+   "definitionEn": "It means not often.",
+   "ipa": "/ˈsɛldəm/",
+   "meaningZh": "很少；难得",
+   "pos": "adv.",
+   "word": "seldom"
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "valley": {
+   "definitionEn": "It is low land between hills.",
+   "ipa": "/ˈvæli/",
+   "meaningZh": "山谷",
+   "pos": "n.",
+   "word": "valley"
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "born": {
+   "word": "born",
+   "pos": "adj.",
+   "ipa": "/bɔrn/",
+   "meaningZh": "天生的；出生的",
+   "definitionEn": "brought into life; having a quality from birth."
+  },
+  "rarely": {
+   "word": "rarely",
+   "pos": "adv.",
+   "ipa": "/ˈɹɛɹli/",
+   "meaningZh": "很少",
+   "definitionEn": "not often."
+  },
+  "meet": {
+   "word": "meet",
+   "pos": "v.",
+   "ipa": "/mit/",
+   "meaningZh": "见面",
+   "definitionEn": "come together in person."
+  },
+  "mates": {
+   "definitionEn": "They are animal partners for having young.",
+   "ipa": "/meɪts/",
+   "meaningZh": "配偶（复数）",
+   "pos": "n.",
+   "word": "mates"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "away": {
+   "word": "away",
+   "pos": "adv.",
+   "ipa": "/əˈweɪ/",
+   "meaningZh": "离开，到外地",
+   "definitionEn": "to a different place."
+  },
+  "over": {
+   "word": "over",
+   "pos": "prep.",
+   "ipa": "/ˈoʊvər/",
+   "meaningZh": "在……期间；超过",
+   "definitionEn": "during a period of time."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "close": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "接近的；紧密的",
+   "definitionEn": "near in amount or relationship."
+  },
+  "relatives": {
+   "word": "relatives",
+   "pos": "n.",
+   "ipa": "/ˈrɛlətɪvz/",
+   "meaningZh": "亲戚",
+   "definitionEn": "people related by family."
+  },
+  "mate": {
+   "definitionEn": "It is an animal partner for having young.",
+   "ipa": "/meɪt/",
+   "meaningZh": "配偶",
+   "pos": "n.",
+   "word": "mate"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "gene": {
+   "word": "gene",
+   "pos": "n.",
+   "ipa": "/dʒin/",
+   "meaningZh": "基因",
+   "definitionEn": "a unit of DNA passed from parent to child."
+  },
+  "pool": {
+   "definitionEn": "It is a shared store of something.",
+   "ipa": "/pul/",
+   "meaningZh": "库；集合",
+   "pos": "n.",
+   "word": "pool"
+  },
+  "group": {
+   "word": "group",
+   "pos": "n.",
+   "ipa": "/ɡrup/",
+   "meaningZh": "小组",
+   "definitionEn": "It is a set of people doing something together."
+  },
+  "grows": {
+   "definitionEn": "It is the third-person singular of grow.",
+   "ipa": "/ɡroʊz/",
+   "meaningZh": "变大；生长（grow 的第三人称单数）",
+   "pos": "v.",
+   "word": "grows"
+  },
+  "narrow": {
+   "word": "narrow",
+   "pos": "v.",
+   "ipa": "/ˈnæroʊ/",
+   "meaningZh": "缩小",
+   "definitionEn": "to make less wide."
+  },
+  "species": {
+   "definitionEn": "It is a group of animals or plants of the same kind.",
+   "ipa": "/ˈspiʃiz/",
+   "meaningZh": "物种",
+   "pos": "n.",
+   "word": "species"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "looks": {
+   "word": "looks",
+   "pos": "v.",
+   "ipa": "/lʊks/",
+   "meaningZh": "看起来",
+   "definitionEn": "third person singular of look."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "slowly": {
+   "word": "slowly",
+   "pos": "adv.",
+   "ipa": "/ˈsloʊli/",
+   "meaningZh": "慢慢地",
+   "definitionEn": "at a low speed."
+  },
+  "lose": {
+   "word": "lose",
+   "pos": "v.",
+   "ipa": "/luz/",
+   "meaningZh": "失去",
+   "definitionEn": "to stop having something."
+  },
+  "variety": {
+   "word": "variety",
+   "pos": "n.",
+   "ipa": "/vəˈraɪəti/",
+   "meaningZh": "品种；多样性",
+   "definitionEn": "different kinds of the same thing."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "survive": {
+   "word": "survive",
+   "pos": "v.",
+   "ipa": "/sərˈvaɪv/",
+   "meaningZh": "存活；生存",
+   "definitionEn": "to continue to live."
+  },
+  "disease": {
+   "word": "disease",
+   "pos": "n.",
+   "ipa": "/dɪˈziz/",
+   "meaningZh": "疾病",
+   "definitionEn": "an illness that affects the body or mind."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "team": {
+   "word": "team",
+   "pos": "n.",
+   "ipa": "/tim/",
+   "meaningZh": "团队",
+   "definitionEn": "a group working together."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "michigan": {
+   "definitionEn": "It is a state in the United States.",
+   "ipa": "/ˈmɪʃɪɡən/",
+   "meaningZh": "密歇根（美国州名）",
+   "pos": "n.",
+   "word": "Michigan"
+  },
+  "state": {
+   "word": "state",
+   "pos": "n.",
+   "ipa": "/steɪt/",
+   "meaningZh": "状态；国家",
+   "definitionEn": "a condition; a nation."
+  },
+  "university": {
+   "word": "university",
+   "pos": "n.",
+   "ipa": "/ˌjunəˈvɜrsəti/",
+   "meaningZh": "大学",
+   "definitionEn": "a place of higher education."
+  },
+  "spent": {
+   "word": "spent",
+   "pos": "v.",
+   "ipa": "/spɛnt/",
+   "meaningZh": "度过",
+   "definitionEn": "passed time in a particular way."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "tracking": {
+   "definitionEn": "It is the present participle of track.",
+   "ipa": "/ˈtrækɪŋ/",
+   "meaningZh": "追踪（现在分词）",
+   "pos": "v.",
+   "word": "tracking"
+  },
+  "wild": {
+   "definitionEn": "It describes animals living in nature.",
+   "ipa": "/waɪld/",
+   "meaningZh": "野生的",
+   "pos": "adj.",
+   "word": "wild"
+  },
+  "radio": {
+   "definitionEn": "It describes signals sent without wires.",
+   "ipa": "/ˈreɪdioʊ/",
+   "meaningZh": "无线电的",
+   "pos": "adj.",
+   "word": "radio"
+  },
+  "collars": {
+   "definitionEn": "They are bands worn around the neck.",
+   "ipa": "/ˈkɑlərz/",
+   "meaningZh": "项圈",
+   "pos": "n.",
+   "word": "collars"
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "pattern": {
+   "word": "pattern",
+   "pos": "n.",
+   "ipa": "/ˈpætərn/",
+   "meaningZh": "模式；规律",
+   "definitionEn": "a regular way something happens."
+  },
+  "richest": {
+   "word": "richest",
+   "pos": "adj.",
+   "ipa": "/ˈrɪtʃəst/",
+   "meaningZh": "最富有的",
+   "definitionEn": "having more money than all others."
+  },
+  "valleys": {
+   "definitionEn": "They are low lands between hills.",
+   "ipa": "/ˈvæliz/",
+   "meaningZh": "山谷（复数）",
+   "pos": "n.",
+   "word": "valleys"
+  },
+  "almost": {
+   "word": "almost",
+   "pos": "adv.",
+   "ipa": "/ˈɔlmoʊst/",
+   "meaningZh": "几乎；将近",
+   "definitionEn": "means very nearly."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "animals": {
+   "definitionEn": "They are living things that are not plants.",
+   "ipa": "/ˈænəməlz/",
+   "meaningZh": "动物",
+   "pos": "n.",
+   "word": "animals"
+  },
+  "saw": {
+   "definitionEn": "It is the past form of see.",
+   "ipa": "/sɔ/",
+   "meaningZh": "看到（see 的过去式）",
+   "pos": "v.",
+   "word": "saw"
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "reason": {
+   "word": "reason",
+   "pos": "n.",
+   "ipa": "/ˈrizən/",
+   "meaningZh": "原因",
+   "definitionEn": "It is why something happens."
+  },
+  "cross": {
+   "definitionEn": "It means to go from one side to the other.",
+   "ipa": "/krɔs/",
+   "meaningZh": "穿过；翻越",
+   "pos": "v.",
+   "word": "cross"
+  },
+  "ridge": {
+   "definitionEn": "It is the top line of a hill or mountain.",
+   "ipa": "/rɪdʒ/",
+   "meaningZh": "山脊",
+   "pos": "n.",
+   "word": "ridge"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "swim": {
+   "word": "swim",
+   "pos": "v.",
+   "ipa": "/swɪm/",
+   "meaningZh": "游泳",
+   "definitionEn": "It means to move through water using the body."
+  },
+  "river": {
+   "word": "river",
+   "pos": "n.",
+   "ipa": "/ˈrɪvər/",
+   "meaningZh": "河流",
+   "definitionEn": "It is a large natural stream of water."
+  },
+  "poorer": {
+   "definitionEn": "It describes a place with fewer resources.",
+   "ipa": "/ˈpʊrər/",
+   "meaningZh": "更贫瘠的",
+   "pos": "adj.",
+   "word": "poorer"
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "contrast": {
+   "word": "contrast",
+   "pos": "n.",
+   "ipa": "/ˈkɑntræst/",
+   "meaningZh": "对比；对照",
+   "definitionEn": "a clear difference between two things."
+  },
+  "roamed": {
+   "definitionEn": "It is the past form of roam.",
+   "ipa": "/roʊmd/",
+   "meaningZh": "漫游（过去式）",
+   "pos": "v.",
+   "word": "roamed"
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "farther": {
+   "definitionEn": "It means to a greater distance.",
+   "ipa": "/ˈfɑrðər/",
+   "meaningZh": "更远地",
+   "pos": "adv.",
+   "word": "farther"
+  },
+  "search": {
+   "word": "search",
+   "pos": "v.",
+   "ipa": "/sɝtʃ/",
+   "meaningZh": "检索；搜索",
+   "definitionEn": "look through material to find information."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "suggests": {
+   "word": "suggests",
+   "pos": "v.",
+   "ipa": "/səˈdʒɛsts/",
+   "meaningZh": "表明；建议",
+   "definitionEn": "third person singular of suggest."
+  },
+  "comfort": {
+   "word": "comfort",
+   "pos": "n.",
+   "ipa": "/ˈkʌmfərt/",
+   "meaningZh": "安慰；舒适",
+   "definitionEn": "a feeling of being calm and safe."
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "trap": {
+   "definitionEn": "It is a device used to catch an animal.",
+   "ipa": "/træp/",
+   "meaningZh": "陷阱",
+   "pos": "n.",
+   "word": "trap"
+  },
+  "panda": {
+   "definitionEn": "It is a large black and white bear from China.",
+   "ipa": "/ˈpændə/",
+   "meaningZh": "熊猫",
+   "pos": "n.",
+   "word": "panda"
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "harder": {
+   "word": "harder",
+   "pos": "adj.",
+   "ipa": "/ˈhɑrdər/",
+   "meaningZh": "更难的",
+   "definitionEn": "It describes something that takes more effort."
+  },
+  "push": {
+   "word": "push",
+   "pos": "v.",
+   "ipa": "/pʊʃ/",
+   "meaningZh": "使移到",
+   "definitionEn": "move something to a different position."
+  },
+  "travel": {
+   "definitionEn": "It is the act of going from one place to another.",
+   "ipa": "/ˈtrævəl/",
+   "meaningZh": "通勤；旅行",
+   "pos": "n.",
+   "word": "travel"
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "call": {
+   "word": "call",
+   "pos": "v.",
+   "ipa": "/kɔl/",
+   "meaningZh": "打电话",
+   "definitionEn": "to contact someone by telephone."
+  },
+  "goldilocks": {
+   "definitionEn": "It is the name of a fairy tale girl; here it names a rule of just enough.",
+   "ipa": "/ˈɡoʊldilɑks/",
+   "meaningZh": "金凤花（童话人物名，此处指适度原则）",
+   "pos": "n.",
+   "word": "Goldilocks"
+  },
+  "rule": {
+   "word": "rule",
+   "pos": "n.",
+   "ipa": "/rul/",
+   "meaningZh": "规定",
+   "definitionEn": "It is an instruction about what is allowed or required."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "too": {
+   "word": "too",
+   "pos": "adv.",
+   "ipa": "/tu/",
+   "meaningZh": "也；太",
+   "definitionEn": "as well; more than enough."
+  },
+  "good": {
+   "word": "good",
+   "pos": "n.",
+   "ipa": "/ɡʊd/",
+   "meaningZh": "善；好处",
+   "definitionEn": "something right or helpful."
+  },
+  "bad": {
+   "definitionEn": "It describes something of poor quality.",
+   "ipa": "/bæd/",
+   "meaningZh": "差的；坏的",
+   "pos": "adj.",
+   "word": "bad"
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "just": {
+   "word": "just",
+   "pos": "adv.",
+   "ipa": "/dʒʌst/",
+   "meaningZh": "紧接着；刚刚",
+   "definitionEn": "It indicates that only a short time separates two events."
+  },
+  "enough": {
+   "word": "enough",
+   "pos": "det.",
+   "ipa": "/ɪˈnʌf/",
+   "meaningZh": "足够的",
+   "definitionEn": "It indicates as much as is needed."
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "roam": {
+   "definitionEn": "It means to move around freely.",
+   "ipa": "/roʊm/",
+   "meaningZh": "漫游；四处走动",
+   "pos": "v.",
+   "word": "roam"
+  },
+  "eat": {
+   "word": "eat",
+   "pos": "v.",
+   "ipa": "/it/",
+   "meaningZh": "吃",
+   "definitionEn": "to take food into the mouth."
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  },
+  "another": {
+   "word": "another",
+   "pos": "det.",
+   "ipa": "/əˈnʌðər/",
+   "meaningZh": "另一个",
+   "definitionEn": "It identifies a different member of the same kind."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "oxford": {
+   "definitionEn": "It is a city and university in England.",
+   "ipa": "/ˈɔksfərd/",
+   "meaningZh": "牛津（大学；城市名）",
+   "pos": "n.",
+   "word": "Oxford"
+  },
+  "professor": {
+   "definitionEn": "It is a teacher at a university.",
+   "ipa": "/prəˈfɛsər/",
+   "meaningZh": "教授",
+   "pos": "n.",
+   "word": "professor"
+  },
+  "says": {
+   "word": "says",
+   "pos": "v.",
+   "ipa": "/sɛz/",
+   "meaningZh": "说",
+   "definitionEn": "third person singular of say."
+  },
+  "finding": {
+   "word": "finding",
+   "pos": "n.",
+   "ipa": "/ˈfaɪndɪŋ/",
+   "meaningZh": "发现",
+   "definitionEn": "something discovered by study."
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "wisdom": {
+   "word": "wisdom",
+   "pos": "n.",
+   "ipa": "/ˈwɪzdəm/",
+   "meaningZh": "明智；智慧",
+   "definitionEn": "good judgment."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "head": {
+   "word": "head",
+   "pos": "n.",
+   "ipa": "/hɛd/",
+   "meaningZh": "头",
+   "definitionEn": "the part of the body containing the face and brain."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "believed": {
+   "definitionEn": "It is the past form of believe.",
+   "ipa": "/bɪˈlivd/",
+   "meaningZh": "相信（believe 的过去式）",
+   "pos": "v.",
+   "word": "believed"
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "save": {
+   "word": "save",
+   "pos": "v.",
+   "ipa": "/seɪv/",
+   "meaningZh": "节省",
+   "definitionEn": "to avoid spending some money."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "possible": {
+   "word": "possible",
+   "pos": "adj.",
+   "ipa": "/ˈpɑsəbəl/",
+   "meaningZh": "可能的",
+   "definitionEn": "able to happen."
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "perfect": {
+   "definitionEn": "It describes something with no faults.",
+   "ipa": "/ˈpɝfɪkt/",
+   "meaningZh": "完美的",
+   "pos": "adj.",
+   "word": "perfect"
+  },
+  "weaken": {
+   "definitionEn": "It means to make something less strong.",
+   "ipa": "/ˈwikən/",
+   "meaningZh": "削弱",
+   "pos": "v.",
+   "word": "weaken"
+  },
+  "cutting": {
+   "word": "cutting",
+   "pos": "v.",
+   "ipa": "/ˈkʌtɪŋ/",
+   "meaningZh": "切断（cutting off）",
+   "definitionEn": "interrupting a connection when used with off."
+  },
+  "off": {
+   "word": "off",
+   "pos": "adv.",
+   "ipa": "/ɔf/",
+   "meaningZh": "处于某种境况",
+   "definitionEn": "indicates a state of well-being in better off."
+  },
+  "keeps": {
+   "word": "keeps",
+   "pos": "v.",
+   "ipa": "/kips/",
+   "meaningZh": "使保持",
+   "definitionEn": "causes something to continue in a state."
+  },
+  "genes": {
+   "word": "genes",
+   "pos": "n.",
+   "ipa": "/dʒinz/",
+   "meaningZh": "基因",
+   "definitionEn": "plural of gene."
+  },
+  "fresh": {
+   "definitionEn": "It describes something newly made or recently done.",
+   "ipa": "/frɛʃ/",
+   "meaningZh": "新的；新鲜的",
+   "pos": "adj.",
+   "word": "fresh"
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "reaches": {
+   "definitionEn": "It is the third-person singular of reach.",
+   "ipa": "/ˈritʃɪz/",
+   "meaningZh": "伸手去够（reach 的第三人称单数）",
+   "pos": "v.",
+   "word": "reaches"
+  },
+  "beyond": {
+   "definitionEn": "It marks something farther than a limit.",
+   "ipa": "/bɪˈjɑnd/",
+   "meaningZh": "超出；之外",
+   "pos": "prep.",
+   "word": "beyond"
+  },
+  "wildlife": {
+   "definitionEn": "It is animals living in nature.",
+   "ipa": "/ˈwaɪldlaɪf/",
+   "meaningZh": "野生动物",
+   "pos": "n.",
+   "word": "wildlife"
+  },
+  "teams": {
+   "definitionEn": "They are groups working together.",
+   "ipa": "/timz/",
+   "meaningZh": "团队（复数）",
+   "pos": "n.",
+   "word": "teams"
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "think": {
+   "definitionEn": "It means to use the mind.",
+   "ipa": "/θɪŋk/",
+   "meaningZh": "思考",
+   "pos": "v.",
+   "word": "think"
+  },
+  "twice": {
+   "word": "twice",
+   "pos": "adv.",
+   "ipa": "/twaɪs/",
+   "meaningZh": "两次",
+   "definitionEn": "two times."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "turn": {
+   "word": "turn",
+   "pos": "v.",
+   "ipa": "/tɜrn/",
+   "meaningZh": "转向",
+   "definitionEn": "to move toward something."
+  },
+  "reserve": {
+   "word": "reserve",
+   "pos": "v.",
+   "ipa": "/ɹɪˈzɝv/",
+   "meaningZh": "留给；保留",
+   "definitionEn": "keep something for a particular use or occasion."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "land": {
+   "word": "land",
+   "pos": "n.",
+   "ipa": "/lænd/",
+   "meaningZh": "土地",
+   "definitionEn": "the ground; an area of ground."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "plan": {
+   "word": "plan",
+   "pos": "n.",
+   "ipa": "/plæn/",
+   "meaningZh": "方案",
+   "definitionEn": "a proposal for how to deal with a situation."
+  },
+  "link": {
+   "word": "link",
+   "pos": "n.",
+   "ipa": "/lɪŋk/",
+   "meaningZh": "关联；联系",
+   "definitionEn": "a connection between things."
+  },
+  "green": {
+   "definitionEn": "It is the color of grass and leaves.",
+   "ipa": "/ɡrin/",
+   "meaningZh": "绿色的",
+   "pos": "adj.",
+   "word": "green"
+  },
+  "corridors": {
+   "definitionEn": "They are passages that link places.",
+   "ipa": "/ˈkɔrədɔrz/",
+   "meaningZh": "廊道；通道",
+   "pos": "n.",
+   "word": "corridors"
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "safely": {
+   "word": "safely",
+   "pos": "adv.",
+   "ipa": "/ˈseɪfli/",
+   "meaningZh": "安全地",
+   "definitionEn": "in a manner involving little danger."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "little": {
+   "word": "little",
+   "pos": "pron.",
+   "ipa": "/ˈlɪtəl/",
+   "meaningZh": "很少的信息",
+   "definitionEn": "a small amount."
+  },
+  "hardship": {
+   "definitionEn": "It is a difficult condition of life.",
+   "ipa": "/ˈhɑrdʃɪp/",
+   "meaningZh": "艰苦；困苦",
+   "pos": "n.",
+   "word": "hardship"
+  },
+  "right": {
+   "word": "right",
+   "pos": "adj.",
+   "ipa": "/raɪt/",
+   "meaningZh": "正确的；合适的",
+   "definitionEn": "correct; suitable."
+  },
+  "amount": {
+   "definitionEn": "It is how much there is of something.",
+   "ipa": "/əˈmaʊnt/",
+   "meaningZh": "数量",
+   "pos": "n.",
+   "word": "amount"
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "moving": {
+   "word": "moving",
+   "pos": "v.",
+   "ipa": "/ˈmuvɪŋ/",
+   "meaningZh": "前进；移动",
+   "definitionEn": "going forward."
+  },
+  "mixing": {
+   "definitionEn": "It is the present participle of mix.",
+   "ipa": "/ˈmɪksɪŋ/",
+   "meaningZh": "混合；交流（现在分词）",
+   "pos": "v.",
+   "word": "mixing"
+  },
+  "staying": {
+   "definitionEn": "It is the present participle of stay.",
+   "ipa": "/ˈsteɪɪŋ/",
+   "meaningZh": "正在停留",
+   "pos": "v.",
+   "word": "staying"
+  },
+  "strong": {
+   "definitionEn": "It describes something powerful.",
+   "ipa": "/strɔŋ/",
+   "meaningZh": "有力的；强大的",
+   "pos": "adj.",
+   "word": "strong"
+  },
+  "path": {
+   "word": "path",
+   "pos": "n.",
+   "ipa": "/pæθ/",
+   "meaningZh": "行进路线",
+   "definitionEn": "It is the course along which something moves."
+  },
+  "survival": {
+   "definitionEn": "It is the act of staying alive.",
+   "ipa": "/sərˈvaɪvəl/",
+   "meaningZh": "生存",
+   "pos": "n.",
+   "word": "survival"
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "close@1.52": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "亲近的；近亲的",
+   "definitionEn": "It describes family members closely related."
+  },
+  "change@1.83": {
+   "word": "change",
+   "pos": "n.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "变化",
+   "definitionEn": "It is the act of becoming different."
+  },
+  "turn@4.13": {
+   "word": "turn",
+   "pos": "v.",
+   "ipa": "/tɝn/",
+   "meaningZh": "把……变成",
+   "definitionEn": "It means to change something into another form."
+  },
+  "run@4.69": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "贯穿；延伸",
+   "definitionEn": "It means to pass through a place."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "生活在舒适栖息地的大熊猫有什么行为特点？",
+   "options": [
+    "它们经常长途迁徙寻找新配偶",
+    "它们几乎从不离开出生的山谷",
+    "它们会主动攻击其他群体的大熊猫",
+    "它们每年都会换一个山谷生活"
+   ],
+   "answer": 1,
+   "explanation": "第一段写道，大熊猫很少离开出生的山谷；第二段也指出，最富足山谷里的大熊猫几乎从不搬家。"
+  },
+  {
+   "prompt": "金凤花原则（Goldilocks 原则）指的是什么？",
+   "options": [
+    "栖息地越富足，大熊猫繁殖越快",
+    "家园既不太好也不太差，适度才最有利于大熊猫外出活动",
+    "大熊猫应该生活在完全没有天敌的地方",
+    "保护区越大，大熊猫的基因就越多"
+   ],
+   "answer": 1,
+   "explanation": "第三段解释说，金凤花原则是 not too good, not too bad，即家园既不太好也不太差；食物刚刚够吃时，大熊猫必须外出觅食，从而遇到其他群体的配偶。"
+  },
+  {
+   "prompt": "这项研究对大熊猫保护工作有什么启示？",
+   "options": [
+    "应该把所有保护区都变成食物最丰富的乐园",
+    "应该把大熊猫全部迁往贫瘠的山谷",
+    "不应只追求完美的栖息地，绿色廊道和适度不适有助于基因交流",
+    "大熊猫的基因多样性已经无法挽回"
+   ],
+   "answer": 2,
+   "explanation": "最后一段提出，更好的方案是用绿色廊道连接山谷，并指出适度的艰苦能让物种保持迁徙、基因交流和强壮。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "shelter",
+   "pos": "n.",
+   "meaningZh": "栖所；庇护处",
+   "exampleEn": "The hikers found shelter in a small cave."
+  },
+  {
+   "word": "seldom",
+   "pos": "adv.",
+   "meaningZh": "很少；难得",
+   "exampleEn": "She seldom eats meat, but she enjoys fish."
+  },
+  {
+   "word": "mate",
+   "pos": "n.",
+   "meaningZh": "配偶",
+   "exampleEn": "The birds stayed with the same mate for years."
+  },
+  {
+   "word": "variety",
+   "pos": "n.",
+   "meaningZh": "多样性；种类",
+   "exampleEn": "The market offers a wide variety of fruit."
+  },
+  {
+   "word": "leave",
+   "pos": "v.",
+   "meaningZh": "离开",
+   "exampleEn": "The birds leave the nest in spring."
+  },
+  {
+   "word": "ridge",
+   "pos": "n.",
+   "meaningZh": "山脊",
+   "exampleEn": "Snow covered the ridge above the village."
+  },
+  {
+   "word": "roam",
+   "pos": "v.",
+   "meaningZh": "漫游；四处走动",
+   "exampleEn": "The sheep roam freely across the hills."
+  },
+  {
+   "word": "trap",
+   "pos": "v.",
+   "meaningZh": "困住",
+   "exampleEn": "Heavy snow trapped the climbers in the hut."
+  },
+  {
+   "word": "home",
+   "pos": "n.",
+   "meaningZh": "家；栖息地",
+   "exampleEn": "The birds return home every autumn."
+  },
+  {
+   "word": "hardship",
+   "pos": "n.",
+   "meaningZh": "艰苦；困苦",
+   "exampleEn": "They faced great hardship during the dry year."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2025年6月 Section C Passage 1 改编"
+ }
+}

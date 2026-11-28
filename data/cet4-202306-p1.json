@@ -1,0 +1,1364 @@
+{
+  "id": "cet4-202306-p1",
+  "level": "CET-4",
+  "collection": "papers",
+  "day": null,
+  "session": "2023-06",
+  "passage": 1,
+  "type": "真题改编",
+  "title": "Why American Houses Keep Growing",
+  "topic": "社会",
+  "bodyEn": [
+    "Over the past fifty years, the average new house in the United States has grown much larger, while the average family living in it has grown smaller. In 1970, a typical new home had about 1,500 square feet of space. Today, new homes are often twice that size, with extra bedrooms, large kitchens, and rooms that are rarely used. At the same time, many families struggle to find a small home they can afford. Many young couples now rent small flats for years because they cannot pay the price of a new house.",
+    "Builders say they build big because big houses bring more profit. A large house on costly land earns far more than a small one on the same land. Local rules also push builders toward larger homes: many towns set a minimum size for a new house or limit how many homes can stand on one piece of land. As a result, cheap small homes are seldom built, even though many buyers want them.",
+    "Large houses also bring heavy costs to the people who live in them. Heating, cooling, and cleaning a big house takes more money and more time. Owners must pay more for repairs, taxes, and insurance, and they often fill empty rooms with things they do not need. Some experts say that a house which is too large can turn from a home into a burden, especially for older people who live alone. In winter the heating bill alone can be larger than the rent of a small flat, and in summer the cooling bill is no smaller.",
+    "The growth of house size raises a deeper question about what a home is for. For most of history, a house was a place to live, work, and raise a family. Today, for many buyers, it has also become a sign of success and a way to store wealth. When homes grow into luxury goods, the writer argues, ordinary people pay the price: fewer affordable homes, higher rents, and whole neighborhoods where only the rich can live."
+  ],
+  "translationZh": [
+    "在过去五十年里，美国新建房屋的平均面积变得大得多，而住在其中的平均家庭却变得更小了。1970 年，一套典型的新房大约有 1500 平方英尺的面积。今天，新房常常是这个面积的两倍，配有多余的卧室、大厨房和很少使用的房间。与此同时，许多家庭却难以找到买得起的小房子。许多年轻夫妇现在一租就是几年小公寓，因为他们付不起新房的价格。",
+    "建筑商说，他们建大房子是因为大房子利润更高。在昂贵的土地上建一栋大房子，比在同一块地上建小房子赚得多得多。地方法规也推动建筑商建更大的房子：许多城镇规定了新房的最小面积，或限制一块土地上能建多少套房。结果，廉价的小房子很少被建造，尽管许多买家想要它们。",
+    "大房子也给居住者带来沉重的负担。给大房子供暖、制冷和打扫要花更多的钱和更多的时间。房主必须为维修、税费和保险支付更多费用，还常常把空房间塞满不需要的东西。一些专家说，太大的房子会从一个家变成一种负担，尤其是对独居的老人来说。冬天仅取暖费一项就可能比小公寓的租金还高，夏天制冷费也毫不逊色。",
+    "房屋面积的增长引发了一个更深层的问题：家到底是用来做什么的。在历史上大多数时候，房子是居住、工作和养育家庭的地方。而今天，对许多买家来说，它也成了成功的标志和储存财富的手段。作者认为，当住房变成奢侈品时，普通人要付出代价：经济适用房更少、租金更高，整个街区只有富人才能住得起。"
+  ],
+  "glossary": {
+    "over": {
+      "word": "over",
+      "pos": "adv.",
+      "ipa": "/ˈoʊvər/",
+      "meaningZh": "结束；越过",
+      "definitionEn": "It means finished or across."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "past": {
+      "word": "past",
+      "pos": "adj.",
+      "ipa": "/pæst/",
+      "meaningZh": "过去的",
+      "definitionEn": "It means gone by."
+    },
+    "fifty": {
+      "word": "fifty",
+      "pos": "n.",
+      "ipa": "/ˈfɪfti/",
+      "meaningZh": "五十",
+      "definitionEn": "It is the number 50."
+    },
+    "years": {
+      "word": "years",
+      "pos": "n.",
+      "ipa": "/jɪərz/",
+      "meaningZh": "年",
+      "definitionEn": "They are periods of twelve months."
+    },
+    "average": {
+      "word": "average",
+      "pos": "adj.",
+      "ipa": "/ˈævrɪdʒ/",
+      "meaningZh": "平均的",
+      "definitionEn": "It means usual or middle."
+    },
+    "new": {
+      "word": "new",
+      "pos": "adj.",
+      "ipa": "/nuː/",
+      "meaningZh": "新的",
+      "definitionEn": "It means recently made."
+    },
+    "house": {
+      "word": "house",
+      "pos": "n.",
+      "ipa": "/haʊs/",
+      "meaningZh": "房子；住宅",
+      "definitionEn": "It is a building where people live."
+    },
+    "in": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进来；在内",
+      "definitionEn": "It means inside."
+    },
+    "united": {
+      "word": "united",
+      "pos": "adj.",
+      "ipa": "/juːˈnaɪtɪd/",
+      "meaningZh": "联合的；统一的",
+      "definitionEn": "It means joined together."
+    },
+    "states": {
+      "word": "states",
+      "pos": "n.",
+      "ipa": "/steɪts/",
+      "meaningZh": "状态",
+      "definitionEn": "They are conditions."
+    },
+    "has": {
+      "word": "has",
+      "pos": "v.",
+      "ipa": "/hæz/",
+      "meaningZh": "有（第三人称单数）",
+      "definitionEn": "It is the third-person form of have."
+    },
+    "grown": {
+      "word": "grown",
+      "pos": "v.",
+      "ipa": "/ɡroʊn/",
+      "meaningZh": "生长（过去分词）",
+      "definitionEn": "It is the past participle of grow."
+    },
+    "much": {
+      "word": "much",
+      "pos": "adj.",
+      "ipa": "/mʌtʃ/",
+      "meaningZh": "许多的；大量的",
+      "definitionEn": "It refers to a large amount."
+    },
+    "larger": {
+      "word": "larger",
+      "pos": "adj.",
+      "ipa": "/ˈlɑːrdʒər/",
+      "meaningZh": "更大的",
+      "definitionEn": "It means more large."
+    },
+    "while": {
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "meaningZh": "当……时；而",
+      "definitionEn": "It shows a time or a contrast."
+    },
+    "family": {
+      "word": "family",
+      "pos": "n.",
+      "ipa": "/ˈfæməli/",
+      "meaningZh": "家庭；家人",
+      "definitionEn": "It is a group of related people."
+    },
+    "living": {
+      "word": "living",
+      "pos": "v.",
+      "ipa": "/ˈlɪvɪŋ/",
+      "meaningZh": "生活",
+      "definitionEn": "It is the present participle of live."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "It refers to a thing or an idea."
+    },
+    "smaller": {
+      "word": "smaller",
+      "pos": "adj.",
+      "ipa": "/ˈsmɔːlər/",
+      "meaningZh": "更小的",
+      "definitionEn": "It means more small."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "typical": {
+      "word": "typical",
+      "pos": "adj.",
+      "ipa": "/ˈtɪpɪkəl/",
+      "meaningZh": "典型的",
+      "definitionEn": "It means showing the usual qualities."
+    },
+    "home": {
+      "word": "home",
+      "pos": "n.",
+      "ipa": "/hoʊm/",
+      "meaningZh": "家；住所",
+      "definitionEn": "It is the place where you live."
+    },
+    "had": {
+      "word": "had",
+      "pos": "v.",
+      "ipa": "/hæd/",
+      "meaningZh": "有（过去式）",
+      "definitionEn": "It is the past form of have."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "It means nearly."
+    },
+    "square": {
+      "word": "square",
+      "pos": "adj.",
+      "ipa": "/skwɛər/",
+      "meaningZh": "平方的；方形的",
+      "definitionEn": "It means shaped like a square."
+    },
+    "feet": {
+      "word": "feet",
+      "pos": "n.",
+      "ipa": "/fiːt/",
+      "meaningZh": "英尺；脚",
+      "definitionEn": "They are units of length or body parts."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "的；关于",
+      "definitionEn": "It shows a relation between things."
+    },
+    "space": {
+      "word": "space",
+      "pos": "n.",
+      "ipa": "/speɪs/",
+      "meaningZh": "空间；面积",
+      "definitionEn": "It is an area or a room."
+    },
+    "today": {
+      "word": "today",
+      "pos": "n.",
+      "ipa": "/təˈdeɪ/",
+      "meaningZh": "今天",
+      "definitionEn": "It is this day."
+    },
+    "homes": {
+      "word": "homes",
+      "pos": "n.",
+      "ipa": "/hoʊmz/",
+      "meaningZh": "家",
+      "definitionEn": "They are places where people live."
+    },
+    "are": {
+      "word": "are",
+      "pos": "v.",
+      "ipa": "/ɑːr/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔːfən/",
+      "meaningZh": "经常",
+      "definitionEn": "It means many times."
+    },
+    "twice": {
+      "word": "twice",
+      "pos": "adv.",
+      "ipa": "/twaɪs/",
+      "meaningZh": "两次",
+      "definitionEn": "It means two times."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个",
+      "definitionEn": "It points to something farther away."
+    },
+    "size": {
+      "word": "size",
+      "pos": "n.",
+      "ipa": "/saɪz/",
+      "meaningZh": "大小；尺寸",
+      "definitionEn": "It is how big something is."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "和；用；带有",
+      "definitionEn": "It shows togetherness or a tool."
+    },
+    "extra": {
+      "word": "extra",
+      "pos": "adj.",
+      "ipa": "/ˈɛkstrə/",
+      "meaningZh": "额外的；多余的",
+      "definitionEn": "It means more than needed."
+    },
+    "bedrooms": {
+      "word": "bedrooms",
+      "pos": "n.",
+      "ipa": "/ˈbɛdruːmz/",
+      "meaningZh": "卧室",
+      "definitionEn": "They are rooms for sleeping."
+    },
+    "large": {
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑːrdʒ/",
+      "meaningZh": "大的；大量的",
+      "definitionEn": "It means great in size."
+    },
+    "kitchens": {
+      "word": "kitchens",
+      "pos": "n.",
+      "ipa": "/ˈkɪtʃɪnz/",
+      "meaningZh": "厨房",
+      "definitionEn": "They are rooms for cooking."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和",
+      "definitionEn": "It joins words or ideas."
+    },
+    "rooms": {
+      "word": "rooms",
+      "pos": "n.",
+      "ipa": "/ruːmz/",
+      "meaningZh": "房间",
+      "definitionEn": "They are spaces inside buildings."
+    },
+    "rarely": {
+      "word": "rarely",
+      "pos": "adv.",
+      "ipa": "/ˈrɛərli/",
+      "meaningZh": "很少",
+      "definitionEn": "It means almost never."
+    },
+    "used": {
+      "word": "used",
+      "pos": "v.",
+      "ipa": "/juːzd/",
+      "meaningZh": "使用（过去式）",
+      "definitionEn": "It is the past form of use."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在；向；以",
+      "definitionEn": "It shows a place, a time or a rate."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的；同样的",
+      "definitionEn": "It means not different."
+    },
+    "time": {
+      "word": "time",
+      "pos": "n.",
+      "ipa": "/taɪm/",
+      "meaningZh": "时间；时候",
+      "definitionEn": "It is the passing of hours and days."
+    },
+    "many": {
+      "word": "many",
+      "pos": "adj.",
+      "ipa": "/ˈmɛni/",
+      "meaningZh": "许多的",
+      "definitionEn": "It refers to a large number."
+    },
+    "families": {
+      "word": "families",
+      "pos": "n.",
+      "ipa": "/ˈfæməliz/",
+      "meaningZh": "家庭",
+      "definitionEn": "They are groups of related people."
+    },
+    "struggle": {
+      "word": "struggle",
+      "pos": "v.",
+      "ipa": "/ˈstrʌɡəl/",
+      "meaningZh": "努力；挣扎",
+      "definitionEn": "It means to try hard with difficulty."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tuː/",
+      "meaningZh": "到；向；为了",
+      "definitionEn": "It shows direction or purpose."
+    },
+    "find": {
+      "word": "find",
+      "pos": "n.",
+      "ipa": "/faɪnd/",
+      "meaningZh": "发现",
+      "definitionEn": "It is something found."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔːl/",
+      "meaningZh": "小的",
+      "definitionEn": "It means little in size."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to other people or things."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能；可以",
+      "definitionEn": "It shows ability or permission."
+    },
+    "afford": {
+      "word": "afford",
+      "pos": "v.",
+      "ipa": "/əˈfɔːrd/",
+      "meaningZh": "买得起；负担得起",
+      "definitionEn": "It means to have enough money."
+    },
+    "young": {
+      "word": "young",
+      "pos": "adj.",
+      "ipa": "/jʌŋ/",
+      "meaningZh": "年轻的",
+      "definitionEn": "It means not old."
+    },
+    "couples": {
+      "word": "couples",
+      "pos": "n.",
+      "ipa": "/ˈkʌpəlz/",
+      "meaningZh": "夫妇；夫妻",
+      "definitionEn": "They are two people joined as a pair."
+    },
+    "now": {
+      "word": "now",
+      "pos": "adv.",
+      "ipa": "/naʊ/",
+      "meaningZh": "现在",
+      "definitionEn": "It means at this time."
+    },
+    "rent": {
+      "word": "rent",
+      "pos": "v.",
+      "ipa": "/rɛnt/",
+      "meaningZh": "租；租用",
+      "definitionEn": "It means to pay to use something."
+    },
+    "flats": {
+      "word": "flats",
+      "pos": "n.",
+      "ipa": "/flæts/",
+      "meaningZh": "公寓（英式）",
+      "definitionEn": "They are sets of rooms for living."
+    },
+    "for": {
+      "word": "for",
+      "pos": "conj.",
+      "ipa": "/fɔːr/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "because": {
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkɔːz/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "cannot": {
+      "word": "cannot",
+      "pos": "aux.",
+      "ipa": "/ˈkænɑːt/",
+      "meaningZh": "不能；无法",
+      "definitionEn": "It means not able to do something."
+    },
+    "pay": {
+      "word": "pay",
+      "pos": "v.",
+      "ipa": "/peɪ/",
+      "meaningZh": "支付；付出",
+      "definitionEn": "It means to give money for something."
+    },
+    "price": {
+      "word": "price",
+      "pos": "n.",
+      "ipa": "/praɪs/",
+      "meaningZh": "价格",
+      "definitionEn": "It is the money asked for something."
+    },
+    "builders": {
+      "word": "builders",
+      "pos": "n.",
+      "ipa": "/ˈbɪldərz/",
+      "meaningZh": "建筑商",
+      "definitionEn": "They are people who build houses."
+    },
+    "say": {
+      "word": "say",
+      "pos": "v.",
+      "ipa": "/seɪ/",
+      "meaningZh": "说",
+      "definitionEn": "It means to speak words."
+    },
+    "build": {
+      "word": "build",
+      "pos": "v.",
+      "ipa": "/bɪld/",
+      "meaningZh": "建造；建立",
+      "definitionEn": "It means to make something by joining parts."
+    },
+    "big": {
+      "word": "big",
+      "pos": "adj.",
+      "ipa": "/bɪɡ/",
+      "meaningZh": "大的",
+      "definitionEn": "It means large in size."
+    },
+    "houses": {
+      "word": "houses",
+      "pos": "n.",
+      "ipa": "/ˈhaʊsɪz/",
+      "meaningZh": "房子",
+      "definitionEn": "They are buildings where people live."
+    },
+    "bring": {
+      "word": "bring",
+      "pos": "v.",
+      "ipa": "/brɪŋ/",
+      "meaningZh": "带来；引起",
+      "definitionEn": "It means to carry something to a place."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔːr/",
+      "meaningZh": "更多地",
+      "definitionEn": "It shows a larger amount."
+    },
+    "profit": {
+      "word": "profit",
+      "pos": "n.",
+      "ipa": "/ˈprɑːfɪt/",
+      "meaningZh": "利润",
+      "definitionEn": "It is money gained in business."
+    },
+    "on": {
+      "word": "on",
+      "pos": "adv.",
+      "ipa": "/ɑːn/",
+      "meaningZh": "继续；开着",
+      "definitionEn": "It means continuing."
+    },
+    "costly": {
+      "word": "costly",
+      "pos": "adj.",
+      "ipa": "/ˈkɔːstli/",
+      "meaningZh": "昂贵的",
+      "definitionEn": "It means costing a lot."
+    },
+    "land": {
+      "word": "land",
+      "pos": "n.",
+      "ipa": "/lænd/",
+      "meaningZh": "土地；陆地",
+      "definitionEn": "It is the ground or a country."
+    },
+    "earns": {
+      "word": "earns",
+      "pos": "v.",
+      "ipa": "/ɜːrnz/",
+      "meaningZh": "赚",
+      "definitionEn": "It is the third-person form of earn."
+    },
+    "far": {
+      "word": "far",
+      "pos": "adj.",
+      "ipa": "/fɑːr/",
+      "meaningZh": "远的",
+      "definitionEn": "It means a long distance away."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "比",
+      "definitionEn": "It is used in comparisons."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It refers to a single person or thing."
+    },
+    "local": {
+      "word": "local",
+      "pos": "adj.",
+      "ipa": "/ˈloʊkəl/",
+      "meaningZh": "当地的；地方的",
+      "definitionEn": "It relates to a nearby area."
+    },
+    "rules": {
+      "word": "rules",
+      "pos": "n.",
+      "ipa": "/ruːlz/",
+      "meaningZh": "规则",
+      "definitionEn": "They are guides for behavior."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔːlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds information."
+    },
+    "push": {
+      "word": "push",
+      "pos": "v.",
+      "ipa": "/pʊʃ/",
+      "meaningZh": "推动；促使",
+      "definitionEn": "It means to press or to cause."
+    },
+    "toward": {
+      "word": "toward",
+      "pos": "prep.",
+      "ipa": "/tɔːrd/",
+      "meaningZh": "向；朝",
+      "definitionEn": "It shows direction."
+    },
+    "towns": {
+      "word": "towns",
+      "pos": "n.",
+      "ipa": "/taʊnz/",
+      "meaningZh": "城镇",
+      "definitionEn": "They are places smaller than cities."
+    },
+    "set": {
+      "word": "set",
+      "pos": "n.",
+      "ipa": "/sɛt/",
+      "meaningZh": "一套；集合",
+      "definitionEn": "It is a group of things."
+    },
+    "minimum": {
+      "word": "minimum",
+      "pos": "n.",
+      "ipa": "/ˈmɪnəməm/",
+      "meaningZh": "最小值；最低限度",
+      "definitionEn": "It is the smallest allowed amount."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔːr/",
+      "meaningZh": "或",
+      "definitionEn": "It shows a choice."
+    },
+    "limit": {
+      "word": "limit",
+      "pos": "v.",
+      "ipa": "/ˈlɪmɪt/",
+      "meaningZh": "限制",
+      "definitionEn": "It means to set a highest amount."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何；怎么",
+      "definitionEn": "It asks about a way or a degree."
+    },
+    "stand": {
+      "word": "stand",
+      "pos": "v.",
+      "ipa": "/stænd/",
+      "meaningZh": "站；站立",
+      "definitionEn": "It means to be on the feet."
+    },
+    "piece": {
+      "word": "piece",
+      "pos": "n.",
+      "ipa": "/piːs/",
+      "meaningZh": "块；片；件",
+      "definitionEn": "It is one part of something."
+    },
+    "as": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "当；因为",
+      "definitionEn": "It shows a time or a reason."
+    },
+    "result": {
+      "word": "result",
+      "pos": "n.",
+      "ipa": "/rɪˈzʌlt/",
+      "meaningZh": "结果",
+      "definitionEn": "It is what happens after an action."
+    },
+    "cheap": {
+      "word": "cheap",
+      "pos": "adj.",
+      "ipa": "/tʃiːp/",
+      "meaningZh": "便宜的",
+      "definitionEn": "It means costing little money."
+    },
+    "seldom": {
+      "word": "seldom",
+      "pos": "adv.",
+      "ipa": "/ˈsɛldəm/",
+      "meaningZh": "很少",
+      "definitionEn": "It means almost never."
+    },
+    "built": {
+      "word": "built",
+      "pos": "v.",
+      "ipa": "/bɪlt/",
+      "meaningZh": "建造（过去式）",
+      "definitionEn": "It is the past form of build."
+    },
+    "even": {
+      "word": "even",
+      "pos": "conj.",
+      "ipa": "/ˈiːvən/",
+      "meaningZh": "即使",
+      "definitionEn": "It adds a surprising condition."
+    },
+    "though": {
+      "word": "though",
+      "pos": "conj.",
+      "ipa": "/ðoʊ/",
+      "meaningZh": "尽管",
+      "definitionEn": "It shows a contrast."
+    },
+    "buyers": {
+      "word": "buyers",
+      "pos": "n.",
+      "ipa": "/ˈbaɪərz/",
+      "meaningZh": "买家",
+      "definitionEn": "They are people who buy things."
+    },
+    "want": {
+      "word": "want",
+      "pos": "v.",
+      "ipa": "/wɑːnt/",
+      "meaningZh": "想要；需要",
+      "definitionEn": "It means to wish for something."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "heavy": {
+      "word": "heavy",
+      "pos": "adj.",
+      "ipa": "/ˈhɛvi/",
+      "meaningZh": "重的",
+      "definitionEn": "It means weighing a lot."
+    },
+    "costs": {
+      "word": "costs",
+      "pos": "n.",
+      "ipa": "/kɔːsts/",
+      "meaningZh": "成本",
+      "definitionEn": "They are the money needed."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpiːpəl/",
+      "meaningZh": "人们；人民",
+      "definitionEn": "They are human beings."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/huː/",
+      "meaningZh": "谁",
+      "definitionEn": "It asks about or refers to a person."
+    },
+    "live": {
+      "word": "live",
+      "pos": "v.",
+      "ipa": "/lɪv/",
+      "meaningZh": "生活；居住",
+      "definitionEn": "It means to have a home or to be alive."
+    },
+    "heating": {
+      "word": "heating",
+      "pos": "n.",
+      "ipa": "/ˈhiːtɪŋ/",
+      "meaningZh": "供暖；取暖",
+      "definitionEn": "It is making a place warm."
+    },
+    "cooling": {
+      "word": "cooling",
+      "pos": "n.",
+      "ipa": "/ˈkuːlɪŋ/",
+      "meaningZh": "制冷；冷却",
+      "definitionEn": "It is making a place cool."
+    },
+    "cleaning": {
+      "word": "cleaning",
+      "pos": "n.",
+      "ipa": "/ˈkliːnɪŋ/",
+      "meaningZh": "打扫；清洁",
+      "definitionEn": "It is making a place clean."
+    },
+    "takes": {
+      "word": "takes",
+      "pos": "v.",
+      "ipa": "/teɪks/",
+      "meaningZh": "拿；取",
+      "definitionEn": "It is the third-person form of take."
+    },
+    "money": {
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "meaningZh": "钱；货币",
+      "definitionEn": "It is what people use to buy things."
+    },
+    "owners": {
+      "word": "owners",
+      "pos": "n.",
+      "ipa": "/ˈoʊnərz/",
+      "meaningZh": "所有者；房主",
+      "definitionEn": "They are people who own things."
+    },
+    "must": {
+      "word": "must",
+      "pos": "aux.",
+      "ipa": "/mʌst/",
+      "meaningZh": "必须；一定",
+      "definitionEn": "It shows duty or strong belief."
+    },
+    "repairs": {
+      "word": "repairs",
+      "pos": "n.",
+      "ipa": "/rɪˈpɛərz/",
+      "meaningZh": "修理；维修",
+      "definitionEn": "They are acts of fixing things."
+    },
+    "taxes": {
+      "word": "taxes",
+      "pos": "n.",
+      "ipa": "/ˈtæksɪz/",
+      "meaningZh": "税；税款",
+      "definitionEn": "They are money paid to the government."
+    },
+    "insurance": {
+      "word": "insurance",
+      "pos": "n.",
+      "ipa": "/ɪnˈʃʊərəns/",
+      "meaningZh": "保险",
+      "definitionEn": "It is protection against loss."
+    },
+    "fill": {
+      "word": "fill",
+      "pos": "v.",
+      "ipa": "/fɪl/",
+      "meaningZh": "填满；装满",
+      "definitionEn": "It means to make something full."
+    },
+    "empty": {
+      "word": "empty",
+      "pos": "adj.",
+      "ipa": "/ˈɛmpti/",
+      "meaningZh": "空的",
+      "definitionEn": "It means holding nothing."
+    },
+    "things": {
+      "word": "things",
+      "pos": "n.",
+      "ipa": "/θɪŋz/",
+      "meaningZh": "东西；事情",
+      "definitionEn": "They are objects or ideas."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/duː/",
+      "meaningZh": "做；干",
+      "definitionEn": "It means to perform an action."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑːt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "It makes a sentence negative."
+    },
+    "need": {
+      "word": "need",
+      "pos": "v.",
+      "ipa": "/niːd/",
+      "meaningZh": "需要",
+      "definitionEn": "It means to require something."
+    },
+    "some": {
+      "word": "some",
+      "pos": "pron.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些；某些",
+      "definitionEn": "It refers to an amount that is not exact."
+    },
+    "experts": {
+      "word": "experts",
+      "pos": "n.",
+      "ipa": "/ˈɛkspɜːrts/",
+      "meaningZh": "专家",
+      "definitionEn": "They are people with special knowledge."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "哪一个；哪个",
+      "definitionEn": "It asks about or refers to a thing."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "too": {
+      "word": "too",
+      "pos": "adv.",
+      "ipa": "/tuː/",
+      "meaningZh": "太；也",
+      "definitionEn": "It means more than enough."
+    },
+    "turn": {
+      "word": "turn",
+      "pos": "v.",
+      "ipa": "/tɜːrn/",
+      "meaningZh": "变成；转变",
+      "definitionEn": "It means to change into something."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "从；来自",
+      "definitionEn": "It shows a starting point."
+    },
+    "into": {
+      "word": "into",
+      "pos": "prep.",
+      "ipa": "/ˈɪntuː/",
+      "meaningZh": "进入；成为",
+      "definitionEn": "It shows movement to the inside."
+    },
+    "burden": {
+      "word": "burden",
+      "pos": "n.",
+      "ipa": "/ˈbɜːrdən/",
+      "meaningZh": "负担",
+      "definitionEn": "It is a heavy load or duty."
+    },
+    "especially": {
+      "word": "especially",
+      "pos": "adv.",
+      "ipa": "/ɪˈspɛʃəli/",
+      "meaningZh": "尤其；特别",
+      "definitionEn": "It means more than usual."
+    },
+    "older": {
+      "word": "older",
+      "pos": "adj.",
+      "ipa": "/ˈoʊldər/",
+      "meaningZh": "年纪更大的",
+      "definitionEn": "It means more old."
+    },
+    "alone": {
+      "word": "alone",
+      "pos": "adv.",
+      "ipa": "/əˈloʊn/",
+      "meaningZh": "独自；单独",
+      "definitionEn": "It means without others."
+    },
+    "winter": {
+      "word": "winter",
+      "pos": "n.",
+      "ipa": "/ˈwɪntər/",
+      "meaningZh": "冬天",
+      "definitionEn": "It is the coldest season."
+    },
+    "bill": {
+      "word": "bill",
+      "pos": "n.",
+      "ipa": "/bɪl/",
+      "meaningZh": "账单；费用",
+      "definitionEn": "It is a paper asking for money."
+    },
+    "be": {
+      "word": "be",
+      "pos": "v.",
+      "ipa": "/biː/",
+      "meaningZh": "是；成为",
+      "definitionEn": "It means to exist or to have a quality."
+    },
+    "flat": {
+      "word": "flat",
+      "pos": "n.",
+      "ipa": "/flæt/",
+      "meaningZh": "公寓（英式）",
+      "definitionEn": "It is a set of rooms for living."
+    },
+    "summer": {
+      "word": "summer",
+      "pos": "n.",
+      "ipa": "/ˈsʌmər/",
+      "meaningZh": "夏天",
+      "definitionEn": "It is the warmest season."
+    },
+    "no": {
+      "word": "no",
+      "pos": "adj.",
+      "ipa": "/noʊ/",
+      "meaningZh": "没有；不",
+      "definitionEn": "It means not any."
+    },
+    "growth": {
+      "word": "growth",
+      "pos": "n.",
+      "ipa": "/ɡroʊθ/",
+      "meaningZh": "增长；生长",
+      "definitionEn": "It is an increase in size."
+    },
+    "raises": {
+      "word": "raises",
+      "pos": "v.",
+      "ipa": "/ˈreɪzɪz/",
+      "meaningZh": "引起；提出",
+      "definitionEn": "It is the third-person form of raise."
+    },
+    "deeper": {
+      "word": "deeper",
+      "pos": "adj.",
+      "ipa": "/ˈdiːpər/",
+      "meaningZh": "更深的",
+      "definitionEn": "It means more deep."
+    },
+    "question": {
+      "word": "question",
+      "pos": "n.",
+      "ipa": "/ˈkwɛstʃən/",
+      "meaningZh": "问题；疑问",
+      "definitionEn": "It is something asked."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么",
+      "definitionEn": "It asks about a thing or an idea."
+    },
+    "most": {
+      "word": "most",
+      "pos": "adv.",
+      "ipa": "/moʊst/",
+      "meaningZh": "最；最多",
+      "definitionEn": "It shows the largest amount."
+    },
+    "history": {
+      "word": "history",
+      "pos": "n.",
+      "ipa": "/ˈhɪstəri/",
+      "meaningZh": "历史",
+      "definitionEn": "It is the study of past events."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It is the past form of be."
+    },
+    "place": {
+      "word": "place",
+      "pos": "v.",
+      "ipa": "/pleɪs/",
+      "meaningZh": "放置；安排",
+      "definitionEn": "It means to put something somewhere."
+    },
+    "work": {
+      "word": "work",
+      "pos": "n.",
+      "ipa": "/wɜːrk/",
+      "meaningZh": "工作",
+      "definitionEn": "It is a job or an activity."
+    },
+    "raise": {
+      "word": "raise",
+      "pos": "v.",
+      "ipa": "/reɪz/",
+      "meaningZh": "引起；提出；提高",
+      "definitionEn": "It means to bring up a question."
+    },
+    "become": {
+      "word": "become",
+      "pos": "v.",
+      "ipa": "/bɪˈkʌm/",
+      "meaningZh": "变成",
+      "definitionEn": "It means to start to be something."
+    },
+    "sign": {
+      "word": "sign",
+      "pos": "n.",
+      "ipa": "/saɪn/",
+      "meaningZh": "标志；迹象",
+      "definitionEn": "It is something showing a fact."
+    },
+    "success": {
+      "word": "success",
+      "pos": "n.",
+      "ipa": "/səkˈsɛs/",
+      "meaningZh": "成功",
+      "definitionEn": "It is reaching a good result."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "方式；方法；道路",
+      "definitionEn": "It is how something is done."
+    },
+    "store": {
+      "word": "store",
+      "pos": "v.",
+      "ipa": "/stɔːr/",
+      "meaningZh": "储存；存放",
+      "definitionEn": "It means to keep something for later."
+    },
+    "wealth": {
+      "word": "wealth",
+      "pos": "n.",
+      "ipa": "/wɛlθ/",
+      "meaningZh": "财富",
+      "definitionEn": "It is a large amount of money."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It shows a time."
+    },
+    "grow": {
+      "word": "grow",
+      "pos": "v.",
+      "ipa": "/ɡroʊ/",
+      "meaningZh": "生长；增长",
+      "definitionEn": "It means to become larger."
+    },
+    "luxury": {
+      "word": "luxury",
+      "pos": "n.",
+      "ipa": "/ˈlʌkʃəri/",
+      "meaningZh": "奢侈品；奢华",
+      "definitionEn": "It is costly comfort."
+    },
+    "goods": {
+      "word": "goods",
+      "pos": "n.",
+      "ipa": "/ɡʊdz/",
+      "meaningZh": "商品；货物",
+      "definitionEn": "They are things made for sale."
+    },
+    "writer": {
+      "word": "writer",
+      "pos": "n.",
+      "ipa": "/ˈraɪtər/",
+      "meaningZh": "作者；作家",
+      "definitionEn": "It is a person who writes."
+    },
+    "argues": {
+      "word": "argues",
+      "pos": "v.",
+      "ipa": "/ˈɑːrɡjuːz/",
+      "meaningZh": "论证",
+      "definitionEn": "It is the third-person form of argue."
+    },
+    "ordinary": {
+      "word": "ordinary",
+      "pos": "adj.",
+      "ipa": "/ˈɔːrdnɛri/",
+      "meaningZh": "普通的",
+      "definitionEn": "It means usual, not special."
+    },
+    "fewer": {
+      "word": "fewer",
+      "pos": "adj.",
+      "ipa": "/ˈfjuːər/",
+      "meaningZh": "更少的",
+      "definitionEn": "It means a smaller number."
+    },
+    "affordable": {
+      "word": "affordable",
+      "pos": "adj.",
+      "ipa": "/əˈfɔːrdəbəl/",
+      "meaningZh": "买得起的",
+      "definitionEn": "It means costing little enough."
+    },
+    "higher": {
+      "word": "higher",
+      "pos": "adj.",
+      "ipa": "/ˈhaɪər/",
+      "meaningZh": "更高的",
+      "definitionEn": "It means more high."
+    },
+    "rents": {
+      "word": "rents",
+      "pos": "n.",
+      "ipa": "/rɛnts/",
+      "meaningZh": "租金",
+      "definitionEn": "They are money paid for use."
+    },
+    "whole": {
+      "word": "whole",
+      "pos": "adj.",
+      "ipa": "/hoʊl/",
+      "meaningZh": "整个的；全部的",
+      "definitionEn": "It means all of something."
+    },
+    "neighborhoods": {
+      "word": "neighborhoods",
+      "pos": "n.",
+      "ipa": "/ˈneɪbərhʊdz/",
+      "meaningZh": "街区",
+      "definitionEn": "They are areas around homes."
+    },
+    "where": {
+      "word": "where",
+      "pos": "conj.",
+      "ipa": "/wɛər/",
+      "meaningZh": "在……地方",
+      "definitionEn": "It shows a place."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "只；仅仅",
+      "definitionEn": "It means no more than."
+    },
+    "rich": {
+      "word": "rich",
+      "pos": "adj.",
+      "ipa": "/rɪtʃ/",
+      "meaningZh": "富有的；丰富的",
+      "definitionEn": "It means having much money."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "根据文章，过去五十年美国新建房屋发生了什么变化？",
+      "options": [
+        "房子变小了，家庭变大了。",
+        "房子变得大得多，而住在其中的家庭却变小了。",
+        "房子大小没有变化，只是价格上涨了。",
+        "小房子越来越多，大房子越来越少。"
+      ],
+      "answer": 1,
+      "explanation": "第一段写道，新房平均面积变得大得多，而住在其中的平均家庭却变小了，1970 年典型新房约 1500 平方英尺，如今常常是两倍，因此 B 正确。"
+    },
+    {
+      "prompt": "为什么建筑商更愿意建大房子？",
+      "options": [
+        "因为大房子建造成本更低。",
+        "因为大房子利润更高，且地方法规也推动建大房。",
+        "因为买家都不想要小房子。",
+        "因为政府禁止建造小房子。"
+      ],
+      "answer": 1,
+      "explanation": "第二段写道，大房子利润更高，地方规则也推动建大房，许多城镇规定新房最小面积或限制每块地上的套数，因此 B 正确。"
+    },
+    {
+      "prompt": "作者认为住房变成奢侈品会带来什么后果？",
+      "options": [
+        "普通人更容易买到房子。",
+        "租金下降，街区更加多样化。",
+        "经济适用房更少、租金更高，只有富人能住进某些街区。",
+        "老年人独居的问题得到解决。"
+      ],
+      "answer": 2,
+      "explanation": "最后一段写道，当住房变成奢侈品时，普通人要付出代价：经济适用房更少、租金更高，整个街区只有富人才能住，因此 C 正确。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "average",
+      "pos": "adj.",
+      "meaningZh": "平均的",
+      "exampleEn": "The average age of the class is about twenty."
+    },
+    {
+      "word": "typical",
+      "pos": "adj.",
+      "meaningZh": "典型的",
+      "exampleEn": "A typical school day starts at eight in the morning."
+    },
+    {
+      "word": "afford",
+      "pos": "v.",
+      "meaningZh": "买得起；负担得起",
+      "exampleEn": "Most students cannot afford a new car."
+    },
+    {
+      "word": "profit",
+      "pos": "n.",
+      "meaningZh": "利润；收益",
+      "exampleEn": "The small shop made a good profit this year."
+    },
+    {
+      "word": "limit",
+      "pos": "v.",
+      "meaningZh": "限制",
+      "exampleEn": "The rule limits how many guests can enter the hall."
+    },
+    {
+      "word": "burden",
+      "pos": "n.",
+      "meaningZh": "负担；重担",
+      "exampleEn": "Heavy debt can be a burden for a young family."
+    },
+    {
+      "word": "luxury",
+      "pos": "n.",
+      "meaningZh": "奢侈品；奢华",
+      "exampleEn": "For many people, a large car is a luxury, not a need."
+    },
+    {
+      "word": "ordinary",
+      "pos": "adj.",
+      "meaningZh": "普通的；平常的",
+      "exampleEn": "She is an ordinary worker with an unusual dream."
+    },
+    {
+      "word": "neighborhood",
+      "pos": "n.",
+      "meaningZh": "街区；邻里",
+      "exampleEn": "Children in the neighborhood play together after school."
+    },
+    {
+      "word": "insurance",
+      "pos": "n.",
+      "meaningZh": "保险",
+      "exampleEn": "Car insurance pays for damage after an accident."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 2023年6月 Section C Passage 1 改编"
+  }
+}

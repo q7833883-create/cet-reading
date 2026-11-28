@@ -1,0 +1,1348 @@
+{
+  "id": "cet6-d6",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 6,
+  "type": "真题改编",
+  "title": "What the Feed Leaves Out",
+  "topic": "社会",
+  "bodyEn": [
+    "When Mara joined a neighborhood messaging group, she expected to learn how strangers became friends in a large city. Within weeks, however, she had begun to suspect that everyone nearby had a fuller social life than she did. The feed was crowded with photographs of dinner parties, yet the same neighbors rarely mentioned an invitation that had gone unanswered or a weekend spent alone.",
+    "This omission need not be deliberate deception. In a group whose members include people they barely know, most contributors reserve disappointing news for private conversations. The resulting stream of cheerful images nevertheless supplies a misleading baseline. Someone who sees only crowded tables can easily mistake occasional gatherings for a routine and interpret an uneventful evening as evidence of personal failure. The comparison is especially unfair because one side contains an entire life and the other contains selected moments.",
+    "Mara eventually began sending individual messages when she wanted company. Through those exchanges, she discovered that several seemingly busy neighbors were equally unsure whom to invite for coffee. The group still served a purpose: it helped her find people who lived close enough to meet. But judging what sort of relationships she had by counting reactions to her posts told her very little. A reply that led to a conversation mattered far more than a dozen approving icons."
+  ],
+  "translationZh": [
+    "玛拉加入一个街区聊天群时，本来想看看在大城市里，陌生人是怎样成为朋友的。然而，短短几周内，她就开始怀疑，附近每个人的社交生活都比她丰富。群里的动态满是聚餐照片，但发这些照片的邻居很少提起无人回应的邀约，或是独自度过的周末。",
+    "这种省略未必是有意欺骗。在一个有些成员彼此几乎不认识的群里，多数发言者只会在私聊时说起令人失望的事。尽管如此，接连出现的欢乐照片还是给人提供了一个会误导人的参照标准。一个只看到满桌宾客的人，很容易以为偶尔的聚会是常态，并把平淡的一晚当作自己不够成功的证据。这种比较尤其不公平，因为一边是完整的生活，另一边只是挑选出来的片段。",
+    "后来，玛拉想找人作伴时，就开始给别人单独发消息。通过这些交流，她发现几个看似很忙的邻居也同样不知道该约谁喝咖啡。这个群仍然有用：它帮她找到住得够近、可以见面的人。不过，靠数自己帖子的互动次数来判断人际关系如何，几乎得不出有用的信息。一条能引出交谈的回复，远比一打表示赞同的图标更有意义。"
+  ],
+  "glossary": {
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces the time of an event."
+    },
+    "mara": {
+      "word": "mara",
+      "pos": "n.",
+      "ipa": "/ˈmɑɹə/",
+      "meaningZh": "玛拉（人名）",
+      "definitionEn": "the name of the person in the passage."
+    },
+    "joined": {
+      "word": "joined",
+      "pos": "v.",
+      "ipa": "/dʒɔɪnd/",
+      "meaningZh": "加入",
+      "definitionEn": "became a member of a group."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一辆",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "neighborhood": {
+      "word": "neighborhood",
+      "pos": "n.",
+      "ipa": "/ˈneɪbərˌhʊd/",
+      "meaningZh": "社区",
+      "definitionEn": "a local area where people live."
+    },
+    "messaging": {
+      "word": "messaging",
+      "pos": "n.",
+      "ipa": "/ˈmɛsɪdʒɪŋ/",
+      "meaningZh": "发送消息；即时通信",
+      "definitionEn": "the exchange of electronic messages."
+    },
+    "group": {
+      "word": "group",
+      "pos": "n.",
+      "ipa": "/ɡɹup/",
+      "meaningZh": "聊天群",
+      "definitionEn": "a set of people connected in a shared online space."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃi/",
+      "meaningZh": "她",
+      "definitionEn": "It refers to a female person already mentioned."
+    },
+    "expected": {
+      "word": "expected",
+      "pos": "v.",
+      "ipa": "/ɪkˈspɛktɪd/",
+      "meaningZh": "原以为；预期",
+      "definitionEn": "thought something would happen."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tə/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "introduces the base form of an infinitive."
+    },
+    "learn": {
+      "word": "learn",
+      "pos": "v.",
+      "ipa": "/lɝn/",
+      "meaningZh": "了解；得知",
+      "definitionEn": "gain knowledge about something."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何",
+      "definitionEn": "It introduces the way something happens."
+    },
+    "strangers": {
+      "word": "strangers",
+      "pos": "n.",
+      "ipa": "/ˈstɹeɪndʒɚz/",
+      "meaningZh": "陌生人",
+      "definitionEn": "people one does not know."
+    },
+    "became": {
+      "word": "became",
+      "pos": "v.",
+      "ipa": "/bɪˈkeɪm/",
+      "meaningZh": "变成；成为",
+      "definitionEn": "came to be something."
+    },
+    "friends": {
+      "word": "friends",
+      "pos": "n.",
+      "ipa": "/fɹɛndz/",
+      "meaningZh": "朋友",
+      "definitionEn": "people who know and like one another."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "It marks a time, situation, or setting."
+    },
+    "large": {
+      "word": "large",
+      "pos": "adj.",
+      "ipa": "/lɑɹdʒ/",
+      "meaningZh": "大型的",
+      "definitionEn": "of considerable size."
+    },
+    "city": {
+      "word": "city",
+      "pos": "n.",
+      "ipa": "/ˈsɪti/",
+      "meaningZh": "城市",
+      "definitionEn": "a large urban area."
+    },
+    "within": {
+      "word": "within",
+      "pos": "prep.",
+      "ipa": "/wɪˈðɪn/",
+      "meaningZh": "在……之内",
+      "definitionEn": "before a stated period has passed."
+    },
+    "weeks": {
+      "word": "weeks",
+      "pos": "n.",
+      "ipa": "/wiks/",
+      "meaningZh": "数周",
+      "definitionEn": "periods of seven days."
+    },
+    "however": {
+      "word": "however",
+      "pos": "adv.",
+      "ipa": "/haʊˈɛvər/",
+      "meaningZh": "然而",
+      "definitionEn": "It signals a contrast."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "marks an action completed before a past time."
+    },
+    "begun": {
+      "word": "begun",
+      "pos": "v.",
+      "ipa": "/bɪˈɡʌn/",
+      "meaningZh": "开始",
+      "definitionEn": "started to do something."
+    },
+    "suspect": {
+      "word": "suspect",
+      "pos": "v.",
+      "ipa": "/səˈspɛkt/",
+      "meaningZh": "怀疑；猜想",
+      "definitionEn": "consider something likely without certain proof."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引导内容从句",
+      "definitionEn": "introduces what someone thinks or finds."
+    },
+    "everyone": {
+      "word": "everyone",
+      "pos": "pron.",
+      "ipa": "/ˈɛvɹiˌwʌn/",
+      "meaningZh": "每个人",
+      "definitionEn": "all people in the group being discussed."
+    },
+    "nearby": {
+      "word": "nearby",
+      "pos": "adv.",
+      "ipa": "/ˈnɪɹˌbaɪ/",
+      "meaningZh": "在附近",
+      "definitionEn": "at a short distance from a place."
+    },
+    "fuller": {
+      "word": "fuller",
+      "pos": "adj.",
+      "ipa": "/ˈfʊlɚ/",
+      "meaningZh": "更丰富的",
+      "definitionEn": "containing a greater variety or amount."
+    },
+    "social": {
+      "word": "social",
+      "pos": "adj.",
+      "ipa": "/ˈsoʊʃəl/",
+      "meaningZh": "社交的",
+      "definitionEn": "relating to interaction with other people."
+    },
+    "life": {
+      "word": "life",
+      "pos": "n.",
+      "ipa": "/laɪf/",
+      "meaningZh": "生活",
+      "definitionEn": "the experience of living."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "比",
+      "definitionEn": "It introduces the second part of a comparison."
+    },
+    "did": {
+      "word": "did",
+      "pos": "aux.",
+      "ipa": "/dɪd/",
+      "meaningZh": "代替前面的谓语",
+      "definitionEn": "stands in for a verb phrase already stated."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "feed": {
+      "word": "feed",
+      "pos": "n.",
+      "ipa": "/fid/",
+      "meaningZh": "动态流",
+      "definitionEn": "a regularly updated list of online posts."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It links a past subject to its description."
+    },
+    "crowded": {
+      "word": "crowded",
+      "pos": "adj.",
+      "ipa": "/ˈkɹaʊdɪd/",
+      "meaningZh": "满是……的",
+      "definitionEn": "filled with a large number of things."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "充满……（crowded with）",
+      "definitionEn": "introduces what fills a place or space."
+    },
+    "photographs": {
+      "word": "photographs",
+      "pos": "n.",
+      "ipa": "/ˈfoʊtəˌɡɹæfs/",
+      "meaningZh": "照片",
+      "definitionEn": "pictures taken with a camera."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "It links a thing to its subject, whole, or owner."
+    },
+    "dinner": {
+      "word": "dinner",
+      "pos": "n.",
+      "ipa": "/ˈdɪnər/",
+      "meaningZh": "晚饭",
+      "definitionEn": "It is the main meal of the day, often eaten in the evening."
+    },
+    "parties": {
+      "word": "parties",
+      "pos": "n.",
+      "ipa": "/ˈpɑɹtiz/",
+      "meaningZh": "聚会",
+      "definitionEn": "social events where people gather."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "然而",
+      "definitionEn": "used to introduce a contrast."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的",
+      "definitionEn": "It describes something identical to another."
+    },
+    "neighbors": {
+      "word": "neighbors",
+      "pos": "n.",
+      "ipa": "/ˈneɪbɚz/",
+      "meaningZh": "邻居",
+      "definitionEn": "people who live nearby."
+    },
+    "rarely": {
+      "word": "rarely",
+      "pos": "adv.",
+      "ipa": "/ˈɹɛɹli/",
+      "meaningZh": "很少",
+      "definitionEn": "not often."
+    },
+    "mentioned": {
+      "word": "mentioned",
+      "pos": "v.",
+      "ipa": "/ˈmɛnʃənd/",
+      "meaningZh": "提起",
+      "definitionEn": "referred to something briefly."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一名",
+      "definitionEn": "It introduces a singular noun before a vowel sound."
+    },
+    "invitation": {
+      "word": "invitation",
+      "pos": "n.",
+      "ipa": "/ˌɪnvəˈteɪʃən/",
+      "meaningZh": "邀约；邀请",
+      "definitionEn": "a request for someone to attend or join."
+    },
+    "gone": {
+      "word": "gone",
+      "pos": "v.",
+      "ipa": "/ɡɔn/",
+      "meaningZh": "处于（某种状态）",
+      "definitionEn": "remained in a specified state."
+    },
+    "unanswered": {
+      "word": "unanswered",
+      "pos": "adj.",
+      "ipa": "/ʌnˈænsɚd/",
+      "meaningZh": "没有得到回应的",
+      "definitionEn": "receiving no reply."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔr/",
+      "meaningZh": "或者",
+      "definitionEn": "It connects alternatives."
+    },
+    "weekend": {
+      "word": "weekend",
+      "pos": "n.",
+      "ipa": "/ˈwikˌɛnd/",
+      "meaningZh": "周末",
+      "definitionEn": "Saturday and Sunday."
+    },
+    "spent": {
+      "word": "spent",
+      "pos": "v.",
+      "ipa": "/spɛnt/",
+      "meaningZh": "度过",
+      "definitionEn": "passed time in a particular way."
+    },
+    "alone": {
+      "word": "alone",
+      "pos": "adv.",
+      "ipa": "/əˈloʊn/",
+      "meaningZh": "独自地",
+      "definitionEn": "without other people present."
+    },
+    "this": {
+      "word": "this",
+      "pos": "det.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这种；这个",
+      "definitionEn": "It points to something just mentioned or nearby."
+    },
+    "omission": {
+      "word": "omission",
+      "pos": "n.",
+      "ipa": "/oʊˈmɪʃən/",
+      "meaningZh": "省略；未提及",
+      "definitionEn": "the act of leaving something out."
+    },
+    "need": {
+      "word": "need",
+      "pos": "aux.",
+      "ipa": "/nid/",
+      "meaningZh": "必定；一定（need not 表示未必）",
+      "definitionEn": "with not, indicates that something is not necessarily the case."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "makes a statement negative."
+    },
+    "be": {
+      "word": "be",
+      "pos": "v.",
+      "ipa": "/bi/",
+      "meaningZh": "是",
+      "definitionEn": "links a subject to a description."
+    },
+    "deliberate": {
+      "word": "deliberate",
+      "pos": "adj.",
+      "ipa": "/dɪˈlɪbɚət/",
+      "meaningZh": "故意的",
+      "definitionEn": "done intentionally."
+    },
+    "deception": {
+      "word": "deception",
+      "pos": "n.",
+      "ipa": "/dɪˈsɛpʃən/",
+      "meaningZh": "欺骗",
+      "definitionEn": "the act of making someone believe something false."
+    },
+    "whose": {
+      "word": "whose",
+      "pos": "det.",
+      "ipa": "/huz/",
+      "meaningZh": "其；……的",
+      "definitionEn": "introduces something belonging to the preceding noun."
+    },
+    "members": {
+      "word": "members",
+      "pos": "n.",
+      "ipa": "/ˈmɛmbərz/",
+      "meaningZh": "成员",
+      "definitionEn": "people belonging to a group."
+    },
+    "include": {
+      "word": "include",
+      "pos": "v.",
+      "ipa": "/ɪnˈklud/",
+      "meaningZh": "包括",
+      "definitionEn": "It means to contain something as part of a whole."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "They are human beings."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "barely": {
+      "word": "barely",
+      "pos": "adv.",
+      "ipa": "/ˈbɛɹli/",
+      "meaningZh": "几乎不",
+      "definitionEn": "only to a very small degree."
+    },
+    "know": {
+      "word": "know",
+      "pos": "v.",
+      "ipa": "/noʊ/",
+      "meaningZh": "认识；熟悉",
+      "definitionEn": "be acquainted with someone."
+    },
+    "most": {
+      "word": "most",
+      "pos": "det.",
+      "ipa": "/moʊst/",
+      "meaningZh": "大部分",
+      "definitionEn": "It means more than half or nearly all."
+    },
+    "contributors": {
+      "word": "contributors",
+      "pos": "n.",
+      "ipa": "/kənˈtɹɪbjətɚz/",
+      "meaningZh": "发言者；提供内容的人",
+      "definitionEn": "people who add content to a group or publication."
+    },
+    "reserve": {
+      "word": "reserve",
+      "pos": "v.",
+      "ipa": "/ɹɪˈzɝv/",
+      "meaningZh": "留给；保留",
+      "definitionEn": "keep something for a particular use or occasion."
+    },
+    "disappointing": {
+      "word": "disappointing",
+      "pos": "adj.",
+      "ipa": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "meaningZh": "令人失望的",
+      "definitionEn": "falling short of expectations."
+    },
+    "news": {
+      "word": "news",
+      "pos": "n.",
+      "ipa": "/nuz/",
+      "meaningZh": "消息",
+      "definitionEn": "information about recent events."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "留作；用于（reserve for）",
+      "definitionEn": "introduces the occasion for which something is kept."
+    },
+    "private": {
+      "word": "private",
+      "pos": "adj.",
+      "ipa": "/ˈpɹaɪvət/",
+      "meaningZh": "私下的",
+      "definitionEn": "shared with particular people and kept from a wider audience."
+    },
+    "conversations": {
+      "word": "conversations",
+      "pos": "n.",
+      "ipa": "/ˌkɑnvɚˈseɪʃənz/",
+      "meaningZh": "交谈",
+      "definitionEn": "exchanges of spoken or written remarks."
+    },
+    "resulting": {
+      "word": "resulting",
+      "pos": "adj.",
+      "ipa": "/ɹɪˈzʌltɪŋ/",
+      "meaningZh": "由此产生的",
+      "definitionEn": "arising as a consequence."
+    },
+    "stream": {
+      "word": "stream",
+      "pos": "n.",
+      "ipa": "/stɹim/",
+      "meaningZh": "连续不断的一系列",
+      "definitionEn": "a steady flow or sequence."
+    },
+    "cheerful": {
+      "word": "cheerful",
+      "pos": "adj.",
+      "ipa": "/ˈtʃɪɹfəl/",
+      "meaningZh": "欢乐的",
+      "definitionEn": "showing or suggesting happiness."
+    },
+    "images": {
+      "word": "images",
+      "pos": "n.",
+      "ipa": "/ˈɪmɪdʒɪz/",
+      "meaningZh": "图像",
+      "definitionEn": "visual reproductions of objects or documents."
+    },
+    "nevertheless": {
+      "word": "nevertheless",
+      "pos": "adv.",
+      "ipa": "/ˌnɛvɚðəˈlɛs/",
+      "meaningZh": "尽管如此",
+      "definitionEn": "introduces a fact that holds despite what came before."
+    },
+    "supplies": {
+      "word": "supplies",
+      "pos": "v.",
+      "ipa": "/səˈplaɪz/",
+      "meaningZh": "提供",
+      "definitionEn": "provides something."
+    },
+    "misleading": {
+      "word": "misleading",
+      "pos": "adj.",
+      "ipa": "/ˌmɪsˈlidɪŋ/",
+      "meaningZh": "误导人的",
+      "definitionEn": "likely to give a false impression."
+    },
+    "baseline": {
+      "word": "baseline",
+      "pos": "n.",
+      "ipa": "/ˈbeɪsˌlaɪn/",
+      "meaningZh": "参照标准",
+      "definitionEn": "a point of reference used for comparison."
+    },
+    "someone": {
+      "word": "someone",
+      "pos": "pron.",
+      "ipa": "/ˈsʌmˌwʌn/",
+      "meaningZh": "某人",
+      "definitionEn": "an unspecified person."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "关系代词，指人",
+      "definitionEn": "It introduces a clause describing a person."
+    },
+    "sees": {
+      "word": "sees",
+      "pos": "v.",
+      "ipa": "/siz/",
+      "meaningZh": "看到",
+      "definitionEn": "notices something with the eyes."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "仅；只",
+      "definitionEn": "It limits what is allowed or included."
+    },
+    "tables": {
+      "word": "tables",
+      "pos": "n.",
+      "ipa": "/ˈteɪbəlz/",
+      "meaningZh": "桌子；餐桌",
+      "definitionEn": "pieces of furniture with a flat raised surface."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses ability or possibility."
+    },
+    "easily": {
+      "word": "easily",
+      "pos": "adv.",
+      "ipa": "/ˈizəli/",
+      "meaningZh": "容易地；很可能",
+      "definitionEn": "with little difficulty or effort."
+    },
+    "mistake": {
+      "word": "mistake",
+      "pos": "v.",
+      "ipa": "/mɪˈsteɪk/",
+      "meaningZh": "误以为；错把",
+      "definitionEn": "wrongly identify one thing as another."
+    },
+    "occasional": {
+      "word": "occasional",
+      "pos": "adj.",
+      "ipa": "/əˈkeɪʒənəl/",
+      "meaningZh": "偶尔的",
+      "definitionEn": "happening from time to time."
+    },
+    "gatherings": {
+      "word": "gatherings",
+      "pos": "n.",
+      "ipa": "/ˈɡæðɚɪŋz/",
+      "meaningZh": "聚会",
+      "definitionEn": "occasions when people meet as a group."
+    },
+    "routine": {
+      "word": "routine",
+      "pos": "n.",
+      "ipa": "/ɹuˈtin/",
+      "meaningZh": "常态；惯例",
+      "definitionEn": "a regular pattern of activity."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "It joins words or ideas."
+    },
+    "interpret": {
+      "word": "interpret",
+      "pos": "v.",
+      "ipa": "/ɪnˈtɝpɹət/",
+      "meaningZh": "理解；看作",
+      "definitionEn": "understand something as having a particular meaning."
+    },
+    "uneventful": {
+      "word": "uneventful",
+      "pos": "adj.",
+      "ipa": "/ʌnɪˈvɛntfəl/",
+      "meaningZh": "平淡无事的",
+      "definitionEn": "having nothing unusual or noteworthy happen."
+    },
+    "evening": {
+      "word": "evening",
+      "pos": "n.",
+      "ipa": "/ˈivnɪŋ/",
+      "meaningZh": "晚上",
+      "definitionEn": "the period between late afternoon and night."
+    },
+    "as": {
+      "word": "as",
+      "pos": "prep.",
+      "ipa": "/æz/",
+      "meaningZh": "当作",
+      "definitionEn": "introduces the meaning assigned to something."
+    },
+    "evidence": {
+      "word": "evidence",
+      "pos": "n.",
+      "ipa": "/ˈɛvɪdəns/",
+      "meaningZh": "证据",
+      "definitionEn": "information supporting a conclusion."
+    },
+    "personal": {
+      "word": "personal",
+      "pos": "adj.",
+      "ipa": "/ˈpɝsənəl/",
+      "meaningZh": "个人的",
+      "definitionEn": "relating to a particular person."
+    },
+    "failure": {
+      "word": "failure",
+      "pos": "n.",
+      "ipa": "/ˈfeɪljɚ/",
+      "meaningZh": "失败",
+      "definitionEn": "lack of success."
+    },
+    "comparison": {
+      "word": "comparison",
+      "pos": "n.",
+      "ipa": "/kəmˈpɛɹəsən/",
+      "meaningZh": "比较",
+      "definitionEn": "the act of judging things in relation to one another."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "links a subject to a description."
+    },
+    "especially": {
+      "word": "especially",
+      "pos": "adv.",
+      "ipa": "/ɪˈspɛʃəli/",
+      "meaningZh": "尤其",
+      "definitionEn": "to a particularly high degree."
+    },
+    "unfair": {
+      "word": "unfair",
+      "pos": "adj.",
+      "ipa": "/ʌnˈfɛɹ/",
+      "meaningZh": "不公平的",
+      "definitionEn": "not reasonable or equal in treatment."
+    },
+    "because": {
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkʌz/",
+      "meaningZh": "因为",
+      "definitionEn": "introduces a reason."
+    },
+    "one": {
+      "word": "one",
+      "pos": "num.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个",
+      "definitionEn": "It indicates a single thing."
+    },
+    "side": {
+      "word": "side",
+      "pos": "n.",
+      "ipa": "/saɪd/",
+      "meaningZh": "一方；一边",
+      "definitionEn": "one of two things being compared."
+    },
+    "contains": {
+      "word": "contains",
+      "pos": "v.",
+      "ipa": "/kənˈteɪnz/",
+      "meaningZh": "包含",
+      "definitionEn": "includes something within it."
+    },
+    "entire": {
+      "word": "entire",
+      "pos": "adj.",
+      "ipa": "/ɪnˈtaɪɚ/",
+      "meaningZh": "整个的",
+      "definitionEn": "including every part."
+    },
+    "other": {
+      "word": "other",
+      "pos": "pron.",
+      "ipa": "/ˈʌðɚ/",
+      "meaningZh": "另一个；另一方",
+      "definitionEn": "refers to the second of two things."
+    },
+    "selected": {
+      "word": "selected",
+      "pos": "adj.",
+      "ipa": "/səˈlɛktɪd/",
+      "meaningZh": "经过挑选的",
+      "definitionEn": "chosen from a larger set."
+    },
+    "moments": {
+      "word": "moments",
+      "pos": "n.",
+      "ipa": "/ˈmoʊmənts/",
+      "meaningZh": "时刻；片段",
+      "definitionEn": "short periods or episodes in time."
+    },
+    "eventually": {
+      "word": "eventually",
+      "pos": "adv.",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "meaningZh": "后来；最终",
+      "definitionEn": "after some time."
+    },
+    "began": {
+      "word": "began",
+      "pos": "v.",
+      "ipa": "/bɪˈɡæn/",
+      "meaningZh": "开始",
+      "definitionEn": "It means started doing something."
+    },
+    "sending": {
+      "word": "sending",
+      "pos": "v.",
+      "ipa": "/ˈsɛndɪŋ/",
+      "meaningZh": "发送",
+      "definitionEn": "causing a message to reach someone."
+    },
+    "individual": {
+      "word": "individual",
+      "pos": "adj.",
+      "ipa": "/ˌɪndəˈvɪdʒuəl/",
+      "meaningZh": "单独给个人的",
+      "definitionEn": "intended for one person at a time."
+    },
+    "messages": {
+      "word": "messages",
+      "pos": "n.",
+      "ipa": "/ˈmɛsɪdʒɪz/",
+      "meaningZh": "消息；提示",
+      "definitionEn": "They are pieces of information sent to someone."
+    },
+    "wanted": {
+      "word": "wanted",
+      "pos": "v.",
+      "ipa": "/ˈwɑntɪd/",
+      "meaningZh": "想要",
+      "definitionEn": "wished for something to happen."
+    },
+    "company": {
+      "word": "company",
+      "pos": "n.",
+      "ipa": "/ˈkʌmpəni/",
+      "meaningZh": "陪伴",
+      "definitionEn": "the presence of another person."
+    },
+    "through": {
+      "word": "through",
+      "pos": "prep.",
+      "ipa": "/θɹu/",
+      "meaningZh": "通过；借助",
+      "definitionEn": "indicates the means by which something happens."
+    },
+    "those": {
+      "word": "those",
+      "pos": "det.",
+      "ipa": "/ðoʊz/",
+      "meaningZh": "那些",
+      "definitionEn": "refers to particular things already mentioned."
+    },
+    "exchanges": {
+      "word": "exchanges",
+      "pos": "n.",
+      "ipa": "/ɪksˈtʃeɪndʒɪz/",
+      "meaningZh": "往来；交流",
+      "definitionEn": "instances of people communicating with one another."
+    },
+    "discovered": {
+      "word": "discovered",
+      "pos": "v.",
+      "ipa": "/dɪˈskʌvɚd/",
+      "meaningZh": "发现；得知",
+      "definitionEn": "learned something previously unknown."
+    },
+    "several": {
+      "word": "several",
+      "pos": "det.",
+      "ipa": "/ˈsɛvərəl/",
+      "meaningZh": "几次；若干",
+      "definitionEn": "It means more than two but not many."
+    },
+    "seemingly": {
+      "word": "seemingly",
+      "pos": "adv.",
+      "ipa": "/ˈsimɪŋli/",
+      "meaningZh": "看似",
+      "definitionEn": "judging by outward appearances."
+    },
+    "busy": {
+      "word": "busy",
+      "pos": "adj.",
+      "ipa": "/ˈbɪzi/",
+      "meaningZh": "忙碌的",
+      "definitionEn": "occupied with activities."
+    },
+    "were": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɝ/",
+      "meaningZh": "处于；是（过去式）",
+      "definitionEn": "It links a past plural subject to a description."
+    },
+    "equally": {
+      "word": "equally",
+      "pos": "adv.",
+      "ipa": "/ˈikwəli/",
+      "meaningZh": "同样地",
+      "definitionEn": "to the same degree."
+    },
+    "unsure": {
+      "word": "unsure",
+      "pos": "adj.",
+      "ipa": "/ʌnˈʃʊɹ/",
+      "meaningZh": "不确定的",
+      "definitionEn": "lacking certainty."
+    },
+    "whom": {
+      "word": "whom",
+      "pos": "pron.",
+      "ipa": "/hum/",
+      "meaningZh": "谁（宾格）",
+      "definitionEn": "asks which person receives an action."
+    },
+    "invite": {
+      "word": "invite",
+      "pos": "v.",
+      "ipa": "/ɪnˈvaɪt/",
+      "meaningZh": "邀请",
+      "definitionEn": "ask someone to take part."
+    },
+    "coffee": {
+      "word": "coffee",
+      "pos": "n.",
+      "ipa": "/ˈkɔfi/",
+      "meaningZh": "咖啡",
+      "definitionEn": "a drink made from roasted coffee beans."
+    },
+    "still": {
+      "word": "still",
+      "pos": "adv.",
+      "ipa": "/stɪl/",
+      "meaningZh": "仍然",
+      "definitionEn": "It indicates that a situation continues."
+    },
+    "served": {
+      "word": "served",
+      "pos": "v.",
+      "ipa": "/sɝvd/",
+      "meaningZh": "起到（作用）",
+      "definitionEn": "fulfilled a function."
+    },
+    "purpose": {
+      "word": "purpose",
+      "pos": "n.",
+      "ipa": "/ˈpɝpəs/",
+      "meaningZh": "用途；作用",
+      "definitionEn": "a reason or function for which something exists."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它",
+      "definitionEn": "It refers to a thing already mentioned."
+    },
+    "helped": {
+      "word": "helped",
+      "pos": "v.",
+      "ipa": "/hɛlpt/",
+      "meaningZh": "帮助",
+      "definitionEn": "made something easier to do."
+    },
+    "her": {
+      "word": "her",
+      "pos": "pron.",
+      "ipa": "/hɝ/",
+      "meaningZh": "她（宾格）",
+      "definitionEn": "refers to a female person receiving an action."
+    },
+    "find": {
+      "word": "find",
+      "pos": "v.",
+      "ipa": "/faɪnd/",
+      "meaningZh": "找到",
+      "definitionEn": "discover the location of something."
+    },
+    "lived": {
+      "word": "lived",
+      "pos": "v.",
+      "ipa": "/lɪvd/",
+      "meaningZh": "居住",
+      "definitionEn": "had a home in a place."
+    },
+    "close": {
+      "word": "close",
+      "pos": "adv.",
+      "ipa": "/kloʊs/",
+      "meaningZh": "近；在附近",
+      "definitionEn": "at a short distance."
+    },
+    "enough": {
+      "word": "enough",
+      "pos": "adv.",
+      "ipa": "/ɪˈnʌf/",
+      "meaningZh": "足够地",
+      "definitionEn": "to the degree required."
+    },
+    "meet": {
+      "word": "meet",
+      "pos": "v.",
+      "ipa": "/mit/",
+      "meaningZh": "见面",
+      "definitionEn": "come together in person."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It introduces a contrast."
+    },
+    "judging": {
+      "word": "judging",
+      "pos": "v.",
+      "ipa": "/ˈdʒʌdʒɪŋ/",
+      "meaningZh": "判断",
+      "definitionEn": "forming an opinion about something."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么；所……的事",
+      "definitionEn": "It introduces the thing being described or asked about."
+    },
+    "sort": {
+      "word": "sort",
+      "pos": "n.",
+      "ipa": "/sɔɹt/",
+      "meaningZh": "种类",
+      "definitionEn": "a type or category."
+    },
+    "relationships": {
+      "word": "relationships",
+      "pos": "n.",
+      "ipa": "/ɹɪˈleɪʃənˌʃɪps/",
+      "meaningZh": "人际关系",
+      "definitionEn": "connections between people."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "通过",
+      "definitionEn": "introduces the method used."
+    },
+    "counting": {
+      "word": "counting",
+      "pos": "v.",
+      "ipa": "/ˈkaʊntɪŋ/",
+      "meaningZh": "数，统计",
+      "definitionEn": "finding how many there are."
+    },
+    "reactions": {
+      "word": "reactions",
+      "pos": "n.",
+      "ipa": "/ɹiˈækʃənz/",
+      "meaningZh": "反馈；互动反应",
+      "definitionEn": "responses people give to online content."
+    },
+    "posts": {
+      "word": "posts",
+      "pos": "n.",
+      "ipa": "/poʊsts/",
+      "meaningZh": "帖子；动态",
+      "definitionEn": "messages or items published online."
+    },
+    "told": {
+      "word": "told",
+      "pos": "v.",
+      "ipa": "/toʊld/",
+      "meaningZh": "说明；透露",
+      "definitionEn": "gave information about something."
+    },
+    "very": {
+      "word": "very",
+      "pos": "adv.",
+      "ipa": "/ˈvɛɹi/",
+      "meaningZh": "很；非常",
+      "definitionEn": "intensifies the following expression."
+    },
+    "little": {
+      "word": "little",
+      "pos": "pron.",
+      "ipa": "/ˈlɪtəl/",
+      "meaningZh": "很少的信息",
+      "definitionEn": "a small amount."
+    },
+    "reply": {
+      "word": "reply",
+      "pos": "n.",
+      "ipa": "/ɹɪˈplaɪ/",
+      "meaningZh": "回复",
+      "definitionEn": "an answer to a message or remark."
+    },
+    "led": {
+      "word": "led",
+      "pos": "v.",
+      "ipa": "/lɛd/",
+      "meaningZh": "促成；引出",
+      "definitionEn": "brought about a result."
+    },
+    "conversation": {
+      "word": "conversation",
+      "pos": "n.",
+      "ipa": "/ˌkɑnvərˈseɪʃən/",
+      "meaningZh": "交谈",
+      "definitionEn": "an exchange of words between people."
+    },
+    "mattered": {
+      "word": "mattered",
+      "pos": "v.",
+      "ipa": "/ˈmætɚd/",
+      "meaningZh": "要紧；有意义",
+      "definitionEn": "was important."
+    },
+    "far": {
+      "word": "far",
+      "pos": "adv.",
+      "ipa": "/fɑɹ/",
+      "meaningZh": "远；大大地",
+      "definitionEn": "emphasizes the size of a difference."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔr/",
+      "meaningZh": "更",
+      "definitionEn": "to a greater degree."
+    },
+    "dozen": {
+      "word": "dozen",
+      "pos": "n.",
+      "ipa": "/ˈdʌzən/",
+      "meaningZh": "一打；十二个",
+      "definitionEn": "a group of twelve."
+    },
+    "approving": {
+      "word": "approving",
+      "pos": "adj.",
+      "ipa": "/əˈpɹuvɪŋ/",
+      "meaningZh": "表示赞同的",
+      "definitionEn": "showing a favorable opinion."
+    },
+    "icons": {
+      "word": "icons",
+      "pos": "n.",
+      "ipa": "/ˈaɪˌkɑnz/",
+      "meaningZh": "图标",
+      "definitionEn": "small images representing messages or actions."
+    },
+    "to@3.57": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "对；针对",
+      "definitionEn": "introduces what people are reacting to."
+    },
+    "to@3.68": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "导致（lead to）",
+      "definitionEn": "introduces the result of an action."
+    },
+    "had@1.31": {
+      "word": "had",
+      "pos": "v.",
+      "ipa": "/hæd/",
+      "meaningZh": "有；过着",
+      "definitionEn": "possessed or experienced something."
+    },
+    "had@3.53": {
+      "word": "had",
+      "pos": "v.",
+      "ipa": "/hæd/",
+      "meaningZh": "有；拥有",
+      "definitionEn": "possessed or maintained something."
+    },
+    "that@1.56": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，指邀约",
+      "definitionEn": "introduces a clause describing an invitation."
+    },
+    "that@3.66": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，指回复",
+      "definitionEn": "introduces a clause describing a reply."
+    },
+    "crowded@2.41": {
+      "word": "crowded",
+      "pos": "adj.",
+      "ipa": "/ˈkɹaʊdɪd/",
+      "meaningZh": "坐满人的",
+      "definitionEn": "filled with people."
+    },
+    "for@2.48": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "误当成（mistake for）",
+      "definitionEn": "introduces what something is wrongly taken to be."
+    },
+    "for@3.27": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "参加；为一起（做某事）",
+      "definitionEn": "introduces the purpose of an invitation."
+    },
+    "her@3.58": {
+      "word": "her",
+      "pos": "det.",
+      "ipa": "/hɝ/",
+      "meaningZh": "她的",
+      "definitionEn": "indicates possession by a female person."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "为什么多数发言者不在群动态里发布令人失望的消息？",
+      "options": [
+        "他们担心群管理员会删除批评性消息。",
+        "他们预计这类消息会引来过多回复。",
+        "他们在任何场合都不愿谈论私生活。",
+        "群里有些人他们不熟悉，因此更愿意私下分享。"
+      ],
+      "answer": 3,
+      "explanation": "第二段说“whose members include people they barely know”，接着说“most contributors reserve disappointing news for private conversations”，说明群里有不熟的人，所以多数人把坏消息留到私下交流。"
+    },
+    {
+      "prompt": "由玛拉起初对自己和邻居的比较，可以推断出什么？",
+      "options": [
+        "她把邻居生活中经过筛选的片段当成了日常。",
+        "她以为邻居聚会的次数比以前少了。",
+        "她把邻居私下发出的邀约和自己帖子收到的反馈进行了比较。",
+        "她认为照片是摆拍的，目的是掩盖聚会的失败。"
+      ],
+      "answer": 0,
+      "explanation": "第二段指出人容易“mistake occasional gatherings for a routine”，并解释比较的一边是完整生活，另一边是“selected moments”，可见玛拉把邻居精选的片段误当成了日常。"
+    },
+    {
+      "prompt": "作者如何看待这个聊天群的价值？",
+      "options": [
+        "它的主要价值是让邻居了解每一场社交活动。",
+        "当成员收到的反馈数量相近时，它最有价值。",
+        "它能促成联系，但公开的互动很难反映关系的深浅。",
+        "只有人人都分享好消息和坏消息，它才能改善人际关系。"
+      ],
+      "answer": 2,
+      "explanation": "末段说群聊“helped her find people who lived close enough to meet”，但数帖子收到的反馈“told her very little”，说明群聊能促成联系，互动数字却难以说明关系的深浅。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "suspect",
+      "pos": "v.",
+      "meaningZh": "怀疑；猜想",
+      "exampleEn": "I suspect the delay was caused by a signal failure."
+    },
+    {
+      "word": "omission",
+      "pos": "n.",
+      "meaningZh": "省略；未提及",
+      "exampleEn": "The omission of the final signature delayed the permit."
+    },
+    {
+      "word": "deliberate",
+      "pos": "adj.",
+      "meaningZh": "故意的",
+      "exampleEn": "The pause was deliberate and gave the audience time to reflect."
+    },
+    {
+      "word": "deception",
+      "pos": "n.",
+      "meaningZh": "欺骗",
+      "exampleEn": "The investigator found clear evidence of deception."
+    },
+    {
+      "word": "baseline",
+      "pos": "n.",
+      "meaningZh": "参照标准",
+      "exampleEn": "The researchers established a baseline before testing the new method."
+    },
+    {
+      "word": "interpret",
+      "pos": "v.",
+      "meaningZh": "理解；看作",
+      "exampleEn": "Readers may interpret the ending in different ways."
+    },
+    {
+      "word": "uneventful",
+      "pos": "adj.",
+      "meaningZh": "平淡无事的",
+      "exampleEn": "The return flight was uneventful."
+    },
+    {
+      "word": "exchanges",
+      "pos": "n.",
+      "meaningZh": "往来；交流",
+      "exampleEn": "Their brief exchanges helped resolve a long dispute."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 历年真题·社会类阅读改编"
+  }
+}

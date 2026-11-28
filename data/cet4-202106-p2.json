@@ -1,0 +1,1413 @@
+{
+ "id": "cet4-202106-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "When Technology Gets in the Way",
+ "topic": "科技",
+ "bodyEn": [
+  "A recent survey of office workers in Britain found a surprising source of anger: the computer systems they use every day. More than half of the people asked said they felt let down by the IT support in their company. They did not complain about slow machines. They complained that the systems seemed designed to make life easy for the IT department, not for the people who had to use them.",
+  "The complaints were familiar to anyone who works in an office. A worker forgets a password and must wait hours for a reset. An update arrives in the middle of a busy morning and locks the screen for twenty minutes. A simple request for new software turns into a long chain of forms and approvals. Each problem is small on its own. Together, they steal hours every week and leave workers feeling that the technology is working against them, not for them.",
+  "The survey also asked workers what they wanted instead. The answer was simple: systems that fit the way they already work. A sales manager wants to check a client file from a phone on a train. A nurse wants to open a patient record without logging in three times. A designer wants tools that do not freeze when a file grows large. In each case, the worker is not asking for fancy features. They are asking for tools that respect their time and their real tasks.",
+  "Experts say the fix starts with a change of attitude. IT teams should measure success not by how many tickets they close, but by how much time they save other workers. That means asking staff what slows them down, testing new tools with real users before buying them, and giving workers a quick way to report problems. Technology is supposed to help people do their jobs. When companies remember that, the computer stops being a source of anger and becomes what it was meant to be: a tool."
+ ],
+ "translationZh": [
+  "最近一项针对英国上班族的调查发现了一个令人惊讶的愤怒来源：他们每天使用的计算机系统。超过一半的受访者表示，他们对公司的 IT 支持感到失望。他们抱怨的不是机器运行缓慢，而是这些系统似乎是为了让 IT 部门省事而设计的，而不是为不得不使用它们的人设计的。",
+  "这些抱怨对任何在办公室工作的人来说都很熟悉。一名员工忘记了密码，必须等上几个小时才能重置。一次更新在繁忙的上午中途到来，让屏幕锁定二十分钟。一个索取新软件的简单请求变成了一长串表格和审批。每个问题单独看都很小。但加在一起，它们每周偷走数小时，让员工觉得技术是在跟他们作对，而不是在帮助他们。",
+  "调查还问了员工们想要什么样的替代方案。答案很简单：符合他们已有工作方式的系统。一位销售经理想在火车上用手机查看客户文件。一名护士想打开病人记录而不必登录三次。一位设计师想要文件变大时不会卡住的工具。在每种情况下，员工要求的都不是花哨的功能，而是尊重他们的时间和实际任务的工具。",
+  "专家说，解决办法要从态度的转变开始。IT 团队衡量成功的标准不应是关闭了多少工单，而是为其他员工节省了多少时间。这意味着要询问员工什么拖慢了他们、在购买新工具之前先让真实用户试用，并给员工提供快速报告问题的渠道。技术本应帮助人们完成工作。当公司记住这一点时，计算机就不再是愤怒的来源，而会成为它本应成为的东西：一件工具。"
+ ],
+ "glossary": {
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "recent": {
+   "word": "recent",
+   "pos": "adj.",
+   "ipa": "/ˈrisənt/",
+   "meaningZh": "最近的",
+   "definitionEn": "happening not long ago."
+  },
+  "survey": {
+   "definitionEn": "It is a set of questions asked to many people.",
+   "ipa": "/ˈsɝveɪ/",
+   "meaningZh": "调查",
+   "pos": "n.",
+   "word": "survey"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "office": {
+   "word": "office",
+   "pos": "n.",
+   "ipa": "/ˈɔfɪs/",
+   "meaningZh": "办公室",
+   "definitionEn": "a room where people work at desks."
+  },
+  "workers": {
+   "word": "workers",
+   "pos": "n.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "工作人员",
+   "definitionEn": "They are people who do a job."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "britain": {
+   "word": "britain",
+   "pos": "n.",
+   "ipa": "/ˈbrɪtən/",
+   "meaningZh": "英国",
+   "definitionEn": "the island containing England, Scotland and Wales."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "surprising": {
+   "definitionEn": "It describes something unexpected.",
+   "ipa": "/sərˈpraɪzɪŋ/",
+   "meaningZh": "令人惊讶的",
+   "pos": "adj.",
+   "word": "surprising"
+  },
+  "source": {
+   "word": "source",
+   "pos": "n.",
+   "ipa": "/sɔrs/",
+   "meaningZh": "源泉；来源",
+   "definitionEn": "the place something comes from."
+  },
+  "anger": {
+   "definitionEn": "It is a strong feeling against something unfair.",
+   "ipa": "/ˈæŋɡər/",
+   "meaningZh": "愤怒",
+   "pos": "n.",
+   "word": "anger"
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "computer": {
+   "definitionEn": "It is a machine that stores and processes information.",
+   "ipa": "/kəmˈpjutər/",
+   "meaningZh": "计算机；电脑",
+   "pos": "n.",
+   "word": "computer"
+  },
+  "systems": {
+   "definitionEn": "They are sets of connected parts that work together.",
+   "ipa": "/ˈsɪstəmz/",
+   "meaningZh": "系统（复数）",
+   "pos": "n.",
+   "word": "systems"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "half": {
+   "word": "half",
+   "pos": "n.",
+   "ipa": "/hæf/",
+   "meaningZh": "一半",
+   "definitionEn": "one of two equal parts."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "asked": {
+   "word": "asked",
+   "pos": "v.",
+   "ipa": "/æskt/",
+   "meaningZh": "要求；请求",
+   "definitionEn": "It means requested that someone do something."
+  },
+  "said": {
+   "word": "said",
+   "pos": "v.",
+   "ipa": "/sɛd/",
+   "meaningZh": "说；表示",
+   "definitionEn": "It means expressed something in words."
+  },
+  "felt": {
+   "word": "felt",
+   "pos": "v.",
+   "ipa": "/fɛlt/",
+   "meaningZh": "感到",
+   "definitionEn": "experienced an emotion or sensation."
+  },
+  "let": {
+   "definitionEn": "With down, it means to disappoint someone.",
+   "ipa": "/lɛt/",
+   "meaningZh": "使失望（let down）",
+   "pos": "v.",
+   "word": "let"
+  },
+  "down": {
+   "word": "down",
+   "pos": "adv.",
+   "ipa": "/daʊn/",
+   "meaningZh": "向下；慢下来",
+   "definitionEn": "to a lower speed or level."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "support": {
+   "word": "support",
+   "pos": "v.",
+   "ipa": "/səˈpɔrt/",
+   "meaningZh": "支撑",
+   "definitionEn": "It means to bear the weight of something."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "company": {
+   "word": "company",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəni/",
+   "meaningZh": "公司",
+   "definitionEn": "an organization that does business."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "complain": {
+   "definitionEn": "It means to say that you are unhappy about something.",
+   "ipa": "/kəmˈpleɪn/",
+   "meaningZh": "抱怨",
+   "pos": "v.",
+   "word": "complain"
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "slow": {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "/sloʊ/",
+   "meaningZh": "缓慢的",
+   "definitionEn": "not fast."
+  },
+  "machines": {
+   "definitionEn": "They are devices that do work.",
+   "ipa": "/məˈʃinz/",
+   "meaningZh": "机器（复数）",
+   "pos": "n.",
+   "word": "machines"
+  },
+  "complained": {
+   "definitionEn": "It is the past form of complain.",
+   "ipa": "/kəmˈpleɪnd/",
+   "meaningZh": "抱怨（complain 的过去式）",
+   "pos": "v.",
+   "word": "complained"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "seemed": {
+   "word": "seemed",
+   "pos": "v.",
+   "ipa": "/simd/",
+   "meaningZh": "似乎",
+   "definitionEn": "past tense of seem."
+  },
+  "designed": {
+   "word": "designed",
+   "pos": "v.",
+   "ipa": "/dɪˈzaɪnd/",
+   "meaningZh": "被设计用于",
+   "definitionEn": "It means planned for a particular purpose."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "department": {
+   "definitionEn": "It is a part of a company or organization.",
+   "ipa": "/dɪˈpɑrtmənt/",
+   "meaningZh": "部门",
+   "pos": "n.",
+   "word": "department"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "complaints": {
+   "definitionEn": "They are statements of unhappiness about something.",
+   "ipa": "/kəmˈpleɪnts/",
+   "meaningZh": "抱怨（复数）",
+   "pos": "n.",
+   "word": "complaints"
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "familiar": {
+   "definitionEn": "It describes something already known.",
+   "ipa": "/fəˈmɪliər/",
+   "meaningZh": "熟悉的",
+   "pos": "adj.",
+   "word": "familiar"
+  },
+  "anyone": {
+   "definitionEn": "It means any person.",
+   "ipa": "/ˈɛniwʌn/",
+   "meaningZh": "任何人",
+   "pos": "pron.",
+   "word": "anyone"
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "worker": {
+   "word": "worker",
+   "pos": "n.",
+   "ipa": "/ˈwɝkɚ/",
+   "meaningZh": "劳动者",
+   "definitionEn": "a person who does paid work."
+  },
+  "forgets": {
+   "word": "forgets",
+   "pos": "v.",
+   "ipa": "/fərˈɡɛts/",
+   "meaningZh": "忘记",
+   "definitionEn": "fails to remember."
+  },
+  "password": {
+   "definitionEn": "It is a secret word used to enter a system.",
+   "ipa": "/ˈpæswɝd/",
+   "meaningZh": "密码",
+   "pos": "n.",
+   "word": "password"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "wait": {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "/weɪt/",
+   "meaningZh": "等待",
+   "definitionEn": "It means to stay or delay acting until something happens."
+  },
+  "hours": {
+   "word": "hours",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚz/",
+   "meaningZh": "小时",
+   "definitionEn": "periods of sixty minutes."
+  },
+  "reset": {
+   "definitionEn": "It is the act of setting something again.",
+   "ipa": "/ˈrisɛt/",
+   "meaningZh": "重置",
+   "pos": "n.",
+   "word": "reset"
+  },
+  "update": {
+   "definitionEn": "It is a new version of software.",
+   "ipa": "/ˈʌpdeɪt/",
+   "meaningZh": "更新",
+   "pos": "n.",
+   "word": "update"
+  },
+  "arrives": {
+   "word": "arrives",
+   "pos": "v.",
+   "ipa": "/əˈraɪvz/",
+   "meaningZh": "到达",
+   "definitionEn": "reaches a place."
+  },
+  "middle": {
+   "definitionEn": "It describes the middle level of school.",
+   "ipa": "/ˈmɪdəl/",
+   "meaningZh": "中学的",
+   "pos": "adj.",
+   "word": "middle"
+  },
+  "busy": {
+   "word": "busy",
+   "pos": "adj.",
+   "ipa": "/ˈbɪzi/",
+   "meaningZh": "忙碌的",
+   "definitionEn": "It describes a time filled with tasks or activity."
+  },
+  "morning": {
+   "word": "morning",
+   "pos": "n.",
+   "ipa": "/ˈmɔrnɪŋ/",
+   "meaningZh": "早晨",
+   "definitionEn": "It is the early part of the day."
+  },
+  "locks": {
+   "definitionEn": "It is the third-person singular of lock.",
+   "ipa": "/lɑks/",
+   "meaningZh": "锁定（lock 的第三人称单数）",
+   "pos": "v.",
+   "word": "locks"
+  },
+  "screen": {
+   "word": "screen",
+   "pos": "n.",
+   "ipa": "/skrin/",
+   "meaningZh": "屏幕",
+   "definitionEn": "It is a surface that displays images or information."
+  },
+  "twenty": {
+   "word": "twenty",
+   "pos": "num.",
+   "ipa": "/ˈtwɛnti/",
+   "meaningZh": "二十",
+   "definitionEn": "the number 20."
+  },
+  "minutes": {
+   "word": "minutes",
+   "pos": "n.",
+   "ipa": "/ˈmɪnəts/",
+   "meaningZh": "分钟",
+   "definitionEn": "units of time lasting sixty seconds each."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "request": {
+   "definitionEn": "It is the act of asking for something.",
+   "ipa": "/rɪˈkwɛst/",
+   "meaningZh": "请求；要求",
+   "pos": "n.",
+   "word": "request"
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "software": {
+   "word": "software",
+   "pos": "n.",
+   "ipa": "/ˈsɔftˌwɛɹ/",
+   "meaningZh": "软件",
+   "definitionEn": "programs that run on a computer."
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "chain": {
+   "definitionEn": "It is a series of things joined together.",
+   "ipa": "/tʃeɪn/",
+   "meaningZh": "一连串",
+   "pos": "n.",
+   "word": "chain"
+  },
+  "forms": {
+   "definitionEn": "They are printed sheets with spaces to fill in.",
+   "ipa": "/fɔrmz/",
+   "meaningZh": "表格（复数）",
+   "pos": "n.",
+   "word": "forms"
+  },
+  "approvals": {
+   "definitionEn": "They are formal permissions to do something.",
+   "ipa": "/əˈpruvəlz/",
+   "meaningZh": "批准（复数）",
+   "pos": "n.",
+   "word": "approvals"
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "steal": {
+   "definitionEn": "It means to take something without permission.",
+   "ipa": "/stil/",
+   "meaningZh": "偷走",
+   "pos": "v.",
+   "word": "steal"
+  },
+  "week": {
+   "word": "week",
+   "pos": "n.",
+   "ipa": "/wik/",
+   "meaningZh": "一周",
+   "definitionEn": "It is a period of seven days."
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "feeling": {
+   "definitionEn": "It means having a sense or opinion about something.",
+   "ipa": "/ˈfilɪŋ/",
+   "meaningZh": "觉得；感到",
+   "pos": "v.",
+   "word": "feeling"
+  },
+  "technology": {
+   "definitionEn": "It is the use of science in industry.",
+   "ipa": "/tɛkˈnɑlədʒi/",
+   "meaningZh": "科技",
+   "pos": "n.",
+   "word": "technology"
+  },
+  "working": {
+   "word": "working",
+   "pos": "adj.",
+   "ipa": "/ˈwɝkɪŋ/",
+   "meaningZh": "仍正常运作的",
+   "definitionEn": "It describes something that continues to serve a practical purpose."
+  },
+  "against": {
+   "word": "against",
+   "pos": "prep.",
+   "ipa": "/əˈɡɛnst/",
+   "meaningZh": "以……为参照",
+   "definitionEn": "indicates a standard for comparison."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "wanted": {
+   "word": "wanted",
+   "pos": "v.",
+   "ipa": "/ˈwɑntɪd/",
+   "meaningZh": "想要",
+   "definitionEn": "wished for something to happen."
+  },
+  "instead": {
+   "word": "instead",
+   "pos": "adv.",
+   "ipa": "/ɪnˈstɛd/",
+   "meaningZh": "反而；却",
+   "definitionEn": "It introduces what happened in place of something else."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "fit": {
+   "definitionEn": "It means to be right for a purpose.",
+   "ipa": "/fɪt/",
+   "meaningZh": "适合；符合",
+   "pos": "v.",
+   "word": "fit"
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "already": {
+   "word": "already",
+   "pos": "adv.",
+   "ipa": "/ɔlˈɹɛdi/",
+   "meaningZh": "已经；原本就",
+   "definitionEn": "before or by the time in question."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "sales": {
+   "definitionEn": "It describes work related to selling things.",
+   "ipa": "/seɪlz/",
+   "meaningZh": "销售的",
+   "pos": "adj.",
+   "word": "sales"
+  },
+  "manager": {
+   "word": "manager",
+   "pos": "n.",
+   "ipa": "/ˈmænɪdʒər/",
+   "meaningZh": "经理",
+   "definitionEn": "a person responsible for running part or all of a business."
+  },
+  "wants": {
+   "word": "wants",
+   "pos": "v.",
+   "ipa": "/wɑnts/",
+   "meaningZh": "想要",
+   "definitionEn": "third person singular of want."
+  },
+  "check": {
+   "definitionEn": "It means to look at something to see if it is right.",
+   "ipa": "/tʃɛk/",
+   "meaningZh": "查看；检查",
+   "pos": "v.",
+   "word": "check"
+  },
+  "client": {
+   "definitionEn": "It is a person who uses the services of a business.",
+   "ipa": "/ˈklaɪənt/",
+   "meaningZh": "客户",
+   "pos": "n.",
+   "word": "client"
+  },
+  "file": {
+   "definitionEn": "It is a set of data stored on a computer.",
+   "ipa": "/faɪl/",
+   "meaningZh": "文件",
+   "pos": "n.",
+   "word": "file"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "phone": {
+   "definitionEn": "It is a device used to call people.",
+   "ipa": "/foʊn/",
+   "meaningZh": "手机；电话",
+   "pos": "n.",
+   "word": "phone"
+  },
+  "train": {
+   "word": "train",
+   "pos": "v.",
+   "ipa": "/treɪn/",
+   "meaningZh": "培训",
+   "definitionEn": "to teach a skill."
+  },
+  "nurse": {
+   "definitionEn": "It is a person who cares for sick people.",
+   "ipa": "/nɝs/",
+   "meaningZh": "护士",
+   "pos": "n.",
+   "word": "nurse"
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "patient": {
+   "definitionEn": "It describes something relating to a person receiving medical care.",
+   "ipa": "/ˈpeɪʃənt/",
+   "meaningZh": "病人的",
+   "pos": "adj.",
+   "word": "patient"
+  },
+  "record": {
+   "word": "record",
+   "pos": "n.",
+   "ipa": "/ˈrɛkərd/",
+   "meaningZh": "记录",
+   "definitionEn": "It is information kept so it can be checked later."
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "logging": {
+   "definitionEn": "It means entering a system with a password.",
+   "ipa": "/ˈlɔɡɪŋ/",
+   "meaningZh": "登录",
+   "pos": "v.",
+   "word": "logging"
+  },
+  "three": {
+   "word": "three",
+   "pos": "num.",
+   "ipa": "/θri/",
+   "meaningZh": "三",
+   "definitionEn": "It is the number after two."
+  },
+  "times": {
+   "word": "times",
+   "pos": "n.",
+   "ipa": "/taɪmz/",
+   "meaningZh": "次数；回",
+   "definitionEn": "They are occasions when something occurs."
+  },
+  "designer": {
+   "definitionEn": "It is a person who plans how things look or work.",
+   "ipa": "/dɪˈzaɪnər/",
+   "meaningZh": "设计师",
+   "pos": "n.",
+   "word": "designer"
+  },
+  "tools": {
+   "definitionEn": "They are objects used to make things.",
+   "ipa": "/tulz/",
+   "meaningZh": "工具（复数）",
+   "pos": "n.",
+   "word": "tools"
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "freeze": {
+   "definitionEn": "It means to stop working suddenly.",
+   "ipa": "/friz/",
+   "meaningZh": "冻结；卡住",
+   "pos": "v.",
+   "word": "freeze"
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "grows": {
+   "definitionEn": "It is the third-person singular of grow.",
+   "ipa": "/ɡroʊz/",
+   "meaningZh": "变大；生长（grow 的第三人称单数）",
+   "pos": "v.",
+   "word": "grows"
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "case": {
+   "definitionEn": "It is a particular situation.",
+   "ipa": "/keɪs/",
+   "meaningZh": "情况；事例",
+   "pos": "n.",
+   "word": "case"
+  },
+  "asking": {
+   "definitionEn": "It means putting a question to someone.",
+   "ipa": "/ˈæskɪŋ/",
+   "meaningZh": "询问；要求",
+   "pos": "v.",
+   "word": "asking"
+  },
+  "fancy": {
+   "definitionEn": "It describes something special and expensive.",
+   "ipa": "/ˈfænsi/",
+   "meaningZh": "花哨的",
+   "pos": "adj.",
+   "word": "fancy"
+  },
+  "features": {
+   "word": "features",
+   "pos": "n.",
+   "ipa": "/ˈfitʃərz/",
+   "meaningZh": "功能；特点",
+   "definitionEn": "special qualities of something."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "respect": {
+   "definitionEn": "It means to show care for someone or something.",
+   "ipa": "/rɪˈspɛkt/",
+   "meaningZh": "尊重",
+   "pos": "v.",
+   "word": "respect"
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "tasks": {
+   "definitionEn": "They are pieces of work to do.",
+   "ipa": "/tæsks/",
+   "meaningZh": "任务（复数）",
+   "pos": "n.",
+   "word": "tasks"
+  },
+  "experts": {
+   "word": "experts",
+   "pos": "n.",
+   "ipa": "/ˈɛkspɜrts/",
+   "meaningZh": "专家",
+   "definitionEn": "people with special knowledge."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "fix": {
+   "word": "fix",
+   "pos": "v.",
+   "ipa": "/fɪks/",
+   "meaningZh": "解决；修理",
+   "definitionEn": "to repair or solve something."
+  },
+  "starts": {
+   "definitionEn": "It is the third-person singular of start.",
+   "ipa": "/stɑrts/",
+   "meaningZh": "开始（start 的第三人称单数）",
+   "pos": "v.",
+   "word": "starts"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "attitude": {
+   "definitionEn": "It is the way a person thinks or feels.",
+   "ipa": "/ˈætɪtud/",
+   "meaningZh": "态度",
+   "pos": "n.",
+   "word": "attitude"
+  },
+  "teams": {
+   "definitionEn": "They are groups working together.",
+   "ipa": "/timz/",
+   "meaningZh": "团队（复数）",
+   "pos": "n.",
+   "word": "teams"
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "measure": {
+   "word": "measure",
+   "pos": "n.",
+   "ipa": "/ˈmɛʒɚ/",
+   "meaningZh": "衡量指标",
+   "definitionEn": "a quantity used to describe or evaluate something."
+  },
+  "success": {
+   "word": "success",
+   "pos": "n.",
+   "ipa": "/səkˈsɛs/",
+   "meaningZh": "成功",
+   "definitionEn": "the achievement of a goal."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "tickets": {
+   "definitionEn": "They are records of a problem to fix.",
+   "ipa": "/ˈtɪkɪts/",
+   "meaningZh": "工单（复数）",
+   "pos": "n.",
+   "word": "tickets"
+  },
+  "close": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "接近的；紧密的",
+   "definitionEn": "near in amount or relationship."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "save": {
+   "word": "save",
+   "pos": "v.",
+   "ipa": "/seɪv/",
+   "meaningZh": "节省",
+   "definitionEn": "to avoid spending some money."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "staff": {
+   "word": "staff",
+   "pos": "n.",
+   "ipa": "/stæf/",
+   "meaningZh": "工作人员",
+   "definitionEn": "the people employed at a place."
+  },
+  "slows": {
+   "definitionEn": "It is the third-person singular of slow.",
+   "ipa": "/sloʊz/",
+   "meaningZh": "拖慢（slow 的第三人称单数）",
+   "pos": "v.",
+   "word": "slows"
+  },
+  "testing": {
+   "definitionEn": "It is the act of checking how something works.",
+   "ipa": "/ˈtɛstɪŋ/",
+   "meaningZh": "测试",
+   "pos": "n.",
+   "word": "testing"
+  },
+  "users": {
+   "word": "users",
+   "pos": "n.",
+   "ipa": "/ˈjuzɚz/",
+   "meaningZh": "用户",
+   "definitionEn": "people who use a tool or service."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "buying": {
+   "definitionEn": "It means getting something by paying money.",
+   "ipa": "/ˈbaɪɪŋ/",
+   "meaningZh": "购买",
+   "pos": "v.",
+   "word": "buying"
+  },
+  "giving": {
+   "word": "giving",
+   "pos": "v.",
+   "ipa": "/ˈɡɪvɪŋ/",
+   "meaningZh": "给予",
+   "definitionEn": "It means providing something to someone."
+  },
+  "quick": {
+   "word": "quick",
+   "pos": "adj.",
+   "ipa": "/kwɪk/",
+   "meaningZh": "快速的",
+   "definitionEn": "happening in a short time."
+  },
+  "report": {
+   "word": "report",
+   "pos": "v.",
+   "ipa": "/rɪˈpɔrt/",
+   "meaningZh": "报告",
+   "definitionEn": "to tell people about something."
+  },
+  "problems": {
+   "word": "problems",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləmz/",
+   "meaningZh": "问题",
+   "definitionEn": "They are difficulties that need attention."
+  },
+  "supposed": {
+   "definitionEn": "It expresses what someone is expected to do.",
+   "ipa": "/səˈpoʊzd/",
+   "meaningZh": "应该；被期望",
+   "pos": "v.",
+   "word": "supposed"
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "jobs": {
+   "word": "jobs",
+   "pos": "n.",
+   "ipa": "/dʒɑbz/",
+   "meaningZh": "工作",
+   "definitionEn": "plural of job."
+  },
+  "companies": {
+   "word": "companies",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəniz/",
+   "meaningZh": "公司",
+   "definitionEn": "plural of company."
+  },
+  "remember": {
+   "word": "remember",
+   "pos": "v.",
+   "ipa": "/rɪˈmɛmbər/",
+   "meaningZh": "记得；想起",
+   "definitionEn": "It means to bring a past fact or event to mind."
+  },
+  "stops": {
+   "word": "stops",
+   "pos": "n.",
+   "ipa": "/stɑps/",
+   "meaningZh": "站点",
+   "definitionEn": "places where passengers can board or leave a vehicle."
+  },
+  "being": {
+   "word": "being",
+   "pos": "n.",
+   "ipa": "/ˈbiɪŋ/",
+   "meaningZh": "存在；作为",
+   "definitionEn": "the state of existing."
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "meant": {
+   "word": "meant",
+   "pos": "adj.",
+   "ipa": "/mɛnt/",
+   "meaningZh": "旨在；意在",
+   "definitionEn": "intended to do something."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "tool": {
+   "word": "tool",
+   "pos": "n.",
+   "ipa": "/tul/",
+   "meaningZh": "工具",
+   "definitionEn": "something that helps perform a task."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "员工对公司 IT 支持最不满的是什么？",
+   "options": [
+    "系统运行速度太慢。",
+    "系统是为 IT 部门方便而设计的，而不是为使用者。",
+    "公司不给员工配备新电脑。",
+    "IT 部门人手不足。"
+   ],
+   "answer": 1,
+   "explanation": "第一段说员工抱怨系统“seemed designed to make life easy for the IT department, not for the people who had to use them”，与 B 项一致。"
+  },
+  {
+   "prompt": "根据调查，员工们希望得到什么样的系统？",
+   "options": [
+    "功能最花哨的系统。",
+    "与他们已有工作方式相符、尊重他们时间的系统。",
+    "完全不需要密码的系统。",
+    "由 IT 部门全权决定的系统。"
+   ],
+   "answer": 1,
+   "explanation": "第三段说员工想要“systems that fit the way they already work”和“tools that respect their time and their real tasks”。"
+  },
+  {
+   "prompt": "文章认为，IT 团队应当如何衡量自己的成功？",
+   "options": [
+    "关闭工单的数量。",
+    "为其他员工节省的时间。",
+    "购买的新软件数量。",
+    "处理问题的速度有多快。"
+   ],
+   "answer": 1,
+   "explanation": "第四段说 IT 团队应“measure success not by how many tickets they close, but by how much time they save other workers”。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "survey",
+   "pos": "n.",
+   "meaningZh": "调查",
+   "exampleEn": "The survey asked one thousand workers about their jobs."
+  },
+  {
+   "word": "complain",
+   "pos": "v.",
+   "meaningZh": "抱怨",
+   "exampleEn": "Customers often complain when the service is slow."
+  },
+  {
+   "word": "support",
+   "pos": "n.",
+   "meaningZh": "支持；帮助",
+   "exampleEn": "Our team offers support to new users every day."
+  },
+  {
+   "word": "password",
+   "pos": "n.",
+   "meaningZh": "密码",
+   "exampleEn": "Please choose a strong password for your account."
+  },
+  {
+   "word": "update",
+   "pos": "n.",
+   "meaningZh": "更新",
+   "exampleEn": "The latest update fixed several small errors."
+  },
+  {
+   "word": "steal",
+   "pos": "v.",
+   "meaningZh": "偷走",
+   "exampleEn": "Long meetings steal time from real work."
+  },
+  {
+   "word": "respect",
+   "pos": "v.",
+   "meaningZh": "尊重",
+   "exampleEn": "Good managers respect the time of their workers."
+  },
+  {
+   "word": "attitude",
+   "pos": "n.",
+   "meaningZh": "态度",
+   "exampleEn": "Her positive attitude helped the whole team."
+  },
+  {
+   "word": "measure",
+   "pos": "v.",
+   "meaningZh": "衡量",
+   "exampleEn": "We measure progress by the number of books read."
+  },
+  {
+   "word": "freeze",
+   "pos": "v.",
+   "meaningZh": "冻结；卡住",
+   "exampleEn": "The old computer may freeze when too many programs run."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2021年6月 Section C Passage 2 改编"
+ }
+}

@@ -1,0 +1,1723 @@
+{
+ "id": "cet6-202606-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2026-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Where Do the Profits Go?",
+ "topic": "经济",
+ "bodyEn": [
+  "In 2013, the leaders of the world's richest nations promised to end the age of tax havens. The G20 plan, agreed with great ceremony, was meant to stop multinational companies from shifting their profits to small island states where taxes are near zero. More than a decade later, the promise looks empty. Profit shifting has not fallen; it has grown, and the countries that lose the most are often the ones that can least afford it.",
+  "The numbers are striking. In 2019, the world's largest multinational companies moved about 37 percent of their profits — roughly 969 billion dollars — into tax havens. The main reason is simple: the tax gap between havens and ordinary countries is so wide that shifting profits is far more rewarding than paying taxes at home. A company can earn money in one country, register the profit in another, and keep the difference. The practice is legal, but it drains public budgets around the world.",
+  "The losses fall hardest on developing countries, which rely more heavily on corporate taxes to fund schools, hospitals, and roads. Globally, the missing tax is estimated at 250 billion dollars a year — money that could build clinics, train teachers, or repair bridges. Decision-makers have tried to respond: new rules require companies to report their profits country by country, and more than a hundred nations have agreed in principle to a global minimum tax rate. Yet progress has been slow, and the havens have adapted faster than the rules.",
+  "Why has the G20 plan failed to deliver? The writer points to two causes. First, the agreement left loopholes: companies can still route profits through chains of subsidiaries, each step legal on its own. Second, enforcement depends on the very countries that benefit from the system. Some small states earn a large share of their income from the fees paid by foreign companies, so they have little reason to cooperate. As long as even one haven remains open, the writer argues, the system will find a way to use it.",
+  "The way forward, in the writer's view, is a genuine global minimum rate on corporate profits, set high enough that shifting profits no longer pays. If every country charged at least the same minimum, tax havens would lose their main attraction and might disappear altogether. Whether governments have the will to agree is still an open question, and the recent trend gives little comfort: without stronger action, profit shifting is likely to keep growing, and the bill — paid in missing schools and hospitals — will keep rising."
+ ],
+ "translationZh": [
+  "2013 年，世界上最富裕国家的领导人承诺终结避税天堂时代。二十国集团计划在盛大的仪式上达成，旨在阻止跨国公司把利润转移到税收接近于零的小岛国。十多年过去了，这一承诺看起来落空了。利润转移没有减少，反而增长了，而损失最大的国家往往是最承受不起损失的国家。",
+  "数字令人震惊。2019 年，世界上最大的跨国公司把约 37% 的利润——大约 9690 亿美元——转移到了避税天堂。主要原因很简单：避税天堂与普通国家之间的税率差距如此之大，以至于转移利润比在国内缴税划算得多。一家公司可以在一个国家赚钱，在另一个国家登记利润，并留住差额。这种做法是合法的，但它耗尽了世界各地的公共预算。",
+  "损失对发展中国家的打击最重，这些国家更依赖企业税来资助学校、医院和道路。在全球范围内，流失的税收估计每年达 2500 亿美元——这些钱本可以用来建设诊所、培训教师或修缮桥梁。决策者已尝试作出回应：新规则要求公司按国家逐一报告利润，一百多个国家已原则上同意实行全球最低税率。然而进展缓慢，而避税天堂适应规则的速度比规则本身更快。",
+  "为什么二十国集团计划未能兑现？作者指出了两个原因。第一，协议留下了漏洞：公司仍然可以通过一连串子公司转移利润，每一步单独看都是合法的。第二，执行依赖于恰恰从这一体系中受益的国家。一些小国的大部分收入来自外国公司缴纳的费用，因此它们几乎没有理由配合。作者认为，只要还有一个避税天堂存在，这个体系就会找到利用它的办法。",
+  "在作者看来，出路在于对企业利润实行真正的全球最低税率，税率要高到让转移利润不再划算。如果每个国家至少征收相同的最低税率，避税天堂将失去主要吸引力，甚至可能彻底消失。各国政府是否有意愿达成一致仍是一个未决问题，而最近的趋势几乎没有给人安慰：如果不采取更有力的行动，利润转移很可能继续增长，而账单——以缺失的学校和医院的形式支付——也将继续增加。"
+ ],
+ "glossary": {
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "leaders": {
+   "word": "leaders",
+   "pos": "n.",
+   "ipa": "/ˈlidərz/",
+   "meaningZh": "领导人",
+   "definitionEn": "people in charge of groups."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "world's": {
+   "word": "world's",
+   "pos": "n.",
+   "ipa": "/ˈwɜrldz/",
+   "meaningZh": "世界的",
+   "definitionEn": "belonging to the world."
+  },
+  "richest": {
+   "word": "richest",
+   "pos": "adj.",
+   "ipa": "/ˈrɪtʃəst/",
+   "meaningZh": "最富有的",
+   "definitionEn": "having more money than all others."
+  },
+  "nations": {
+   "word": "nations",
+   "pos": "n.",
+   "ipa": "/ˈneɪʃənz/",
+   "meaningZh": "国家",
+   "definitionEn": "plural of nation."
+  },
+  "promised": {
+   "word": "promised",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪst/",
+   "meaningZh": "承诺了",
+   "definitionEn": "said something would happen."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "end": {
+   "word": "end",
+   "pos": "n.",
+   "ipa": "/ɛnd/",
+   "meaningZh": "结束；末尾",
+   "definitionEn": "It is the last part of a period or activity."
+  },
+  "age": {
+   "word": "age",
+   "pos": "n.",
+   "ipa": "/eɪdʒ/",
+   "meaningZh": "时代；年龄",
+   "definitionEn": "a period of history; how old someone is."
+  },
+  "tax": {
+   "word": "tax",
+   "pos": "n.",
+   "ipa": "/tæks/",
+   "meaningZh": "税",
+   "definitionEn": "money paid to the government."
+  },
+  "havens": {
+   "word": "havens",
+   "pos": "n.",
+   "ipa": "/ˈheɪvənz/",
+   "meaningZh": "避税天堂",
+   "definitionEn": "plural of haven."
+  },
+  "g": {
+   "word": "g",
+   "pos": "n.",
+   "ipa": "/dʒi/",
+   "meaningZh": "（G20 中的）G，指集团",
+   "definitionEn": "the letter G in G20, short for Group."
+  },
+  "plan": {
+   "word": "plan",
+   "pos": "n.",
+   "ipa": "/plæn/",
+   "meaningZh": "方案",
+   "definitionEn": "a proposal for how to deal with a situation."
+  },
+  "agreed": {
+   "word": "agreed",
+   "pos": "v.",
+   "ipa": "/əˈɡrid/",
+   "meaningZh": "同意了",
+   "definitionEn": "reached a shared opinion."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "great": {
+   "word": "great",
+   "pos": "adj.",
+   "ipa": "/ɡreɪt/",
+   "meaningZh": "伟大的；巨大的",
+   "definitionEn": "very large or important."
+  },
+  "ceremony": {
+   "word": "ceremony",
+   "pos": "n.",
+   "ipa": "/ˈsɛrəˌmoʊni/",
+   "meaningZh": "仪式；典礼",
+   "definitionEn": "a formal event."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "meant": {
+   "word": "meant",
+   "pos": "adj.",
+   "ipa": "/mɛnt/",
+   "meaningZh": "旨在；意在",
+   "definitionEn": "intended to do something."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "multinational": {
+   "word": "multinational",
+   "pos": "adj.",
+   "ipa": "/ˌmʌltiˈnæʃənəl/",
+   "meaningZh": "跨国的",
+   "definitionEn": "operating in many countries."
+  },
+  "companies": {
+   "word": "companies",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəniz/",
+   "meaningZh": "公司",
+   "definitionEn": "plural of company."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "shifting": {
+   "word": "shifting",
+   "pos": "n.",
+   "ipa": "/ˈʃɪftɪŋ/",
+   "meaningZh": "转移",
+   "definitionEn": "the act of moving something."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "profits": {
+   "word": "profits",
+   "pos": "n.",
+   "ipa": "/ˈprɑfɪts/",
+   "meaningZh": "利润",
+   "definitionEn": "plural of profit."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "island": {
+   "word": "island",
+   "pos": "n.",
+   "ipa": "/ˈaɪlənd/",
+   "meaningZh": "岛屿",
+   "definitionEn": "land with water around it."
+  },
+  "states": {
+   "word": "states",
+   "pos": "n.",
+   "ipa": "/steɪts/",
+   "meaningZh": "美国；各州",
+   "definitionEn": "the United States; plural of state."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "taxes": {
+   "word": "taxes",
+   "pos": "n.",
+   "ipa": "/ˈtæksɪz/",
+   "meaningZh": "税",
+   "definitionEn": "plural of tax."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "near": {
+   "word": "near",
+   "pos": "prep.",
+   "ipa": "/nɪɹ/",
+   "meaningZh": "在……附近",
+   "definitionEn": "indicates a short distance from something."
+  },
+  "zero": {
+   "word": "zero",
+   "pos": "num.",
+   "ipa": "/ˈzɪroʊ/",
+   "meaningZh": "零",
+   "definitionEn": "the number 0."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "decade": {
+   "word": "decade",
+   "pos": "n.",
+   "ipa": "/ˈdɛkeɪd/",
+   "meaningZh": "十年",
+   "definitionEn": "a period of ten years."
+  },
+  "later": {
+   "word": "later",
+   "pos": "adv.",
+   "ipa": "/ˈleɪtər/",
+   "meaningZh": "后来；以后",
+   "definitionEn": "at a time after now."
+  },
+  "promise": {
+   "word": "promise",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪs/",
+   "meaningZh": "承诺；保证",
+   "definitionEn": "to say something will happen."
+  },
+  "looks": {
+   "word": "looks",
+   "pos": "v.",
+   "ipa": "/lʊks/",
+   "meaningZh": "看起来",
+   "definitionEn": "third person singular of look."
+  },
+  "empty": {
+   "word": "empty",
+   "pos": "adj.",
+   "ipa": "/ˈɛmpti/",
+   "meaningZh": "空荡荡的",
+   "definitionEn": "containing nothing or nobody."
+  },
+  "profit": {
+   "word": "profit",
+   "pos": "n.",
+   "ipa": "/ˈprɑfɪt/",
+   "meaningZh": "利润",
+   "definitionEn": "money gained in business."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "fallen": {
+   "word": "fallen",
+   "pos": "v.",
+   "ipa": "/ˈfɔlən/",
+   "meaningZh": "未达到（fallen short）",
+   "definitionEn": "with short, means failed to reach a standard."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "grown": {
+   "word": "grown",
+   "pos": "v.",
+   "ipa": "/ɡroʊn/",
+   "meaningZh": "增长了",
+   "definitionEn": "past participle of grow."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "countries": {
+   "word": "countries",
+   "pos": "n.",
+   "ipa": "/ˈkʌntɹiz/",
+   "meaningZh": "国家",
+   "definitionEn": "nations or states."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "lose": {
+   "word": "lose",
+   "pos": "v.",
+   "ipa": "/luz/",
+   "meaningZh": "失去",
+   "definitionEn": "to stop having something."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "ones": {
+   "word": "ones",
+   "pos": "n.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "那些",
+   "definitionEn": "people or things already mentioned."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "least": {
+   "word": "least",
+   "pos": "adv.",
+   "ipa": "/list/",
+   "meaningZh": "最少；至少（at least）",
+   "definitionEn": "indicates the minimum required."
+  },
+  "afford": {
+   "word": "afford",
+   "pos": "v.",
+   "ipa": "/əˈfɔrd/",
+   "meaningZh": "负担得起",
+   "definitionEn": "to have enough money or time for something."
+  },
+  "numbers": {
+   "word": "numbers",
+   "pos": "n.",
+   "ipa": "/ˈnʌmbərz/",
+   "meaningZh": "数字",
+   "definitionEn": "plural of number."
+  },
+  "striking": {
+   "word": "striking",
+   "pos": "adj.",
+   "ipa": "/ˈstraɪkɪŋ/",
+   "meaningZh": "惊人的；显著的",
+   "definitionEn": "surprising and clear."
+  },
+  "largest": {
+   "word": "largest",
+   "pos": "adj.",
+   "ipa": "/ˈlɑrdʒəst/",
+   "meaningZh": "最大的",
+   "definitionEn": "bigger than all others."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "percent": {
+   "word": "percent",
+   "pos": "n.",
+   "ipa": "/pɚˈsɛnt/",
+   "meaningZh": "百分之……",
+   "definitionEn": "a unit equal to one part in a hundred."
+  },
+  "roughly": {
+   "word": "roughly",
+   "pos": "adv.",
+   "ipa": "/ˈɹʌfli/",
+   "meaningZh": "大约",
+   "definitionEn": "means approximately."
+  },
+  "billion": {
+   "word": "billion",
+   "pos": "num.",
+   "ipa": "/ˈbɪljən/",
+   "meaningZh": "十亿",
+   "definitionEn": "It is one thousand million."
+  },
+  "dollars": {
+   "word": "dollars",
+   "pos": "n.",
+   "ipa": "/ˈdɑlərz/",
+   "meaningZh": "美元",
+   "definitionEn": "units of money used in the United States."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "main": {
+   "word": "main",
+   "pos": "adj.",
+   "ipa": "/meɪn/",
+   "meaningZh": "主要的",
+   "definitionEn": "It describes the most important item of its kind."
+  },
+  "reason": {
+   "word": "reason",
+   "pos": "n.",
+   "ipa": "/ˈrizən/",
+   "meaningZh": "原因",
+   "definitionEn": "It is why something happens."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "ordinary": {
+   "word": "ordinary",
+   "pos": "adj.",
+   "ipa": "/ˈɔrdəˌnɛri/",
+   "meaningZh": "普通的",
+   "definitionEn": "It describes something common rather than special."
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "wide": {
+   "word": "wide",
+   "pos": "adj.",
+   "ipa": "/waɪd/",
+   "meaningZh": "宽的；大的",
+   "definitionEn": "large in amount or size."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "rewarding": {
+   "word": "rewarding",
+   "pos": "adj.",
+   "ipa": "/ɹɪˈwɔɹdɪŋ/",
+   "meaningZh": "有收获的",
+   "definitionEn": "giving satisfaction or a valuable experience."
+  },
+  "paying": {
+   "word": "paying",
+   "pos": "v.",
+   "ipa": "/ˈpeɪɪŋ/",
+   "meaningZh": "支付",
+   "definitionEn": "giving money for something."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "company": {
+   "word": "company",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəni/",
+   "meaningZh": "公司",
+   "definitionEn": "an organization that does business."
+  },
+  "earn": {
+   "word": "earn",
+   "pos": "v.",
+   "ipa": "/ɜrn/",
+   "meaningZh": "挣得；获得",
+   "definitionEn": "to get money by working."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "country": {
+   "word": "country",
+   "pos": "n.",
+   "ipa": "/ˈkʌntri/",
+   "meaningZh": "国家",
+   "definitionEn": "a nation."
+  },
+  "register": {
+   "word": "register",
+   "pos": "v.",
+   "ipa": "/ˈrɛdʒəstər/",
+   "meaningZh": "登记；注册",
+   "definitionEn": "to record officially."
+  },
+  "another": {
+   "word": "another",
+   "pos": "det.",
+   "ipa": "/əˈnʌðər/",
+   "meaningZh": "另一个",
+   "definitionEn": "It identifies a different member of the same kind."
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "difference": {
+   "word": "difference",
+   "pos": "n.",
+   "ipa": "/ˈdɪfərəns/",
+   "meaningZh": "影响；效果（make a difference）",
+   "definitionEn": "In this phrase, it means a noticeable effect."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "legal": {
+   "word": "legal",
+   "pos": "adj.",
+   "ipa": "/ˈliɡəl/",
+   "meaningZh": "合法的",
+   "definitionEn": "allowed by law."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "drains": {
+   "word": "drains",
+   "pos": "v.",
+   "ipa": "/dreɪnz/",
+   "meaningZh": "耗尽；流失",
+   "definitionEn": "third person singular of drain."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "budgets": {
+   "word": "budgets",
+   "pos": "n.",
+   "ipa": "/ˈbʌdʒəts/",
+   "meaningZh": "预算",
+   "definitionEn": "plans for spending money."
+  },
+  "around": {
+   "word": "around",
+   "pos": "adv.",
+   "ipa": "/əˈɹaʊnd/",
+   "meaningZh": "大约",
+   "definitionEn": "means approximately."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "losses": {
+   "word": "losses",
+   "pos": "n.",
+   "ipa": "/ˈlɔsɪz/",
+   "meaningZh": "损失",
+   "definitionEn": "amounts lost."
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "hardest": {
+   "word": "hardest",
+   "pos": "adv.",
+   "ipa": "/ˈhɑrdəst/",
+   "meaningZh": "最努力地",
+   "definitionEn": "with the greatest effort."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "developing": {
+   "word": "developing",
+   "pos": "adj.",
+   "ipa": "/dɪˈvɛləpɪŋ/",
+   "meaningZh": "发展中的",
+   "definitionEn": "growing and becoming richer."
+  },
+  "which": {
+   "word": "which",
+   "pos": "pron.",
+   "ipa": "/wɪtʃ/",
+   "meaningZh": "关系代词，指前述情况",
+   "definitionEn": "It links a clause to the thing it describes."
+  },
+  "rely": {
+   "word": "rely",
+   "pos": "v.",
+   "ipa": "/rɪˈlaɪ/",
+   "meaningZh": "依赖",
+   "definitionEn": "to need someone or something."
+  },
+  "heavily": {
+   "word": "heavily",
+   "pos": "adv.",
+   "ipa": "/ˈhɛvəli/",
+   "meaningZh": "沉重地；大量地",
+   "definitionEn": "to a great degree."
+  },
+  "corporate": {
+   "word": "corporate",
+   "pos": "adj.",
+   "ipa": "/ˈkɔrpərət/",
+   "meaningZh": "企业的；公司的",
+   "definitionEn": "relating to a company."
+  },
+  "fund": {
+   "word": "fund",
+   "pos": "v.",
+   "ipa": "/fʌnd/",
+   "meaningZh": "资助",
+   "definitionEn": "to give money for something."
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "hospitals": {
+   "word": "hospitals",
+   "pos": "n.",
+   "ipa": "/ˈhɑspɪtəlz/",
+   "meaningZh": "医院",
+   "definitionEn": "plural of hospital."
+  },
+  "roads": {
+   "word": "roads",
+   "pos": "n.",
+   "ipa": "/roʊdz/",
+   "meaningZh": "道路",
+   "definitionEn": "plural of road."
+  },
+  "globally": {
+   "word": "globally",
+   "pos": "adv.",
+   "ipa": "/ˈɡloʊbəli/",
+   "meaningZh": "全球范围内",
+   "definitionEn": "in the whole world."
+  },
+  "missing": {
+   "word": "missing",
+   "pos": "adj.",
+   "ipa": "/ˈmɪsɪŋ/",
+   "meaningZh": "缺失的",
+   "definitionEn": "absent from where it should appear."
+  },
+  "estimated": {
+   "word": "estimated",
+   "pos": "adj.",
+   "ipa": "/ˈɛstəˌmeɪtəd/",
+   "meaningZh": "估计的",
+   "definitionEn": "roughly calculated."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "clinics": {
+   "word": "clinics",
+   "pos": "n.",
+   "ipa": "/ˈklɪnɪks/",
+   "meaningZh": "诊所",
+   "definitionEn": "places where people receive medical care."
+  },
+  "train": {
+   "word": "train",
+   "pos": "v.",
+   "ipa": "/treɪn/",
+   "meaningZh": "培训",
+   "definitionEn": "to teach a skill."
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "repair": {
+   "word": "repair",
+   "pos": "n.",
+   "ipa": "/ɹɪˈpɛɹ/",
+   "meaningZh": "修补处；修补痕迹",
+   "definitionEn": "a place where damage has been fixed."
+  },
+  "bridges": {
+   "word": "bridges",
+   "pos": "n.",
+   "ipa": "/ˈbrɪdʒɪz/",
+   "meaningZh": "桥梁",
+   "definitionEn": "structures built over rivers or roads."
+  },
+  "decision-makers": {
+   "word": "decision-makers",
+   "pos": "n.",
+   "ipa": "/dɪˈsɪʒən ˈmeɪkərz/",
+   "meaningZh": "决策者",
+   "definitionEn": "people who make important choices."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "tried": {
+   "word": "tried",
+   "pos": "v.",
+   "ipa": "/traɪd/",
+   "meaningZh": "试用；尝试",
+   "definitionEn": "It means did or used something to see whether it worked."
+  },
+  "respond": {
+   "word": "respond",
+   "pos": "v.",
+   "ipa": "/rɪˈspɑnd/",
+   "meaningZh": "作出回应",
+   "definitionEn": "to react to something."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "rules": {
+   "word": "rules",
+   "pos": "n.",
+   "ipa": "/rulz/",
+   "meaningZh": "规定",
+   "definitionEn": "instructions that say what people must or may do."
+  },
+  "require": {
+   "word": "require",
+   "pos": "v.",
+   "ipa": "/ɹɪˈkwaɪɚ/",
+   "meaningZh": "需要",
+   "definitionEn": "need something for a particular purpose."
+  },
+  "report": {
+   "word": "report",
+   "pos": "v.",
+   "ipa": "/rɪˈpɔrt/",
+   "meaningZh": "报告",
+   "definitionEn": "to tell people about something."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "hundred": {
+   "word": "hundred",
+   "pos": "num.",
+   "ipa": "/ˈhʌndrəd/",
+   "meaningZh": "百",
+   "definitionEn": "ten groups of ten."
+  },
+  "principle": {
+   "word": "principle",
+   "pos": "n.",
+   "ipa": "/ˈprɪnsəpəl/",
+   "meaningZh": "原则上",
+   "definitionEn": "a basic idea; in principle means generally agreed."
+  },
+  "global": {
+   "word": "global",
+   "pos": "adj.",
+   "ipa": "/ˈɡloʊbəl/",
+   "meaningZh": "全球的",
+   "definitionEn": "relating to the whole world."
+  },
+  "minimum": {
+   "word": "minimum",
+   "pos": "n.",
+   "ipa": "/ˈmɪnəməm/",
+   "meaningZh": "最低限度",
+   "definitionEn": "the smallest amount allowed."
+  },
+  "rate": {
+   "word": "rate",
+   "pos": "n.",
+   "ipa": "/reɪt/",
+   "meaningZh": "费率",
+   "definitionEn": "the price charged for a service."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "progress": {
+   "word": "progress",
+   "pos": "n.",
+   "ipa": "/ˈpɹɑɡɹɛs/",
+   "meaningZh": "进展",
+   "definitionEn": "movement toward a better result."
+  },
+  "been": {
+   "word": "been",
+   "pos": "v.",
+   "ipa": "/bɪn/",
+   "meaningZh": "一直处于（某状态）",
+   "definitionEn": "It is the past participle of be."
+  },
+  "slow": {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "/sloʊ/",
+   "meaningZh": "缓慢的",
+   "definitionEn": "not fast."
+  },
+  "adapted": {
+   "word": "adapted",
+   "pos": "v.",
+   "ipa": "/əˈdæptəd/",
+   "meaningZh": "适应了",
+   "definitionEn": "changed to fit new conditions."
+  },
+  "faster": {
+   "word": "faster",
+   "pos": "adv.",
+   "ipa": "/ˈfæstər/",
+   "meaningZh": "更快地",
+   "definitionEn": "more quickly."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "failed": {
+   "word": "failed",
+   "pos": "v.",
+   "ipa": "/feɪld/",
+   "meaningZh": "未能",
+   "definitionEn": "It means did not succeed in doing something."
+  },
+  "deliver": {
+   "word": "deliver",
+   "pos": "v.",
+   "ipa": "/dɪˈlɪvər/",
+   "meaningZh": "兑现；实现",
+   "definitionEn": "to do what was promised."
+  },
+  "writer": {
+   "word": "writer",
+   "pos": "n.",
+   "ipa": "/ˈraɪtər/",
+   "meaningZh": "作者；作家",
+   "definitionEn": "a person who writes."
+  },
+  "points": {
+   "word": "points",
+   "pos": "n.",
+   "ipa": "/pɔɪnts/",
+   "meaningZh": "百分点（percentage points）",
+   "definitionEn": "units of difference between percentages."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "causes": {
+   "word": "causes",
+   "pos": "n.",
+   "ipa": "/ˈkɔzɪz/",
+   "meaningZh": "原因",
+   "definitionEn": "plural of cause."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "agreement": {
+   "word": "agreement",
+   "pos": "n.",
+   "ipa": "/əˈɡrimənt/",
+   "meaningZh": "共识；协议",
+   "definitionEn": "a shared opinion; a deal."
+  },
+  "left": {
+   "word": "left",
+   "pos": "v.",
+   "ipa": "/lɛft/",
+   "meaningZh": "使继续保持",
+   "definitionEn": "It means kept something in an existing condition."
+  },
+  "loopholes": {
+   "word": "loopholes",
+   "pos": "n.",
+   "ipa": "/ˈluːphoʊlz/",
+   "meaningZh": "漏洞",
+   "definitionEn": "gaps in rules that can be used to avoid them."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "route": {
+   "word": "route",
+   "pos": "n.",
+   "ipa": "/rut/",
+   "meaningZh": "路线",
+   "definitionEn": "It is the way from one place to another."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "chains": {
+   "word": "chains",
+   "pos": "n.",
+   "ipa": "/tʃeɪnz/",
+   "meaningZh": "一连串",
+   "definitionEn": "series of connected things."
+  },
+  "subsidiaries": {
+   "word": "subsidiaries",
+   "pos": "n.",
+   "ipa": "/səbˈsɪdiˌɛriz/",
+   "meaningZh": "子公司",
+   "definitionEn": "companies owned by a larger company."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "step": {
+   "word": "step",
+   "pos": "n.",
+   "ipa": "/stɛp/",
+   "meaningZh": "一步；步骤",
+   "definitionEn": "one action in a series."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "enforcement": {
+   "word": "enforcement",
+   "pos": "n.",
+   "ipa": "/ɪnˈfɔrsmənt/",
+   "meaningZh": "执行；实施",
+   "definitionEn": "the act of making people follow rules."
+  },
+  "depends": {
+   "word": "depends",
+   "pos": "v.",
+   "ipa": "/dɪˈpɛndz/",
+   "meaningZh": "取决于",
+   "definitionEn": "third person singular of depend."
+  },
+  "very": {
+   "word": "very",
+   "pos": "adv.",
+   "ipa": "/ˈvɛɹi/",
+   "meaningZh": "很；非常",
+   "definitionEn": "intensifies the following expression."
+  },
+  "benefit": {
+   "word": "benefit",
+   "pos": "n.",
+   "ipa": "/ˈbɛnəfɪt/",
+   "meaningZh": "好处；益处",
+   "definitionEn": "something good that comes from an action."
+  },
+  "system": {
+   "word": "system",
+   "pos": "n.",
+   "ipa": "/ˈsɪstəm/",
+   "meaningZh": "系统",
+   "definitionEn": "a set of components operating together."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "income": {
+   "word": "income",
+   "pos": "n.",
+   "ipa": "/ˈɪnkʌm/",
+   "meaningZh": "收入",
+   "definitionEn": "money received from work or other sources."
+  },
+  "fees": {
+   "word": "fees",
+   "pos": "n.",
+   "ipa": "/fiz/",
+   "meaningZh": "费用",
+   "definitionEn": "amounts of money paid for a service."
+  },
+  "paid": {
+   "word": "paid",
+   "pos": "v.",
+   "ipa": "/peɪd/",
+   "meaningZh": "付费",
+   "definitionEn": "gave money in exchange for something."
+  },
+  "foreign": {
+   "word": "foreign",
+   "pos": "adj.",
+   "ipa": "/ˈfɔrən/",
+   "meaningZh": "外国的",
+   "definitionEn": "from another country."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "little": {
+   "word": "little",
+   "pos": "pron.",
+   "ipa": "/ˈlɪtəl/",
+   "meaningZh": "很少的信息",
+   "definitionEn": "a small amount."
+  },
+  "cooperate": {
+   "word": "cooperate",
+   "pos": "v.",
+   "ipa": "/koʊˈɑpəˌreɪt/",
+   "meaningZh": "配合；合作",
+   "definitionEn": "to work together."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "haven": {
+   "word": "haven",
+   "pos": "n.",
+   "ipa": "/ˈheɪvən/",
+   "meaningZh": "避风港；避税天堂",
+   "definitionEn": "a safe place; a place with very low taxes."
+  },
+  "remains": {
+   "word": "remains",
+   "pos": "n.",
+   "ipa": "/rɪˈmeɪnz/",
+   "meaningZh": "残留物",
+   "definitionEn": "substances left after something."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "argues": {
+   "word": "argues",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjuz/",
+   "meaningZh": "认为；主张",
+   "definitionEn": "gives reasons for an idea."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "forward": {
+   "word": "forward",
+   "pos": "adv.",
+   "ipa": "/ˈfɔrwərd/",
+   "meaningZh": "向前",
+   "definitionEn": "toward the front."
+  },
+  "writer's": {
+   "word": "writer's",
+   "pos": "n.",
+   "ipa": "/ˈraɪtərz/",
+   "meaningZh": "作者的",
+   "definitionEn": "belonging to the writer."
+  },
+  "view": {
+   "word": "view",
+   "pos": "n.",
+   "ipa": "/vju/",
+   "meaningZh": "看法；观点",
+   "definitionEn": "an opinion or way of thinking."
+  },
+  "genuine": {
+   "word": "genuine",
+   "pos": "adj.",
+   "ipa": "/ˈdʒɛnjuɪn/",
+   "meaningZh": "真正的；名副其实的",
+   "definitionEn": "real; honest."
+  },
+  "set": {
+   "word": "set",
+   "pos": "v.",
+   "ipa": "/sɛt/",
+   "meaningZh": "设定；制定",
+   "definitionEn": "to fix a level or rule."
+  },
+  "high": {
+   "word": "high",
+   "pos": "adj.",
+   "ipa": "/haɪ/",
+   "meaningZh": "多的，高的",
+   "definitionEn": "large in amount or number."
+  },
+  "enough": {
+   "word": "enough",
+   "pos": "det.",
+   "ipa": "/ɪˈnʌf/",
+   "meaningZh": "足够的",
+   "definitionEn": "It indicates as much as is needed."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "longer": {
+   "word": "longer",
+   "pos": "adj.",
+   "ipa": "/ˈlɔŋɡɚ/",
+   "meaningZh": "更长的",
+   "definitionEn": "covering a greater distance."
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "charged": {
+   "word": "charged",
+   "pos": "v.",
+   "ipa": "/tʃɑrdʒd/",
+   "meaningZh": "收取（费用）",
+   "definitionEn": "asked as a price."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "attraction": {
+   "word": "attraction",
+   "pos": "n.",
+   "ipa": "/əˈtrækʃən/",
+   "meaningZh": "吸引力",
+   "definitionEn": "something that draws people."
+  },
+  "might": {
+   "word": "might",
+   "pos": "aux.",
+   "ipa": "/maɪt/",
+   "meaningZh": "可能",
+   "definitionEn": "It expresses possibility."
+  },
+  "disappear": {
+   "word": "disappear",
+   "pos": "v.",
+   "ipa": "/ˌdɪsəˈpɪr/",
+   "meaningZh": "消失",
+   "definitionEn": "to stop existing."
+  },
+  "altogether": {
+   "word": "altogether",
+   "pos": "adv.",
+   "ipa": "/ˌɔltəˈɡɛðər/",
+   "meaningZh": "完全地",
+   "definitionEn": "completely."
+  },
+  "whether": {
+   "word": "whether",
+   "pos": "conj.",
+   "ipa": "/ˈwɛðər/",
+   "meaningZh": "是否",
+   "definitionEn": "introduces an indirect yes-or-no question."
+  },
+  "governments": {
+   "word": "governments",
+   "pos": "n.",
+   "ipa": "/ˈɡʌvɚnmənts/",
+   "meaningZh": "政府",
+   "definitionEn": "bodies that govern countries or regions."
+  },
+  "agree": {
+   "word": "agree",
+   "pos": "v.",
+   "ipa": "/əˈɡri/",
+   "meaningZh": "同意；达成一致",
+   "definitionEn": "to have the same opinion as someone else."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "recent": {
+   "word": "recent",
+   "pos": "adj.",
+   "ipa": "/ˈrisənt/",
+   "meaningZh": "最近的",
+   "definitionEn": "happening not long ago."
+  },
+  "trend": {
+   "word": "trend",
+   "pos": "n.",
+   "ipa": "/tɹɛnd/",
+   "meaningZh": "趋势",
+   "definitionEn": "a general direction of change."
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "comfort": {
+   "word": "comfort",
+   "pos": "n.",
+   "ipa": "/ˈkʌmfərt/",
+   "meaningZh": "安慰；舒适",
+   "definitionEn": "a feeling of being calm and safe."
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "stronger": {
+   "word": "stronger",
+   "pos": "adj.",
+   "ipa": "/ˈstrɔŋɡər/",
+   "meaningZh": "更强的",
+   "definitionEn": "having more strength."
+  },
+  "action": {
+   "word": "action",
+   "pos": "n.",
+   "ipa": "/ˈækʃən/",
+   "meaningZh": "行动",
+   "definitionEn": "something done to deal with a problem."
+  },
+  "likely": {
+   "word": "likely",
+   "pos": "adj.",
+   "ipa": "/ˈlaɪkli/",
+   "meaningZh": "可能发生的",
+   "definitionEn": "expected to happen."
+  },
+  "growing": {
+   "word": "growing",
+   "pos": "v.",
+   "ipa": "/ˈɡroʊɪŋ/",
+   "meaningZh": "种植",
+   "definitionEn": "raising plants."
+  },
+  "bill": {
+   "word": "bill",
+   "pos": "n.",
+   "ipa": "/bɪl/",
+   "meaningZh": "账单",
+   "definitionEn": "an amount of money owed."
+  },
+  "rising": {
+   "word": "rising",
+   "pos": "adj.",
+   "ipa": "/ˈraɪzɪŋ/",
+   "meaningZh": "上升的",
+   "definitionEn": "going up."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第二段，跨国公司大规模转移利润的主要原因是什么？",
+   "options": [
+    "避税天堂与普通国家之间的税率差距太大，转移利润比缴税划算得多",
+    "跨国公司的利润在 2019 年突然大幅下降",
+    "大多数国家已经取消了企业税",
+    "转移利润是唯一合法的经营方式"
+   ],
+   "answer": 0,
+   "explanation": "第二段指出，主要原因很简单：避税天堂与普通国家之间的税率差距太大，转移利润比在国内缴税划算得多，因此选 A。"
+  },
+  {
+   "prompt": "根据第四段，为什么二十国集团计划未能兑现？",
+   "options": [
+    "协议留下了漏洞，且执行依赖于从该体系中受益的国家",
+    "所有国家都拒绝签署该协议",
+    "跨国公司已经全部倒闭，不再产生利润",
+    "全球最低税率已经被证明完全无效"
+   ],
+   "answer": 0,
+   "explanation": "第四段指出两个原因：协议留下了漏洞，公司可通过子公司链转移利润；执行依赖于从该体系受益的国家，这些国家没有配合的动力，因此选 A。"
+  },
+  {
+   "prompt": "从文章末段可以推断出什么？",
+   "options": [
+    "如果不采取更有力的行动，利润转移很可能继续增长",
+    "避税天堂已经彻底消失，不再是问题",
+    "全球最低税率一旦实施就一定能立即见效",
+    "发展中国家不再需要企业税来资助学校和医院"
+   ],
+   "answer": 0,
+   "explanation": "末段指出，最近的趋势几乎没有给人安慰：如果不采取更有力的行动，利润转移很可能继续增长，账单也将继续增加，因此选 A。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "haven",
+   "pos": "n.",
+   "meaningZh": "避风港；避税天堂",
+   "exampleEn": "The small island became a haven for rich companies."
+  },
+  {
+   "word": "multinational",
+   "pos": "adj.",
+   "meaningZh": "跨国的",
+   "exampleEn": "She works for a multinational bank in Shanghai."
+  },
+  {
+   "word": "shift",
+   "pos": "v.",
+   "meaningZh": "转移",
+   "exampleEn": "The company shifted its factory to another city."
+  },
+  {
+   "word": "striking",
+   "pos": "adj.",
+   "meaningZh": "惊人的；显著的",
+   "exampleEn": "The striking rise in prices worried everyone."
+  },
+  {
+   "word": "register",
+   "pos": "v.",
+   "meaningZh": "登记；注册",
+   "exampleEn": "You must register your car with the local office."
+  },
+  {
+   "word": "drain",
+   "pos": "v.",
+   "meaningZh": "耗尽；流失",
+   "exampleEn": "The long war drained the country's money."
+  },
+  {
+   "word": "loophole",
+   "pos": "n.",
+   "meaningZh": "漏洞",
+   "exampleEn": "Lawyers found a loophole in the new tax law."
+  },
+  {
+   "word": "subsidiary",
+   "pos": "n.",
+   "meaningZh": "子公司",
+   "exampleEn": "The firm opened a subsidiary in Singapore."
+  },
+  {
+   "word": "enforcement",
+   "pos": "n.",
+   "meaningZh": "执行；实施",
+   "exampleEn": "Enforcement of the new rule began in January."
+  },
+  {
+   "word": "genuine",
+   "pos": "adj.",
+   "meaningZh": "真正的；名副其实的",
+   "exampleEn": "We need a genuine solution, not a quick fix."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2026年6月 Section C Passage 2 改编"
+ }
+}

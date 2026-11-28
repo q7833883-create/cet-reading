@@ -1,0 +1,1814 @@
+{
+ "id": "cet6-202512-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-12",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "The Price of Chasing Success Alone",
+ "topic": "社会",
+ "bodyEn": [
+  "In American culture, the self-made hero is everywhere: the young founder who builds a company alone, the athlete who trains before dawn while others sleep, the student who rises from poverty by sheer will. These stories are told in books, films, and graduation speeches, and they carry a clear message: success belongs to the person who wants it most and works hardest for it. Few stop to ask what this worship of the individual leaves behind.",
+  "What it often leaves behind, the writer argues, is friendship. People who chase personal success with all their energy frequently find, years later, that they have lost touch with the friends who once mattered most. They moved cities for a better job, missed weddings for meetings, and answered messages weeks late. Each choice seemed small at the time, but together they cut the ties that once held their lives together. The pursuit of success, in other words, can quietly become a pursuit of loneliness.",
+  "Society makes this trade seem natural. In the United States, personal achievement is praised as the highest good, while dependence on others is treated as weakness. Success stories rarely mention the teachers, parents, or colleagues who helped along the way; instead, they present the hero as a person who needed no one. Even the language of everyday life pushes in this direction: people speak of \"my career,\" \"my goals,\" and \"my brand,\" as if a life were a private company. The result is a culture that celebrates the individual and forgets the group that made the individual possible.",
+  "The writer does not argue that ambition is wrong. A person who works hard and aims high can achieve great things, and society needs such people. The problem begins when ambition becomes extreme — when every friendship is judged by its usefulness, and every hour not spent on success feels wasted. At that point, individualism stops being a source of freedom and becomes a kind of prison. The author suggests a different view: success should be measured not only by what a person gains, but by the relationships that survive the journey.",
+  "The call, then, is to rebuild connection. That does not require giving up one's goals; it requires treating friendship as a goal in itself, worth time and effort. A society that values ties between people, the writer concludes, will be healthier than one that values only personal victory. Collectivism, long dismissed as old-fashioned, may offer what extreme individualism cannot: the knowledge that no one succeeds truly alone."
+ ],
+ "translationZh": [
+  "在美国文化中，白手起家的英雄无处不在：独自创业的年轻创始人、天没亮就训练而别人还在睡觉的运动员、凭坚强意志摆脱贫困的学生。这些故事出现在书籍、电影和毕业演讲中，传递着一个明确的信息：成功属于最渴望它、最努力工作的人。很少有人停下来问，这种对个人的崇拜留下了什么代价。",
+  "作者认为，它常常留下的代价是友谊。那些全身心追逐个人成功的人，多年后常常发现，自己已经与曾经最重要的朋友失去了联系。他们为了更好的工作搬去别的城市，为了开会错过婚礼，几周后才回复消息。当时每个选择看起来都很小，但加在一起，却切断了曾经维系他们生活的纽带。换句话说，对成功的追逐可能悄悄变成对孤独的追逐。",
+  "社会让这种交换看起来理所当然。在美国，个人成就被赞美为至高无上的善，而依赖他人则被视为软弱。成功故事很少提到一路上给予帮助的老师、父母或同事；相反，它们把主人公塑造成一个不需要任何人的人。就连日常语言也在往这个方向推：人们说“我的事业”“我的目标”“我的品牌”，仿佛人生是一家私人公司。结果是一种颂扬个人、却忘记了造就个人的群体的文化。",
+  "作者并不认为雄心壮志是错的。一个努力工作、志向高远的人可以成就大事，社会也需要这样的人。问题始于雄心变得极端之时——当每段友谊都要按其用处来评判，每一小时没花在成功上的时间都感觉被浪费了。到了那一步，个人主义不再是自由的源泉，而变成了一种牢笼。作者提出另一种看法：成功不仅应以一个人获得了什么来衡量，还应以那些在旅途中存续下来的关系来衡量。",
+  "因此，作者呼吁重建联结。这并不要求放弃自己的目标，而是要求把友谊本身当作一个目标，值得投入时间和精力。作者最后总结道，一个重视人与人之间纽带的社会，将比一个只重视个人胜利的社会更健康。长期以来被斥为过时的集体主义，或许能提供极端个人主义无法提供的东西：没有人能真正独自成功这一认识。"
+ ],
+ "glossary": {
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "american": {
+   "word": "american",
+   "pos": "adj.",
+   "ipa": "/əˈmɛrɪkən/",
+   "meaningZh": "美国的",
+   "definitionEn": "relating to the United States."
+  },
+  "culture": {
+   "word": "culture",
+   "pos": "n.",
+   "ipa": "/ˈkʌltʃər/",
+   "meaningZh": "文化",
+   "definitionEn": "the ideas and customs of a group."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "self-made": {
+   "word": "self-made",
+   "pos": "adj.",
+   "ipa": "/ˈsɛlf ˈmeɪd/",
+   "meaningZh": "白手起家的",
+   "definitionEn": "successful through one's own effort."
+  },
+  "hero": {
+   "word": "hero",
+   "pos": "n.",
+   "ipa": "/ˈhɪroʊ/",
+   "meaningZh": "英雄；主人公",
+   "definitionEn": "a person admired for bravery; the main person in a story."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "everywhere": {
+   "word": "everywhere",
+   "pos": "adv.",
+   "ipa": "/ˈɛvriˌwɛr/",
+   "meaningZh": "到处",
+   "definitionEn": "in every place."
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "founder": {
+   "word": "founder",
+   "pos": "n.",
+   "ipa": "/ˈfaʊndər/",
+   "meaningZh": "创始人",
+   "definitionEn": "a person who starts something."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "builds": {
+   "word": "builds",
+   "pos": "v.",
+   "ipa": "/bɪldz/",
+   "meaningZh": "建立；建造",
+   "definitionEn": "makes something."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "company": {
+   "word": "company",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəni/",
+   "meaningZh": "公司",
+   "definitionEn": "an organization that does business."
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "athlete": {
+   "word": "athlete",
+   "pos": "n.",
+   "ipa": "/ˈæθlit/",
+   "meaningZh": "运动员",
+   "definitionEn": "a person who plays sports."
+  },
+  "trains": {
+   "word": "trains",
+   "pos": "v.",
+   "ipa": "/treɪnz/",
+   "meaningZh": "训练",
+   "definitionEn": "practices a skill."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "dawn": {
+   "word": "dawn",
+   "pos": "n.",
+   "ipa": "/dɔn/",
+   "meaningZh": "黎明",
+   "definitionEn": "the start of the day."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "sleep": {
+   "word": "sleep",
+   "pos": "n.",
+   "ipa": "/slip/",
+   "meaningZh": "睡眠",
+   "definitionEn": "the state of resting at night."
+  },
+  "student": {
+   "word": "student",
+   "pos": "n.",
+   "ipa": "/ˈstudənt/",
+   "meaningZh": "学生",
+   "definitionEn": "It is a person who studies at a school or other institution."
+  },
+  "rises": {
+   "word": "rises",
+   "pos": "v.",
+   "ipa": "/ˈraɪzɪz/",
+   "meaningZh": "上升",
+   "definitionEn": "goes up."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "poverty": {
+   "word": "poverty",
+   "pos": "n.",
+   "ipa": "/ˈpɑvərti/",
+   "meaningZh": "贫困",
+   "definitionEn": "the state of being poor."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "sheer": {
+   "word": "sheer",
+   "pos": "adj.",
+   "ipa": "/ʃɪr/",
+   "meaningZh": "纯粹的；十足的",
+   "definitionEn": "complete; nothing but."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "stories": {
+   "word": "stories",
+   "pos": "n.",
+   "ipa": "/ˈstɔriz/",
+   "meaningZh": "故事",
+   "definitionEn": "plural of story."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "told": {
+   "word": "told",
+   "pos": "v.",
+   "ipa": "/toʊld/",
+   "meaningZh": "告诉，讲述",
+   "definitionEn": "gave information in words."
+  },
+  "books": {
+   "word": "books",
+   "pos": "n.",
+   "ipa": "/bʊks/",
+   "meaningZh": "书",
+   "definitionEn": "plural of book."
+  },
+  "films": {
+   "word": "films",
+   "pos": "n.",
+   "ipa": "/fɪlmz/",
+   "meaningZh": "电影",
+   "definitionEn": "plural of film."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "graduation": {
+   "word": "graduation",
+   "pos": "n.",
+   "ipa": "/ˌɡrædʒuˈeɪʃən/",
+   "meaningZh": "毕业",
+   "definitionEn": "the act of finishing school."
+  },
+  "speeches": {
+   "word": "speeches",
+   "pos": "n.",
+   "ipa": "/ˈspitʃɪz/",
+   "meaningZh": "演讲",
+   "definitionEn": "plural of speech."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "carry": {
+   "word": "carry",
+   "pos": "v.",
+   "ipa": "/ˈkæri/",
+   "meaningZh": "传递；携带",
+   "definitionEn": "to take something from one place to another."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "message": {
+   "word": "message",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒ/",
+   "meaningZh": "信息；主旨",
+   "definitionEn": "words sent to someone; the main idea."
+  },
+  "success": {
+   "word": "success",
+   "pos": "n.",
+   "ipa": "/səkˈsɛs/",
+   "meaningZh": "成功",
+   "definitionEn": "the achievement of a goal."
+  },
+  "belongs": {
+   "word": "belongs",
+   "pos": "v.",
+   "ipa": "/bɪˈlɔŋz/",
+   "meaningZh": "属于",
+   "definitionEn": "is owned by someone."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "wants": {
+   "word": "wants",
+   "pos": "v.",
+   "ipa": "/wɑnts/",
+   "meaningZh": "想要",
+   "definitionEn": "third person singular of want."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "hardest": {
+   "word": "hardest",
+   "pos": "adv.",
+   "ipa": "/ˈhɑrdəst/",
+   "meaningZh": "最努力地",
+   "definitionEn": "with the greatest effort."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "worship": {
+   "word": "worship",
+   "pos": "n.",
+   "ipa": "/ˈwɜrʃɪp/",
+   "meaningZh": "崇拜；崇尚",
+   "definitionEn": "great respect and admiration."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "individual": {
+   "word": "individual",
+   "pos": "adj.",
+   "ipa": "/ˌɪndəˈvɪdʒuəl/",
+   "meaningZh": "单独给个人的",
+   "definitionEn": "intended for one person at a time."
+  },
+  "leaves": {
+   "word": "leaves",
+   "pos": "v.",
+   "ipa": "/livz/",
+   "meaningZh": "遗漏（leaves out）",
+   "definitionEn": "omits something when used with out."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "writer": {
+   "word": "writer",
+   "pos": "n.",
+   "ipa": "/ˈraɪtər/",
+   "meaningZh": "作者；作家",
+   "definitionEn": "a person who writes."
+  },
+  "argues": {
+   "word": "argues",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjuz/",
+   "meaningZh": "认为；主张",
+   "definitionEn": "gives reasons for an idea."
+  },
+  "friendship": {
+   "word": "friendship",
+   "pos": "n.",
+   "ipa": "/ˈfrɛndʃɪp/",
+   "meaningZh": "友谊",
+   "definitionEn": "the relationship between friends."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "chase": {
+   "word": "chase",
+   "pos": "v.",
+   "ipa": "/tʃeɪs/",
+   "meaningZh": "追逐",
+   "definitionEn": "to run after something."
+  },
+  "personal": {
+   "word": "personal",
+   "pos": "adj.",
+   "ipa": "/ˈpɝsənəl/",
+   "meaningZh": "个人的",
+   "definitionEn": "relating to a particular person."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "energy": {
+   "word": "energy",
+   "pos": "n.",
+   "ipa": "/ˈɛnərdʒi/",
+   "meaningZh": "精力；能量",
+   "definitionEn": "the strength to do things."
+  },
+  "frequently": {
+   "word": "frequently",
+   "pos": "adv.",
+   "ipa": "/ˈfrikwəntli/",
+   "meaningZh": "频繁地",
+   "definitionEn": "often or at short intervals."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "later": {
+   "word": "later",
+   "pos": "adv.",
+   "ipa": "/ˈleɪtər/",
+   "meaningZh": "后来；以后",
+   "definitionEn": "at a time after now."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "lost": {
+   "word": "lost",
+   "pos": "adj.",
+   "ipa": "/lɔst/",
+   "meaningZh": "失去的",
+   "definitionEn": "no longer having something."
+  },
+  "touch": {
+   "word": "touch",
+   "pos": "n.",
+   "ipa": "/tʌtʃ/",
+   "meaningZh": "联系",
+   "definitionEn": "contact with someone."
+  },
+  "friends": {
+   "word": "friends",
+   "pos": "n.",
+   "ipa": "/fɹɛndz/",
+   "meaningZh": "朋友",
+   "definitionEn": "people who know and like one another."
+  },
+  "once": {
+   "word": "once",
+   "pos": "adv.",
+   "ipa": "/wʌns/",
+   "meaningZh": "曾经",
+   "definitionEn": "at some time in the past."
+  },
+  "mattered": {
+   "word": "mattered",
+   "pos": "v.",
+   "ipa": "/ˈmætɚd/",
+   "meaningZh": "要紧；有意义",
+   "definitionEn": "was important."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "cities": {
+   "word": "cities",
+   "pos": "n.",
+   "ipa": "/ˈsɪtiz/",
+   "meaningZh": "城市",
+   "definitionEn": "plural of city."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "missed": {
+   "word": "missed",
+   "pos": "v.",
+   "ipa": "/mɪst/",
+   "meaningZh": "错过",
+   "definitionEn": "failed to attend."
+  },
+  "weddings": {
+   "word": "weddings",
+   "pos": "n.",
+   "ipa": "/ˈwɛdɪŋz/",
+   "meaningZh": "婚礼",
+   "definitionEn": "marriage ceremonies."
+  },
+  "meetings": {
+   "word": "meetings",
+   "pos": "n.",
+   "ipa": "/ˈmitɪŋz/",
+   "meaningZh": "会议",
+   "definitionEn": "gatherings to discuss things."
+  },
+  "answered": {
+   "word": "answered",
+   "pos": "v.",
+   "ipa": "/ˈænsərd/",
+   "meaningZh": "回答了",
+   "definitionEn": "gave a reply."
+  },
+  "messages": {
+   "word": "messages",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒɪz/",
+   "meaningZh": "消息；提示",
+   "definitionEn": "They are pieces of information sent to someone."
+  },
+  "weeks": {
+   "word": "weeks",
+   "pos": "n.",
+   "ipa": "/wiks/",
+   "meaningZh": "数周",
+   "definitionEn": "periods of seven days."
+  },
+  "late": {
+   "word": "late",
+   "pos": "adj.",
+   "ipa": "/leɪt/",
+   "meaningZh": "晚的；迟的",
+   "definitionEn": "after the usual time."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "choice": {
+   "word": "choice",
+   "pos": "n.",
+   "ipa": "/tʃɔɪs/",
+   "meaningZh": "选择",
+   "definitionEn": "the act of choosing between things."
+  },
+  "seemed": {
+   "word": "seemed",
+   "pos": "v.",
+   "ipa": "/simd/",
+   "meaningZh": "似乎",
+   "definitionEn": "past tense of seem."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "cut": {
+   "word": "cut",
+   "pos": "v.",
+   "ipa": "/kʌt/",
+   "meaningZh": "切断",
+   "definitionEn": "to divide or separate."
+  },
+  "ties": {
+   "word": "ties",
+   "pos": "n.",
+   "ipa": "/taɪz/",
+   "meaningZh": "纽带；联系",
+   "definitionEn": "links between people."
+  },
+  "held": {
+   "word": "held",
+   "pos": "v.",
+   "ipa": "/hɛld/",
+   "meaningZh": "维系；持有",
+   "definitionEn": "kept together; past tense of hold."
+  },
+  "lives": {
+   "word": "lives",
+   "pos": "n.",
+   "ipa": "/laɪvz/",
+   "meaningZh": "生活",
+   "definitionEn": "plural of life."
+  },
+  "pursuit": {
+   "word": "pursuit",
+   "pos": "n.",
+   "ipa": "/pərˈsut/",
+   "meaningZh": "追求；追逐",
+   "definitionEn": "the act of trying to get something."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "words": {
+   "word": "words",
+   "pos": "n.",
+   "ipa": "/wɜrdz/",
+   "meaningZh": "话语；言辞",
+   "definitionEn": "plural of word."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "quietly": {
+   "word": "quietly",
+   "pos": "adv.",
+   "ipa": "/ˈkwaɪətli/",
+   "meaningZh": "悄悄地",
+   "definitionEn": "without making noise."
+  },
+  "become": {
+   "word": "become",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌm/",
+   "meaningZh": "变得",
+   "definitionEn": "come to be in a particular state."
+  },
+  "loneliness": {
+   "word": "loneliness",
+   "pos": "n.",
+   "ipa": "/ˈloʊnlinəs/",
+   "meaningZh": "孤独",
+   "definitionEn": "the feeling of being alone."
+  },
+  "society": {
+   "word": "society",
+   "pos": "n.",
+   "ipa": "/səˈsaɪəti/",
+   "meaningZh": "社会",
+   "definitionEn": "people living together in a group."
+  },
+  "makes": {
+   "word": "makes",
+   "pos": "v.",
+   "ipa": "/meɪks/",
+   "meaningZh": "使得",
+   "definitionEn": "causes something to have a particular quality."
+  },
+  "trade": {
+   "word": "trade",
+   "pos": "n.",
+   "ipa": "/treɪd/",
+   "meaningZh": "交换；交易",
+   "definitionEn": "giving one thing for another."
+  },
+  "seem": {
+   "word": "seem",
+   "pos": "v.",
+   "ipa": "/sim/",
+   "meaningZh": "似乎；看来",
+   "definitionEn": "to appear to be true."
+  },
+  "natural": {
+   "word": "natural",
+   "pos": "adj.",
+   "ipa": "/ˈnætʃərəl/",
+   "meaningZh": "自然的；理所当然的",
+   "definitionEn": "normal; coming from nature."
+  },
+  "united": {
+   "word": "united",
+   "pos": "adj.",
+   "ipa": "/juˈnaɪtəd/",
+   "meaningZh": "联合的；美国的",
+   "definitionEn": "joined together."
+  },
+  "states": {
+   "word": "states",
+   "pos": "n.",
+   "ipa": "/steɪts/",
+   "meaningZh": "美国；各州",
+   "definitionEn": "the United States; plural of state."
+  },
+  "achievement": {
+   "word": "achievement",
+   "pos": "n.",
+   "ipa": "/əˈtʃivmənt/",
+   "meaningZh": "成就",
+   "definitionEn": "something done successfully."
+  },
+  "praised": {
+   "word": "praised",
+   "pos": "v.",
+   "ipa": "/preɪzd/",
+   "meaningZh": "赞美",
+   "definitionEn": "spoke highly of someone."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "highest": {
+   "word": "highest",
+   "pos": "adj.",
+   "ipa": "/ˈhaɪəst/",
+   "meaningZh": "最高的",
+   "definitionEn": "greater than all others."
+  },
+  "good": {
+   "word": "good",
+   "pos": "n.",
+   "ipa": "/ɡʊd/",
+   "meaningZh": "善；好处",
+   "definitionEn": "something right or helpful."
+  },
+  "dependence": {
+   "word": "dependence",
+   "pos": "n.",
+   "ipa": "/dɪˈpɛndəns/",
+   "meaningZh": "依赖",
+   "definitionEn": "the state of needing others."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "treated": {
+   "word": "treated",
+   "pos": "v.",
+   "ipa": "/ˈtritəd/",
+   "meaningZh": "治疗；对待",
+   "definitionEn": "given medical care."
+  },
+  "weakness": {
+   "word": "weakness",
+   "pos": "n.",
+   "ipa": "/ˈwiknəs/",
+   "meaningZh": "软弱；弱点",
+   "definitionEn": "lack of strength."
+  },
+  "rarely": {
+   "word": "rarely",
+   "pos": "adv.",
+   "ipa": "/ˈɹɛɹli/",
+   "meaningZh": "很少",
+   "definitionEn": "not often."
+  },
+  "mention": {
+   "word": "mention",
+   "pos": "v.",
+   "ipa": "/ˈmɛnʃən/",
+   "meaningZh": "提到",
+   "definitionEn": "to speak about something briefly."
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "parents": {
+   "word": "parents",
+   "pos": "n.",
+   "ipa": "/ˈpɛrənts/",
+   "meaningZh": "父母",
+   "definitionEn": "a mother and a father."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "colleagues": {
+   "word": "colleagues",
+   "pos": "n.",
+   "ipa": "/ˈkɑliɡz/",
+   "meaningZh": "同事",
+   "definitionEn": "people you work with."
+  },
+  "helped": {
+   "word": "helped",
+   "pos": "v.",
+   "ipa": "/hɛlpt/",
+   "meaningZh": "帮助",
+   "definitionEn": "made something easier to do."
+  },
+  "along": {
+   "word": "along",
+   "pos": "prep.",
+   "ipa": "/əˈlɔŋ/",
+   "meaningZh": "沿着",
+   "definitionEn": "indicates position following the length of something."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "instead": {
+   "word": "instead",
+   "pos": "adv.",
+   "ipa": "/ɪnˈstɛd/",
+   "meaningZh": "反而；却",
+   "definitionEn": "It introduces what happened in place of something else."
+  },
+  "present": {
+   "word": "present",
+   "pos": "adj.",
+   "ipa": "/ˈprɛzənt/",
+   "meaningZh": "存在的；出席的",
+   "definitionEn": "being in a place; existing."
+  },
+  "needed": {
+   "word": "needed",
+   "pos": "adj.",
+   "ipa": "/ˈnidəd/",
+   "meaningZh": "需要的",
+   "definitionEn": "required."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "language": {
+   "word": "language",
+   "pos": "n.",
+   "ipa": "/ˈlæŋɡwɪdʒ/",
+   "meaningZh": "语言",
+   "definitionEn": "words used to communicate."
+  },
+  "everyday": {
+   "word": "everyday",
+   "pos": "adj.",
+   "ipa": "/ˈɛvriˌdeɪ/",
+   "meaningZh": "日常的",
+   "definitionEn": "ordinary or happening daily."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "pushes": {
+   "word": "pushes",
+   "pos": "v.",
+   "ipa": "/ˈpʊʃɪz/",
+   "meaningZh": "推动",
+   "definitionEn": "moves something forward."
+  },
+  "direction": {
+   "word": "direction",
+   "pos": "n.",
+   "ipa": "/dəˈrɛkʃən/",
+   "meaningZh": "方向",
+   "definitionEn": "the way something moves or points."
+  },
+  "speak": {
+   "word": "speak",
+   "pos": "v.",
+   "ipa": "/spik/",
+   "meaningZh": "说；谈论",
+   "definitionEn": "to use words."
+  },
+  "my": {
+   "word": "my",
+   "pos": "det.",
+   "ipa": "/maɪ/",
+   "meaningZh": "我的",
+   "definitionEn": "belonging to me."
+  },
+  "career": {
+   "word": "career",
+   "pos": "n.",
+   "ipa": "/kəˈrɪr/",
+   "meaningZh": "事业；职业生涯",
+   "definitionEn": "a job done for many years."
+  },
+  "goals": {
+   "word": "goals",
+   "pos": "n.",
+   "ipa": "/ɡoʊlz/",
+   "meaningZh": "目标",
+   "definitionEn": "things aimed for."
+  },
+  "brand": {
+   "word": "brand",
+   "pos": "n.",
+   "ipa": "/brænd/",
+   "meaningZh": "品牌；个人形象",
+   "definitionEn": "a name for products; a public image."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "private": {
+   "word": "private",
+   "pos": "adj.",
+   "ipa": "/ˈpɹaɪvət/",
+   "meaningZh": "私下的",
+   "definitionEn": "shared with particular people and kept from a wider audience."
+  },
+  "result": {
+   "word": "result",
+   "pos": "n.",
+   "ipa": "/rɪˈzʌlt/",
+   "meaningZh": "结果",
+   "definitionEn": "something that happens because of an action."
+  },
+  "celebrates": {
+   "word": "celebrates",
+   "pos": "v.",
+   "ipa": "/ˈsɛləˌbreɪts/",
+   "meaningZh": "庆祝；颂扬",
+   "definitionEn": "praises something happily."
+  },
+  "forgets": {
+   "word": "forgets",
+   "pos": "v.",
+   "ipa": "/fərˈɡɛts/",
+   "meaningZh": "忘记",
+   "definitionEn": "fails to remember."
+  },
+  "group": {
+   "word": "group",
+   "pos": "n.",
+   "ipa": "/ɡrup/",
+   "meaningZh": "小组",
+   "definitionEn": "It is a set of people doing something together."
+  },
+  "made": {
+   "word": "made",
+   "pos": "v.",
+   "ipa": "/meɪd/",
+   "meaningZh": "使得",
+   "definitionEn": "It means caused something to become a certain way."
+  },
+  "possible": {
+   "word": "possible",
+   "pos": "adj.",
+   "ipa": "/ˈpɑsəbəl/",
+   "meaningZh": "可能的",
+   "definitionEn": "able to happen."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "ambition": {
+   "word": "ambition",
+   "pos": "n.",
+   "ipa": "/æmˈbɪʃən/",
+   "meaningZh": "雄心；抱负",
+   "definitionEn": "a strong wish to succeed."
+  },
+  "wrong": {
+   "word": "wrong",
+   "pos": "adj.",
+   "ipa": "/rɔŋ/",
+   "meaningZh": "错误的；不对的",
+   "definitionEn": "not correct."
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "aims": {
+   "word": "aims",
+   "pos": "v.",
+   "ipa": "/eɪmz/",
+   "meaningZh": "志在；瞄准",
+   "definitionEn": "tries to reach a goal."
+  },
+  "high": {
+   "word": "high",
+   "pos": "adj.",
+   "ipa": "/haɪ/",
+   "meaningZh": "多的，高的",
+   "definitionEn": "large in amount or number."
+  },
+  "achieve": {
+   "word": "achieve",
+   "pos": "v.",
+   "ipa": "/əˈtʃiv/",
+   "meaningZh": "实现；达成",
+   "definitionEn": "to succeed in doing something."
+  },
+  "great": {
+   "word": "great",
+   "pos": "adj.",
+   "ipa": "/ɡreɪt/",
+   "meaningZh": "伟大的；巨大的",
+   "definitionEn": "very large or important."
+  },
+  "things": {
+   "word": "things",
+   "pos": "n.",
+   "ipa": "/θɪŋz/",
+   "meaningZh": "事情；东西",
+   "definitionEn": "plural of thing."
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "begins": {
+   "word": "begins",
+   "pos": "v.",
+   "ipa": "/bɪˈɡɪnz/",
+   "meaningZh": "开始",
+   "definitionEn": "starts."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "extreme": {
+   "word": "extreme",
+   "pos": "adj.",
+   "ipa": "/ɪkˈstrim/",
+   "meaningZh": "极端的",
+   "definitionEn": "very great in degree."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "judged": {
+   "word": "judged",
+   "pos": "v.",
+   "ipa": "/dʒʌdʒd/",
+   "meaningZh": "评判",
+   "definitionEn": "formed an opinion about something."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "usefulness": {
+   "word": "usefulness",
+   "pos": "n.",
+   "ipa": "/ˈjusfəlnəs/",
+   "meaningZh": "用处",
+   "definitionEn": "the quality of being useful."
+  },
+  "hour": {
+   "word": "hour",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚ/",
+   "meaningZh": "小时",
+   "definitionEn": "a period of sixty minutes."
+  },
+  "spent": {
+   "word": "spent",
+   "pos": "v.",
+   "ipa": "/spɛnt/",
+   "meaningZh": "度过",
+   "definitionEn": "passed time in a particular way."
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "wasted": {
+   "word": "wasted",
+   "pos": "adj.",
+   "ipa": "/ˈweɪstəd/",
+   "meaningZh": "浪费的",
+   "definitionEn": "not used well."
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "individualism": {
+   "word": "individualism",
+   "pos": "n.",
+   "ipa": "/ˌɪndəˈvɪdʒuəˌlɪzəm/",
+   "meaningZh": "个人主义",
+   "definitionEn": "the idea that the individual matters most."
+  },
+  "stops": {
+   "word": "stops",
+   "pos": "n.",
+   "ipa": "/stɑps/",
+   "meaningZh": "站点",
+   "definitionEn": "places where passengers can board or leave a vehicle."
+  },
+  "being": {
+   "word": "being",
+   "pos": "n.",
+   "ipa": "/ˈbiɪŋ/",
+   "meaningZh": "存在；作为",
+   "definitionEn": "the state of existing."
+  },
+  "source": {
+   "word": "source",
+   "pos": "n.",
+   "ipa": "/sɔrs/",
+   "meaningZh": "源泉；来源",
+   "definitionEn": "the place something comes from."
+  },
+  "freedom": {
+   "word": "freedom",
+   "pos": "n.",
+   "ipa": "/ˈfɹidəm/",
+   "meaningZh": "自由",
+   "definitionEn": "the ability to act without restriction."
+  },
+  "kind": {
+   "word": "kind",
+   "pos": "n.",
+   "ipa": "/kaɪnd/",
+   "meaningZh": "种类",
+   "definitionEn": "It is a type of person or thing."
+  },
+  "prison": {
+   "word": "prison",
+   "pos": "n.",
+   "ipa": "/ˈprɪzən/",
+   "meaningZh": "牢笼；监狱",
+   "definitionEn": "a place where criminals are kept."
+  },
+  "author": {
+   "word": "author",
+   "pos": "n.",
+   "ipa": "/ˈɔθər/",
+   "meaningZh": "作者",
+   "definitionEn": "a person who writes a book."
+  },
+  "suggests": {
+   "word": "suggests",
+   "pos": "v.",
+   "ipa": "/səˈdʒɛsts/",
+   "meaningZh": "表明；建议",
+   "definitionEn": "third person singular of suggest."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "view": {
+   "word": "view",
+   "pos": "n.",
+   "ipa": "/vju/",
+   "meaningZh": "看法；观点",
+   "definitionEn": "an opinion or way of thinking."
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "measured": {
+   "word": "measured",
+   "pos": "v.",
+   "ipa": "/ˈmɛʒərd/",
+   "meaningZh": "衡量",
+   "definitionEn": "judged by a standard."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "gains": {
+   "word": "gains",
+   "pos": "n.",
+   "ipa": "/ɡeɪnz/",
+   "meaningZh": "收益；改善",
+   "definitionEn": "benefits or increases obtained."
+  },
+  "relationships": {
+   "word": "relationships",
+   "pos": "n.",
+   "ipa": "/ɹɪˈleɪʃənˌʃɪps/",
+   "meaningZh": "人际关系",
+   "definitionEn": "connections between people."
+  },
+  "survive": {
+   "word": "survive",
+   "pos": "v.",
+   "ipa": "/sərˈvaɪv/",
+   "meaningZh": "存活；生存",
+   "definitionEn": "to continue to live."
+  },
+  "journey": {
+   "word": "journey",
+   "pos": "n.",
+   "ipa": "/ˈdʒɝni/",
+   "meaningZh": "行程",
+   "definitionEn": "an act of traveling from one place to another."
+  },
+  "call": {
+   "word": "call",
+   "pos": "v.",
+   "ipa": "/kɔl/",
+   "meaningZh": "打电话",
+   "definitionEn": "to contact someone by telephone."
+  },
+  "then": {
+   "word": "then",
+   "pos": "adv.",
+   "ipa": "/ðɛn/",
+   "meaningZh": "随后",
+   "definitionEn": "after that."
+  },
+  "rebuild": {
+   "word": "rebuild",
+   "pos": "v.",
+   "ipa": "/ˌriˈbɪld/",
+   "meaningZh": "重建",
+   "definitionEn": "to build again."
+  },
+  "connection": {
+   "word": "connection",
+   "pos": "n.",
+   "ipa": "/kəˈnɛkʃən/",
+   "meaningZh": "联结；联系",
+   "definitionEn": "a link between people or things."
+  },
+  "require": {
+   "word": "require",
+   "pos": "v.",
+   "ipa": "/ɹɪˈkwaɪɚ/",
+   "meaningZh": "需要",
+   "definitionEn": "need something for a particular purpose."
+  },
+  "giving": {
+   "word": "giving",
+   "pos": "v.",
+   "ipa": "/ˈɡɪvɪŋ/",
+   "meaningZh": "给予",
+   "definitionEn": "It means providing something to someone."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "one's": {
+   "word": "one's",
+   "pos": "det.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "某人的；自己的",
+   "definitionEn": "belonging to a person."
+  },
+  "requires": {
+   "word": "requires",
+   "pos": "v.",
+   "ipa": "/rɪˈkwaɪərz/",
+   "meaningZh": "需要",
+   "definitionEn": "needs something."
+  },
+  "treating": {
+   "word": "treating",
+   "pos": "v.",
+   "ipa": "/ˈtritɪŋ/",
+   "meaningZh": "对待；看待",
+   "definitionEn": "behaving toward someone."
+  },
+  "goal": {
+   "word": "goal",
+   "pos": "n.",
+   "ipa": "/ɡoʊl/",
+   "meaningZh": "目标",
+   "definitionEn": "a result that someone aims to achieve."
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "worth": {
+   "word": "worth",
+   "pos": "adj.",
+   "ipa": "/wɝθ/",
+   "meaningZh": "值……的",
+   "definitionEn": "having a specified value."
+  },
+  "effort": {
+   "word": "effort",
+   "pos": "n.",
+   "ipa": "/ˈɛfərt/",
+   "meaningZh": "努力",
+   "definitionEn": "hard work."
+  },
+  "values": {
+   "word": "values",
+   "pos": "n.",
+   "ipa": "/ˈvæljuːz/",
+   "meaningZh": "价值观",
+   "definitionEn": "beliefs about what matters."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "concludes": {
+   "word": "concludes",
+   "pos": "v.",
+   "ipa": "/kənˈkludz/",
+   "meaningZh": "总结；得出结论",
+   "definitionEn": "finishes by saying something."
+  },
+  "healthier": {
+   "word": "healthier",
+   "pos": "adj.",
+   "ipa": "/ˈhɛlθiər/",
+   "meaningZh": "更健康的",
+   "definitionEn": "in better health."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "victory": {
+   "word": "victory",
+   "pos": "n.",
+   "ipa": "/ˈvɪktəri/",
+   "meaningZh": "胜利",
+   "definitionEn": "success in a contest or struggle."
+  },
+  "collectivism": {
+   "word": "collectivism",
+   "pos": "n.",
+   "ipa": "/kəˈlɛktɪˌvɪzəm/",
+   "meaningZh": "集体主义",
+   "definitionEn": "the idea that the group matters more than the individual."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "dismissed": {
+   "word": "dismissed",
+   "pos": "adj.",
+   "ipa": "/dɪˈsmɪst/",
+   "meaningZh": "被斥为；被摒弃的",
+   "definitionEn": "treated as unimportant."
+  },
+  "old-fashioned": {
+   "word": "old-fashioned",
+   "pos": "adj.",
+   "ipa": "/ˈoʊld ˈfæʃənd/",
+   "meaningZh": "过时的；老式的",
+   "definitionEn": "no longer modern."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "offer": {
+   "word": "offer",
+   "pos": "v.",
+   "ipa": "/ˈɔfər/",
+   "meaningZh": "提供",
+   "definitionEn": "It means to make something available."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "knowledge": {
+   "word": "knowledge",
+   "pos": "n.",
+   "ipa": "/ˈnɑlɪdʒ/",
+   "meaningZh": "知识",
+   "definitionEn": "information and understanding."
+  },
+  "succeeds": {
+   "word": "succeeds",
+   "pos": "v.",
+   "ipa": "/səkˈsidz/",
+   "meaningZh": "成功",
+   "definitionEn": "reaches a goal."
+  },
+  "truly": {
+   "word": "truly",
+   "pos": "adv.",
+   "ipa": "/ˈtruli/",
+   "meaningZh": "真正地",
+   "definitionEn": "in a true way."
+  },
+  "hard@4.14": {
+   "word": "hard",
+   "pos": "adv.",
+   "ipa": "/hɑrd/",
+   "meaningZh": "努力地",
+   "definitionEn": "with great effort."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第二段，全力追逐个人成功的人常常会发生什么？",
+   "options": [
+    "他们会失去与曾经最重要朋友的联系，陷入孤独",
+    "他们的事业会立刻失败，一无所有",
+    "他们会搬回故乡，与家人团聚",
+    "他们会变得不再需要任何朋友"
+   ],
+   "answer": 0,
+   "explanation": "第二段指出，全力追逐成功的人多年后常常发现已与曾经最重要的朋友失去联系；每个小选择加在一起切断了纽带，对成功的追逐悄悄变成了对孤独的追逐，因此选 A。"
+  },
+  {
+   "prompt": "根据第三段，美国社会如何看待个人成就与依赖他人？",
+   "options": [
+    "个人成就被赞美为至高无上的善，依赖他人被视为软弱",
+    "个人成就被认为不重要，依赖他人才受推崇",
+    "社会对两者一视同仁，没有任何偏好",
+    "成功故事总是详细感谢帮助过主人公的每一个人"
+   ],
+   "answer": 0,
+   "explanation": "第三段明确写道，在美国，个人成就被赞美为至高无上的善，而依赖他人则被视为软弱；成功故事很少提到帮助过主人公的人，因此选 A。"
+  },
+  {
+   "prompt": "从文章末段可以推断出作者主张什么？",
+   "options": [
+    "人们应该放弃一切个人目标，全身心投入集体生活",
+    "应该把友谊本身当作值得投入时间和精力的目标，重建人与人之间的联结",
+    "集体主义已经过时，应该被彻底抛弃",
+    "衡量成功的唯一标准是个人获得了多少财富"
+   ],
+   "answer": 1,
+   "explanation": "末段呼吁重建联结：不要求放弃目标，而是把友谊本身当作目标；重视人与人纽带的社会比只重视个人胜利的社会更健康，因此选 B。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "founder",
+   "pos": "n.",
+   "meaningZh": "创始人",
+   "exampleEn": "The founder of the company started it in a small garage."
+  },
+  {
+   "word": "worship",
+   "pos": "n.",
+   "meaningZh": "崇拜；崇尚",
+   "exampleEn": "His worship of money cost him his friends."
+  },
+  {
+   "word": "pursuit",
+   "pos": "n.",
+   "meaningZh": "追求；追逐",
+   "exampleEn": "The pursuit of fame can make people unhappy."
+  },
+  {
+   "word": "loneliness",
+   "pos": "n.",
+   "meaningZh": "孤独",
+   "exampleEn": "Loneliness is common among people who live alone."
+  },
+  {
+   "word": "dependence",
+   "pos": "n.",
+   "meaningZh": "依赖",
+   "exampleEn": "Too much dependence on others can weaken confidence."
+  },
+  {
+   "word": "ambition",
+   "pos": "n.",
+   "meaningZh": "雄心；抱负",
+   "exampleEn": "Her ambition is to become a doctor one day."
+  },
+  {
+   "word": "extreme",
+   "pos": "adj.",
+   "meaningZh": "极端的",
+   "exampleEn": "Extreme heat can be dangerous for old people."
+  },
+  {
+   "word": "prison",
+   "pos": "n.",
+   "meaningZh": "牢笼；监狱",
+   "exampleEn": "He felt his office job was a kind of prison."
+  },
+  {
+   "word": "tie",
+   "pos": "n.",
+   "meaningZh": "纽带；联系",
+   "exampleEn": "Family ties kept them close across the years."
+  },
+  {
+   "word": "collectivism",
+   "pos": "n.",
+   "meaningZh": "集体主义",
+   "exampleEn": "Collectivism values the group above the individual."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2025年12月 Section C Passage 1 改编"
+ }
+}

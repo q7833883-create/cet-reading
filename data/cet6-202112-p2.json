@@ -1,0 +1,1599 @@
+{
+ "id": "cet6-202112-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-12",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "The Trick of Free-From Labels",
+ "topic": "健康",
+ "bodyEn": [
+  "Walk down any supermarket aisle and the labels shout at you: gluten-free, sugar-free, fat-free. The words are printed large, often in bright colors, and they carry a clear message: this food is healthy. Many shoppers believe it. A cookie that says sugar-free feels safer than a plain cookie, and a snack that says fat-free feels like a wise choice.",
+  "Food makers know this, and they use the label to sell. A sugar-free cookie may still be full of fat and salt. A fat-free snack may hide a great deal of sugar. The label is not lying: it tells the truth about one thing that is missing. But it says nothing about everything else inside the packet. By highlighting a single absence, the maker draws the shopper's eye away from the full picture.",
+  "The effect on shoppers is real. First, labels can create worry. People begin to fear ordinary foods, and they pay more for products that promise to leave something out. Second, trust suffers. When shoppers learn that a free-from snack is no healthier than the ordinary kind, they feel tricked, and they start to doubt every claim on the packet. Third, the noise hurts the people who truly need clear labels: someone with a real allergy must be able to trust that gluten-free really means gluten-free.",
+  "The trick works best on food for children. Breakfast cereals carry bright labels that say whole grain or added vitamins, while the small print shows that sugar is the second ingredient. Parents who want to feed their children well are the easiest to mislead, because they are in a hurry and they trust the large words on the box. A study of cereals in one American city found that the products with the loudest health claims were often the sweetest ones on the shelf.",
+  "The answer is not to ban such labels, but to read them properly. A wise shopper looks past the big claim on the front and reads the small print on the back: the list of ingredients, the sugar, the salt, and the fat. Regulators can help by checking that large claims do not mislead, and by forcing makers to put the full facts where shoppers can see them.",
+  "Labels should inform, not frighten and not mislead. A free-from label is useful when it tells the truth about the whole product, not just one missing part. Until makers and regulators meet that test, the best advice is simple: trust the small print more than the big promise."
+ ],
+ "translationZh": [
+  "走过超市的任何一条过道，标签都在向你喊话：无麸质、无糖、零脂肪。这些词印得很大，常常色彩鲜艳，传递着一个明确的信息：这种食品很健康。许多购物者都相信了。一块标着无糖的饼干感觉比普通饼干更安全，一份标着零脂肪的零食感觉像是明智的选择。",
+  "食品厂商知道这一点，并利用标签来推销。一块无糖饼干可能仍然含有大量脂肪和盐，一份零脂肪零食可能藏着许多糖。标签并没有撒谎：它如实说明了一种缺失的成分。但它对包装里的其他一切只字不提。通过突出单一的缺失成分，厂商把购物者的注意力从全貌上引开了。",
+  "这种做法对购物者的影响是真实的。首先，标签会制造焦虑。人们开始害怕普通食品，并为承诺去掉某种成分的产品支付更高的价格。其次，信任受损。当购物者发现无添加零食并不比普通零食更健康时，他们觉得自己被骗了，开始怀疑包装上的每一项宣称。第三，这种喧闹伤害了真正需要清晰标签的人：一个有真正过敏症的人必须能够相信，无麸质确实意味着无麸质。",
+  "这种手法在儿童食品上最管用。早餐麦片打着醒目的标签，写着全谷物或添加维生素，而小字却显示糖是第二种配料。想让孩子吃得好的父母最容易被误导，因为他们赶时间，又相信盒子上的大字。一项针对美国某城市麦片的研究发现，健康宣称喊得最响的产品往往是货架上最甜的那些。",
+  "答案不是禁止这类标签，而是正确地阅读它们。明智的购物者会越过正面的大字宣称，去读背面的小字：配料表、糖、盐和脂肪。监管者可以通过核查大型宣称是否误导消费者来提供帮助，并强制厂商把全部事实放在购物者看得见的地方。",
+  "标签应当提供信息，而不是吓唬人或误导人。当无添加标签如实说明整个产品，而不仅仅是缺失的某一种成分时，它才是有用的。在厂商和监管者达到这一标准之前，最好的建议很简单：相信小字，而不是大承诺。"
+ ],
+ "glossary": {
+  "walk": {
+   "word": "walk",
+   "pos": "v.",
+   "ipa": "/wɔk/",
+   "meaningZh": "步行",
+   "definitionEn": "move on foot at a regular pace."
+  },
+  "down": {
+   "word": "down",
+   "pos": "adv.",
+   "ipa": "/daʊn/",
+   "meaningZh": "向下；慢下来",
+   "definitionEn": "to a lower speed or level."
+  },
+  "any": {
+   "word": "any",
+   "pos": "det.",
+   "ipa": "/ˈɛni/",
+   "meaningZh": "任何；一些",
+   "definitionEn": "some, no matter which one."
+  },
+  "supermarket": {
+   "word": "supermarket",
+   "pos": "n.",
+   "ipa": "/ˈsupərˌmɑrkət/",
+   "meaningZh": "超市",
+   "definitionEn": "a large shop selling food."
+  },
+  "aisle": {
+   "definitionEn": "It is a passage between shelves in a shop.",
+   "ipa": "/aɪl/",
+   "meaningZh": "过道",
+   "pos": "n.",
+   "word": "aisle"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "labels": {
+   "word": "labels",
+   "pos": "n.",
+   "ipa": "/ˈleɪbəlz/",
+   "meaningZh": "标签",
+   "definitionEn": "pieces of paper giving information about a product."
+  },
+  "shout": {
+   "definitionEn": "It means to speak very loudly.",
+   "ipa": "/ʃaʊt/",
+   "meaningZh": "大声喊",
+   "pos": "v.",
+   "word": "shout"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "you": {
+   "word": "you",
+   "pos": "pron.",
+   "ipa": "/ju/",
+   "meaningZh": "你；你们",
+   "definitionEn": "the person spoken to."
+  },
+  "gluten-free": {
+   "definitionEn": "It describes food with no gluten.",
+   "ipa": "/ˈɡlutənˌfri/",
+   "meaningZh": "无麸质的",
+   "pos": "adj.",
+   "word": "gluten-free"
+  },
+  "sugar-free": {
+   "definitionEn": "It describes food with no sugar.",
+   "ipa": "/ˈʃʊɡərˌfri/",
+   "meaningZh": "无糖的",
+   "pos": "adj.",
+   "word": "sugar-free"
+  },
+  "fat-free": {
+   "definitionEn": "It describes food with no fat.",
+   "ipa": "/ˈfætˌfri/",
+   "meaningZh": "零脂肪的",
+   "pos": "adj.",
+   "word": "fat-free"
+  },
+  "words": {
+   "word": "words",
+   "pos": "n.",
+   "ipa": "/wɜrdz/",
+   "meaningZh": "话语；言辞",
+   "definitionEn": "plural of word."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "printed": {
+   "word": "printed",
+   "pos": "adj.",
+   "ipa": "/ˈprɪntəd/",
+   "meaningZh": "印刷的",
+   "definitionEn": "produced by printing."
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "bright": {
+   "definitionEn": "It describes something giving out strong light.",
+   "ipa": "/braɪt/",
+   "meaningZh": "明亮的",
+   "pos": "adj.",
+   "word": "bright"
+  },
+  "colors": {
+   "definitionEn": "They are the shades of red, blue, and others.",
+   "ipa": "/ˈkʌlərz/",
+   "meaningZh": "颜色（复数）",
+   "pos": "n.",
+   "word": "colors"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "carry": {
+   "word": "carry",
+   "pos": "v.",
+   "ipa": "/ˈkæri/",
+   "meaningZh": "传递；携带",
+   "definitionEn": "to take something from one place to another."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "message": {
+   "word": "message",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒ/",
+   "meaningZh": "信息；主旨",
+   "definitionEn": "words sent to someone; the main idea."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "healthy": {
+   "definitionEn": "It describes something good for health.",
+   "ipa": "/ˈhɛlθi/",
+   "meaningZh": "健康的",
+   "pos": "adj.",
+   "word": "healthy"
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "shoppers": {
+   "word": "shoppers",
+   "pos": "n.",
+   "ipa": "/ˈʃɑpərz/",
+   "meaningZh": "购物者",
+   "definitionEn": "people who buy things in shops."
+  },
+  "believe": {
+   "definitionEn": "It means to accept that something is true.",
+   "ipa": "/bɪˈliv/",
+   "meaningZh": "相信",
+   "pos": "v.",
+   "word": "believe"
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "cookie": {
+   "definitionEn": "It is a small sweet cake.",
+   "ipa": "/ˈkʊki/",
+   "meaningZh": "饼干",
+   "pos": "n.",
+   "word": "cookie"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "says": {
+   "word": "says",
+   "pos": "v.",
+   "ipa": "/sɛz/",
+   "meaningZh": "说",
+   "definitionEn": "third person singular of say."
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "safer": {
+   "definitionEn": "It describes something less dangerous.",
+   "ipa": "/ˈseɪfər/",
+   "meaningZh": "更安全的",
+   "pos": "adj.",
+   "word": "safer"
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "plain": {
+   "definitionEn": "It describes something simple and clear.",
+   "ipa": "/pleɪn/",
+   "meaningZh": "实实在在的；简单的",
+   "pos": "adj.",
+   "word": "plain"
+  },
+  "snack": {
+   "definitionEn": "It is a small amount of food eaten between meals.",
+   "ipa": "/snæk/",
+   "meaningZh": "零食",
+   "pos": "n.",
+   "word": "snack"
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "wise": {
+   "definitionEn": "It describes someone who makes good choices.",
+   "ipa": "/waɪz/",
+   "meaningZh": "明智的",
+   "pos": "adj.",
+   "word": "wise"
+  },
+  "choice": {
+   "word": "choice",
+   "pos": "n.",
+   "ipa": "/tʃɔɪs/",
+   "meaningZh": "选择",
+   "definitionEn": "the act of choosing between things."
+  },
+  "makers": {
+   "definitionEn": "They are companies that make products.",
+   "ipa": "/ˈmeɪkərz/",
+   "meaningZh": "制造商（复数）",
+   "pos": "n.",
+   "word": "makers"
+  },
+  "know": {
+   "word": "know",
+   "pos": "v.",
+   "ipa": "/noʊ/",
+   "meaningZh": "知道",
+   "definitionEn": "to have information about something."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "label": {
+   "word": "label",
+   "pos": "n.",
+   "ipa": "/ˈleɪbəl/",
+   "meaningZh": "展签",
+   "definitionEn": "a sign that gives information about an exhibit."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "sell": {
+   "definitionEn": "It means to give something for money.",
+   "ipa": "/sɛl/",
+   "meaningZh": "出售；推销",
+   "pos": "v.",
+   "word": "sell"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "full": {
+   "word": "full",
+   "pos": "adj.",
+   "ipa": "/fʊl/",
+   "meaningZh": "满的；充满的",
+   "definitionEn": "holding as much as possible."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "fat": {
+   "word": "fat",
+   "pos": "n.",
+   "ipa": "/fæt/",
+   "meaningZh": "脂肪",
+   "definitionEn": "a substance in food and in the body."
+  },
+  "salt": {
+   "definitionEn": "It is a white substance used to flavour food.",
+   "ipa": "/sɔlt/",
+   "meaningZh": "盐",
+   "pos": "n.",
+   "word": "salt"
+  },
+  "hide": {
+   "word": "hide",
+   "pos": "v.",
+   "ipa": "/haɪd/",
+   "meaningZh": "掩盖",
+   "definitionEn": "to keep something from being noticed."
+  },
+  "great": {
+   "word": "great",
+   "pos": "adj.",
+   "ipa": "/ɡreɪt/",
+   "meaningZh": "伟大的；巨大的",
+   "definitionEn": "very large or important."
+  },
+  "deal": {
+   "definitionEn": "It is a great amount of something.",
+   "ipa": "/dil/",
+   "meaningZh": "许多；大量",
+   "pos": "n.",
+   "word": "deal"
+  },
+  "sugar": {
+   "definitionEn": "It is a sweet substance used in food.",
+   "ipa": "/ˈʃʊɡər/",
+   "meaningZh": "糖",
+   "pos": "n.",
+   "word": "sugar"
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "lying": {
+   "definitionEn": "It means saying something untrue.",
+   "ipa": "/ˈlaɪɪŋ/",
+   "meaningZh": "撒谎",
+   "pos": "v.",
+   "word": "lying"
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "truth": {
+   "word": "truth",
+   "pos": "n.",
+   "ipa": "/truθ/",
+   "meaningZh": "真相；事实",
+   "definitionEn": "what is true."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "thing": {
+   "definitionEn": "It is an object or idea.",
+   "ipa": "/θɪŋ/",
+   "meaningZh": "东西；事情",
+   "pos": "n.",
+   "word": "thing"
+  },
+  "missing": {
+   "word": "missing",
+   "pos": "adj.",
+   "ipa": "/ˈmɪsɪŋ/",
+   "meaningZh": "缺失的",
+   "definitionEn": "absent from where it should appear."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "everything": {
+   "word": "everything",
+   "pos": "pron.",
+   "ipa": "/ˈɛvriθɪŋ/",
+   "meaningZh": "所有东西",
+   "definitionEn": "It means all the things in a given situation."
+  },
+  "else": {
+   "word": "else",
+   "pos": "adv.",
+   "ipa": "/ɛls/",
+   "meaningZh": "其他",
+   "definitionEn": "in addition to what is already mentioned."
+  },
+  "inside": {
+   "word": "inside",
+   "pos": "prep.",
+   "ipa": "/ɪnˈsaɪd/",
+   "meaningZh": "在……里面",
+   "definitionEn": "within something."
+  },
+  "packet": {
+   "definitionEn": "It is a small container for food.",
+   "ipa": "/ˈpækɪt/",
+   "meaningZh": "小包装",
+   "pos": "n.",
+   "word": "packet"
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "highlighting": {
+   "definitionEn": "It means giving special attention to something.",
+   "ipa": "/ˈhaɪˌlaɪtɪŋ/",
+   "meaningZh": "突出；强调",
+   "pos": "v.",
+   "word": "highlighting"
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "absence": {
+   "definitionEn": "It is the state of something not being there.",
+   "ipa": "/ˈæbsəns/",
+   "meaningZh": "缺失；不存在",
+   "pos": "n.",
+   "word": "absence"
+  },
+  "maker": {
+   "definitionEn": "It is a company that makes a product.",
+   "ipa": "/ˈmeɪkər/",
+   "meaningZh": "制造商",
+   "pos": "n.",
+   "word": "maker"
+  },
+  "draws": {
+   "definitionEn": "It is the third-person singular of draw.",
+   "ipa": "/drɔz/",
+   "meaningZh": "吸引（draw 的第三人称单数）",
+   "pos": "v.",
+   "word": "draws"
+  },
+  "shopper's": {
+   "definitionEn": "It shows that something belongs to a shopper.",
+   "ipa": "/ˈʃɑpərz/",
+   "meaningZh": "购物者的（所有格）",
+   "pos": "n.",
+   "word": "shopper's"
+  },
+  "eye": {
+   "definitionEn": "It is the part of the body used for seeing.",
+   "ipa": "/aɪ/",
+   "meaningZh": "眼睛；注意力",
+   "pos": "n.",
+   "word": "eye"
+  },
+  "away": {
+   "word": "away",
+   "pos": "adv.",
+   "ipa": "/əˈweɪ/",
+   "meaningZh": "离开，到外地",
+   "definitionEn": "to a different place."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "picture": {
+   "word": "picture",
+   "pos": "n.",
+   "ipa": "/ˈpɪktʃɚ/",
+   "meaningZh": "整体情况",
+   "definitionEn": "the general state of affairs."
+  },
+  "effect": {
+   "definitionEn": "It is a result of an action.",
+   "ipa": "/ɪˈfɛkt/",
+   "meaningZh": "影响；效果",
+   "pos": "n.",
+   "word": "effect"
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "create": {
+   "definitionEn": "It means to bring something into being.",
+   "ipa": "/kriˈeɪt/",
+   "meaningZh": "造成；创造",
+   "pos": "v.",
+   "word": "create"
+  },
+  "worry": {
+   "word": "worry",
+   "pos": "v.",
+   "ipa": "/ˈwɜri/",
+   "meaningZh": "担忧",
+   "definitionEn": "to feel troubled."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "begin": {
+   "definitionEn": "It means to start doing something.",
+   "ipa": "/bɪˈɡɪn/",
+   "meaningZh": "开始",
+   "pos": "v.",
+   "word": "begin"
+  },
+  "fear": {
+   "definitionEn": "It means to be afraid of something.",
+   "ipa": "/fɪr/",
+   "meaningZh": "害怕",
+   "pos": "v.",
+   "word": "fear"
+  },
+  "ordinary": {
+   "word": "ordinary",
+   "pos": "adj.",
+   "ipa": "/ˈɔrdəˌnɛri/",
+   "meaningZh": "普通的",
+   "definitionEn": "It describes something common rather than special."
+  },
+  "foods": {
+   "definitionEn": "They are things that people eat.",
+   "ipa": "/fudz/",
+   "meaningZh": "食物（复数）",
+   "pos": "n.",
+   "word": "foods"
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "products": {
+   "word": "products",
+   "pos": "n.",
+   "ipa": "/ˈprɑdəkts/",
+   "meaningZh": "产品",
+   "definitionEn": "things made or sold."
+  },
+  "promise": {
+   "word": "promise",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪs/",
+   "meaningZh": "承诺；保证",
+   "definitionEn": "to say something will happen."
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "something": {
+   "word": "something",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "meaningZh": "某些话，某事",
+   "definitionEn": "a thing of an unspecified kind."
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "trust": {
+   "word": "trust",
+   "pos": "n.",
+   "ipa": "/trʌst/",
+   "meaningZh": "信任",
+   "definitionEn": "belief that someone is honest."
+  },
+  "suffers": {
+   "definitionEn": "It is the third-person singular of suffer.",
+   "ipa": "/ˈsʌfərz/",
+   "meaningZh": "受损（suffer 的第三人称单数）",
+   "pos": "v.",
+   "word": "suffers"
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "free-from": {
+   "definitionEn": "It describes food without a certain ingredient.",
+   "ipa": "/ˈfriˌfrʌm/",
+   "meaningZh": "无添加的",
+   "pos": "adj.",
+   "word": "free-from"
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "healthier": {
+   "word": "healthier",
+   "pos": "adj.",
+   "ipa": "/ˈhɛlθiər/",
+   "meaningZh": "更健康的",
+   "definitionEn": "in better health."
+  },
+  "kind": {
+   "word": "kind",
+   "pos": "n.",
+   "ipa": "/kaɪnd/",
+   "meaningZh": "种类",
+   "definitionEn": "It is a type of person or thing."
+  },
+  "feel": {
+   "word": "feel",
+   "pos": "v.",
+   "ipa": "/fil/",
+   "meaningZh": "觉得；感到",
+   "definitionEn": "to think or sense something."
+  },
+  "tricked": {
+   "definitionEn": "It is the past form of trick.",
+   "ipa": "/trɪkt/",
+   "meaningZh": "被欺骗（trick 的过去式）",
+   "pos": "v.",
+   "word": "tricked"
+  },
+  "start": {
+   "word": "start",
+   "pos": "n.",
+   "ipa": "/stɑɹt/",
+   "meaningZh": "开始",
+   "definitionEn": "the beginning of something."
+  },
+  "doubt": {
+   "definitionEn": "It means to feel unsure about something.",
+   "ipa": "/daʊt/",
+   "meaningZh": "怀疑",
+   "pos": "v.",
+   "word": "doubt"
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "claim": {
+   "definitionEn": "It is a statement that something is true.",
+   "ipa": "/kleɪm/",
+   "meaningZh": "主张；断言",
+   "pos": "n.",
+   "word": "claim"
+  },
+  "third": {
+   "definitionEn": "It is the number after second.",
+   "ipa": "/θɝd/",
+   "meaningZh": "第三",
+   "pos": "adj.",
+   "word": "third"
+  },
+  "noise": {
+   "definitionEn": "It is a loud or unpleasant sound.",
+   "ipa": "/nɔɪz/",
+   "meaningZh": "喧闹；噪音",
+   "pos": "n.",
+   "word": "noise"
+  },
+  "hurts": {
+   "word": "hurts",
+   "pos": "v.",
+   "ipa": "/hɜrts/",
+   "meaningZh": "疼痛；使疼痛",
+   "definitionEn": "causes pain."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "truly": {
+   "word": "truly",
+   "pos": "adv.",
+   "ipa": "/ˈtruli/",
+   "meaningZh": "真正地",
+   "definitionEn": "in a true way."
+  },
+  "need": {
+   "word": "need",
+   "pos": "v.",
+   "ipa": "/nid/",
+   "meaningZh": "需要",
+   "definitionEn": "It means to require something."
+  },
+  "someone": {
+   "word": "someone",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmˌwʌn/",
+   "meaningZh": "某人",
+   "definitionEn": "an unspecified person."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "allergy": {
+   "definitionEn": "It is a bad reaction to a food or substance.",
+   "ipa": "/ˈælərdʒi/",
+   "meaningZh": "过敏症",
+   "pos": "n.",
+   "word": "allergy"
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "able": {
+   "word": "able",
+   "pos": "adj.",
+   "ipa": "/ˈeɪbəl/",
+   "meaningZh": "能够的；有能力的",
+   "definitionEn": "having the power or skill to do something."
+  },
+  "really": {
+   "definitionEn": "It means in fact.",
+   "ipa": "/ˈriəli/",
+   "meaningZh": "真正地；实际上",
+   "pos": "adv.",
+   "word": "really"
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "trick": {
+   "definitionEn": "It is an act meant to fool someone.",
+   "ipa": "/trɪk/",
+   "meaningZh": "欺骗；诡计",
+   "pos": "n.",
+   "word": "trick"
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "children": {
+   "word": "children",
+   "pos": "n.",
+   "ipa": "/ˈtʃɪldrən/",
+   "meaningZh": "子女",
+   "definitionEn": "sons and daughters."
+  },
+  "breakfast": {
+   "word": "breakfast",
+   "pos": "n.",
+   "ipa": "/ˈbrɛkfəst/",
+   "meaningZh": "早餐",
+   "definitionEn": "the first meal of the day."
+  },
+  "cereals": {
+   "definitionEn": "They are breakfast foods made from grain.",
+   "ipa": "/ˈsɪriəlz/",
+   "meaningZh": "麦片；谷物食品（复数）",
+   "pos": "n.",
+   "word": "cereals"
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "whole": {
+   "definitionEn": "It describes something complete.",
+   "ipa": "/hoʊl/",
+   "meaningZh": "整个的",
+   "pos": "adj.",
+   "word": "whole"
+  },
+  "grain": {
+   "definitionEn": "It is the seed of a food plant.",
+   "ipa": "/ɡreɪn/",
+   "meaningZh": "谷物",
+   "pos": "n.",
+   "word": "grain"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "added": {
+   "word": "added",
+   "pos": "v.",
+   "ipa": "/ˈædɪd/",
+   "meaningZh": "增设；添加",
+   "definitionEn": "It means included something extra."
+  },
+  "vitamins": {
+   "word": "vitamins",
+   "pos": "n.",
+   "ipa": "/ˈvaɪtəmɪnz/",
+   "meaningZh": "维生素",
+   "definitionEn": "plural of vitamin."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "print": {
+   "definitionEn": "It is the small writing on a packet.",
+   "ipa": "/prɪnt/",
+   "meaningZh": "印刷字",
+   "pos": "n.",
+   "word": "print"
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "ingredient": {
+   "definitionEn": "It is one of the things used to make food.",
+   "ipa": "/ɪnˈɡridiənt/",
+   "meaningZh": "配料；成分",
+   "pos": "n.",
+   "word": "ingredient"
+  },
+  "parents": {
+   "word": "parents",
+   "pos": "n.",
+   "ipa": "/ˈpɛrənts/",
+   "meaningZh": "父母",
+   "definitionEn": "a mother and a father."
+  },
+  "want": {
+   "definitionEn": "It means to wish for something.",
+   "ipa": "/wɑnt/",
+   "meaningZh": "想要",
+   "pos": "v.",
+   "word": "want"
+  },
+  "feed": {
+   "word": "feed",
+   "pos": "n.",
+   "ipa": "/fid/",
+   "meaningZh": "动态流",
+   "definitionEn": "a regularly updated list of online posts."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  },
+  "easiest": {
+   "definitionEn": "It describes something most simple to do.",
+   "ipa": "/ˈiziəst/",
+   "meaningZh": "最容易的",
+   "pos": "adj.",
+   "word": "easiest"
+  },
+  "mislead": {
+   "definitionEn": "It means to give a wrong idea.",
+   "ipa": "/mɪsˈlid/",
+   "meaningZh": "误导",
+   "pos": "v.",
+   "word": "mislead"
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "hurry": {
+   "definitionEn": "It is the state of needing to move fast.",
+   "ipa": "/ˈhɝi/",
+   "meaningZh": "匆忙",
+   "pos": "n.",
+   "word": "hurry"
+  },
+  "box": {
+   "definitionEn": "It is a container with a flat base and sides.",
+   "ipa": "/bɑks/",
+   "meaningZh": "盒子",
+   "pos": "n.",
+   "word": "box"
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "american": {
+   "word": "american",
+   "pos": "adj.",
+   "ipa": "/əˈmɛrɪkən/",
+   "meaningZh": "美国的",
+   "definitionEn": "relating to the United States."
+  },
+  "city": {
+   "word": "city",
+   "pos": "n.",
+   "ipa": "/ˈsɪti/",
+   "meaningZh": "市政府",
+   "definitionEn": "It refers to the local government of an urban area."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "loudest": {
+   "definitionEn": "It describes the strongest sound or claim.",
+   "ipa": "/ˈlaʊdɪst/",
+   "meaningZh": "最响亮的",
+   "pos": "adj.",
+   "word": "loudest"
+  },
+  "health": {
+   "word": "health",
+   "pos": "n.",
+   "ipa": "/hɛlθ/",
+   "meaningZh": "健康",
+   "definitionEn": "It is the condition of the body or mind."
+  },
+  "claims": {
+   "word": "claims",
+   "pos": "v.",
+   "ipa": "/kleɪmz/",
+   "meaningZh": "声称；自称",
+   "definitionEn": "says something is true."
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "sweetest": {
+   "definitionEn": "It describes the food with the most sugar.",
+   "ipa": "/ˈswitɪst/",
+   "meaningZh": "最甜的",
+   "pos": "adj.",
+   "word": "sweetest"
+  },
+  "ones": {
+   "word": "ones",
+   "pos": "n.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "那些",
+   "definitionEn": "people or things already mentioned."
+  },
+  "shelf": {
+   "definitionEn": "It is a board in a shop for goods.",
+   "ipa": "/ʃɛlf/",
+   "meaningZh": "货架",
+   "pos": "n.",
+   "word": "shelf"
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "ban": {
+   "word": "ban",
+   "pos": "n.",
+   "ipa": "/bæn/",
+   "meaningZh": "禁令",
+   "definitionEn": "It is an official rule against an activity."
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "read": {
+   "word": "read",
+   "pos": "v.",
+   "ipa": "/rid/",
+   "meaningZh": "识别；读取",
+   "definitionEn": "It means to detect and interpret markings or signals."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "properly": {
+   "definitionEn": "It means in the right way.",
+   "ipa": "/ˈprɑpərli/",
+   "meaningZh": "正确地",
+   "pos": "adv.",
+   "word": "properly"
+  },
+  "shopper": {
+   "definitionEn": "It is a person who buys things in a shop.",
+   "ipa": "/ˈʃɑpər/",
+   "meaningZh": "购物者",
+   "pos": "n.",
+   "word": "shopper"
+  },
+  "looks": {
+   "word": "looks",
+   "pos": "v.",
+   "ipa": "/lʊks/",
+   "meaningZh": "看起来",
+   "definitionEn": "third person singular of look."
+  },
+  "past": {
+   "word": "past",
+   "pos": "n.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去",
+   "definitionEn": "time before now."
+  },
+  "big": {
+   "definitionEn": "It describes something of large size.",
+   "ipa": "/bɪɡ/",
+   "meaningZh": "大的",
+   "pos": "adj.",
+   "word": "big"
+  },
+  "front": {
+   "definitionEn": "With in, it means before other people.",
+   "ipa": "/frʌnt/",
+   "meaningZh": "面前（in front of）",
+   "pos": "n.",
+   "word": "front"
+  },
+  "reads": {
+   "word": "reads",
+   "pos": "v.",
+   "ipa": "/ɹidz/",
+   "meaningZh": "解读；理解",
+   "definitionEn": "interprets the meaning of something."
+  },
+  "back": {
+   "word": "back",
+   "pos": "adv.",
+   "ipa": "/bæk/",
+   "meaningZh": "回来",
+   "definitionEn": "in the direction of an earlier place."
+  },
+  "list": {
+   "word": "list",
+   "pos": "v.",
+   "ipa": "/lɪst/",
+   "meaningZh": "列出",
+   "definitionEn": "It means to write things as separate entries."
+  },
+  "ingredients": {
+   "definitionEn": "They are the things used to make food.",
+   "ipa": "/ɪnˈɡridiənts/",
+   "meaningZh": "配料（复数）",
+   "pos": "n.",
+   "word": "ingredients"
+  },
+  "regulators": {
+   "definitionEn": "They are people who check rules are followed.",
+   "ipa": "/ˈrɛɡjəˌleɪtərz/",
+   "meaningZh": "监管者（复数）",
+   "pos": "n.",
+   "word": "regulators"
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "checking": {
+   "definitionEn": "It means looking at something to see if it is right.",
+   "ipa": "/ˈtʃɛkɪŋ/",
+   "meaningZh": "核查",
+   "pos": "v.",
+   "word": "checking"
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "forcing": {
+   "definitionEn": "It means making someone do something.",
+   "ipa": "/ˈfɔrsɪŋ/",
+   "meaningZh": "迫使",
+   "pos": "v.",
+   "word": "forcing"
+  },
+  "put": {
+   "word": "put",
+   "pos": "v.",
+   "ipa": "/pʊt/",
+   "meaningZh": "使处于",
+   "definitionEn": "cause someone or something to be in a situation."
+  },
+  "facts": {
+   "definitionEn": "They are things that are known to be true.",
+   "ipa": "/fækts/",
+   "meaningZh": "事实（复数）",
+   "pos": "n.",
+   "word": "facts"
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "inform": {
+   "definitionEn": "It means to give someone facts.",
+   "ipa": "/ɪnˈfɔrm/",
+   "meaningZh": "提供信息；告知",
+   "pos": "v.",
+   "word": "inform"
+  },
+  "frighten": {
+   "definitionEn": "It means to make someone afraid.",
+   "ipa": "/ˈfraɪtən/",
+   "meaningZh": "吓唬",
+   "pos": "v.",
+   "word": "frighten"
+  },
+  "useful": {
+   "word": "useful",
+   "pos": "adj.",
+   "ipa": "/ˈjusfəl/",
+   "meaningZh": "有用的",
+   "definitionEn": "It describes something that helps achieve a purpose."
+  },
+  "product": {
+   "definitionEn": "It is a thing made to be sold.",
+   "ipa": "/ˈprɑdəkt/",
+   "meaningZh": "产品",
+   "pos": "n.",
+   "word": "product"
+  },
+  "just": {
+   "word": "just",
+   "pos": "adv.",
+   "ipa": "/dʒʌst/",
+   "meaningZh": "紧接着；刚刚",
+   "definitionEn": "It indicates that only a short time separates two events."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "until": {
+   "word": "until",
+   "pos": "conj.",
+   "ipa": "/ənˈtɪl/",
+   "meaningZh": "直到",
+   "definitionEn": "It marks when a situation or action ends."
+  },
+  "meet": {
+   "word": "meet",
+   "pos": "v.",
+   "ipa": "/mit/",
+   "meaningZh": "见面",
+   "definitionEn": "come together in person."
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "advice": {
+   "word": "advice",
+   "pos": "n.",
+   "ipa": "/ədˈvaɪs/",
+   "meaningZh": "建议，经验",
+   "definitionEn": "guidance about what to do."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据文章，“无添加”标签是如何起到推销作用的？",
+   "options": [
+    "标签如实说明了产品的全部成分。",
+    "标签突出一种缺失成分，把注意力从产品全貌上引开。",
+    "标签让产品价格变得更便宜。",
+    "标签保证产品对所有人都是健康的。"
+   ],
+   "answer": 1,
+   "explanation": "第二段说标签“tells the truth about one thing that is missing”，但“draws the shopper’s eye away from the full picture”。"
+  },
+  {
+   "prompt": "文章认为，这类标签对消费者造成了哪些影响？",
+   "options": [
+    "只会让消费者花更少的钱。",
+    "制造焦虑、损害信任，还伤害了真正需要清晰标签的过敏者。",
+    "让消费者完全不再购买加工食品。",
+    "使所有食品都变得更健康。"
+   ],
+   "answer": 1,
+   "explanation": "第三段列出三点影响：create worry、trust suffers、伤害有真正过敏症的人。"
+  },
+  {
+   "prompt": "作者建议购物者应当怎么做？",
+   "options": [
+    "只买带有无添加标签的食品。",
+    "完全不看标签，凭感觉购买。",
+    "越过大字宣称，读背面的小字和配料表，相信小字而非大承诺。",
+    "要求厂商取消所有标签。"
+   ],
+   "answer": 2,
+   "explanation": "第四段建议“looks past the big claim on the front and reads the small print on the back”，末段总结“trust the small print more than the big promise”。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "label",
+   "pos": "n.",
+   "meaningZh": "标签",
+   "exampleEn": "Read the label before you buy the food."
+  },
+  {
+   "word": "highlighting",
+   "pos": "v.",
+   "meaningZh": "突出；强调",
+   "exampleEn": "Highlighting one fact can hide the rest."
+  },
+  {
+   "word": "absence",
+   "pos": "n.",
+   "meaningZh": "缺失；不存在",
+   "exampleEn": "His absence from class surprised us."
+  },
+  {
+   "word": "mislead",
+   "pos": "v.",
+   "meaningZh": "误导",
+   "exampleEn": "The ad may mislead buyers about the price."
+  },
+  {
+   "word": "trust",
+   "pos": "n.",
+   "meaningZh": "信任",
+   "exampleEn": "Trust between friends takes time to build."
+  },
+  {
+   "word": "allergy",
+   "pos": "n.",
+   "meaningZh": "过敏症",
+   "exampleEn": "She has an allergy to peanuts."
+  },
+  {
+   "word": "regulators",
+   "pos": "n.",
+   "meaningZh": "监管者（复数）",
+   "exampleEn": "Regulators check the safety of new drugs."
+  },
+  {
+   "word": "claim",
+   "pos": "n.",
+   "meaningZh": "宣称；声称",
+   "exampleEn": "The claim on the box is not true."
+  },
+  {
+   "word": "worry",
+   "pos": "n.",
+   "meaningZh": "焦虑；担忧",
+   "exampleEn": "Money is a constant worry for him."
+  },
+  {
+   "word": "inform",
+   "pos": "v.",
+   "meaningZh": "提供信息；告知",
+   "exampleEn": "This guide will inform you about the city."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2021年12月 Section C Passage 2 改编"
+ }
+}

@@ -1,0 +1,1574 @@
+{
+ "id": "cet4-202506-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Grit Beats Talent",
+ "topic": "教育",
+ "bodyEn": [
+  "When people ask what makes a person successful, the common answer is talent. Angela Duckworth, a professor at the University of Pennsylvania, gives a different answer in her book Grit. She argues that success grows less from inborn gifts than from grit, a mix of passion and perseverance. In her studies, the most talented students were not always the ones who finished first. The winners were often those who kept working long after others had stopped. Talent may open a door, but only steady effort walks through it.",
+  "Duckworth found that effort matters more than talent in two ways. First, effort turns talent into skill: a gifted musician still needs long hours of practice before the gift becomes real ability. Second, effort turns skill into achievement: a skilled writer still needs years of steady work before a book is done. Talent alone, she writes, is only a starting point, not a finish line. Without effort, it stays a promise that is never kept. With effort, even modest gifts can grow into strong results.",
+  "Grit also changes how people see failure. Many talented people fear mistakes, because each error feels like proof that their gift was false. Gritty people treat a setback as useful news about what to fix next. This view frees them from the need to be perfect. A student who fails a test can try a new method rather than drop her dream. A runner who loses a race can train harder rather than quit. Grit, in short, reopens doors that fear had closed.",
+  "The best news is that grit can grow. Duckworth advises readers to set one clear long term goal, break it into small daily steps, and find a purpose that is larger than praise or pay. A swimmer who trains at dawn does so for love of the water, not for medals alone. Small wins build faith, and faith keeps effort alive through hard weeks. Talent may be a gift of birth, but grit is a habit that anyone can build, one day at a time."
+ ],
+ "translationZh": [
+  "当人们问什么使一个人成功时，常见的答案是天赋。安吉拉·达克沃斯——宾夕法尼亚大学的一位教授——在她的《坚毅》一书中给出了不同的答案。她认为，成功较少来自天生的禀赋，更多来自坚毅，即激情与毅力的结合。在她的研究中，最有天赋的学生并不总是最先完成任务的人。获胜者往往是那些在别人停下之后仍坚持工作的人。天赋或许能打开一扇门，但只有持续的努力才能走进去。",
+  "达克沃斯发现，努力在两个方面比天赋更重要。第一，努力把天赋变成技能：一位有天赋的音乐家在禀赋成为真正的本领之前，仍需要长时间的练习。第二，努力把技能变成成就：一位熟练的作家在完成一本书之前，仍需要多年的持续工作。她写道，单有天赋只是一个起点，而不是终点。没有努力，天赋只是一个永远无法兑现的承诺。有了努力，即使是平平的禀赋也能成长为出色的成果。",
+  "坚毅还改变了人们看待失败的方式。许多有天赋的人害怕犯错，因为每个错误都像是证明其禀赋是假的证据。坚毅的人则把挫折看作关于下一步该修正什么的有用信息。这种看法使他们摆脱了对完美的执念。一名考试失利的学生可以尝试新的方法，而不是放弃梦想。一名输掉比赛的跑步者可以更加努力地训练，而不是退出。简言之，坚毅重新打开了恐惧关闭的门。",
+  "最好的消息是，坚毅可以培养。达克沃斯建议读者设定一个明确的长期目标，把它分解成每天的小步骤，并找到一个比赞扬或报酬更大的意义。一名黎明时训练的游泳运动员这样做是出于对水的热爱，而不仅仅是为了奖牌。小小的胜利建立信心，信心让努力在艰难的几周里保持活力。天赋可能是与生俱来的礼物，但坚毅是任何人都可以培养的习惯，一天一天地积累。"
+ ],
+ "glossary": {
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "makes": {
+   "word": "makes",
+   "pos": "v.",
+   "ipa": "/meɪks/",
+   "meaningZh": "使得",
+   "definitionEn": "causes something to have a particular quality."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "successful": {
+   "definitionEn": "It describes someone who reaches a good result.",
+   "ipa": "/səkˈsɛsfəl/",
+   "meaningZh": "成功的",
+   "pos": "adj.",
+   "word": "successful"
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "common": {
+   "word": "common",
+   "pos": "adj.",
+   "ipa": "/ˈkɑmən/",
+   "meaningZh": "常见的；普通的",
+   "definitionEn": "usual; found often."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "talent": {
+   "word": "talent",
+   "pos": "n.",
+   "ipa": "/ˈtælənt/",
+   "meaningZh": "人才；才能",
+   "definitionEn": "natural ability."
+  },
+  "angela": {
+   "definitionEn": "It is a female given name.",
+   "ipa": "/ˈændʒələ/",
+   "meaningZh": "安吉拉（人名）",
+   "pos": "n.",
+   "word": "Angela"
+  },
+  "duckworth": {
+   "definitionEn": "It is a family name.",
+   "ipa": "/ˈdʌkwɝθ/",
+   "meaningZh": "达克沃斯（姓氏）",
+   "pos": "n.",
+   "word": "Duckworth"
+  },
+  "professor": {
+   "definitionEn": "It is a teacher at a university.",
+   "ipa": "/prəˈfɛsər/",
+   "meaningZh": "教授",
+   "pos": "n.",
+   "word": "professor"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "university": {
+   "word": "university",
+   "pos": "n.",
+   "ipa": "/ˌjunəˈvɜrsəti/",
+   "meaningZh": "大学",
+   "definitionEn": "a place of higher education."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "pennsylvania": {
+   "definitionEn": "It is a state in the United States.",
+   "ipa": "/ˌpɛnsəlˈveɪniə/",
+   "meaningZh": "宾夕法尼亚（美国州名）",
+   "pos": "n.",
+   "word": "Pennsylvania"
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "book": {
+   "word": "book",
+   "pos": "v.",
+   "ipa": "/bʊk/",
+   "meaningZh": "预订",
+   "definitionEn": "to reserve a service in advance."
+  },
+  "grit": {
+   "definitionEn": "It is courage and steady effort over time.",
+   "ipa": "/ɡrɪt/",
+   "meaningZh": "坚毅",
+   "pos": "n.",
+   "word": "grit"
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "argues": {
+   "word": "argues",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjuz/",
+   "meaningZh": "认为；主张",
+   "definitionEn": "gives reasons for an idea."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "success": {
+   "word": "success",
+   "pos": "n.",
+   "ipa": "/səkˈsɛs/",
+   "meaningZh": "成功",
+   "definitionEn": "the achievement of a goal."
+  },
+  "grows": {
+   "definitionEn": "It is the third-person singular of grow.",
+   "ipa": "/ɡroʊz/",
+   "meaningZh": "变大；生长（grow 的第三人称单数）",
+   "pos": "v.",
+   "word": "grows"
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "inborn": {
+   "definitionEn": "It describes something present from birth.",
+   "ipa": "/ˈɪnbɔrn/",
+   "meaningZh": "天生的",
+   "pos": "adj.",
+   "word": "inborn"
+  },
+  "gifts": {
+   "definitionEn": "They are natural talents.",
+   "ipa": "/ɡɪfts/",
+   "meaningZh": "禀赋；天赋",
+   "pos": "n.",
+   "word": "gifts"
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "mix": {
+   "word": "mix",
+   "pos": "n.",
+   "ipa": "/mɪks/",
+   "meaningZh": "混合",
+   "definitionEn": "a combination of different things."
+  },
+  "passion": {
+   "definitionEn": "It is a strong feeling of love for something.",
+   "ipa": "/ˈpæʃən/",
+   "meaningZh": "激情",
+   "pos": "n.",
+   "word": "passion"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "perseverance": {
+   "definitionEn": "It is steady effort over a long time.",
+   "ipa": "/ˌpɝsəˈvɪrəns/",
+   "meaningZh": "毅力；坚持不懈",
+   "pos": "n.",
+   "word": "perseverance"
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "talented": {
+   "definitionEn": "It describes a person with natural ability.",
+   "ipa": "/ˈtæləntɪd/",
+   "meaningZh": "有天赋的",
+   "pos": "adj.",
+   "word": "talented"
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "always": {
+   "word": "always",
+   "pos": "adv.",
+   "ipa": "/ˈɔlweɪz/",
+   "meaningZh": "总是",
+   "definitionEn": "on every occasion."
+  },
+  "ones": {
+   "word": "ones",
+   "pos": "n.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "那些",
+   "definitionEn": "people or things already mentioned."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "finished": {
+   "definitionEn": "It is the past form of finish.",
+   "ipa": "/ˈfɪnɪʃt/",
+   "meaningZh": "完成（过去式）",
+   "pos": "v.",
+   "word": "finished"
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "winners": {
+   "definitionEn": "They are people who win.",
+   "ipa": "/ˈwɪnərz/",
+   "meaningZh": "获胜者",
+   "pos": "n.",
+   "word": "winners"
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "kept": {
+   "word": "kept",
+   "pos": "v.",
+   "ipa": "/kɛpt/",
+   "meaningZh": "持续记录",
+   "definitionEn": "regularly put information in a record."
+  },
+  "working": {
+   "word": "working",
+   "pos": "adj.",
+   "ipa": "/ˈwɝkɪŋ/",
+   "meaningZh": "仍正常运作的",
+   "definitionEn": "It describes something that continues to serve a practical purpose."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "stopped": {
+   "definitionEn": "It is the past form of stop.",
+   "ipa": "/stɑpt/",
+   "meaningZh": "停止（过去式）",
+   "pos": "v.",
+   "word": "stopped"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "door": {
+   "word": "door",
+   "pos": "n.",
+   "ipa": "/dɔr/",
+   "meaningZh": "门",
+   "definitionEn": "an entrance to a room or building."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "steady": {
+   "word": "steady",
+   "pos": "adj.",
+   "ipa": "/ˈstɛdi/",
+   "meaningZh": "稳定的；持续的",
+   "definitionEn": "not changing much."
+  },
+  "effort": {
+   "word": "effort",
+   "pos": "n.",
+   "ipa": "/ˈɛfərt/",
+   "meaningZh": "努力",
+   "definitionEn": "hard work."
+  },
+  "walks": {
+   "word": "walks",
+   "pos": "v.",
+   "ipa": "/wɔks/",
+   "meaningZh": "步行",
+   "definitionEn": "goes on foot."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "matters": {
+   "word": "matters",
+   "pos": "v.",
+   "ipa": "/ˈmætərz/",
+   "meaningZh": "重要；有关系",
+   "definitionEn": "It means is important."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "ways": {
+   "word": "ways",
+   "pos": "n.",
+   "ipa": "/weɪz/",
+   "meaningZh": "方式；方法",
+   "definitionEn": "methods of doing something."
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "skill": {
+   "definitionEn": "It is an ability learned through practice.",
+   "ipa": "/skɪl/",
+   "meaningZh": "技能",
+   "pos": "n.",
+   "word": "skill"
+  },
+  "gifted": {
+   "definitionEn": "It describes a person with natural talent.",
+   "ipa": "/ˈɡɪftɪd/",
+   "meaningZh": "有天赋的",
+   "pos": "adj.",
+   "word": "gifted"
+  },
+  "musician": {
+   "definitionEn": "It is a person who plays or writes music.",
+   "ipa": "/mjuˈzɪʃən/",
+   "meaningZh": "音乐家",
+   "pos": "n.",
+   "word": "musician"
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "hours": {
+   "word": "hours",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚz/",
+   "meaningZh": "小时",
+   "definitionEn": "periods of sixty minutes."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "gift": {
+   "definitionEn": "It is something given to someone.",
+   "ipa": "/ɡɪft/",
+   "meaningZh": "礼物",
+   "pos": "n.",
+   "word": "gift"
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "ability": {
+   "word": "ability",
+   "pos": "n.",
+   "ipa": "/əˈbɪləti/",
+   "meaningZh": "能力",
+   "definitionEn": "the capacity to do something."
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "achievement": {
+   "word": "achievement",
+   "pos": "n.",
+   "ipa": "/əˈtʃivmənt/",
+   "meaningZh": "成就",
+   "definitionEn": "something done successfully."
+  },
+  "skilled": {
+   "definitionEn": "It describes a person with good training.",
+   "ipa": "/skɪld/",
+   "meaningZh": "熟练的",
+   "pos": "adj.",
+   "word": "skilled"
+  },
+  "writer": {
+   "word": "writer",
+   "pos": "n.",
+   "ipa": "/ˈraɪtər/",
+   "meaningZh": "作者；作家",
+   "definitionEn": "a person who writes."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "done": {
+   "definitionEn": "It is the past participle of do.",
+   "ipa": "/dʌn/",
+   "meaningZh": "做过（do 的过去分词）",
+   "pos": "v.",
+   "word": "done"
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "writes": {
+   "definitionEn": "It is the form of write used with he, she, or it.",
+   "ipa": "/raɪts/",
+   "meaningZh": "写（第三人称单数）",
+   "pos": "v.",
+   "word": "writes"
+  },
+  "starting": {
+   "definitionEn": "It is the point where something begins.",
+   "ipa": "/ˈstɑrtɪŋ/",
+   "meaningZh": "起点",
+   "pos": "n.",
+   "word": "starting"
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "finish": {
+   "word": "finish",
+   "pos": "v.",
+   "ipa": "/ˈfɪnɪʃ/",
+   "meaningZh": "完成",
+   "definitionEn": "to bring something to an end."
+  },
+  "line": {
+   "word": "line",
+   "pos": "v.",
+   "ipa": "/laɪn/",
+   "meaningZh": "排队（line up）",
+   "definitionEn": "with up, means form a queue."
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "stays": {
+   "definitionEn": "It is the form of stay used with he, she, or it.",
+   "ipa": "/steɪz/",
+   "meaningZh": "停留（第三人称单数）",
+   "pos": "v.",
+   "word": "stays"
+  },
+  "promise": {
+   "word": "promise",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪs/",
+   "meaningZh": "承诺；保证",
+   "definitionEn": "to say something will happen."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "modest": {
+   "word": "modest",
+   "pos": "adj.",
+   "ipa": "/ˈmɑdəst/",
+   "meaningZh": "不大的；有限的",
+   "definitionEn": "relatively small in amount."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "grow": {
+   "word": "grow",
+   "pos": "v.",
+   "ipa": "/ɡroʊ/",
+   "meaningZh": "成长；变得",
+   "definitionEn": "to become larger or to develop."
+  },
+  "strong": {
+   "definitionEn": "It describes something powerful.",
+   "ipa": "/strɔŋ/",
+   "meaningZh": "有力的；强大的",
+   "pos": "adj.",
+   "word": "strong"
+  },
+  "results": {
+   "word": "results",
+   "pos": "n.",
+   "ipa": "/rɪˈzʌlts/",
+   "meaningZh": "结果",
+   "definitionEn": "They are what happens because of an action or test."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "changes": {
+   "definitionEn": "It is the form of change used with he, she, or it.",
+   "ipa": "/ˈtʃeɪndʒɪz/",
+   "meaningZh": "改变（第三人称单数）",
+   "pos": "v.",
+   "word": "changes"
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "failure": {
+   "word": "failure",
+   "pos": "n.",
+   "ipa": "/ˈfeɪljɚ/",
+   "meaningZh": "失败",
+   "definitionEn": "lack of success."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "fear": {
+   "definitionEn": "It is a feeling of worry about danger.",
+   "ipa": "/fɪr/",
+   "meaningZh": "害怕；恐惧",
+   "pos": "n.",
+   "word": "fear"
+  },
+  "mistakes": {
+   "word": "mistakes",
+   "pos": "n.",
+   "ipa": "/mɪˈsteɪks/",
+   "meaningZh": "错误",
+   "definitionEn": "instances of something being done incorrectly."
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "error": {
+   "definitionEn": "It is a mistake.",
+   "ipa": "/ˈɛrər/",
+   "meaningZh": "错误",
+   "pos": "n.",
+   "word": "error"
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "proof": {
+   "definitionEn": "It is facts that show something is true.",
+   "ipa": "/pruf/",
+   "meaningZh": "证据；证明",
+   "pos": "n.",
+   "word": "proof"
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "false": {
+   "definitionEn": "It describes something not true.",
+   "ipa": "/fɔls/",
+   "meaningZh": "假的；错误的",
+   "pos": "adj.",
+   "word": "false"
+  },
+  "gritty": {
+   "definitionEn": "It describes a person with steady courage.",
+   "ipa": "/ˈɡrɪti/",
+   "meaningZh": "坚毅的",
+   "pos": "adj.",
+   "word": "gritty"
+  },
+  "treat": {
+   "definitionEn": "It means to deal with something in a certain way.",
+   "ipa": "/trit/",
+   "meaningZh": "对待；看待",
+   "pos": "v.",
+   "word": "treat"
+  },
+  "setback": {
+   "definitionEn": "It is something that stops progress.",
+   "ipa": "/ˈsɛtbæk/",
+   "meaningZh": "挫折",
+   "pos": "n.",
+   "word": "setback"
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "useful": {
+   "word": "useful",
+   "pos": "adj.",
+   "ipa": "/ˈjusfəl/",
+   "meaningZh": "有用的",
+   "definitionEn": "It describes something that helps achieve a purpose."
+  },
+  "news": {
+   "word": "news",
+   "pos": "n.",
+   "ipa": "/nuz/",
+   "meaningZh": "消息",
+   "definitionEn": "information about recent events."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "fix": {
+   "word": "fix",
+   "pos": "v.",
+   "ipa": "/fɪks/",
+   "meaningZh": "解决；修理",
+   "definitionEn": "to repair or solve something."
+  },
+  "next": {
+   "word": "next",
+   "pos": "adj.",
+   "ipa": "/nɛkst/",
+   "meaningZh": "接下来的",
+   "definitionEn": "It describes what comes immediately after the time mentioned."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "view": {
+   "word": "view",
+   "pos": "n.",
+   "ipa": "/vju/",
+   "meaningZh": "看法；观点",
+   "definitionEn": "an opinion or way of thinking."
+  },
+  "frees": {
+   "definitionEn": "It is the form of free used with he, she, or it.",
+   "ipa": "/friz/",
+   "meaningZh": "使摆脱（第三人称单数）",
+   "pos": "v.",
+   "word": "frees"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "need": {
+   "word": "need",
+   "pos": "v.",
+   "ipa": "/nid/",
+   "meaningZh": "需要",
+   "definitionEn": "It means to require something."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "perfect": {
+   "definitionEn": "It describes something with no faults.",
+   "ipa": "/ˈpɝfɪkt/",
+   "meaningZh": "完美的",
+   "pos": "adj.",
+   "word": "perfect"
+  },
+  "student": {
+   "word": "student",
+   "pos": "n.",
+   "ipa": "/ˈstudənt/",
+   "meaningZh": "学生",
+   "definitionEn": "It is a person who studies at a school or other institution."
+  },
+  "fails": {
+   "definitionEn": "It is the form of fail used with he, she, or it.",
+   "ipa": "/feɪlz/",
+   "meaningZh": "失败（第三人称单数）",
+   "pos": "v.",
+   "word": "fails"
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "try": {
+   "word": "try",
+   "pos": "v.",
+   "ipa": "/traɪ/",
+   "meaningZh": "试验；尝试",
+   "definitionEn": "It means to test something to see how it works."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "method": {
+   "word": "method",
+   "pos": "n.",
+   "ipa": "/ˈmɛθəd/",
+   "meaningZh": "方法",
+   "definitionEn": "It is a particular way of doing something."
+  },
+  "rather": {
+   "word": "rather",
+   "pos": "adv.",
+   "ipa": "/ˈɹæðɚ/",
+   "meaningZh": "而不是（rather than）",
+   "definitionEn": "with than, introduces a rejected alternative."
+  },
+  "drop": {
+   "definitionEn": "It means to give up something.",
+   "ipa": "/drɑp/",
+   "meaningZh": "放弃",
+   "pos": "v.",
+   "word": "drop"
+  },
+  "dream": {
+   "word": "dream",
+   "pos": "n.",
+   "ipa": "/drim/",
+   "meaningZh": "梦想",
+   "definitionEn": "a hope for the future."
+  },
+  "runner": {
+   "definitionEn": "It is a person who runs.",
+   "ipa": "/ˈrʌnər/",
+   "meaningZh": "跑步者",
+   "pos": "n.",
+   "word": "runner"
+  },
+  "loses": {
+   "definitionEn": "It is the form of lose used with he, she, or it.",
+   "ipa": "/ˈluzɪz/",
+   "meaningZh": "失去（第三人称单数）",
+   "pos": "v.",
+   "word": "loses"
+  },
+  "race": {
+   "word": "race",
+   "pos": "n.",
+   "ipa": "/ɹeɪs/",
+   "meaningZh": "争先赶做某事",
+   "definitionEn": "an effort to do something as quickly as possible."
+  },
+  "train": {
+   "word": "train",
+   "pos": "v.",
+   "ipa": "/treɪn/",
+   "meaningZh": "培训",
+   "definitionEn": "to teach a skill."
+  },
+  "harder": {
+   "word": "harder",
+   "pos": "adj.",
+   "ipa": "/ˈhɑrdər/",
+   "meaningZh": "更难的",
+   "definitionEn": "It describes something that takes more effort."
+  },
+  "quit": {
+   "definitionEn": "It means to stop doing something.",
+   "ipa": "/kwɪt/",
+   "meaningZh": "退出；放弃",
+   "pos": "v.",
+   "word": "quit"
+  },
+  "short": {
+   "word": "short",
+   "pos": "adj.",
+   "ipa": "/ʃɔrt/",
+   "meaningZh": "简短的",
+   "definitionEn": "It describes something lasting little time."
+  },
+  "reopens": {
+   "definitionEn": "It is the form of reopen used with he, she, or it.",
+   "ipa": "/riˈoʊpənz/",
+   "meaningZh": "重新打开（第三人称单数）",
+   "pos": "v.",
+   "word": "reopens"
+  },
+  "doors": {
+   "word": "doors",
+   "pos": "n.",
+   "ipa": "/dɔɹz/",
+   "meaningZh": "大门（open its doors 指向公众开放）",
+   "definitionEn": "entrances to a building, here suggesting access for the public."
+  },
+  "closed": {
+   "definitionEn": "It describes something shut.",
+   "ipa": "/kloʊzd/",
+   "meaningZh": "关着的",
+   "pos": "adj.",
+   "word": "closed"
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "advises": {
+   "definitionEn": "It is the form of advise used with he, she, or it.",
+   "ipa": "/ædˈvaɪzɪz/",
+   "meaningZh": "建议（第三人称单数）",
+   "pos": "v.",
+   "word": "advises"
+  },
+  "readers": {
+   "word": "readers",
+   "pos": "n.",
+   "ipa": "/ˈɹidɚz/",
+   "meaningZh": "读者",
+   "definitionEn": "people who read written material."
+  },
+  "set": {
+   "word": "set",
+   "pos": "v.",
+   "ipa": "/sɛt/",
+   "meaningZh": "设定；制定",
+   "definitionEn": "to fix a level or rule."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "term": {
+   "word": "term",
+   "pos": "n.",
+   "ipa": "/tɜrm/",
+   "meaningZh": "时期；术语",
+   "definitionEn": "a period of time; a word with a special meaning."
+  },
+  "goal": {
+   "word": "goal",
+   "pos": "n.",
+   "ipa": "/ɡoʊl/",
+   "meaningZh": "目标",
+   "definitionEn": "a result that someone aims to achieve."
+  },
+  "break": {
+   "word": "break",
+   "pos": "n.",
+   "ipa": "/breɪk/",
+   "meaningZh": "休息",
+   "definitionEn": "It is a short pause in an activity."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "daily": {
+   "word": "daily",
+   "pos": "adj.",
+   "ipa": "/ˈdeɪli/",
+   "meaningZh": "日常的",
+   "definitionEn": "happening or experienced every day."
+  },
+  "steps": {
+   "definitionEn": "They are small actions in a plan.",
+   "ipa": "/stɛps/",
+   "meaningZh": "步骤",
+   "pos": "n.",
+   "word": "steps"
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "purpose": {
+   "word": "purpose",
+   "pos": "n.",
+   "ipa": "/ˈpɝpəs/",
+   "meaningZh": "用途；作用",
+   "definitionEn": "a reason or function for which something exists."
+  },
+  "larger": {
+   "definitionEn": "It describes something bigger than another.",
+   "ipa": "/ˈlɑrdʒər/",
+   "meaningZh": "更大的",
+   "pos": "adj.",
+   "word": "larger"
+  },
+  "praise": {
+   "definitionEn": "It is words that show approval.",
+   "ipa": "/preɪz/",
+   "meaningZh": "赞扬",
+   "pos": "n.",
+   "word": "praise"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "swimmer": {
+   "definitionEn": "It is a person who swims.",
+   "ipa": "/ˈswɪmər/",
+   "meaningZh": "游泳运动员",
+   "pos": "n.",
+   "word": "swimmer"
+  },
+  "trains": {
+   "word": "trains",
+   "pos": "v.",
+   "ipa": "/treɪnz/",
+   "meaningZh": "训练",
+   "definitionEn": "practices a skill."
+  },
+  "dawn": {
+   "word": "dawn",
+   "pos": "n.",
+   "ipa": "/dɔn/",
+   "meaningZh": "黎明",
+   "definitionEn": "the start of the day."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "love": {
+   "definitionEn": "It is a strong liking for something.",
+   "ipa": "/lʌv/",
+   "meaningZh": "喜爱",
+   "pos": "n.",
+   "word": "love"
+  },
+  "water": {
+   "word": "water",
+   "pos": "n.",
+   "ipa": "/ˈwɔtər/",
+   "meaningZh": "水；河水",
+   "definitionEn": "It is the liquid found in rivers and lakes."
+  },
+  "medals": {
+   "definitionEn": "They are metal prizes for success.",
+   "ipa": "/ˈmɛdəlz/",
+   "meaningZh": "奖牌",
+   "pos": "n.",
+   "word": "medals"
+  },
+  "wins": {
+   "word": "wins",
+   "pos": "v.",
+   "ipa": "/wɪnz/",
+   "meaningZh": "获胜",
+   "definitionEn": "third person singular of win."
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "faith": {
+   "definitionEn": "It is trust or confidence in someone or something.",
+   "ipa": "/feɪθ/",
+   "meaningZh": "信心；信念",
+   "pos": "n.",
+   "word": "faith"
+  },
+  "keeps": {
+   "word": "keeps",
+   "pos": "v.",
+   "ipa": "/kips/",
+   "meaningZh": "使保持",
+   "definitionEn": "causes something to continue in a state."
+  },
+  "alive": {
+   "definitionEn": "It describes something living or full of life.",
+   "ipa": "/əˈlaɪv/",
+   "meaningZh": "鲜活的；活着的",
+   "pos": "adj.",
+   "word": "alive"
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "weeks": {
+   "word": "weeks",
+   "pos": "n.",
+   "ipa": "/wiks/",
+   "meaningZh": "数周",
+   "definitionEn": "periods of seven days."
+  },
+  "birth": {
+   "definitionEn": "It is the act of being born.",
+   "ipa": "/bɝθ/",
+   "meaningZh": "出生",
+   "pos": "n.",
+   "word": "birth"
+  },
+  "habit": {
+   "definitionEn": "It is something done often and without thinking.",
+   "ipa": "/ˈhæbɪt/",
+   "meaningZh": "习惯",
+   "pos": "n.",
+   "word": "habit"
+  },
+  "anyone": {
+   "definitionEn": "It refers to any person.",
+   "ipa": "/ˈɛniwʌn/",
+   "meaningZh": "任何人",
+   "pos": "pron.",
+   "word": "anyone"
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "open@1.79": {
+   "word": "open",
+   "pos": "v.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "打开",
+   "definitionEn": "It means to move something so it is not closed."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "《坚毅》一书的核心观点是什么？",
+   "options": [
+    "成功关键在于天赋而非努力",
+    "成功关键不在天赋而在坚毅，即激情与毅力的结合",
+    "只有最有天赋的学生才能取得成功",
+    "努力对成功没有任何作用"
+   ],
+   "answer": 1,
+   "explanation": "第一段指出，达克沃斯认为成功较少来自天生的禀赋，更多来自坚毅，即激情与毅力的结合。"
+  },
+  {
+   "prompt": "根据达克沃斯的观点，努力在两个方面起什么作用？",
+   "options": [
+    "努力能代替天赋，让人不用练习",
+    "努力把天赋变成技能，再把技能变成成就",
+    "努力只能提高成绩，不能改变能力",
+    "努力只对音乐家和作家有效"
+   ],
+   "answer": 1,
+   "explanation": "第二段写道，第一，努力把天赋变成技能；第二，努力把技能变成成就。"
+  },
+  {
+   "prompt": "坚毅如何改变人们对失败的看法？",
+   "options": [
+    "坚毅的人从不失败",
+    "坚毅的人把挫折看作有用的信息，不再执着于完美",
+    "坚毅的人认为失败证明天赋是假的",
+    "坚毅的人失败后会立刻放弃梦想"
+   ],
+   "answer": 1,
+   "explanation": "第三段写道，坚毅的人把挫折看作关于下一步该修正什么的有用信息，这种看法使他们摆脱了对完美的执念。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "inborn",
+   "pos": "adj.",
+   "meaningZh": "天生的",
+   "exampleEn": "Her inborn love of music showed when she was three."
+  },
+  {
+   "word": "perseverance",
+   "pos": "n.",
+   "meaningZh": "毅力；坚持不懈",
+   "exampleEn": "His perseverance finally won him a place on the team."
+  },
+  {
+   "word": "steady",
+   "pos": "adj.",
+   "meaningZh": "持续的；稳定的",
+   "exampleEn": "Steady rain fell on the roof all night."
+  },
+  {
+   "word": "gifted",
+   "pos": "adj.",
+   "meaningZh": "有天赋的",
+   "exampleEn": "The gifted painter sold her first work at sixteen."
+  },
+  {
+   "word": "modest",
+   "pos": "adj.",
+   "meaningZh": "平平的；适度的",
+   "exampleEn": "He earns a modest income from his small shop."
+  },
+  {
+   "word": "setback",
+   "pos": "n.",
+   "meaningZh": "挫折",
+   "exampleEn": "The injury was a serious setback for the young player."
+  },
+  {
+   "word": "perfect",
+   "pos": "adj.",
+   "meaningZh": "完美的",
+   "exampleEn": "No plan is perfect, but we can still try."
+  },
+  {
+   "word": "faith",
+   "pos": "n.",
+   "meaningZh": "信心；信念",
+   "exampleEn": "The coach never lost faith in his team."
+  },
+  {
+   "word": "practice",
+   "pos": "n.",
+   "meaningZh": "练习；训练",
+   "exampleEn": "Daily practice made her play better."
+  },
+  {
+   "word": "grit",
+   "pos": "n.",
+   "meaningZh": "坚毅",
+   "exampleEn": "It takes grit to finish a marathon in the rain."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2025年6月 Section C Passage 2 改编"
+ }
+}

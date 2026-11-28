@@ -1,0 +1,1484 @@
+{
+ "id": "cet4-202106-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Learning by Making Things",
+ "topic": "教育",
+ "bodyEn": [
+  "When Maya Lin began teaching science at Riverdale Middle School, she saw a problem. Her students could repeat facts from their textbooks, but they froze when a task had no ready answer. They waited for clear instructions instead of testing ideas of their own. Lin believed that her classes needed more than lectures and worksheets. She wanted her students to learn by building things with their hands.",
+  "Lin cleared a corner of her classroom and filled it with wood, cardboard, string, and simple tools. Each week, she gave her students an open task, such as building a bridge from paper or designing a box that could keep an egg safe in a fall. There was no single correct answer. Students had to draw a plan, test it, watch it fail, and try again. A local technology company heard about the project and offered help. Its engineers visited the school, donated materials, and showed students how real products are tested and improved.",
+  "The change in the students surprised even Lin. Boys and girls who had been quiet in lectures began to argue about designs, share tools, and explain their choices to each other. When a model broke, they did not give up. They asked why it had failed and changed one part at a time. Lin noticed that the students were practicing skills that no textbook could teach directly: they learned to solve problems, to work in a team, and to keep going after failure. Their test scores did not fall. Their science grades rose slightly, and more students said they enjoyed the subject.",
+  "Lin now believes that hands-on play should be a regular part of school, not a reward for finishing other work. Making things gives students a safe way to practice the skills that modern work demands: creative thinking, careful testing, and teamwork. Schools do not need costly machines to start. A box of simple materials, a task, and time to try again are enough. When students are allowed to build, test, and fail, they learn far more than how to follow instructions. They learn how to think."
+ ],
+ "translationZh": [
+  "当林玛娅开始在河畔中学教科学时，她看到了一个问题。她的学生能复述课本上的事实，但遇到没有现成答案的任务时却不知所措。他们等着明确的指示，而不是去尝试自己的想法。林老师认为，她的课堂需要的不仅仅是讲授和练习题。她希望学生通过亲手制作东西来学习。",
+  "林老师清理出教室的一个角落，摆上木材、纸板、绳子和简单的工具。每周，她给学生布置一个开放式任务，比如用纸搭建一座桥，或者设计一个能让鸡蛋从高处落下而不破的盒子。没有唯一的正确答案。学生必须画出方案、进行测试、看着它失败、再试一次。当地一家科技公司听说了这个项目，主动提供帮助。公司的工程师来到学校，捐赠了材料，并向学生展示真实产品是如何被测试和改进的。",
+  "学生的变化甚至让林老师感到惊讶。那些在课堂上一直很安静的男生女生开始争论设计方案、分享工具、互相解释自己的选择。模型坏了，他们也不放弃。他们问为什么失败，然后一次只改一个部分。林老师注意到，学生们正在练习课本无法直接教会的技能：他们学会了解决问题、团队合作，以及失败后继续坚持。他们的考试成绩没有下降。他们的科学成绩略有上升，更多学生说他们喜欢这门课了。",
+  "林老师现在认为，动手玩耍应当成为学校的常规内容，而不是完成其他功课后的奖励。制作东西为学生提供了一种安全的方式，来练习现代工作所需要的技能：创造性思维、认真测试和团队合作。学校起步时不需要昂贵的机器。一箱简单的材料、一个任务和再试一次的时间就足够了。当学生被允许去搭建、测试和失败时，他们学到的远不止如何服从指示。他们学会了如何思考。"
+ ],
+ "glossary": {
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "maya": {
+   "definitionEn": "It is a person's name.",
+   "ipa": "/ˈmaɪə/",
+   "meaningZh": "玛娅（人名）",
+   "pos": "n.",
+   "word": "maya"
+  },
+  "lin": {
+   "definitionEn": "It is a family name.",
+   "ipa": "/lɪn/",
+   "meaningZh": "林（姓氏）",
+   "pos": "n.",
+   "word": "lin"
+  },
+  "began": {
+   "word": "began",
+   "pos": "v.",
+   "ipa": "/bɪˈɡæn/",
+   "meaningZh": "开始",
+   "definitionEn": "It means started doing something."
+  },
+  "teaching": {
+   "word": "teaching",
+   "pos": "n.",
+   "ipa": "/ˈtitʃɪŋ/",
+   "meaningZh": "教学",
+   "definitionEn": "the activity of helping people learn."
+  },
+  "science": {
+   "word": "science",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəns/",
+   "meaningZh": "科学",
+   "definitionEn": "It is the study of the natural world through evidence and testing."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "riverdale": {
+   "definitionEn": "It is the name of a place.",
+   "ipa": "/ˈrɪvərˌdeɪl/",
+   "meaningZh": "河畔（地名）",
+   "pos": "n.",
+   "word": "riverdale"
+  },
+  "middle": {
+   "definitionEn": "It describes the middle level of school.",
+   "ipa": "/ˈmɪdəl/",
+   "meaningZh": "中学的",
+   "pos": "adj.",
+   "word": "middle"
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "saw": {
+   "definitionEn": "It is the past form of see.",
+   "ipa": "/sɔ/",
+   "meaningZh": "看到（see 的过去式）",
+   "pos": "v.",
+   "word": "saw"
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "repeat": {
+   "definitionEn": "It means to say something again.",
+   "ipa": "/rɪˈpit/",
+   "meaningZh": "复述；重复",
+   "pos": "v.",
+   "word": "repeat"
+  },
+  "facts": {
+   "definitionEn": "They are things that are known to be true.",
+   "ipa": "/fækts/",
+   "meaningZh": "事实（复数）",
+   "pos": "n.",
+   "word": "facts"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "textbooks": {
+   "definitionEn": "They are books used in study.",
+   "ipa": "/ˈtɛkstˌbʊks/",
+   "meaningZh": "课本（复数）",
+   "pos": "n.",
+   "word": "textbooks"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "froze": {
+   "definitionEn": "It is the past form of freeze.",
+   "ipa": "/froʊz/",
+   "meaningZh": "僵住（freeze 的过去式）",
+   "pos": "v.",
+   "word": "froze"
+  },
+  "task": {
+   "word": "task",
+   "pos": "n.",
+   "ipa": "/tæsk/",
+   "meaningZh": "任务",
+   "definitionEn": "an activity given to someone to do."
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "ready": {
+   "word": "ready",
+   "pos": "adj.",
+   "ipa": "/ˈrɛdi/",
+   "meaningZh": "准备好的",
+   "definitionEn": "prepared."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "waited": {
+   "word": "waited",
+   "pos": "v.",
+   "ipa": "/ˈweɪtɪd/",
+   "meaningZh": "等待，晚些行动",
+   "definitionEn": "delayed an action until a later time."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "instructions": {
+   "definitionEn": "They tell someone how to do something.",
+   "ipa": "/ɪnˈstrʌkʃənz/",
+   "meaningZh": "指示；说明（复数）",
+   "pos": "n.",
+   "word": "instructions"
+  },
+  "instead": {
+   "word": "instead",
+   "pos": "adv.",
+   "ipa": "/ɪnˈstɛd/",
+   "meaningZh": "反而；却",
+   "definitionEn": "It introduces what happened in place of something else."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "testing": {
+   "definitionEn": "It is the act of checking how something works.",
+   "ipa": "/ˈtɛstɪŋ/",
+   "meaningZh": "测试",
+   "pos": "n.",
+   "word": "testing"
+  },
+  "ideas": {
+   "definitionEn": "They are thoughts or plans.",
+   "ipa": "/aɪˈdiəz/",
+   "meaningZh": "想法（复数）",
+   "pos": "n.",
+   "word": "ideas"
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "believed": {
+   "definitionEn": "It is the past form of believe.",
+   "ipa": "/bɪˈlivd/",
+   "meaningZh": "相信（believe 的过去式）",
+   "pos": "v.",
+   "word": "believed"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "classes": {
+   "word": "classes",
+   "pos": "n.",
+   "ipa": "/ˈklæsɪz/",
+   "meaningZh": "一节节课",
+   "definitionEn": "They are periods of instruction."
+  },
+  "needed": {
+   "word": "needed",
+   "pos": "adj.",
+   "ipa": "/ˈnidəd/",
+   "meaningZh": "需要的",
+   "definitionEn": "required."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "lectures": {
+   "definitionEn": "They are talks given to teach a subject.",
+   "ipa": "/ˈlɛktʃərz/",
+   "meaningZh": "讲授；讲课（复数）",
+   "pos": "n.",
+   "word": "lectures"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "worksheets": {
+   "definitionEn": "They are sheets with exercises.",
+   "ipa": "/ˈwɝkˌʃits/",
+   "meaningZh": "练习题纸（复数）",
+   "pos": "n.",
+   "word": "worksheets"
+  },
+  "wanted": {
+   "word": "wanted",
+   "pos": "v.",
+   "ipa": "/ˈwɑntɪd/",
+   "meaningZh": "想要",
+   "definitionEn": "wished for something to happen."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "building": {
+   "definitionEn": "It means making something by putting parts together.",
+   "ipa": "/ˈbɪldɪŋ/",
+   "meaningZh": "建造",
+   "pos": "v.",
+   "word": "building"
+  },
+  "things": {
+   "word": "things",
+   "pos": "n.",
+   "ipa": "/θɪŋz/",
+   "meaningZh": "事情；东西",
+   "definitionEn": "plural of thing."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "hands": {
+   "word": "hands",
+   "pos": "n.",
+   "ipa": "/hændz/",
+   "meaningZh": "手",
+   "definitionEn": "the parts at the ends of the arms used for holding things."
+  },
+  "cleared": {
+   "definitionEn": "It means made a space free of things.",
+   "ipa": "/klɪrd/",
+   "meaningZh": "清理出",
+   "pos": "v.",
+   "word": "cleared"
+  },
+  "corner": {
+   "definitionEn": "It is the place where two sides meet.",
+   "ipa": "/ˈkɔrnər/",
+   "meaningZh": "角落",
+   "pos": "n.",
+   "word": "corner"
+  },
+  "classroom": {
+   "definitionEn": "It is a room where students learn.",
+   "ipa": "/ˈklæsˌrum/",
+   "meaningZh": "教室",
+   "pos": "n.",
+   "word": "classroom"
+  },
+  "filled": {
+   "definitionEn": "It is the past form of fill.",
+   "ipa": "/fɪld/",
+   "meaningZh": "装满（fill 的过去式）",
+   "pos": "v.",
+   "word": "filled"
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "wood": {
+   "definitionEn": "It is the hard material of trees.",
+   "ipa": "/wʊd/",
+   "meaningZh": "木材",
+   "pos": "n.",
+   "word": "wood"
+  },
+  "cardboard": {
+   "definitionEn": "It is thick stiff paper used for boxes.",
+   "ipa": "/ˈkɑrdˌbɔrd/",
+   "meaningZh": "纸板",
+   "pos": "n.",
+   "word": "cardboard"
+  },
+  "string": {
+   "definitionEn": "It is a thin rope.",
+   "ipa": "/strɪŋ/",
+   "meaningZh": "绳子",
+   "pos": "n.",
+   "word": "string"
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "tools": {
+   "definitionEn": "They are objects used to make things.",
+   "ipa": "/tulz/",
+   "meaningZh": "工具（复数）",
+   "pos": "n.",
+   "word": "tools"
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "week": {
+   "word": "week",
+   "pos": "n.",
+   "ipa": "/wik/",
+   "meaningZh": "一周",
+   "definitionEn": "It is a period of seven days."
+  },
+  "gave": {
+   "word": "gave",
+   "pos": "v.",
+   "ipa": "/ɡeɪv/",
+   "meaningZh": "给了",
+   "definitionEn": "It means handed or provided something to someone."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "bridge": {
+   "word": "bridge",
+   "pos": "n.",
+   "ipa": "/brɪdʒ/",
+   "meaningZh": "桥",
+   "definitionEn": "It is a structure that carries people or vehicles across an obstacle."
+  },
+  "paper": {
+   "word": "paper",
+   "pos": "n.",
+   "ipa": "/ˈpeɪpər/",
+   "meaningZh": "纸",
+   "definitionEn": "It is thin material used for writing or making things."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "designing": {
+   "definitionEn": "It means planning how something will look or work.",
+   "ipa": "/dɪˈzaɪnɪŋ/",
+   "meaningZh": "设计",
+   "pos": "v.",
+   "word": "designing"
+  },
+  "box": {
+   "definitionEn": "It is a container with a flat base and sides.",
+   "ipa": "/bɑks/",
+   "meaningZh": "盒子",
+   "pos": "n.",
+   "word": "box"
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "egg": {
+   "definitionEn": "It is the round object laid by a bird.",
+   "ipa": "/ɛɡ/",
+   "meaningZh": "鸡蛋",
+   "pos": "n.",
+   "word": "egg"
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "correct": {
+   "word": "correct",
+   "pos": "v.",
+   "ipa": "/kəˈɹɛkt/",
+   "meaningZh": "纠正",
+   "definitionEn": "fix a mistake."
+  },
+  "draw": {
+   "word": "draw",
+   "pos": "v.",
+   "ipa": "/dɹɔ/",
+   "meaningZh": "画",
+   "definitionEn": "make a picture with lines or marks."
+  },
+  "plan": {
+   "word": "plan",
+   "pos": "n.",
+   "ipa": "/plæn/",
+   "meaningZh": "方案",
+   "definitionEn": "a proposal for how to deal with a situation."
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "watch": {
+   "definitionEn": "It means to look at something.",
+   "ipa": "/wɑtʃ/",
+   "meaningZh": "看着",
+   "pos": "v.",
+   "word": "watch"
+  },
+  "fail": {
+   "definitionEn": "It means not to succeed.",
+   "ipa": "/feɪl/",
+   "meaningZh": "失败",
+   "pos": "v.",
+   "word": "fail"
+  },
+  "try": {
+   "word": "try",
+   "pos": "v.",
+   "ipa": "/traɪ/",
+   "meaningZh": "试验；尝试",
+   "definitionEn": "It means to test something to see how it works."
+  },
+  "again": {
+   "word": "again",
+   "pos": "adv.",
+   "ipa": "/əˈɡɛn/",
+   "meaningZh": "再次；又",
+   "definitionEn": "one more time."
+  },
+  "local": {
+   "word": "local",
+   "pos": "adj.",
+   "ipa": "/ˈloʊkəl/",
+   "meaningZh": "当地的",
+   "definitionEn": "belonging to the nearby area."
+  },
+  "technology": {
+   "definitionEn": "It is the use of science in industry.",
+   "ipa": "/tɛkˈnɑlədʒi/",
+   "meaningZh": "科技",
+   "pos": "n.",
+   "word": "technology"
+  },
+  "company": {
+   "word": "company",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəni/",
+   "meaningZh": "公司",
+   "definitionEn": "an organization that does business."
+  },
+  "heard": {
+   "word": "heard",
+   "pos": "v.",
+   "ipa": "/hɝd/",
+   "meaningZh": "收到消息（与 from 连用）",
+   "definitionEn": "received news or a message from someone."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "project": {
+   "word": "project",
+   "pos": "n.",
+   "ipa": "/ˈprɑdʒɛkt/",
+   "meaningZh": "工程；项目",
+   "definitionEn": "It is a planned piece of work."
+  },
+  "offered": {
+   "word": "offered",
+   "pos": "v.",
+   "ipa": "/ˈɔfɚd/",
+   "meaningZh": "提供；给出",
+   "definitionEn": "made something available."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "engineers": {
+   "word": "engineers",
+   "pos": "n.",
+   "ipa": "/ˌɛndʒəˈnɪɹz/",
+   "meaningZh": "工程师",
+   "definitionEn": "people who design or maintain technical systems."
+  },
+  "visited": {
+   "definitionEn": "It is the past form of visit.",
+   "ipa": "/ˈvɪzɪtɪd/",
+   "meaningZh": "访问（visit 的过去式）",
+   "pos": "v.",
+   "word": "visited"
+  },
+  "donated": {
+   "definitionEn": "It is the past form of donate.",
+   "ipa": "/ˈdoʊˌneɪtɪd/",
+   "meaningZh": "捐赠（donate 的过去式）",
+   "pos": "v.",
+   "word": "donated"
+  },
+  "materials": {
+   "definitionEn": "They are things used to make something.",
+   "ipa": "/məˈtɪriəlz/",
+   "meaningZh": "材料（复数）",
+   "pos": "n.",
+   "word": "materials"
+  },
+  "showed": {
+   "word": "showed",
+   "pos": "v.",
+   "ipa": "/ʃoʊd/",
+   "meaningZh": "显示",
+   "definitionEn": "It means displayed something so people could see it."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "products": {
+   "word": "products",
+   "pos": "n.",
+   "ipa": "/ˈprɑdəkts/",
+   "meaningZh": "产品",
+   "definitionEn": "things made or sold."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "tested": {
+   "word": "tested",
+   "pos": "v.",
+   "ipa": "/ˈtɛstɪd/",
+   "meaningZh": "试用",
+   "definitionEn": "It means tried something to see how it worked."
+  },
+  "improved": {
+   "definitionEn": "It is the past form of improve.",
+   "ipa": "/ɪmˈpruvd/",
+   "meaningZh": "改进（improve 的过去式）",
+   "pos": "v.",
+   "word": "improved"
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "surprised": {
+   "word": "surprised",
+   "pos": "adj.",
+   "ipa": "/sərˈpraɪzd/",
+   "meaningZh": "惊讶的",
+   "definitionEn": "It describes a reaction to something unexpected."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "boys": {
+   "definitionEn": "They are young male children.",
+   "ipa": "/bɔɪz/",
+   "meaningZh": "男孩们",
+   "pos": "n.",
+   "word": "boys"
+  },
+  "girls": {
+   "word": "girls",
+   "pos": "n.",
+   "ipa": "/ɡɜrlz/",
+   "meaningZh": "女孩",
+   "definitionEn": "plural of girl."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "been": {
+   "word": "been",
+   "pos": "v.",
+   "ipa": "/bɪn/",
+   "meaningZh": "一直处于（某状态）",
+   "definitionEn": "It is the past participle of be."
+  },
+  "quiet": {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "/ˈkwaɪət/",
+   "meaningZh": "安静的",
+   "definitionEn": "making little noise."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "designs": {
+   "word": "designs",
+   "pos": "n.",
+   "ipa": "/dɪˈzaɪnz/",
+   "meaningZh": "设计方案",
+   "definitionEn": "They are plans for how things will be made."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "explain": {
+   "word": "explain",
+   "pos": "v.",
+   "ipa": "/ɪkˈspleɪn/",
+   "meaningZh": "解释",
+   "definitionEn": "It means to make something clear."
+  },
+  "choices": {
+   "word": "choices",
+   "pos": "n.",
+   "ipa": "/tʃɔɪsɪz/",
+   "meaningZh": "选择",
+   "definitionEn": "plural of choice."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "model": {
+   "word": "model",
+   "pos": "n.",
+   "ipa": "/ˈmɑdəl/",
+   "meaningZh": "样品；模型",
+   "definitionEn": "It is an example that people can use as a pattern."
+  },
+  "broke": {
+   "definitionEn": "It is the past form of break.",
+   "ipa": "/broʊk/",
+   "meaningZh": "弄坏；打破（break 的过去式）",
+   "pos": "v.",
+   "word": "broke"
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "give": {
+   "word": "give",
+   "pos": "v.",
+   "ipa": "/ɡɪv/",
+   "meaningZh": "提供；赋予",
+   "definitionEn": "It means to provide something."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "asked": {
+   "word": "asked",
+   "pos": "v.",
+   "ipa": "/æskt/",
+   "meaningZh": "要求；请求",
+   "definitionEn": "It means requested that someone do something."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "failed": {
+   "word": "failed",
+   "pos": "v.",
+   "ipa": "/feɪld/",
+   "meaningZh": "未能",
+   "definitionEn": "It means did not succeed in doing something."
+  },
+  "changed": {
+   "word": "changed",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒd/",
+   "meaningZh": "改变了",
+   "definitionEn": "became different."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "noticed": {
+   "word": "noticed",
+   "pos": "v.",
+   "ipa": "/ˈnoʊtɪst/",
+   "meaningZh": "注意到；发现",
+   "definitionEn": "It means became aware of something."
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "practicing": {
+   "definitionEn": "It means doing something again to improve.",
+   "ipa": "/ˈpræktɪsɪŋ/",
+   "meaningZh": "练习",
+   "pos": "v.",
+   "word": "practicing"
+  },
+  "skills": {
+   "definitionEn": "They are abilities learned by practice.",
+   "ipa": "/skɪlz/",
+   "meaningZh": "技能（复数）",
+   "pos": "n.",
+   "word": "skills"
+  },
+  "textbook": {
+   "definitionEn": "It is a book used in study.",
+   "ipa": "/ˈtɛkstˌbʊk/",
+   "meaningZh": "课本",
+   "pos": "n.",
+   "word": "textbook"
+  },
+  "teach": {
+   "word": "teach",
+   "pos": "v.",
+   "ipa": "/titʃ/",
+   "meaningZh": "教导",
+   "definitionEn": "to help someone learn."
+  },
+  "directly": {
+   "definitionEn": "It means without anything in between.",
+   "ipa": "/dɪˈrɛktli/",
+   "meaningZh": "直接地",
+   "pos": "adv.",
+   "word": "directly"
+  },
+  "learned": {
+   "definitionEn": "It is the past form of learn.",
+   "ipa": "/lɝnd/",
+   "meaningZh": "学会（learn 的过去式）",
+   "pos": "v.",
+   "word": "learned"
+  },
+  "solve": {
+   "definitionEn": "It means to find an answer.",
+   "ipa": "/sɑlv/",
+   "meaningZh": "解决",
+   "pos": "v.",
+   "word": "solve"
+  },
+  "problems": {
+   "word": "problems",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləmz/",
+   "meaningZh": "问题",
+   "definitionEn": "They are difficulties that need attention."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "team": {
+   "word": "team",
+   "pos": "n.",
+   "ipa": "/tim/",
+   "meaningZh": "团队",
+   "definitionEn": "a group working together."
+  },
+  "going": {
+   "definitionEn": "With keep, it means continuing.",
+   "ipa": "/ˈɡoʊɪŋ/",
+   "meaningZh": "进行；继续",
+   "pos": "v.",
+   "word": "going"
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "failure": {
+   "word": "failure",
+   "pos": "n.",
+   "ipa": "/ˈfeɪljɚ/",
+   "meaningZh": "失败",
+   "definitionEn": "lack of success."
+  },
+  "scores": {
+   "definitionEn": "They are marks in a test.",
+   "ipa": "/skɔrz/",
+   "meaningZh": "分数（复数）",
+   "pos": "n.",
+   "word": "scores"
+  },
+  "grades": {
+   "word": "grades",
+   "pos": "v.",
+   "ipa": "/ɡreɪdz/",
+   "meaningZh": "批改；评分",
+   "definitionEn": "marks students' work."
+  },
+  "rose": {
+   "word": "rose",
+   "pos": "v.",
+   "ipa": "/ɹoʊz/",
+   "meaningZh": "上升了",
+   "definitionEn": "increased in amount."
+  },
+  "slightly": {
+   "definitionEn": "It means by a small amount.",
+   "ipa": "/ˈslaɪtli/",
+   "meaningZh": "略微地",
+   "pos": "adv.",
+   "word": "slightly"
+  },
+  "said": {
+   "word": "said",
+   "pos": "v.",
+   "ipa": "/sɛd/",
+   "meaningZh": "说；表示",
+   "definitionEn": "It means expressed something in words."
+  },
+  "enjoyed": {
+   "definitionEn": "It is the past form of enjoy.",
+   "ipa": "/ɪnˈdʒɔɪd/",
+   "meaningZh": "喜欢（enjoy 的过去式）",
+   "pos": "v.",
+   "word": "enjoyed"
+  },
+  "subject": {
+   "definitionEn": "It is a topic studied at school.",
+   "ipa": "/ˈsʌbdʒɪkt/",
+   "meaningZh": "学科",
+   "pos": "n.",
+   "word": "subject"
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "believes": {
+   "word": "believes",
+   "pos": "v.",
+   "ipa": "/bɪˈlivz/",
+   "meaningZh": "相信；认为",
+   "definitionEn": "thinks something is true."
+  },
+  "hands-on": {
+   "definitionEn": "It describes learning by doing.",
+   "ipa": "/ˈhændzˌɔn/",
+   "meaningZh": "亲自动手的",
+   "pos": "adj.",
+   "word": "hands-on"
+  },
+  "play": {
+   "definitionEn": "It is activity done for fun.",
+   "ipa": "/pleɪ/",
+   "meaningZh": "玩耍",
+   "pos": "n.",
+   "word": "play"
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "regular": {
+   "definitionEn": "It describes something happening often.",
+   "ipa": "/ˈrɛɡjələr/",
+   "meaningZh": "常规的",
+   "pos": "adj.",
+   "word": "regular"
+  },
+  "reward": {
+   "word": "reward",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrd/",
+   "meaningZh": "回报；奖励",
+   "definitionEn": "something given for good work."
+  },
+  "finishing": {
+   "word": "finishing",
+   "pos": "v.",
+   "ipa": "/ˈfɪnɪʃɪŋ/",
+   "meaningZh": "完成",
+   "definitionEn": "completing something."
+  },
+  "making": {
+   "word": "making",
+   "pos": "v.",
+   "ipa": "/ˈmeɪkɪŋ/",
+   "meaningZh": "使得",
+   "definitionEn": "causing something to become a certain way."
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "modern": {
+   "definitionEn": "It describes something of the present time.",
+   "ipa": "/ˈmɑdərn/",
+   "meaningZh": "现代的",
+   "pos": "adj.",
+   "word": "modern"
+  },
+  "demands": {
+   "definitionEn": "It means requires something.",
+   "ipa": "/dɪˈmændz/",
+   "meaningZh": "需要；要求",
+   "pos": "v.",
+   "word": "demands"
+  },
+  "creative": {
+   "definitionEn": "It describes someone who makes new ideas.",
+   "ipa": "/kriˈeɪtɪv/",
+   "meaningZh": "有创造力的",
+   "pos": "adj.",
+   "word": "creative"
+  },
+  "thinking": {
+   "definitionEn": "It is the use of the mind.",
+   "ipa": "/ˈθɪŋkɪŋ/",
+   "meaningZh": "思考",
+   "pos": "n.",
+   "word": "thinking"
+  },
+  "careful": {
+   "word": "careful",
+   "pos": "adj.",
+   "ipa": "/ˈkɛrfəl/",
+   "meaningZh": "仔细的",
+   "definitionEn": "It describes something done with close attention."
+  },
+  "teamwork": {
+   "definitionEn": "It is work done together as a group.",
+   "ipa": "/ˈtimˌwɝk/",
+   "meaningZh": "团队合作",
+   "pos": "n.",
+   "word": "teamwork"
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "need": {
+   "word": "need",
+   "pos": "v.",
+   "ipa": "/nid/",
+   "meaningZh": "需要",
+   "definitionEn": "It means to require something."
+  },
+  "costly": {
+   "definitionEn": "It describes something that costs a lot.",
+   "ipa": "/ˈkɔstli/",
+   "meaningZh": "昂贵的",
+   "pos": "adj.",
+   "word": "costly"
+  },
+  "machines": {
+   "definitionEn": "They are devices that do work.",
+   "ipa": "/məˈʃinz/",
+   "meaningZh": "机器（复数）",
+   "pos": "n.",
+   "word": "machines"
+  },
+  "start": {
+   "word": "start",
+   "pos": "n.",
+   "ipa": "/stɑɹt/",
+   "meaningZh": "开始",
+   "definitionEn": "the beginning of something."
+  },
+  "enough": {
+   "word": "enough",
+   "pos": "det.",
+   "ipa": "/ɪˈnʌf/",
+   "meaningZh": "足够的",
+   "definitionEn": "It indicates as much as is needed."
+  },
+  "allowed": {
+   "word": "allowed",
+   "pos": "v.",
+   "ipa": "/əˈlaʊd/",
+   "meaningZh": "获准",
+   "definitionEn": "given permission to do something."
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "think": {
+   "definitionEn": "It means to use the mind.",
+   "ipa": "/θɪŋk/",
+   "meaningZh": "思考",
+   "pos": "v.",
+   "word": "think"
+  }
+ },
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": "第一段说林老师希望学生“learn by building things with their hands”，即通过亲手制作东西来学习，而不是只听讲和做练习题。",
+   "options": [
+    "为了让学生少做练习题，多休息。",
+    "为了让学生通过亲手制作来学习和思考。",
+    "为了给科技公司做产品广告。",
+    "为了提高学生的考试分数而补课。"
+   ],
+   "prompt": "林老师为什么要在教室里开设手工制作角？"
+  },
+  {
+   "answer": 0,
+   "explanation": "第三段指出学生通过制作练习了“solve problems”“work in a team”“keep going after failure”等技能，第四段总结动手制作能培养创造性思维、测试和团队合作，这正是文章主旨。",
+   "options": [
+    "动手制作活动能培养学生的创造力、解决问题和合作等能力。",
+    "科学课的考试成绩只能靠多做练习题来提高。",
+    "科技公司应当为学校提供昂贵的机器设备。",
+    "学生在课堂上安静听讲比动手操作更重要。"
+   ],
+   "prompt": "文章主要说明了什么？"
+  },
+  {
+   "answer": 0,
+   "explanation": "第二段写道工程师“visited the school, donated materials, and showed students how real products are tested and improved”，与 A 项一致。",
+   "options": [
+    "派工程师到校指导、捐赠材料并展示产品测试改进的过程。",
+    "为学校修建了一座新的教学楼。",
+    "要求学生为公司设计新产品并支付报酬。",
+    "把学生的模型拿到市场上出售。"
+   ],
+   "prompt": "根据文章，当地科技公司为这个项目提供了哪些帮助？"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "exampleEn": "Please read the instructions before you start the machine.",
+   "meaningZh": "指示；说明（复数）",
+   "pos": "n.",
+   "word": "instructions"
+  },
+  {
+   "exampleEn": "The students compared their designs before building.",
+   "meaningZh": "设计方案（复数）",
+   "pos": "n.",
+   "word": "designs"
+  },
+  {
+   "exampleEn": "Do not be afraid to fail when you try something new.",
+   "meaningZh": "失败",
+   "pos": "v.",
+   "word": "fail"
+  },
+  {
+   "exampleEn": "Many people donated books to the village school.",
+   "meaningZh": "捐赠（donate 的过去式）",
+   "pos": "v.",
+   "word": "donated"
+  },
+  {
+   "exampleEn": "The new plan improved the school library.",
+   "meaningZh": "改进（improve 的过去式）",
+   "pos": "v.",
+   "word": "improved"
+  },
+  {
+   "exampleEn": "Good teamwork helped them finish the project on time.",
+   "meaningZh": "团队合作",
+   "pos": "n.",
+   "word": "teamwork"
+  },
+  {
+   "exampleEn": "The creative student found a new way to solve the problem.",
+   "meaningZh": "有创造力的",
+   "pos": "adj.",
+   "word": "creative"
+  },
+  {
+   "exampleEn": "We need to solve this problem before Friday.",
+   "meaningZh": "解决",
+   "pos": "v.",
+   "word": "solve"
+  },
+  {
+   "exampleEn": "Reading and writing are important skills for every student.",
+   "meaningZh": "技能（复数）",
+   "pos": "n.",
+   "word": "skills"
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2021年6月 Section C Passage 1 改编"
+ }
+}

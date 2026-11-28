@@ -1,0 +1,1802 @@
+{
+ "id": "cet6-202112-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-12",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Should Employers Check Your Social Media?",
+ "topic": "社会",
+ "bodyEn": [
+  "Before a job interview, many employers now do something that would have seemed strange a generation ago: they search the applicant's name online. Photos, posts, and comments on social media can reveal far more than a polished CV. A smiling photo from a volunteer trip, a rude joke from five years ago, or an angry post about a former boss may all shape the employer's first impression.",
+  "Supporters of the practice say it is quick, cheap, and useful. A CV shows what an applicant wants the employer to see. Social media shows what the applicant is like when nobody is watching. It can catch lies: a person who claims to love teamwork but posts nothing but complaints about colleagues raises a question. It can also reveal bad judgment, such as hateful words or wild party photos posted the night before an interview.",
+  "Yet the practice carries real risks. The first is privacy. An applicant's weekend life, family photos, and political views are not part of the job, and judging a person by them feels unfair. The second is bias. A screener may quietly favor people of the same age, race, or lifestyle, and the rejected applicant will never know why. The third is context. A joke among friends, a photo taken years ago, or a single angry post can look very different when it is pulled out of its setting and placed on a hiring manager's desk.",
+  "A few years ago, a teacher in the United States lost a job offer after a school found a photo of her holding a glass of wine at a party. The photo was old, it was taken on a holiday, and it had nothing to do with her teaching. Yet it cost her the job, and she was never told why. Laws differ from place to place: some American states now limit what employers may ask about online, while in other places there is almost no protection at all.",
+  "Some companies have found a middle way. They look only at public posts that relate to the job, and they tell applicants in advance that a check will happen. They ask for consent, they train the people who do the screening, and they keep a record of what was found and why it mattered. The goal is to separate a person's private life from their ability to do the work.",
+  "Social media can help employers hire well, but only with clear rules. Without them, a quick online search becomes a quiet form of unfair screening, where old jokes and personal tastes count more than skill. Used openly and carefully, it adds useful information. Used in secret, it punishes people for being human in public."
+ ],
+ "translationZh": [
+  "在求职面试之前，许多雇主如今会做一件在一代人以前看来很奇怪的事：在网上搜索求职者的名字。社交媒体上的照片、帖子和评论能揭示的东西远比一份精心打磨的简历多。一张志愿者旅行中的微笑照片、五年前的一句粗鲁玩笑，或一篇对前老板发火的帖子，都可能影响雇主的第一印象。",
+  "这种做法的支持者说，它快捷、便宜而且有用。简历展示的是求职者希望雇主看到的东西，而社交媒体展示的是求职者在无人注视时的样子。它能发现谎言：一个人声称热爱团队合作，却只发抱怨同事的帖子，这就令人起疑。它也能暴露糟糕的判断力，比如仇恨言论，或者面试前一晚发布的疯狂派对照片。",
+  "然而，这种做法也存在真实的风险。首先是隐私。求职者的周末生活、家庭照片和政治观点与工作无关，用这些来评判一个人是不公平的。其次是偏见。筛选者可能悄悄偏袒同龄、同种族或同种生活方式的人，而被拒的求职者永远不知道原因。第三是语境。朋友间的玩笑、多年前的照片或一篇愤怒的帖子，一旦脱离原有场景、被放到招聘经理的桌上，看起来会完全不同。",
+  "几年前，美国一名教师在学校发现一张她在聚会上端着一杯酒的照片后，失去了工作机会。那张照片很旧，是在度假时拍的，与她的教学毫无关系。然而它却让她丢了工作，而且她无从申诉，因为她从未被告知原因。法律因地而异：美国一些州现在限制雇主在网上打听的内容，而在其他地方几乎没有任何保护。",
+  "一些公司找到了一条中间道路。它们只查看与工作相关的公开帖子，并提前告知求职者会进行核查。它们征得同意，培训负责筛选的人员，并记录发现了什么以及为什么重要。目标是把一个人的私生活和工作能力分开。",
+  "社交媒体可以帮助雇主招到合适的人，但前提是要有明确的规则。没有规则，快速的网上搜索就会变成一种悄悄的不公平筛选，旧玩笑和个人品味比技能更重要。公开而谨慎地使用，它能提供有用的信息；秘密使用，它会因为人们在公开场合表现得像个普通人而惩罚他们。"
+ ],
+ "glossary": {
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "interview": {
+   "definitionEn": "It is a meeting to judge a person for a job.",
+   "ipa": "/ˈɪntərˌvju/",
+   "meaningZh": "面试",
+   "pos": "n.",
+   "word": "interview"
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "employers": {
+   "word": "employers",
+   "pos": "n.",
+   "ipa": "/ɪmˈplɔɪɚz/",
+   "meaningZh": "雇主",
+   "definitionEn": "people or organizations that hire workers."
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "something": {
+   "word": "something",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "meaningZh": "某些话，某事",
+   "definitionEn": "a thing of an unspecified kind."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "seemed": {
+   "word": "seemed",
+   "pos": "v.",
+   "ipa": "/simd/",
+   "meaningZh": "似乎",
+   "definitionEn": "past tense of seem."
+  },
+  "strange": {
+   "definitionEn": "It describes something unusual or unknown.",
+   "ipa": "/streɪndʒ/",
+   "meaningZh": "陌生的；奇怪的",
+   "pos": "adj.",
+   "word": "strange"
+  },
+  "generation": {
+   "definitionEn": "It is the people born at about the same time.",
+   "ipa": "/ˌdʒɛnəˈreɪʃən/",
+   "meaningZh": "一代人",
+   "pos": "n.",
+   "word": "generation"
+  },
+  "ago": {
+   "word": "ago",
+   "pos": "adv.",
+   "ipa": "/əˈɡoʊ/",
+   "meaningZh": "以前",
+   "definitionEn": "in the past; before now."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "search": {
+   "word": "search",
+   "pos": "v.",
+   "ipa": "/sɝtʃ/",
+   "meaningZh": "检索；搜索",
+   "definitionEn": "look through material to find information."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "applicant's": {
+   "definitionEn": "It shows that something belongs to an applicant.",
+   "ipa": "/ˈæplɪkənts/",
+   "meaningZh": "求职者的（所有格）",
+   "pos": "n.",
+   "word": "applicant's"
+  },
+  "name": {
+   "word": "name",
+   "pos": "v.",
+   "ipa": "/neɪm/",
+   "meaningZh": "说出名称；说出是什么",
+   "definitionEn": "It means to identify something by saying what it is."
+  },
+  "online": {
+   "word": "online",
+   "pos": "adj.",
+   "ipa": "/ˈɔnˌlaɪn/",
+   "meaningZh": "线上的",
+   "definitionEn": "on the internet."
+  },
+  "photos": {
+   "definitionEn": "They are pictures taken with a camera.",
+   "ipa": "/ˈfoʊtoʊz/",
+   "meaningZh": "照片（复数）",
+   "pos": "n.",
+   "word": "photos"
+  },
+  "posts": {
+   "word": "posts",
+   "pos": "n.",
+   "ipa": "/poʊsts/",
+   "meaningZh": "帖子；动态",
+   "definitionEn": "messages or items published online."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "comments": {
+   "definitionEn": "They are written remarks.",
+   "ipa": "/ˈkɑmɛnts/",
+   "meaningZh": "评论（复数）",
+   "pos": "n.",
+   "word": "comments"
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "social": {
+   "word": "social",
+   "pos": "adj.",
+   "ipa": "/ˈsoʊʃəl/",
+   "meaningZh": "社交的",
+   "definitionEn": "relating to interaction with other people."
+  },
+  "media": {
+   "word": "media",
+   "pos": "n.",
+   "ipa": "/ˈmidiə/",
+   "meaningZh": "媒体",
+   "definitionEn": "means of communication such as TV and the internet."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "reveal": {
+   "word": "reveal",
+   "pos": "v.",
+   "ipa": "/rɪˈvil/",
+   "meaningZh": "揭示；使显现",
+   "definitionEn": "It means to make something known or visible."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "polished": {
+   "definitionEn": "It describes something made smooth and perfect.",
+   "ipa": "/ˈpɑlɪʃt/",
+   "meaningZh": "精心打磨的",
+   "pos": "adj.",
+   "word": "polished"
+  },
+  "cv": {
+   "definitionEn": "It is a short written account of a person's career.",
+   "ipa": "/ˌsiˈvi/",
+   "meaningZh": "简历",
+   "pos": "n.",
+   "word": "cv"
+  },
+  "smiling": {
+   "definitionEn": "It means having a smile on the face.",
+   "ipa": "/ˈsmaɪlɪŋ/",
+   "meaningZh": "微笑的",
+   "pos": "adj.",
+   "word": "smiling"
+  },
+  "photo": {
+   "definitionEn": "It is a picture taken with a camera.",
+   "ipa": "/ˈfoʊtoʊ/",
+   "meaningZh": "照片",
+   "pos": "n.",
+   "word": "photo"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "volunteer": {
+   "definitionEn": "It is a person who works without pay.",
+   "ipa": "/ˌvɑlənˈtɪr/",
+   "meaningZh": "志愿者",
+   "pos": "n.",
+   "word": "volunteer"
+  },
+  "trip": {
+   "definitionEn": "It is a journey to a place.",
+   "ipa": "/trɪp/",
+   "meaningZh": "旅行",
+   "pos": "n.",
+   "word": "trip"
+  },
+  "rude": {
+   "definitionEn": "It describes words that are not polite.",
+   "ipa": "/rud/",
+   "meaningZh": "粗鲁的",
+   "pos": "adj.",
+   "word": "rude"
+  },
+  "joke": {
+   "definitionEn": "It is something said to make people laugh.",
+   "ipa": "/dʒoʊk/",
+   "meaningZh": "玩笑",
+   "pos": "n.",
+   "word": "joke"
+  },
+  "five": {
+   "word": "five",
+   "pos": "num.",
+   "ipa": "/faɪv/",
+   "meaningZh": "五",
+   "definitionEn": "the number after four."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "angry": {
+   "definitionEn": "It describes someone feeling strong displeasure.",
+   "ipa": "/ˈæŋɡri/",
+   "meaningZh": "愤怒的",
+   "pos": "adj.",
+   "word": "angry"
+  },
+  "post": {
+   "definitionEn": "It is a message put on social media.",
+   "ipa": "/poʊst/",
+   "meaningZh": "帖子",
+   "pos": "n.",
+   "word": "post"
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "former": {
+   "definitionEn": "It describes someone from an earlier time.",
+   "ipa": "/ˈfɔrmər/",
+   "meaningZh": "以前的；前任的",
+   "pos": "adj.",
+   "word": "former"
+  },
+  "boss": {
+   "definitionEn": "It is a person in charge of workers.",
+   "ipa": "/bɔs/",
+   "meaningZh": "老板；上司",
+   "pos": "n.",
+   "word": "boss"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "shape": {
+   "word": "shape",
+   "pos": "n.",
+   "ipa": "/ʃeɪp/",
+   "meaningZh": "形状",
+   "definitionEn": "It is the form or outline of an object."
+  },
+  "employer's": {
+   "definitionEn": "It shows that something belongs to an employer.",
+   "ipa": "/ɪmˈplɔɪərz/",
+   "meaningZh": "雇主的（所有格）",
+   "pos": "n.",
+   "word": "employer's"
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "impression": {
+   "word": "impression",
+   "pos": "n.",
+   "ipa": "/ɪmˈpɹɛʃən/",
+   "meaningZh": "印象",
+   "definitionEn": "an idea formed from an experience or observation."
+  },
+  "supporters": {
+   "word": "supporters",
+   "pos": "n.",
+   "ipa": "/səˈpɔrtərz/",
+   "meaningZh": "支持者",
+   "definitionEn": "people who agree with an idea."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "quick": {
+   "word": "quick",
+   "pos": "adj.",
+   "ipa": "/kwɪk/",
+   "meaningZh": "快速的",
+   "definitionEn": "happening in a short time."
+  },
+  "cheap": {
+   "definitionEn": "It describes something low in price.",
+   "ipa": "/tʃip/",
+   "meaningZh": "便宜的",
+   "pos": "adj.",
+   "word": "cheap"
+  },
+  "useful": {
+   "word": "useful",
+   "pos": "adj.",
+   "ipa": "/ˈjusfəl/",
+   "meaningZh": "有用的",
+   "definitionEn": "It describes something that helps achieve a purpose."
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "applicant": {
+   "definitionEn": "It is a person who asks for a job.",
+   "ipa": "/ˈæplɪkənt/",
+   "meaningZh": "求职者",
+   "pos": "n.",
+   "word": "applicant"
+  },
+  "wants": {
+   "word": "wants",
+   "pos": "v.",
+   "ipa": "/wɑnts/",
+   "meaningZh": "想要",
+   "definitionEn": "third person singular of want."
+  },
+  "employer": {
+   "definitionEn": "It is a person or company that pays workers.",
+   "ipa": "/ɪmˈplɔɪər/",
+   "meaningZh": "雇主",
+   "pos": "n.",
+   "word": "employer"
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "nobody": {
+   "definitionEn": "It means no person.",
+   "ipa": "/ˈnoʊˌbɑdi/",
+   "meaningZh": "没有人",
+   "pos": "pron.",
+   "word": "nobody"
+  },
+  "watching": {
+   "definitionEn": "It means looking at something.",
+   "ipa": "/ˈwɑtʃɪŋ/",
+   "meaningZh": "观看",
+   "pos": "v.",
+   "word": "watching"
+  },
+  "catch": {
+   "word": "catch",
+   "pos": "n.",
+   "ipa": "/kætʃ/",
+   "meaningZh": "捕获量",
+   "definitionEn": "the amount of fish caught."
+  },
+  "lies": {
+   "word": "lies",
+   "pos": "v.",
+   "ipa": "/laɪz/",
+   "meaningZh": "在于",
+   "definitionEn": "exists or is found in something."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "claims": {
+   "word": "claims",
+   "pos": "v.",
+   "ipa": "/kleɪmz/",
+   "meaningZh": "声称；自称",
+   "definitionEn": "says something is true."
+  },
+  "love": {
+   "definitionEn": "It is a strong liking for something.",
+   "ipa": "/lʌv/",
+   "meaningZh": "喜爱",
+   "pos": "n.",
+   "word": "love"
+  },
+  "teamwork": {
+   "definitionEn": "It is work done together as a group.",
+   "ipa": "/ˈtimˌwɝk/",
+   "meaningZh": "团队合作",
+   "pos": "n.",
+   "word": "teamwork"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "complaints": {
+   "definitionEn": "They are statements of unhappiness about something.",
+   "ipa": "/kəmˈpleɪnts/",
+   "meaningZh": "抱怨（复数）",
+   "pos": "n.",
+   "word": "complaints"
+  },
+  "colleagues": {
+   "word": "colleagues",
+   "pos": "n.",
+   "ipa": "/ˈkɑliɡz/",
+   "meaningZh": "同事",
+   "definitionEn": "people you work with."
+  },
+  "raises": {
+   "definitionEn": "It is the third-person singular of raise.",
+   "ipa": "/ˈreɪzɪz/",
+   "meaningZh": "引起（raise 的第三人称单数）",
+   "pos": "v.",
+   "word": "raises"
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "bad": {
+   "definitionEn": "It describes something of poor quality.",
+   "ipa": "/bæd/",
+   "meaningZh": "糟糕的",
+   "pos": "adj.",
+   "word": "bad"
+  },
+  "judgment": {
+   "definitionEn": "It is the ability to make good decisions.",
+   "ipa": "/ˈdʒʌdʒmənt/",
+   "meaningZh": "判断力",
+   "pos": "n.",
+   "word": "judgment"
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "hateful": {
+   "definitionEn": "It describes words full of hate.",
+   "ipa": "/ˈheɪtfəl/",
+   "meaningZh": "充满仇恨的",
+   "pos": "adj.",
+   "word": "hateful"
+  },
+  "words": {
+   "word": "words",
+   "pos": "n.",
+   "ipa": "/wɜrdz/",
+   "meaningZh": "话语；言辞",
+   "definitionEn": "plural of word."
+  },
+  "wild": {
+   "definitionEn": "It describes something uncontrolled.",
+   "ipa": "/waɪld/",
+   "meaningZh": "疯狂的；不受控制的",
+   "pos": "adj.",
+   "word": "wild"
+  },
+  "party": {
+   "definitionEn": "It is a social event with food and drink.",
+   "ipa": "/ˈpɑrti/",
+   "meaningZh": "聚会；派对",
+   "pos": "n.",
+   "word": "party"
+  },
+  "posted": {
+   "definitionEn": "It is the past form of post.",
+   "ipa": "/ˈpoʊstɪd/",
+   "meaningZh": "发布（post 的过去式）",
+   "pos": "v.",
+   "word": "posted"
+  },
+  "night": {
+   "word": "night",
+   "pos": "n.",
+   "ipa": "/naɪt/",
+   "meaningZh": "夜晚",
+   "definitionEn": "the dark part of the day."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "carries": {
+   "word": "carries",
+   "pos": "v.",
+   "ipa": "/ˈkæriz/",
+   "meaningZh": "携带；承载",
+   "definitionEn": "third person singular of carry."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "risks": {
+   "word": "risks",
+   "pos": "n.",
+   "ipa": "/rɪsks/",
+   "meaningZh": "风险",
+   "definitionEn": "chances of harm."
+  },
+  "privacy": {
+   "definitionEn": "It is the right to keep personal life private.",
+   "ipa": "/ˈpraɪvəsi/",
+   "meaningZh": "隐私",
+   "pos": "n.",
+   "word": "privacy"
+  },
+  "weekend": {
+   "word": "weekend",
+   "pos": "n.",
+   "ipa": "/ˈwikˌɛnd/",
+   "meaningZh": "周末",
+   "definitionEn": "Saturday and Sunday."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "family": {
+   "word": "family",
+   "pos": "n.",
+   "ipa": "/ˈfæməli/",
+   "meaningZh": "家庭",
+   "definitionEn": "a group of related people."
+  },
+  "political": {
+   "definitionEn": "It describes something related to politics.",
+   "ipa": "/pəˈlɪtɪkəl/",
+   "meaningZh": "政治的",
+   "pos": "adj.",
+   "word": "political"
+  },
+  "views": {
+   "definitionEn": "They are opinions about something.",
+   "ipa": "/vjuz/",
+   "meaningZh": "观点（复数）",
+   "pos": "n.",
+   "word": "views"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "judging": {
+   "word": "judging",
+   "pos": "v.",
+   "ipa": "/ˈdʒʌdʒɪŋ/",
+   "meaningZh": "判断",
+   "definitionEn": "forming an opinion about something."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "unfair": {
+   "word": "unfair",
+   "pos": "adj.",
+   "ipa": "/ʌnˈfɛɹ/",
+   "meaningZh": "不公平的",
+   "definitionEn": "not reasonable or equal in treatment."
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "bias": {
+   "definitionEn": "It is an unfair favour for one side.",
+   "ipa": "/ˈbaɪəs/",
+   "meaningZh": "偏见",
+   "pos": "n.",
+   "word": "bias"
+  },
+  "screener": {
+   "definitionEn": "It is a person who checks applicants.",
+   "ipa": "/ˈskrinər/",
+   "meaningZh": "筛选者",
+   "pos": "n.",
+   "word": "screener"
+  },
+  "quietly": {
+   "word": "quietly",
+   "pos": "adv.",
+   "ipa": "/ˈkwaɪətli/",
+   "meaningZh": "悄悄地",
+   "definitionEn": "without making noise."
+  },
+  "favor": {
+   "definitionEn": "It means to prefer one person over another.",
+   "ipa": "/ˈfeɪvər/",
+   "meaningZh": "偏袒；偏爱",
+   "pos": "v.",
+   "word": "favor"
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "age": {
+   "word": "age",
+   "pos": "n.",
+   "ipa": "/eɪdʒ/",
+   "meaningZh": "时代；年龄",
+   "definitionEn": "a period of history; how old someone is."
+  },
+  "race": {
+   "word": "race",
+   "pos": "n.",
+   "ipa": "/ɹeɪs/",
+   "meaningZh": "争先赶做某事",
+   "definitionEn": "an effort to do something as quickly as possible."
+  },
+  "lifestyle": {
+   "definitionEn": "It is the way a person lives.",
+   "ipa": "/ˈlaɪfˌstaɪl/",
+   "meaningZh": "生活方式",
+   "pos": "n.",
+   "word": "lifestyle"
+  },
+  "rejected": {
+   "definitionEn": "It is the past form of reject.",
+   "ipa": "/rɪˈdʒɛktɪd/",
+   "meaningZh": "被拒绝的（reject 的过去式）",
+   "pos": "adj.",
+   "word": "rejected"
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "know": {
+   "word": "know",
+   "pos": "v.",
+   "ipa": "/noʊ/",
+   "meaningZh": "知道",
+   "definitionEn": "to have information about something."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "third": {
+   "definitionEn": "It is the number after second.",
+   "ipa": "/θɝd/",
+   "meaningZh": "第三",
+   "pos": "adj.",
+   "word": "third"
+  },
+  "context": {
+   "definitionEn": "It is the situation in which something happens.",
+   "ipa": "/ˈkɑntɛkst/",
+   "meaningZh": "语境；背景",
+   "pos": "n.",
+   "word": "context"
+  },
+  "among": {
+   "word": "among",
+   "pos": "prep.",
+   "ipa": "/əˈmʌŋ/",
+   "meaningZh": "在……之中",
+   "definitionEn": "indicates membership in a group."
+  },
+  "friends": {
+   "word": "friends",
+   "pos": "n.",
+   "ipa": "/fɹɛndz/",
+   "meaningZh": "朋友",
+   "definitionEn": "people who know and like one another."
+  },
+  "taken": {
+   "word": "taken",
+   "pos": "v.",
+   "ipa": "/ˈteɪkən/",
+   "meaningZh": "服用",
+   "definitionEn": "swallowed or used a medicine."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "look": {
+   "word": "look",
+   "pos": "v.",
+   "ipa": "/lʊk/",
+   "meaningZh": "显得",
+   "definitionEn": "seem to be a certain way."
+  },
+  "very": {
+   "word": "very",
+   "pos": "adv.",
+   "ipa": "/ˈvɛɹi/",
+   "meaningZh": "很；非常",
+   "definitionEn": "intensifies the following expression."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "pulled": {
+   "definitionEn": "It is the past form of pull.",
+   "ipa": "/pʊld/",
+   "meaningZh": "拉出；拖出（pull 的过去式）",
+   "pos": "v.",
+   "word": "pulled"
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "setting": {
+   "definitionEn": "It is the situation in which something happens.",
+   "ipa": "/ˈsɛtɪŋ/",
+   "meaningZh": "场景；环境",
+   "pos": "n.",
+   "word": "setting"
+  },
+  "placed": {
+   "definitionEn": "It is the past form of place.",
+   "ipa": "/pleɪst/",
+   "meaningZh": "放置（place 的过去式）",
+   "pos": "v.",
+   "word": "placed"
+  },
+  "hiring": {
+   "definitionEn": "It is the act of giving people jobs.",
+   "ipa": "/ˈhaɪərɪŋ/",
+   "meaningZh": "招聘",
+   "pos": "n.",
+   "word": "hiring"
+  },
+  "manager's": {
+   "definitionEn": "It shows that something belongs to a manager.",
+   "ipa": "/ˈmænɪdʒərz/",
+   "meaningZh": "经理的（所有格）",
+   "pos": "n.",
+   "word": "manager's"
+  },
+  "desk": {
+   "definitionEn": "It is a table where people work.",
+   "ipa": "/dɛsk/",
+   "meaningZh": "桌子",
+   "pos": "n.",
+   "word": "desk"
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "teacher": {
+   "word": "teacher",
+   "pos": "n.",
+   "ipa": "/ˈtitʃər/",
+   "meaningZh": "老师",
+   "definitionEn": "It is a person who helps others learn."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "united": {
+   "word": "united",
+   "pos": "adj.",
+   "ipa": "/juˈnaɪtəd/",
+   "meaningZh": "联合的；美国的",
+   "definitionEn": "joined together."
+  },
+  "states": {
+   "word": "states",
+   "pos": "n.",
+   "ipa": "/steɪts/",
+   "meaningZh": "美国；各州",
+   "definitionEn": "the United States; plural of state."
+  },
+  "lost": {
+   "word": "lost",
+   "pos": "adj.",
+   "ipa": "/lɔst/",
+   "meaningZh": "失去的",
+   "definitionEn": "no longer having something."
+  },
+  "offer": {
+   "word": "offer",
+   "pos": "v.",
+   "ipa": "/ˈɔfər/",
+   "meaningZh": "提供",
+   "definitionEn": "It means to make something available."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "holding": {
+   "word": "holding",
+   "pos": "v.",
+   "ipa": "/ˈhoʊldɪŋ/",
+   "meaningZh": "拿着",
+   "definitionEn": "carrying in the hands."
+  },
+  "glass": {
+   "definitionEn": "It is a container for drinking.",
+   "ipa": "/ɡlæs/",
+   "meaningZh": "玻璃杯",
+   "pos": "n.",
+   "word": "glass"
+  },
+  "wine": {
+   "definitionEn": "It is an alcoholic drink made from grapes.",
+   "ipa": "/waɪn/",
+   "meaningZh": "葡萄酒",
+   "pos": "n.",
+   "word": "wine"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "holiday": {
+   "definitionEn": "It is a period of time away from work.",
+   "ipa": "/ˈhɑləˌdeɪ/",
+   "meaningZh": "假期；度假",
+   "pos": "n.",
+   "word": "holiday"
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "teaching": {
+   "word": "teaching",
+   "pos": "n.",
+   "ipa": "/ˈtitʃɪŋ/",
+   "meaningZh": "教学",
+   "definitionEn": "the activity of helping people learn."
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "told": {
+   "word": "told",
+   "pos": "v.",
+   "ipa": "/toʊld/",
+   "meaningZh": "告诉，讲述",
+   "definitionEn": "gave information in words."
+  },
+  "laws": {
+   "word": "laws",
+   "pos": "n.",
+   "ipa": "/lɔz/",
+   "meaningZh": "法律",
+   "definitionEn": "plural of law."
+  },
+  "differ": {
+   "definitionEn": "It means to be different.",
+   "ipa": "/ˈdɪfər/",
+   "meaningZh": "不同",
+   "pos": "v.",
+   "word": "differ"
+  },
+  "place": {
+   "word": "place",
+   "pos": "n.",
+   "ipa": "/pleɪs/",
+   "meaningZh": "生效（in place）",
+   "definitionEn": "In this phrase, it means established and still operating."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "american": {
+   "word": "american",
+   "pos": "adj.",
+   "ipa": "/əˈmɛrɪkən/",
+   "meaningZh": "美国的",
+   "definitionEn": "relating to the United States."
+  },
+  "limit": {
+   "word": "limit",
+   "pos": "n.",
+   "ipa": "/ˈlɪmɪt/",
+   "meaningZh": "限度；限制",
+   "definitionEn": "the greatest amount allowed."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "places": {
+   "word": "places",
+   "pos": "n.",
+   "ipa": "/ˈpleɪsɪz/",
+   "meaningZh": "地方",
+   "definitionEn": "particular areas or locations."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "almost": {
+   "word": "almost",
+   "pos": "adv.",
+   "ipa": "/ˈɔlmoʊst/",
+   "meaningZh": "几乎；将近",
+   "definitionEn": "means very nearly."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "protection": {
+   "definitionEn": "It is the state of being kept safe.",
+   "ipa": "/prəˈtɛkʃən/",
+   "meaningZh": "保护",
+   "pos": "n.",
+   "word": "protection"
+  },
+  "companies": {
+   "word": "companies",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəniz/",
+   "meaningZh": "公司",
+   "definitionEn": "plural of company."
+  },
+  "middle": {
+   "definitionEn": "It describes the middle level of school.",
+   "ipa": "/ˈmɪdəl/",
+   "meaningZh": "中学的",
+   "pos": "adj.",
+   "word": "middle"
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "relate": {
+   "definitionEn": "It means to be connected with something.",
+   "ipa": "/rɪˈleɪt/",
+   "meaningZh": "与……相关",
+   "pos": "v.",
+   "word": "relate"
+  },
+  "tell": {
+   "word": "tell",
+   "pos": "v.",
+   "ipa": "/tɛl/",
+   "meaningZh": "告诉",
+   "definitionEn": "to give information in words."
+  },
+  "applicants": {
+   "definitionEn": "They are people who ask for jobs.",
+   "ipa": "/ˈæplɪkənts/",
+   "meaningZh": "求职者（复数）",
+   "pos": "n.",
+   "word": "applicants"
+  },
+  "advance": {
+   "word": "advance",
+   "pos": "n.",
+   "ipa": "/ədˈvæns/",
+   "meaningZh": "预先（in advance）",
+   "definitionEn": "an earlier time in the phrase in advance."
+  },
+  "check": {
+   "definitionEn": "It means to look at something to see if it is right.",
+   "ipa": "/tʃɛk/",
+   "meaningZh": "查看；检查",
+   "pos": "v.",
+   "word": "check"
+  },
+  "happen": {
+   "definitionEn": "It means to take place.",
+   "ipa": "/ˈhæpən/",
+   "meaningZh": "发生",
+   "pos": "v.",
+   "word": "happen"
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "consent": {
+   "definitionEn": "It is permission to do something.",
+   "ipa": "/kənˈsɛnt/",
+   "meaningZh": "同意",
+   "pos": "n.",
+   "word": "consent"
+  },
+  "train": {
+   "word": "train",
+   "pos": "v.",
+   "ipa": "/treɪn/",
+   "meaningZh": "培训",
+   "definitionEn": "to teach a skill."
+  },
+  "screening": {
+   "definitionEn": "It is the act of checking people or things.",
+   "ipa": "/ˈskrinɪŋ/",
+   "meaningZh": "筛选；审查",
+   "pos": "n.",
+   "word": "screening"
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "record": {
+   "word": "record",
+   "pos": "n.",
+   "ipa": "/ˈrɛkərd/",
+   "meaningZh": "记录",
+   "definitionEn": "It is information kept so it can be checked later."
+  },
+  "mattered": {
+   "word": "mattered",
+   "pos": "v.",
+   "ipa": "/ˈmætɚd/",
+   "meaningZh": "要紧；有意义",
+   "definitionEn": "was important."
+  },
+  "goal": {
+   "word": "goal",
+   "pos": "n.",
+   "ipa": "/ɡoʊl/",
+   "meaningZh": "目标",
+   "definitionEn": "a result that someone aims to achieve."
+  },
+  "separate": {
+   "definitionEn": "It means to keep things apart.",
+   "ipa": "/ˈsɛpəˌreɪt/",
+   "meaningZh": "分开",
+   "pos": "v.",
+   "word": "separate"
+  },
+  "person's": {
+   "definitionEn": "It shows that something belongs to a person.",
+   "ipa": "/ˈpɝsənz/",
+   "meaningZh": "个人的（所有格）",
+   "pos": "n.",
+   "word": "person's"
+  },
+  "private": {
+   "word": "private",
+   "pos": "adj.",
+   "ipa": "/ˈpɹaɪvət/",
+   "meaningZh": "私下的",
+   "definitionEn": "shared with particular people and kept from a wider audience."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "ability": {
+   "word": "ability",
+   "pos": "n.",
+   "ipa": "/əˈbɪləti/",
+   "meaningZh": "能力",
+   "definitionEn": "the capacity to do something."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "hire": {
+   "definitionEn": "It means to give someone a job.",
+   "ipa": "/ˈhaɪər/",
+   "meaningZh": "雇用",
+   "pos": "v.",
+   "word": "hire"
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "rules": {
+   "word": "rules",
+   "pos": "n.",
+   "ipa": "/rulz/",
+   "meaningZh": "规定",
+   "definitionEn": "instructions that say what people must or may do."
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "quiet": {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "/ˈkwaɪət/",
+   "meaningZh": "安静的",
+   "definitionEn": "making little noise."
+  },
+  "form": {
+   "definitionEn": "It is a type or kind of something.",
+   "ipa": "/fɔrm/",
+   "meaningZh": "形式；类型",
+   "pos": "n.",
+   "word": "form"
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "jokes": {
+   "definitionEn": "They are things said to make people laugh.",
+   "ipa": "/dʒoʊks/",
+   "meaningZh": "玩笑（复数）",
+   "pos": "n.",
+   "word": "jokes"
+  },
+  "personal": {
+   "word": "personal",
+   "pos": "adj.",
+   "ipa": "/ˈpɝsənəl/",
+   "meaningZh": "个人的",
+   "definitionEn": "relating to a particular person."
+  },
+  "tastes": {
+   "word": "tastes",
+   "pos": "v.",
+   "ipa": "/teɪsts/",
+   "meaningZh": "尝起来",
+   "definitionEn": "has a flavor."
+  },
+  "count": {
+   "definitionEn": "It means to have importance.",
+   "ipa": "/kaʊnt/",
+   "meaningZh": "有重要性；算数",
+   "pos": "v.",
+   "word": "count"
+  },
+  "skill": {
+   "definitionEn": "It is an ability learned by practice.",
+   "ipa": "/skɪl/",
+   "meaningZh": "技能",
+   "pos": "n.",
+   "word": "skill"
+  },
+  "used": {
+   "word": "used",
+   "pos": "v.",
+   "ipa": "/juzd/",
+   "meaningZh": "利用",
+   "definitionEn": "made use of something for a purpose."
+  },
+  "openly": {
+   "definitionEn": "It means in a way that everyone can see.",
+   "ipa": "/ˈoʊpənli/",
+   "meaningZh": "公开地",
+   "pos": "adv.",
+   "word": "openly"
+  },
+  "carefully": {
+   "definitionEn": "It means with great attention.",
+   "ipa": "/ˈkɛrfəli/",
+   "meaningZh": "谨慎地；仔细地",
+   "pos": "adv.",
+   "word": "carefully"
+  },
+  "adds": {
+   "definitionEn": "It is the third-person singular of add.",
+   "ipa": "/ædz/",
+   "meaningZh": "加收（add 的第三人称单数）",
+   "pos": "v.",
+   "word": "adds"
+  },
+  "information": {
+   "word": "information",
+   "pos": "n.",
+   "ipa": "/ˌɪnfɚˈmeɪʃən/",
+   "meaningZh": "信息；资料",
+   "definitionEn": "facts or details about something."
+  },
+  "secret": {
+   "definitionEn": "It describes something kept hidden.",
+   "ipa": "/ˈsikrət/",
+   "meaningZh": "秘密的",
+   "pos": "adj.",
+   "word": "secret"
+  },
+  "punishes": {
+   "definitionEn": "It is the third-person singular of punish.",
+   "ipa": "/ˈpʌnɪʃɪz/",
+   "meaningZh": "惩罚（punish 的第三人称单数）",
+   "pos": "v.",
+   "word": "punishes"
+  },
+  "being": {
+   "word": "being",
+   "pos": "n.",
+   "ipa": "/ˈbiɪŋ/",
+   "meaningZh": "存在；作为",
+   "definitionEn": "the state of existing."
+  },
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "文章的主旨是什么？",
+   "options": [
+    "雇主应当禁止查看求职者的社交媒体。",
+    "社交媒体筛查有帮助，但只有在规则明确、公开谨慎的前提下才是公平的。",
+    "求职者的社交媒体完全不能反映其真实品格。",
+    "简历比社交媒体更能反映一个人的真实情况。"
+   ],
+   "answer": 1,
+   "explanation": "末段总结：社交媒体“can help employers hire well, but only with clear rules”，秘密使用会变成不公平筛选。"
+  },
+  {
+   "prompt": "根据文章，用社交媒体筛选求职者有哪些风险？",
+   "options": [
+    "核查速度太慢、成本太高。",
+    "侵犯隐私、带来偏见、脱离语境误读旧内容。",
+    "求职者会因此删除所有社交账号。",
+    "雇主无法看到求职者的简历。"
+   ],
+   "answer": 1,
+   "explanation": "第三段列出三点风险：privacy、bias、context，即隐私、偏见和语境问题。"
+  },
+  {
+   "prompt": "文中提到的“中间道路”做法包括什么？",
+   "options": [
+    "只看与工作相关的公开帖子、提前告知、征得同意、培训筛选人员并记录依据。",
+    "只查看求职者五年前的帖子。",
+    "让求职者自己删除所有不利内容。",
+    "完全依赖社交媒体，不再看简历。"
+   ],
+   "answer": 0,
+   "explanation": "第四段说公司“look only at public posts that relate to the job”，提前告知、征得同意、培训筛选人员并记录发现及原因。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "applicants",
+   "pos": "n.",
+   "meaningZh": "求职者（复数）",
+   "exampleEn": "Many applicants applied for the teaching job."
+  },
+  {
+   "word": "screening",
+   "pos": "n.",
+   "meaningZh": "筛选；审查",
+   "exampleEn": "The screening of new workers takes two days."
+  },
+  {
+   "word": "reveal",
+   "pos": "v.",
+   "meaningZh": "揭示；透露",
+   "exampleEn": "The report will reveal the true cost."
+  },
+  {
+   "word": "judgment",
+   "pos": "n.",
+   "meaningZh": "判断力",
+   "exampleEn": "Good judgment comes from experience."
+  },
+  {
+   "word": "privacy",
+   "pos": "n.",
+   "meaningZh": "隐私",
+   "exampleEn": "Everyone has a right to privacy."
+  },
+  {
+   "word": "bias",
+   "pos": "n.",
+   "meaningZh": "偏见",
+   "exampleEn": "We must guard against bias in hiring."
+  },
+  {
+   "word": "context",
+   "pos": "n.",
+   "meaningZh": "语境；背景",
+   "exampleEn": "Read the sentence in context to understand it."
+  },
+  {
+   "word": "consent",
+   "pos": "n.",
+   "meaningZh": "同意",
+   "exampleEn": "The doctor asked for the patient’s consent."
+  },
+  {
+   "word": "separate",
+   "pos": "v.",
+   "meaningZh": "分开",
+   "exampleEn": "Please separate the clean clothes from the dirty ones."
+  },
+  {
+   "word": "unfair",
+   "pos": "adj.",
+   "meaningZh": "不公平的",
+   "exampleEn": "It is unfair to judge him by one mistake."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2021年12月 Section C Passage 1 改编"
+ }
+}

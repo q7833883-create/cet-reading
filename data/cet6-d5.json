@@ -1,0 +1,1266 @@
+{
+  "id": "cet6-d5",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 5,
+  "type": "新闻",
+  "title": "A World Moving Less",
+  "topic": "健康",
+  "bodyEn": [
+    "In June 2024, the World Health Organization released estimates showing that around 1.8 billion adults had fallen short of its physical activity recommendations in 2022. That represented roughly 31 percent of adults worldwide, about five percentage points higher than the figure for 2010. If the upward trend persists, the share could reach 35 percent by 2030. That projection would put the world further from its goal of reducing inactivity by that year.",
+    "The weekly benchmark includes at least 150 minutes of moderate activity or 75 minutes of vigorous activity, with an equivalent combination also acceptable. Falling below that benchmark is associated with a higher risk of conditions including heart disease and diabetes. The global figure, however, conceals differences. Inactivity was more prevalent among women than among men, while adults over 60 tended to be less active than younger adults.",
+    "Progress was uneven. Almost half of the countries covered had made some gains over the previous decade, even as the global picture deteriorated. The agency urged governments to make movement easier to incorporate into ordinary routines by supporting community sports and enabling people to walk, cycle or use public transport. Such measures reflect the view that opportunities for exercise depend partly on the surroundings in which people live. A person who can safely walk to a bus stop, for instance, can build activity into a journey already made regularly."
+  ],
+  "translationZh": [
+    "2024 年 6 月，世界卫生组织公布的估算数据显示，2022 年约有 18 亿成年人没有达到该组织建议的身体活动水平。这约占全球成年人的 31%，比 2010 年的比例高出约 5 个百分点。如果这一上升趋势持续下去，到 2030 年，这一比例可能达到 35%。照此预测，全球将进一步偏离到该年降低身体活动不足比例的目标。",
+    "每周的达标要求包括至少 150 分钟中等强度活动，或 75 分钟高强度活动，两种强度的等效组合也可以。低于这一标准与心脏病、糖尿病等疾病的风险升高有关。不过，全球总体数据掩盖了不同群体之间的差异。女性身体活动不足比男性更普遍，而 60 岁以上的成年人往往没有较年轻的成年人活跃。",
+    "各国的进展并不均衡。尽管全球整体形势恶化，纳入研究的国家中仍有近一半在此前十年取得了一些进展。世卫组织敦促各国政府支持社区体育，并为步行、骑行和乘坐公共交通创造条件，让人们更容易把身体活动融入日常生活。这些措施反映了一种看法：锻炼的机会在一定程度上取决于人们的生活环境。例如，如果一个人可以安全地步行到公交站，就能在原本经常走的行程中增加身体活动。"
+  ],
+  "glossary": {
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在（某年或某月）",
+      "definitionEn": "locates something in a period of time."
+    },
+    "june": {
+      "word": "june",
+      "pos": "n.",
+      "ipa": "/dʒun/",
+      "meaningZh": "六月",
+      "definitionEn": "the sixth month of the year."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "world": {
+      "word": "world",
+      "pos": "n.",
+      "ipa": "/wɝld/",
+      "meaningZh": "世界；全球",
+      "definitionEn": "the Earth and its people."
+    },
+    "health": {
+      "word": "health",
+      "pos": "n.",
+      "ipa": "/hɛlθ/",
+      "meaningZh": "健康",
+      "definitionEn": "It is the condition of the body or mind."
+    },
+    "organization": {
+      "word": "organization",
+      "pos": "n.",
+      "ipa": "/ˌɔɹɡənəˈzeɪʃən/",
+      "meaningZh": "组织；机构",
+      "definitionEn": "a group formed for a purpose."
+    },
+    "released": {
+      "word": "released",
+      "pos": "v.",
+      "ipa": "/ɹɪˈlist/",
+      "meaningZh": "公布",
+      "definitionEn": "made information publicly available."
+    },
+    "estimates": {
+      "word": "estimates",
+      "pos": "n.",
+      "ipa": "/ˈɛstəməts/",
+      "meaningZh": "估算结果",
+      "definitionEn": "approximate calculations of amounts."
+    },
+    "showing": {
+      "word": "showing",
+      "pos": "v.",
+      "ipa": "/ˈʃoʊɪŋ/",
+      "meaningZh": "显示",
+      "definitionEn": "making information visible."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引导内容从句",
+      "definitionEn": "introduces a clause giving the content of a statement or finding."
+    },
+    "around": {
+      "word": "around",
+      "pos": "adv.",
+      "ipa": "/əˈɹaʊnd/",
+      "meaningZh": "大约",
+      "definitionEn": "means approximately."
+    },
+    "billion": {
+      "word": "billion",
+      "pos": "num.",
+      "ipa": "/ˈbɪljən/",
+      "meaningZh": "十亿",
+      "definitionEn": "It is one thousand million."
+    },
+    "adults": {
+      "word": "adults",
+      "pos": "n.",
+      "ipa": "/əˈdʌlts/",
+      "meaningZh": "成年人",
+      "definitionEn": "fully grown people."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "marks an action completed before a past time."
+    },
+    "fallen": {
+      "word": "fallen",
+      "pos": "v.",
+      "ipa": "/ˈfɔlən/",
+      "meaningZh": "未达到（fallen short）",
+      "definitionEn": "with short, means failed to reach a standard."
+    },
+    "short": {
+      "word": "short",
+      "pos": "adv.",
+      "ipa": "/ʃɔɹt/",
+      "meaningZh": "不足（fall short of）",
+      "definitionEn": "indicates failure to reach a level."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "It links a thing to its subject, whole, or owner."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "It shows that something belongs to the thing mentioned."
+    },
+    "physical": {
+      "word": "physical",
+      "pos": "adj.",
+      "ipa": "/ˈfɪzɪkəl/",
+      "meaningZh": "身体的",
+      "definitionEn": "relating to the body."
+    },
+    "activity": {
+      "word": "activity",
+      "pos": "n.",
+      "ipa": "/ækˈtɪvəti/",
+      "meaningZh": "活动；身体活动",
+      "definitionEn": "movement that requires bodily effort."
+    },
+    "recommendations": {
+      "word": "recommendations",
+      "pos": "n.",
+      "ipa": "/ˌɹɛkəmənˈdeɪʃənz/",
+      "meaningZh": "建议；指导标准",
+      "definitionEn": "statements about what people should do."
+    },
+    "represented": {
+      "word": "represented",
+      "pos": "v.",
+      "ipa": "/ˌɹɛpɹɪˈzɛntɪd/",
+      "meaningZh": "相当于；占",
+      "definitionEn": "amounted to a specified share."
+    },
+    "roughly": {
+      "word": "roughly",
+      "pos": "adv.",
+      "ipa": "/ˈɹʌfli/",
+      "meaningZh": "大约",
+      "definitionEn": "means approximately."
+    },
+    "percent": {
+      "word": "percent",
+      "pos": "n.",
+      "ipa": "/pɚˈsɛnt/",
+      "meaningZh": "百分之……",
+      "definitionEn": "a unit equal to one part in a hundred."
+    },
+    "worldwide": {
+      "word": "worldwide",
+      "pos": "adv.",
+      "ipa": "/ˌwɝldˈwaɪd/",
+      "meaningZh": "在全球范围内",
+      "definitionEn": "throughout the world."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "indicates an approximate amount."
+    },
+    "five": {
+      "word": "five",
+      "pos": "num.",
+      "ipa": "/faɪv/",
+      "meaningZh": "五",
+      "definitionEn": "the number after four."
+    },
+    "percentage": {
+      "word": "percentage",
+      "pos": "n.",
+      "ipa": "/pɚˈsɛntɪdʒ/",
+      "meaningZh": "百分比",
+      "definitionEn": "an amount expressed per hundred."
+    },
+    "points": {
+      "word": "points",
+      "pos": "n.",
+      "ipa": "/pɔɪnts/",
+      "meaningZh": "百分点（percentage points）",
+      "definitionEn": "units of difference between percentages."
+    },
+    "higher": {
+      "word": "higher",
+      "pos": "adj.",
+      "ipa": "/ˈhaɪɚ/",
+      "meaningZh": "较高的",
+      "definitionEn": "greater in amount or level."
+    },
+    "than": {
+      "word": "than",
+      "pos": "conj.",
+      "ipa": "/ðæn/",
+      "meaningZh": "比",
+      "definitionEn": "It introduces the second part of a comparison."
+    },
+    "figure": {
+      "word": "figure",
+      "pos": "n.",
+      "ipa": "/ˈfɪɡjɚ/",
+      "meaningZh": "数字",
+      "definitionEn": "a number representing an amount."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "对应于（某年）",
+      "definitionEn": "links a figure to the year it describes."
+    },
+    "if": {
+      "word": "if",
+      "pos": "conj.",
+      "ipa": "/ɪf/",
+      "meaningZh": "如果",
+      "definitionEn": "introduces a condition."
+    },
+    "upward": {
+      "word": "upward",
+      "pos": "adj.",
+      "ipa": "/ˈʌpwɚd/",
+      "meaningZh": "上升的",
+      "definitionEn": "moving toward a higher level."
+    },
+    "trend": {
+      "word": "trend",
+      "pos": "n.",
+      "ipa": "/tɹɛnd/",
+      "meaningZh": "趋势",
+      "definitionEn": "a general direction of change."
+    },
+    "persists": {
+      "word": "persists",
+      "pos": "v.",
+      "ipa": "/pɚˈsɪsts/",
+      "meaningZh": "持续",
+      "definitionEn": "continues over time."
+    },
+    "share": {
+      "word": "share",
+      "pos": "n.",
+      "ipa": "/ʃɛɹ/",
+      "meaningZh": "比例",
+      "definitionEn": "a portion of a whole."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possible outcome."
+    },
+    "reach": {
+      "word": "reach",
+      "pos": "v.",
+      "ipa": "/ɹitʃ/",
+      "meaningZh": "达到",
+      "definitionEn": "attain a particular level."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "到……时为止",
+      "definitionEn": "indicates the latest time for an outcome."
+    },
+    "projection": {
+      "word": "projection",
+      "pos": "n.",
+      "ipa": "/pɹəˈdʒɛkʃən/",
+      "meaningZh": "预测",
+      "definitionEn": "an estimate of a future result."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "将会（假定条件下）",
+      "definitionEn": "expresses the result of a hypothetical situation."
+    },
+    "put": {
+      "word": "put",
+      "pos": "v.",
+      "ipa": "/pʊt/",
+      "meaningZh": "使处于",
+      "definitionEn": "cause someone or something to be in a situation."
+    },
+    "further": {
+      "word": "further",
+      "pos": "adv.",
+      "ipa": "/ˈfɝðɚ/",
+      "meaningZh": "更远；进一步",
+      "definitionEn": "at or to a greater distance."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/fɹʌm/",
+      "meaningZh": "离；距",
+      "definitionEn": "marks the point from which distance is measured."
+    },
+    "goal": {
+      "word": "goal",
+      "pos": "n.",
+      "ipa": "/ɡoʊl/",
+      "meaningZh": "目标",
+      "definitionEn": "a result that someone aims to achieve."
+    },
+    "reducing": {
+      "word": "reducing",
+      "pos": "v.",
+      "ipa": "/ɹɪˈdusɪŋ/",
+      "meaningZh": "降低；减少",
+      "definitionEn": "making an amount smaller."
+    },
+    "inactivity": {
+      "word": "inactivity",
+      "pos": "n.",
+      "ipa": "/ˌɪnækˈtɪvəti/",
+      "meaningZh": "身体活动不足",
+      "definitionEn": "a level of physical activity below the recommended amount."
+    },
+    "year": {
+      "word": "year",
+      "pos": "n.",
+      "ipa": "/jɪɹ/",
+      "meaningZh": "年",
+      "definitionEn": "a period of twelve months."
+    },
+    "weekly": {
+      "word": "weekly",
+      "pos": "adj.",
+      "ipa": "/ˈwikli/",
+      "meaningZh": "每周的",
+      "definitionEn": "applying to each week."
+    },
+    "benchmark": {
+      "word": "benchmark",
+      "pos": "n.",
+      "ipa": "/ˈbɛntʃmɑɹk/",
+      "meaningZh": "衡量标准",
+      "definitionEn": "a standard used to judge a level."
+    },
+    "includes": {
+      "word": "includes",
+      "pos": "v.",
+      "ipa": "/ɪnˈkludz/",
+      "meaningZh": "包括",
+      "definitionEn": "contains as a part or option."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "至少（at least）",
+      "definitionEn": "combines with least to indicate a minimum."
+    },
+    "least": {
+      "word": "least",
+      "pos": "adv.",
+      "ipa": "/list/",
+      "meaningZh": "最少；至少（at least）",
+      "definitionEn": "indicates the minimum required."
+    },
+    "minutes": {
+      "word": "minutes",
+      "pos": "n.",
+      "ipa": "/ˈmɪnəts/",
+      "meaningZh": "分钟",
+      "definitionEn": "units of time lasting sixty seconds each."
+    },
+    "moderate": {
+      "word": "moderate",
+      "pos": "adj.",
+      "ipa": "/ˈmɑdɚət/",
+      "meaningZh": "中等强度的",
+      "definitionEn": "of medium intensity."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔr/",
+      "meaningZh": "或者",
+      "definitionEn": "It connects alternatives."
+    },
+    "vigorous": {
+      "word": "vigorous",
+      "pos": "adj.",
+      "ipa": "/ˈvɪɡəɹəs/",
+      "meaningZh": "高强度的；剧烈的",
+      "definitionEn": "requiring substantial physical effort."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "在……的情况下",
+      "definitionEn": "introduces an accompanying circumstance."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一名",
+      "definitionEn": "It introduces a singular noun before a vowel sound."
+    },
+    "equivalent": {
+      "word": "equivalent",
+      "pos": "adj.",
+      "ipa": "/ɪˈkwɪvələnt/",
+      "meaningZh": "等效的",
+      "definitionEn": "equal in value or effect."
+    },
+    "combination": {
+      "word": "combination",
+      "pos": "n.",
+      "ipa": "/ˌkɑmbəˈneɪʃən/",
+      "meaningZh": "组合",
+      "definitionEn": "a mixture of two or more things."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds another fact."
+    },
+    "acceptable": {
+      "word": "acceptable",
+      "pos": "adj.",
+      "ipa": "/əkˈsɛptəbəl/",
+      "meaningZh": "可接受的；符合要求的",
+      "definitionEn": "good enough to meet a requirement."
+    },
+    "falling": {
+      "word": "falling",
+      "pos": "v.",
+      "ipa": "/ˈfɔlɪŋ/",
+      "meaningZh": "低于；达不到（falling below）",
+      "definitionEn": "failing to meet a stated level."
+    },
+    "below": {
+      "word": "below",
+      "pos": "prep.",
+      "ipa": "/bɪˈloʊ/",
+      "meaningZh": "低于",
+      "definitionEn": "on the lower side of a stated level."
+    },
+    "is": {
+      "word": "is",
+      "pos": "aux.",
+      "ipa": "/ɪz/",
+      "meaningZh": "构成被动语态",
+      "definitionEn": "It combines with a participle to form the passive."
+    },
+    "associated": {
+      "word": "associated",
+      "pos": "v.",
+      "ipa": "/əˈsoʊsieɪtɪd/",
+      "meaningZh": "相关联的（be associated with）",
+      "definitionEn": "linked to something."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一辆",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "risk": {
+      "word": "risk",
+      "pos": "n.",
+      "ipa": "/rɪsk/",
+      "meaningZh": "风险",
+      "definitionEn": "It is the possibility of harm or loss."
+    },
+    "conditions": {
+      "word": "conditions",
+      "pos": "n.",
+      "ipa": "/kənˈdɪʃənz/",
+      "meaningZh": "疾病；健康问题",
+      "definitionEn": "illnesses or health problems."
+    },
+    "including": {
+      "word": "including",
+      "pos": "prep.",
+      "ipa": "/ɪnˈkludɪŋ/",
+      "meaningZh": "包括",
+      "definitionEn": "introduces examples within a group."
+    },
+    "heart": {
+      "word": "heart",
+      "pos": "n.",
+      "ipa": "/hɑɹt/",
+      "meaningZh": "心脏",
+      "definitionEn": "the organ that pumps blood."
+    },
+    "disease": {
+      "word": "disease",
+      "pos": "n.",
+      "ipa": "/dɪˈziz/",
+      "meaningZh": "疾病",
+      "definitionEn": "an illness that affects the body or mind."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "It joins words or ideas."
+    },
+    "diabetes": {
+      "word": "diabetes",
+      "pos": "n.",
+      "ipa": "/ˌdaɪəˈbitiz/",
+      "meaningZh": "糖尿病",
+      "definitionEn": "a disorder involving difficulty regulating blood sugar."
+    },
+    "global": {
+      "word": "global",
+      "pos": "adj.",
+      "ipa": "/ˈɡloʊbəl/",
+      "meaningZh": "全球的",
+      "definitionEn": "relating to the whole world."
+    },
+    "however": {
+      "word": "however",
+      "pos": "adv.",
+      "ipa": "/haʊˈɛvər/",
+      "meaningZh": "然而",
+      "definitionEn": "It signals a contrast."
+    },
+    "conceals": {
+      "word": "conceals",
+      "pos": "v.",
+      "ipa": "/kənˈsilz/",
+      "meaningZh": "掩盖；使难以看出",
+      "definitionEn": "keeps something from being noticed."
+    },
+    "differences": {
+      "word": "differences",
+      "pos": "n.",
+      "ipa": "/ˈdɪfɚənsɪz/",
+      "meaningZh": "差异",
+      "definitionEn": "ways in which things are unlike."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It links a past subject to its description."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔr/",
+      "meaningZh": "更",
+      "definitionEn": "to a greater degree."
+    },
+    "prevalent": {
+      "word": "prevalent",
+      "pos": "adj.",
+      "ipa": "/ˈpɹɛvələnt/",
+      "meaningZh": "普遍的",
+      "definitionEn": "common within a group or area."
+    },
+    "among": {
+      "word": "among",
+      "pos": "prep.",
+      "ipa": "/əˈmʌŋ/",
+      "meaningZh": "在……之中",
+      "definitionEn": "indicates membership in a group."
+    },
+    "women": {
+      "word": "women",
+      "pos": "n.",
+      "ipa": "/ˈwɪmɪn/",
+      "meaningZh": "女性；成年女子",
+      "definitionEn": "adult female people."
+    },
+    "men": {
+      "word": "men",
+      "pos": "n.",
+      "ipa": "/mɛn/",
+      "meaningZh": "男性；成年男子",
+      "definitionEn": "adult male people."
+    },
+    "while": {
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "meaningZh": "而；同时",
+      "definitionEn": "links two related or contrasting findings."
+    },
+    "over": {
+      "word": "over",
+      "pos": "prep.",
+      "ipa": "/ˈoʊvɚ/",
+      "meaningZh": "超过（某年龄）",
+      "definitionEn": "above a specified age or amount."
+    },
+    "tended": {
+      "word": "tended",
+      "pos": "v.",
+      "ipa": "/ˈtɛndɪd/",
+      "meaningZh": "往往；通常",
+      "definitionEn": "generally behaved or appeared in a certain way."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tə/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "introduces the base form of a verb in an infinitive."
+    },
+    "be": {
+      "word": "be",
+      "pos": "v.",
+      "ipa": "/bi/",
+      "meaningZh": "是；处于某状态",
+      "definitionEn": "links a subject to a description."
+    },
+    "less": {
+      "word": "less",
+      "pos": "adv.",
+      "ipa": "/lɛs/",
+      "meaningZh": "不那么；较少",
+      "definitionEn": "It indicates a smaller degree."
+    },
+    "active": {
+      "word": "active",
+      "pos": "adj.",
+      "ipa": "/ˈæktɪv/",
+      "meaningZh": "身体活动多的",
+      "definitionEn": "engaging in physical movement."
+    },
+    "younger": {
+      "word": "younger",
+      "pos": "adj.",
+      "ipa": "/ˈjʌŋɡɚ/",
+      "meaningZh": "较年轻的",
+      "definitionEn": "having a lower age."
+    },
+    "progress": {
+      "word": "progress",
+      "pos": "n.",
+      "ipa": "/ˈpɹɑɡɹɛs/",
+      "meaningZh": "进展",
+      "definitionEn": "movement toward a better result."
+    },
+    "uneven": {
+      "word": "uneven",
+      "pos": "adj.",
+      "ipa": "/ʌnˈivən/",
+      "meaningZh": "不均衡的",
+      "definitionEn": "varying across places or groups."
+    },
+    "almost": {
+      "word": "almost",
+      "pos": "adv.",
+      "ipa": "/ˈɔlmoʊst/",
+      "meaningZh": "几乎；将近",
+      "definitionEn": "means very nearly."
+    },
+    "half": {
+      "word": "half",
+      "pos": "n.",
+      "ipa": "/hæf/",
+      "meaningZh": "一半",
+      "definitionEn": "one of two equal parts."
+    },
+    "countries": {
+      "word": "countries",
+      "pos": "n.",
+      "ipa": "/ˈkʌntɹiz/",
+      "meaningZh": "国家",
+      "definitionEn": "nations or states."
+    },
+    "covered": {
+      "word": "covered",
+      "pos": "v.",
+      "ipa": "/ˈkʌvɚd/",
+      "meaningZh": "纳入（研究）的",
+      "definitionEn": "included within the scope of a study."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "取得（进展）",
+      "definitionEn": "achieved a result."
+    },
+    "some": {
+      "word": "some",
+      "pos": "det.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些",
+      "definitionEn": "It indicates an unspecified number or amount."
+    },
+    "gains": {
+      "word": "gains",
+      "pos": "n.",
+      "ipa": "/ɡeɪnz/",
+      "meaningZh": "收益；改善",
+      "definitionEn": "benefits or increases obtained."
+    },
+    "previous": {
+      "word": "previous",
+      "pos": "adj.",
+      "ipa": "/ˈpriviəs/",
+      "meaningZh": "上一个的",
+      "definitionEn": "coming before the one being discussed."
+    },
+    "decade": {
+      "word": "decade",
+      "pos": "n.",
+      "ipa": "/ˈdɛkeɪd/",
+      "meaningZh": "十年",
+      "definitionEn": "a period of ten years."
+    },
+    "even": {
+      "word": "even",
+      "pos": "adv.",
+      "ipa": "/ˈivən/",
+      "meaningZh": "尽管（even as）",
+      "definitionEn": "emphasizes a contrast between simultaneous events."
+    },
+    "as": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces what happens at the same time."
+    },
+    "picture": {
+      "word": "picture",
+      "pos": "n.",
+      "ipa": "/ˈpɪktʃɚ/",
+      "meaningZh": "整体情况",
+      "definitionEn": "the general state of affairs."
+    },
+    "deteriorated": {
+      "word": "deteriorated",
+      "pos": "v.",
+      "ipa": "/dɪˈtɪɹiəɹeɪtɪd/",
+      "meaningZh": "恶化",
+      "definitionEn": "became worse."
+    },
+    "agency": {
+      "word": "agency",
+      "pos": "n.",
+      "ipa": "/ˈeɪdʒənsi/",
+      "meaningZh": "机构",
+      "definitionEn": "an organization carrying out a particular function."
+    },
+    "urged": {
+      "word": "urged",
+      "pos": "v.",
+      "ipa": "/ɝdʒd/",
+      "meaningZh": "敦促",
+      "definitionEn": "strongly advised someone to act."
+    },
+    "governments": {
+      "word": "governments",
+      "pos": "n.",
+      "ipa": "/ˈɡʌvɚnmənts/",
+      "meaningZh": "政府",
+      "definitionEn": "bodies that govern countries or regions."
+    },
+    "make": {
+      "word": "make",
+      "pos": "v.",
+      "ipa": "/meɪk/",
+      "meaningZh": "使得",
+      "definitionEn": "to cause something to become a certain way."
+    },
+    "movement": {
+      "word": "movement",
+      "pos": "n.",
+      "ipa": "/ˈmuvmənt/",
+      "meaningZh": "移动；通行",
+      "definitionEn": "the act of going from one place to another."
+    },
+    "easier": {
+      "word": "easier",
+      "pos": "adj.",
+      "ipa": "/ˈiziɚ/",
+      "meaningZh": "更容易的",
+      "definitionEn": "requiring less effort."
+    },
+    "incorporate": {
+      "word": "incorporate",
+      "pos": "v.",
+      "ipa": "/ɪnˈkɔɹpəɹeɪt/",
+      "meaningZh": "纳入；融入",
+      "definitionEn": "make something part of a larger whole."
+    },
+    "into": {
+      "word": "into",
+      "pos": "prep.",
+      "ipa": "/ˈɪntu/",
+      "meaningZh": "进入；融入……中",
+      "definitionEn": "indicates addition to an activity or routine."
+    },
+    "ordinary": {
+      "word": "ordinary",
+      "pos": "adj.",
+      "ipa": "/ˈɔrdəˌnɛri/",
+      "meaningZh": "普通的",
+      "definitionEn": "It describes something common rather than special."
+    },
+    "routines": {
+      "word": "routines",
+      "pos": "n.",
+      "ipa": "/ɹuˈtinz/",
+      "meaningZh": "日常惯例",
+      "definitionEn": "regular patterns of activity."
+    },
+    "supporting": {
+      "word": "supporting",
+      "pos": "v.",
+      "ipa": "/səˈpɔɹtɪŋ/",
+      "meaningZh": "支持；扶持",
+      "definitionEn": "giving help or resources to something."
+    },
+    "community": {
+      "word": "community",
+      "pos": "n.",
+      "ipa": "/kəˈmjunəti/",
+      "meaningZh": "社区",
+      "definitionEn": "a group of people living in the same area."
+    },
+    "sports": {
+      "word": "sports",
+      "pos": "n.",
+      "ipa": "/spɔɹts/",
+      "meaningZh": "体育运动",
+      "definitionEn": "physical activities done for recreation or competition."
+    },
+    "enabling": {
+      "word": "enabling",
+      "pos": "v.",
+      "ipa": "/ɪˈneɪbəlɪŋ/",
+      "meaningZh": "使能够",
+      "definitionEn": "making an action possible."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "They are human beings."
+    },
+    "walk": {
+      "word": "walk",
+      "pos": "v.",
+      "ipa": "/wɔk/",
+      "meaningZh": "步行",
+      "definitionEn": "move on foot at a regular pace."
+    },
+    "cycle": {
+      "word": "cycle",
+      "pos": "v.",
+      "ipa": "/ˈsaɪkəl/",
+      "meaningZh": "骑自行车",
+      "definitionEn": "travel by bicycle."
+    },
+    "use": {
+      "word": "use",
+      "pos": "v.",
+      "ipa": "/juz/",
+      "meaningZh": "利用",
+      "definitionEn": "put something to a purpose."
+    },
+    "public": {
+      "word": "public",
+      "pos": "adj.",
+      "ipa": "/ˈpʌblɪk/",
+      "meaningZh": "公共的",
+      "definitionEn": "available for use by the general population."
+    },
+    "transport": {
+      "word": "transport",
+      "pos": "n.",
+      "ipa": "/ˈtɹænspɔɹt/",
+      "meaningZh": "交通；运输",
+      "definitionEn": "a system for moving people or goods."
+    },
+    "such": {
+      "word": "such",
+      "pos": "det.",
+      "ipa": "/sʌtʃ/",
+      "meaningZh": "这类的",
+      "definitionEn": "of the type just mentioned."
+    },
+    "measures": {
+      "word": "measures",
+      "pos": "n.",
+      "ipa": "/ˈmɛʒɚz/",
+      "meaningZh": "措施",
+      "definitionEn": "actions taken to achieve a result."
+    },
+    "reflect": {
+      "word": "reflect",
+      "pos": "v.",
+      "ipa": "/ɹɪˈflɛkt/",
+      "meaningZh": "反映；体现",
+      "definitionEn": "show or express an underlying idea."
+    },
+    "view": {
+      "word": "view",
+      "pos": "n.",
+      "ipa": "/vju/",
+      "meaningZh": "看法；观点",
+      "definitionEn": "an opinion or way of thinking."
+    },
+    "opportunities": {
+      "word": "opportunities",
+      "pos": "n.",
+      "ipa": "/ˌɑpɚˈtunətiz/",
+      "meaningZh": "机会",
+      "definitionEn": "situations that make an action possible."
+    },
+    "exercise": {
+      "word": "exercise",
+      "pos": "n.",
+      "ipa": "/ˈɛksɚsaɪz/",
+      "meaningZh": "锻炼",
+      "definitionEn": "physical activity intended to improve health."
+    },
+    "depend": {
+      "word": "depend",
+      "pos": "v.",
+      "ipa": "/dɪˈpɛnd/",
+      "meaningZh": "取决于（depend on）",
+      "definitionEn": "be affected or determined by something."
+    },
+    "partly": {
+      "word": "partly",
+      "pos": "adv.",
+      "ipa": "/ˈpɑɹtli/",
+      "meaningZh": "部分地；在一定程度上",
+      "definitionEn": "to some degree."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "取决于（depend on）",
+      "definitionEn": "introduces the factor that affects an outcome."
+    },
+    "surroundings": {
+      "word": "surroundings",
+      "pos": "n.",
+      "ipa": "/səˈɹaʊndɪŋz/",
+      "meaningZh": "周围环境",
+      "definitionEn": "the conditions or places around someone."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "关系代词，指前述情况",
+      "definitionEn": "It links a clause to the thing it describes."
+    },
+    "live": {
+      "word": "live",
+      "pos": "v.",
+      "ipa": "/lɪv/",
+      "meaningZh": "居住；生活",
+      "definitionEn": "reside in a place."
+    },
+    "person": {
+      "word": "person",
+      "pos": "n.",
+      "ipa": "/ˈpɝsən/",
+      "meaningZh": "人；个人",
+      "definitionEn": "an individual human being."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "关系代词，指人",
+      "definitionEn": "It introduces a clause describing a person."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses ability or possibility."
+    },
+    "safely": {
+      "word": "safely",
+      "pos": "adv.",
+      "ipa": "/ˈseɪfli/",
+      "meaningZh": "安全地",
+      "definitionEn": "in a manner involving little danger."
+    },
+    "bus": {
+      "word": "bus",
+      "pos": "n.",
+      "ipa": "/bʌs/",
+      "meaningZh": "公交车",
+      "definitionEn": "a large road vehicle that carries passengers."
+    },
+    "stop": {
+      "word": "stop",
+      "pos": "n.",
+      "ipa": "/stɑp/",
+      "meaningZh": "车站；停靠点",
+      "definitionEn": "a place where a bus picks up or drops off riders."
+    },
+    "instance": {
+      "word": "instance",
+      "pos": "n.",
+      "ipa": "/ˈɪnstəns/",
+      "meaningZh": "例子（for instance 意为例如）",
+      "definitionEn": "an example of something."
+    },
+    "build": {
+      "word": "build",
+      "pos": "v.",
+      "ipa": "/bɪld/",
+      "meaningZh": "纳入（build into）",
+      "definitionEn": "make something a regular part of a larger activity."
+    },
+    "journey": {
+      "word": "journey",
+      "pos": "n.",
+      "ipa": "/ˈdʒɝni/",
+      "meaningZh": "行程",
+      "definitionEn": "an act of traveling from one place to another."
+    },
+    "already": {
+      "word": "already",
+      "pos": "adv.",
+      "ipa": "/ɔlˈɹɛdi/",
+      "meaningZh": "已经；原本就",
+      "definitionEn": "before or by the time in question."
+    },
+    "regularly": {
+      "word": "regularly",
+      "pos": "adv.",
+      "ipa": "/ˈrɛɡjələrli/",
+      "meaningZh": "经常，通常",
+      "definitionEn": "on a repeated or consistent basis."
+    },
+    "that@1.23": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个数字",
+      "definitionEn": "refers to the preceding estimate."
+    },
+    "that@1.50": {
+      "word": "that",
+      "pos": "det.",
+      "ipa": "/ðæt/",
+      "meaningZh": "该（预测）",
+      "definitionEn": "identifies the projection just discussed."
+    },
+    "that@1.64": {
+      "word": "that",
+      "pos": "det.",
+      "ipa": "/ðæt/",
+      "meaningZh": "该（年份）",
+      "definitionEn": "identifies a year just mentioned."
+    },
+    "that@2.24": {
+      "word": "that",
+      "pos": "det.",
+      "ipa": "/ðæt/",
+      "meaningZh": "该（标准）",
+      "definitionEn": "identifies the benchmark just discussed."
+    },
+    "for@3.58": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "用于；供",
+      "definitionEn": "indicates the activity an opportunity makes possible."
+    },
+    "for@3.79": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "例如（for instance）",
+      "definitionEn": "forms part of a phrase introducing an example."
+    },
+    "by@3.37": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "通过",
+      "definitionEn": "introduces the means of doing something."
+    },
+    "over@3.14": {
+      "word": "over",
+      "pos": "prep.",
+      "ipa": "/ˈoʊvɚ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "during a period of time."
+    },
+    "to@3.75": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "到；往",
+      "definitionEn": "marks a destination."
+    },
+    "made@3.88": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "进行（行程）",
+      "definitionEn": "undertaken or traveled."
+    },
+    "in@3.65": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "marks the surroundings where people live."
+    },
+    "with@2.28": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "与……（关联）",
+      "definitionEn": "introduces what something is linked to."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "根据全球估算，哪一群体的身体活动不足比例较高？",
+      "options": [
+        "男性高于女性。",
+        "女性高于男性。",
+        "较年轻的成年人高于 60 岁以上的成年人。",
+        "达到活动标准的成年人高于未达标者。"
+      ],
+      "answer": 1,
+      "explanation": "第二段说“Inactivity was more prevalent among women than among men”，直接表明全球女性的身体活动不足比例高于男性。"
+    },
+    {
+      "prompt": "本文主要讨论什么？",
+      "options": [
+        "为什么国际指南用高强度活动取代了中等强度活动。",
+        "为什么部分国家的进步使全球目标失去了必要性。",
+        "全球身体活动不足如何加剧，以及各国政府可以如何应对。",
+        "研究人员如何证明乘坐公共交通能预防糖尿病。"
+      ],
+      "answer": 2,
+      "explanation": "首段指出活动不足比例比 2010 年约高 5 个百分点，末段说“The agency urged governments to make movement easier to incorporate into ordinary routines”，交代了全球趋势和政策应对。"
+    },
+    {
+      "prompt": "文中为什么举步行去公交站的例子？",
+      "options": [
+        "说明日常出行可以提供身体活动的机会。",
+        "说明乘坐公共交通的人通常超过每周活动标准。",
+        "建议用步行取代社区体育活动。",
+        "解释研究人员如何统计短途出行。"
+      ],
+      "answer": 0,
+      "explanation": "末句说“can build activity into a journey already made regularly”，说明安全步行到公交站可以让人们在原本就要走的行程中增加活动。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "persists",
+      "pos": "v.",
+      "meaningZh": "持续",
+      "exampleEn": "If the noise persists, the building manager will investigate."
+    },
+    {
+      "word": "benchmark",
+      "pos": "n.",
+      "meaningZh": "衡量标准",
+      "exampleEn": "The initial survey provides a benchmark for later comparisons."
+    },
+    {
+      "word": "vigorous",
+      "pos": "adj.",
+      "meaningZh": "高强度的；剧烈的",
+      "exampleEn": "The group began the morning with a vigorous dance routine."
+    },
+    {
+      "word": "equivalent",
+      "pos": "adj.",
+      "meaningZh": "等效的",
+      "exampleEn": "The two courses require an equivalent amount of work."
+    },
+    {
+      "word": "conceals",
+      "pos": "v.",
+      "meaningZh": "掩盖；使难以看出",
+      "exampleEn": "The smooth surface conceals a crack in the wood."
+    },
+    {
+      "word": "prevalent",
+      "pos": "adj.",
+      "meaningZh": "普遍的",
+      "exampleEn": "Seasonal flooding is prevalent in the lower valley."
+    },
+    {
+      "word": "deteriorated",
+      "pos": "v.",
+      "meaningZh": "恶化",
+      "exampleEn": "Road conditions deteriorated after several days of rain."
+    },
+    {
+      "word": "incorporate",
+      "pos": "v.",
+      "meaningZh": "纳入；融入",
+      "exampleEn": "The designer hopes to incorporate recycled materials into the new chairs."
+    }
+  ],
+  "source": {
+    "name": "STV News",
+    "date": "2024-06-26",
+    "url": "https://news.stv.tv/world/almost-1-8-billion-adults-at-risk-of-illness-due-to-lack-of-exercise-who"
+  }
+}

@@ -1,0 +1,1779 @@
+{
+ "id": "cet6-202506-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Do Not Follow Your Passion?",
+ "topic": "社会",
+ "bodyEn": [
+  "For ten years, I told everyone the same thing: follow your passion, and the money will follow. I said it to students at graduation, to friends who hated their jobs, and to readers of my books. The advice felt kind and bold. It still fills speeches and career guides, and it sounds like freedom. Lately, however, I have begun to doubt my own words. The more I studied who can actually live by this rule, the less fair it looked.",
+  "The first problem is access. To follow a passion, a person needs time, money, and a safety net. A young artist can spend years on unpaid work only if her family can pay the rent. A student from a poor home cannot wait for a dream job; she must take the first job that pays. Research shows that the passion rule works best for those who already have much, and it leaves the rest behind. Advice that sounds free can quietly widen the gap between rich and poor.",
+  "The second problem is the boss. Employers have learned to use passion as a tool. A studio that calls its work a calling can pay less and demand longer hours, and still find eager hands. Young workers accept the deal because they love the field, and the field takes that love as a discount. Studies of media, art, and charity work show the same pattern: loved jobs tend to pay less. Passion, in these rooms, is not freedom. It is cheap labor with a kind name.",
+  "There is a better path, and it starts with skill. People who master a craft often grow to love it, even if they did not choose it for love. A plumber who fixes what others cannot, a nurse who calms a frightened child, or a coder who builds tools that people use each day can find deep pride in the work itself. Passion, in this light, is not a starting point. It is a reward that comes after effort, security, and proof that the work matters.",
+  "None of this means that dreams are worthless. It means that the advice to follow them needs a warning label. Tell young people to build skills, to seek work that pays, and to let passion grow from what they do well. Do not tell a poor student that missing a dream is a failure of heart. The fault lies not in her, but in a rule written for the few. A fairer guide would read: make yourself useful first, and let passion find you on the way."
+ ],
+ "translationZh": [
+  "十年来，我对每个人都说着同样的话：追随你的热爱，金钱自会随之而来。我对毕业典礼上的学生这样说，对讨厌自己工作的朋友这样说，对我的书的读者也这样说。这个建议听起来善良又大胆。它至今仍充斥着演讲和职业指南，听起来像是自由。然而最近，我开始怀疑自己的话。我越是研究谁真正能够按照这条规则生活，就越觉得它不公平。",
+  "第一个问题是门槛。要追随热爱，一个人需要时间、金钱和一张安全网。一位年轻艺术家只有在家人能付得起房租的情况下，才能花数年做无报酬的工作。一名来自贫困家庭的学生等不起梦想中的工作，她必须接受第一份能挣钱的工作。研究表明，热爱规则对那些本已拥有很多的人最有效，却把其余的人抛在后面。听起来免费的建议，会悄悄拉大贫富之间的差距。",
+  "第二个问题是老板。雇主已经学会了把热爱当作工具。一家把工作称为使命的工作室可以付更少的钱、要求更长的工作时间，却仍然能找到热切的双手。年轻工人接受这笔交易，因为他们热爱这个领域，而这个领域则把这份热爱当作折扣。媒体、艺术和慈善工作的研究显示出同样的模式：越受人喜爱的岗位往往薪水越低。在这些地方，热爱不是自由，而是披着善良外衣的廉价劳动力。",
+  "还有一条更好的路，它始于技能。掌握一门手艺的人常常会逐渐爱上它，即使当初选择它并不是出于热爱。一名能修好别人修不好的东西的水管工、一名能安抚受惊孩子的护士，或一名编写出人们每天都在使用的工具的程序员，都能在工作本身中找到深深的自豪。如此看来，热爱不是起点，而是在努力、安全感和工作有意义的证明之后到来的回报。",
+  "这些并不意味着梦想毫无价值，而是说，追随梦想的建议需要加一个警示标签。告诉年轻人要培养技能，寻找能谋生的工作，让热爱从他们擅长的事情中生长出来。不要告诉一名贫困学生，错过梦想就是内心的失败。错不在她，而在于一条只为少数人书写的规则。更公平的指南应该是：先让自己变得有用，让热爱在路上找到你。"
+ ],
+ "glossary": {
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "ten": {
+   "word": "ten",
+   "pos": "num.",
+   "ipa": "/tɛn/",
+   "meaningZh": "十",
+   "definitionEn": "the number 10."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "i": {
+   "word": "i",
+   "pos": "pron.",
+   "ipa": "/aɪ/",
+   "meaningZh": "我",
+   "definitionEn": "the person speaking."
+  },
+  "told": {
+   "word": "told",
+   "pos": "v.",
+   "ipa": "/toʊld/",
+   "meaningZh": "告诉，讲述",
+   "definitionEn": "gave information in words."
+  },
+  "everyone": {
+   "word": "everyone",
+   "pos": "pron.",
+   "ipa": "/ˈɛvɹiˌwʌn/",
+   "meaningZh": "每个人",
+   "definitionEn": "all people in the group being discussed."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "thing": {
+   "definitionEn": "It is an object or a matter.",
+   "ipa": "/θɪŋ/",
+   "meaningZh": "东西；事情",
+   "pos": "n.",
+   "word": "thing"
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "your": {
+   "word": "your",
+   "pos": "det.",
+   "ipa": "/jʊr/",
+   "meaningZh": "你的",
+   "definitionEn": "It shows that something belongs to the reader."
+  },
+  "passion": {
+   "definitionEn": "It is a strong feeling of love for something.",
+   "ipa": "/ˈpæʃən/",
+   "meaningZh": "激情",
+   "pos": "n.",
+   "word": "passion"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "said": {
+   "word": "said",
+   "pos": "v.",
+   "ipa": "/sɛd/",
+   "meaningZh": "说；表示",
+   "definitionEn": "It means expressed something in words."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "graduation": {
+   "word": "graduation",
+   "pos": "n.",
+   "ipa": "/ˌɡrædʒuˈeɪʃən/",
+   "meaningZh": "毕业",
+   "definitionEn": "the act of finishing school."
+  },
+  "friends": {
+   "word": "friends",
+   "pos": "n.",
+   "ipa": "/fɹɛndz/",
+   "meaningZh": "朋友",
+   "definitionEn": "people who know and like one another."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "hated": {
+   "definitionEn": "It is the past form of hate.",
+   "ipa": "/ˈheɪtɪd/",
+   "meaningZh": "讨厌（过去式）",
+   "pos": "v.",
+   "word": "hated"
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "jobs": {
+   "word": "jobs",
+   "pos": "n.",
+   "ipa": "/dʒɑbz/",
+   "meaningZh": "工作",
+   "definitionEn": "plural of job."
+  },
+  "readers": {
+   "word": "readers",
+   "pos": "n.",
+   "ipa": "/ˈɹidɚz/",
+   "meaningZh": "读者",
+   "definitionEn": "people who read written material."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "my": {
+   "word": "my",
+   "pos": "det.",
+   "ipa": "/maɪ/",
+   "meaningZh": "我的",
+   "definitionEn": "belonging to me."
+  },
+  "books": {
+   "word": "books",
+   "pos": "n.",
+   "ipa": "/bʊks/",
+   "meaningZh": "书",
+   "definitionEn": "plural of book."
+  },
+  "advice": {
+   "word": "advice",
+   "pos": "n.",
+   "ipa": "/ədˈvaɪs/",
+   "meaningZh": "建议，经验",
+   "definitionEn": "guidance about what to do."
+  },
+  "felt": {
+   "word": "felt",
+   "pos": "v.",
+   "ipa": "/fɛlt/",
+   "meaningZh": "感到",
+   "definitionEn": "experienced an emotion or sensation."
+  },
+  "kind": {
+   "word": "kind",
+   "pos": "n.",
+   "ipa": "/kaɪnd/",
+   "meaningZh": "种类",
+   "definitionEn": "It is a type of person or thing."
+  },
+  "bold": {
+   "definitionEn": "It describes a brave and surprising idea.",
+   "ipa": "/boʊld/",
+   "meaningZh": "大胆的",
+   "pos": "adj.",
+   "word": "bold"
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "fills": {
+   "definitionEn": "It is the third-person singular of fill.",
+   "ipa": "/fɪlz/",
+   "meaningZh": "挤满（fill 的第三人称单数）",
+   "pos": "v.",
+   "word": "fills"
+  },
+  "speeches": {
+   "word": "speeches",
+   "pos": "n.",
+   "ipa": "/ˈspitʃɪz/",
+   "meaningZh": "演讲",
+   "definitionEn": "plural of speech."
+  },
+  "career": {
+   "word": "career",
+   "pos": "n.",
+   "ipa": "/kəˈrɪr/",
+   "meaningZh": "事业；职业生涯",
+   "definitionEn": "a job done for many years."
+  },
+  "guides": {
+   "definitionEn": "They are books that give advice.",
+   "ipa": "/ɡaɪdz/",
+   "meaningZh": "指南",
+   "pos": "n.",
+   "word": "guides"
+  },
+  "sounds": {
+   "word": "sounds",
+   "pos": "v.",
+   "ipa": "/saʊndz/",
+   "meaningZh": "听起来",
+   "definitionEn": "seems a certain way from what is said."
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "freedom": {
+   "word": "freedom",
+   "pos": "n.",
+   "ipa": "/ˈfɹidəm/",
+   "meaningZh": "自由",
+   "definitionEn": "the ability to act without restriction."
+  },
+  "lately": {
+   "definitionEn": "It means recently.",
+   "ipa": "/ˈleɪtli/",
+   "meaningZh": "最近",
+   "pos": "adv.",
+   "word": "lately"
+  },
+  "however": {
+   "word": "however",
+   "pos": "adv.",
+   "ipa": "/haʊˈɛvər/",
+   "meaningZh": "然而",
+   "definitionEn": "It signals a contrast."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "begun": {
+   "word": "begun",
+   "pos": "v.",
+   "ipa": "/bɪˈɡʌn/",
+   "meaningZh": "开始",
+   "definitionEn": "started to do something."
+  },
+  "doubt": {
+   "definitionEn": "It means to feel unsure about something.",
+   "ipa": "/daʊt/",
+   "meaningZh": "怀疑",
+   "pos": "v.",
+   "word": "doubt"
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "words": {
+   "word": "words",
+   "pos": "n.",
+   "ipa": "/wɜrdz/",
+   "meaningZh": "话语；言辞",
+   "definitionEn": "plural of word."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "studied": {
+   "definitionEn": "It is the past form of study.",
+   "ipa": "/ˈstʌdid/",
+   "meaningZh": "学习（过去式）",
+   "pos": "v.",
+   "word": "studied"
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "actually": {
+   "definitionEn": "It means in fact.",
+   "ipa": "/ˈæktʃuəli/",
+   "meaningZh": "实际上",
+   "pos": "adv.",
+   "word": "actually"
+  },
+  "live": {
+   "word": "live",
+   "pos": "v.",
+   "ipa": "/lɪv/",
+   "meaningZh": "居住；生活",
+   "definitionEn": "reside in a place."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "rule": {
+   "word": "rule",
+   "pos": "n.",
+   "ipa": "/rul/",
+   "meaningZh": "规定",
+   "definitionEn": "It is an instruction about what is allowed or required."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "fair": {
+   "word": "fair",
+   "pos": "adj.",
+   "ipa": "/fɛr/",
+   "meaningZh": "公平的",
+   "definitionEn": "treating everyone equally."
+  },
+  "looked": {
+   "word": "looked",
+   "pos": "v.",
+   "ipa": "/lʊkt/",
+   "meaningZh": "看起来",
+   "definitionEn": "It means appeared to be."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "access": {
+   "word": "access",
+   "pos": "n.",
+   "ipa": "/ˈækˌsɛs/",
+   "meaningZh": "通行；到达的途径",
+   "definitionEn": "the ability to enter or reach a place."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "safety": {
+   "word": "safety",
+   "pos": "n.",
+   "ipa": "/ˈseɪfti/",
+   "meaningZh": "安全",
+   "definitionEn": "It is the condition of being protected from harm."
+  },
+  "net": {
+   "definitionEn": "It is something that catches or protects.",
+   "ipa": "/nɛt/",
+   "meaningZh": "网；保障",
+   "pos": "n.",
+   "word": "net"
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "artist": {
+   "definitionEn": "It is a person who makes art.",
+   "ipa": "/ˈɑrtɪst/",
+   "meaningZh": "艺术家",
+   "pos": "n.",
+   "word": "artist"
+  },
+  "spend": {
+   "word": "spend",
+   "pos": "v.",
+   "ipa": "/spɛnd/",
+   "meaningZh": "花费（时间）",
+   "definitionEn": "to use time."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "unpaid": {
+   "definitionEn": "It describes work done without pay.",
+   "ipa": "/ʌnˈpeɪd/",
+   "meaningZh": "无报酬的",
+   "pos": "adj.",
+   "word": "unpaid"
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "family": {
+   "word": "family",
+   "pos": "n.",
+   "ipa": "/ˈfæməli/",
+   "meaningZh": "家庭",
+   "definitionEn": "a group of related people."
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "rent": {
+   "definitionEn": "It is money paid to use a place.",
+   "ipa": "/rɛnt/",
+   "meaningZh": "租金",
+   "pos": "n.",
+   "word": "rent"
+  },
+  "student": {
+   "word": "student",
+   "pos": "n.",
+   "ipa": "/ˈstudənt/",
+   "meaningZh": "学生",
+   "definitionEn": "It is a person who studies at a school or other institution."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "poor": {
+   "word": "poor",
+   "pos": "adj.",
+   "ipa": "/pʊr/",
+   "meaningZh": "贫困的",
+   "definitionEn": "having little money."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "wait": {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "/weɪt/",
+   "meaningZh": "等待",
+   "definitionEn": "It means to stay or delay acting until something happens."
+  },
+  "dream": {
+   "word": "dream",
+   "pos": "n.",
+   "ipa": "/drim/",
+   "meaningZh": "梦想",
+   "definitionEn": "a hope for the future."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "take": {
+   "word": "take",
+   "pos": "v.",
+   "ipa": "/teɪk/",
+   "meaningZh": "服用；拿",
+   "definitionEn": "to swallow medicine; to hold something."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "research": {
+   "word": "research",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃ/",
+   "meaningZh": "研究",
+   "definitionEn": "careful study of a subject."
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "already": {
+   "word": "already",
+   "pos": "adv.",
+   "ipa": "/ɔlˈɹɛdi/",
+   "meaningZh": "已经；原本就",
+   "definitionEn": "before or by the time in question."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "leaves": {
+   "word": "leaves",
+   "pos": "v.",
+   "ipa": "/livz/",
+   "meaningZh": "遗漏（leaves out）",
+   "definitionEn": "omits something when used with out."
+  },
+  "rest": {
+   "word": "rest",
+   "pos": "n.",
+   "ipa": "/ɹɛst/",
+   "meaningZh": "休息",
+   "definitionEn": "a period of relaxation."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "free": {
+   "word": "free",
+   "pos": "adj.",
+   "ipa": "/fɹi/",
+   "meaningZh": "空闲的",
+   "definitionEn": "available for use as one wishes."
+  },
+  "quietly": {
+   "word": "quietly",
+   "pos": "adv.",
+   "ipa": "/ˈkwaɪətli/",
+   "meaningZh": "悄悄地",
+   "definitionEn": "without making noise."
+  },
+  "widen": {
+   "definitionEn": "It means to make something wider.",
+   "ipa": "/ˈwaɪdən/",
+   "meaningZh": "拉大；加宽",
+   "pos": "v.",
+   "word": "widen"
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "rich": {
+   "word": "rich",
+   "pos": "adj.",
+   "ipa": "/rɪtʃ/",
+   "meaningZh": "富裕的；富有的",
+   "definitionEn": "having much money."
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "boss": {
+   "definitionEn": "It is a person who controls workers.",
+   "ipa": "/bɔs/",
+   "meaningZh": "老板",
+   "pos": "n.",
+   "word": "boss"
+  },
+  "employers": {
+   "word": "employers",
+   "pos": "n.",
+   "ipa": "/ɪmˈplɔɪɚz/",
+   "meaningZh": "雇主",
+   "definitionEn": "people or organizations that hire workers."
+  },
+  "learned": {
+   "definitionEn": "It is the past form of learn.",
+   "ipa": "/lɝnd/",
+   "meaningZh": "学会（learn 的过去式）",
+   "pos": "v.",
+   "word": "learned"
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "tool": {
+   "word": "tool",
+   "pos": "n.",
+   "ipa": "/tul/",
+   "meaningZh": "工具",
+   "definitionEn": "something that helps perform a task."
+  },
+  "studio": {
+   "definitionEn": "It is a place where art or media is made.",
+   "ipa": "/ˈstudioʊ/",
+   "meaningZh": "工作室",
+   "pos": "n.",
+   "word": "studio"
+  },
+  "calls": {
+   "word": "calls",
+   "pos": "n.",
+   "ipa": "/kɔlz/",
+   "meaningZh": "电话，通话",
+   "definitionEn": "conversations by telephone."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "calling": {
+   "definitionEn": "It is the present participle of call.",
+   "ipa": "/ˈkɔlɪŋ/",
+   "meaningZh": "正在叫",
+   "pos": "v.",
+   "word": "calling"
+  },
+  "demand": {
+   "word": "demand",
+   "pos": "v.",
+   "ipa": "/dɪˈmænd/",
+   "meaningZh": "需要；要求",
+   "definitionEn": "to need something; to ask firmly."
+  },
+  "longer": {
+   "word": "longer",
+   "pos": "adj.",
+   "ipa": "/ˈlɔŋɡɚ/",
+   "meaningZh": "更长的",
+   "definitionEn": "covering a greater distance."
+  },
+  "hours": {
+   "word": "hours",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚz/",
+   "meaningZh": "小时",
+   "definitionEn": "periods of sixty minutes."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "eager": {
+   "word": "eager",
+   "pos": "adj.",
+   "ipa": "/ˈiɡər/",
+   "meaningZh": "渴望的；热切的",
+   "definitionEn": "It describes someone who strongly wants to do something."
+  },
+  "hands": {
+   "word": "hands",
+   "pos": "n.",
+   "ipa": "/hændz/",
+   "meaningZh": "手",
+   "definitionEn": "the parts at the ends of the arms used for holding things."
+  },
+  "workers": {
+   "word": "workers",
+   "pos": "n.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "工作人员",
+   "definitionEn": "They are people who do a job."
+  },
+  "accept": {
+   "definitionEn": "It means to take something offered.",
+   "ipa": "/əkˈsɛpt/",
+   "meaningZh": "接受",
+   "pos": "v.",
+   "word": "accept"
+  },
+  "deal": {
+   "definitionEn": "It is a great amount of something.",
+   "ipa": "/dil/",
+   "meaningZh": "许多；大量",
+   "pos": "n.",
+   "word": "deal"
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "love": {
+   "definitionEn": "It is a strong liking for something.",
+   "ipa": "/lʌv/",
+   "meaningZh": "喜爱",
+   "pos": "n.",
+   "word": "love"
+  },
+  "field": {
+   "definitionEn": "It is an area of open land used for farming.",
+   "ipa": "/fild/",
+   "meaningZh": "田地",
+   "pos": "n.",
+   "word": "field"
+  },
+  "takes": {
+   "word": "takes",
+   "pos": "v.",
+   "ipa": "/teɪks/",
+   "meaningZh": "拿；花费",
+   "definitionEn": "third person singular of take."
+  },
+  "discount": {
+   "definitionEn": "It is a cut in price.",
+   "ipa": "/ˈdɪskaʊnt/",
+   "meaningZh": "折扣；减价",
+   "pos": "n.",
+   "word": "discount"
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "media": {
+   "word": "media",
+   "pos": "n.",
+   "ipa": "/ˈmidiə/",
+   "meaningZh": "媒体",
+   "definitionEn": "means of communication such as TV and the internet."
+  },
+  "art": {
+   "definitionEn": "It is the making of beautiful or expressive things.",
+   "ipa": "/ɑrt/",
+   "meaningZh": "艺术",
+   "pos": "n.",
+   "word": "art"
+  },
+  "charity": {
+   "definitionEn": "It is help given to people in need.",
+   "ipa": "/ˈtʃærəti/",
+   "meaningZh": "慈善",
+   "pos": "n.",
+   "word": "charity"
+  },
+  "show": {
+   "word": "show",
+   "pos": "v.",
+   "ipa": "/ʃoʊ/",
+   "meaningZh": "表明",
+   "definitionEn": "make a fact clear."
+  },
+  "pattern": {
+   "word": "pattern",
+   "pos": "n.",
+   "ipa": "/ˈpætərn/",
+   "meaningZh": "模式；规律",
+   "definitionEn": "a regular way something happens."
+  },
+  "loved": {
+   "word": "loved",
+   "pos": "v.",
+   "ipa": "/lʌvd/",
+   "meaningZh": "很喜欢",
+   "definitionEn": "liked very much."
+  },
+  "tend": {
+   "definitionEn": "It means to be likely to do something.",
+   "ipa": "/tɛnd/",
+   "meaningZh": "倾向于",
+   "pos": "v.",
+   "word": "tend"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "rooms": {
+   "word": "rooms",
+   "pos": "n.",
+   "ipa": "/rumz/",
+   "meaningZh": "房间",
+   "definitionEn": "plural of room."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "cheap": {
+   "definitionEn": "It describes something low in price.",
+   "ipa": "/tʃip/",
+   "meaningZh": "便宜的",
+   "pos": "adj.",
+   "word": "cheap"
+  },
+  "labor": {
+   "definitionEn": "It is work done by people.",
+   "ipa": "/ˈleɪbər/",
+   "meaningZh": "劳动力；劳动",
+   "pos": "n.",
+   "word": "labor"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "name": {
+   "word": "name",
+   "pos": "v.",
+   "ipa": "/neɪm/",
+   "meaningZh": "说出名称；说出是什么",
+   "definitionEn": "It means to identify something by saying what it is."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "path": {
+   "word": "path",
+   "pos": "n.",
+   "ipa": "/pæθ/",
+   "meaningZh": "行进路线",
+   "definitionEn": "It is the course along which something moves."
+  },
+  "starts": {
+   "definitionEn": "It is the third-person singular of start.",
+   "ipa": "/stɑrts/",
+   "meaningZh": "开始（start 的第三人称单数）",
+   "pos": "v.",
+   "word": "starts"
+  },
+  "skill": {
+   "definitionEn": "It is an ability learned through practice.",
+   "ipa": "/skɪl/",
+   "meaningZh": "技能",
+   "pos": "n.",
+   "word": "skill"
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "master": {
+   "definitionEn": "It means to learn something fully.",
+   "ipa": "/ˈmæstər/",
+   "meaningZh": "掌握；精通",
+   "pos": "v.",
+   "word": "master"
+  },
+  "craft": {
+   "definitionEn": "It is skilled work done by hand.",
+   "ipa": "/kræft/",
+   "meaningZh": "手艺；工艺",
+   "pos": "n.",
+   "word": "craft"
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "grow": {
+   "word": "grow",
+   "pos": "v.",
+   "ipa": "/ɡroʊ/",
+   "meaningZh": "成长；变得",
+   "definitionEn": "to become larger or to develop."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "choose": {
+   "word": "choose",
+   "pos": "v.",
+   "ipa": "/tʃuz/",
+   "meaningZh": "选择",
+   "definitionEn": "to pick one thing from several."
+  },
+  "plumber": {
+   "definitionEn": "It is a worker who fixes water pipes.",
+   "ipa": "/ˈplʌmər/",
+   "meaningZh": "水管工",
+   "pos": "n.",
+   "word": "plumber"
+  },
+  "fixes": {
+   "definitionEn": "They are small solutions to problems.",
+   "ipa": "/ˈfɪksɪz/",
+   "meaningZh": "解决办法",
+   "pos": "n.",
+   "word": "fixes"
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "nurse": {
+   "definitionEn": "It is a person who cares for sick people.",
+   "ipa": "/nɝs/",
+   "meaningZh": "护士",
+   "pos": "n.",
+   "word": "nurse"
+  },
+  "calms": {
+   "definitionEn": "It is the form of calm used with he, she, or it.",
+   "ipa": "/kɑmz/",
+   "meaningZh": "安抚（第三人称单数）",
+   "pos": "v.",
+   "word": "calms"
+  },
+  "frightened": {
+   "definitionEn": "It describes a person filled with fear.",
+   "ipa": "/ˈfraɪtənd/",
+   "meaningZh": "受惊的",
+   "pos": "adj.",
+   "word": "frightened"
+  },
+  "child": {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "/tʃaɪld/",
+   "meaningZh": "孩子",
+   "definitionEn": "a young person."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "coder": {
+   "definitionEn": "It is a person who writes computer programs.",
+   "ipa": "/ˈkoʊdər/",
+   "meaningZh": "程序员",
+   "pos": "n.",
+   "word": "coder"
+  },
+  "builds": {
+   "word": "builds",
+   "pos": "v.",
+   "ipa": "/bɪldz/",
+   "meaningZh": "建立；建造",
+   "definitionEn": "makes something."
+  },
+  "tools": {
+   "definitionEn": "They are objects used to make things.",
+   "ipa": "/tulz/",
+   "meaningZh": "工具（复数）",
+   "pos": "n.",
+   "word": "tools"
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "deep": {
+   "word": "deep",
+   "pos": "adj.",
+   "ipa": "/dip/",
+   "meaningZh": "厚的，深的",
+   "definitionEn": "extending far down from the surface."
+  },
+  "pride": {
+   "definitionEn": "It is a feeling of pleasure in what one has done.",
+   "ipa": "/praɪd/",
+   "meaningZh": "自豪",
+   "pos": "n.",
+   "word": "pride"
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "light": {
+   "definitionEn": "It is the brightness that lets us see.",
+   "ipa": "/laɪt/",
+   "meaningZh": "照明；光",
+   "pos": "n.",
+   "word": "light"
+  },
+  "starting": {
+   "definitionEn": "It is the point where something begins.",
+   "ipa": "/ˈstɑrtɪŋ/",
+   "meaningZh": "起点",
+   "pos": "n.",
+   "word": "starting"
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "reward": {
+   "word": "reward",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrd/",
+   "meaningZh": "回报；奖励",
+   "definitionEn": "something given for good work."
+  },
+  "comes": {
+   "definitionEn": "It is the third-person singular of come.",
+   "ipa": "/kʌmz/",
+   "meaningZh": "来自；到来（come 的第三人称单数）",
+   "pos": "v.",
+   "word": "comes"
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "effort": {
+   "word": "effort",
+   "pos": "n.",
+   "ipa": "/ˈɛfərt/",
+   "meaningZh": "努力",
+   "definitionEn": "hard work."
+  },
+  "security": {
+   "word": "security",
+   "pos": "n.",
+   "ipa": "/sɪˈkjʊrəti/",
+   "meaningZh": "安全感；保障",
+   "definitionEn": "the feeling of being safe."
+  },
+  "proof": {
+   "definitionEn": "It is facts that show something is true.",
+   "ipa": "/pruf/",
+   "meaningZh": "证据；证明",
+   "pos": "n.",
+   "word": "proof"
+  },
+  "matters": {
+   "word": "matters",
+   "pos": "v.",
+   "ipa": "/ˈmætərz/",
+   "meaningZh": "重要；有关系",
+   "definitionEn": "It means is important."
+  },
+  "none": {
+   "definitionEn": "It means not any of something.",
+   "ipa": "/nʌn/",
+   "meaningZh": "没有；一点也不",
+   "pos": "pron.",
+   "word": "none"
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "dreams": {
+   "definitionEn": "They are hopes for the future.",
+   "ipa": "/drimz/",
+   "meaningZh": "梦想",
+   "pos": "n.",
+   "word": "dreams"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "worthless": {
+   "definitionEn": "It describes something with no value.",
+   "ipa": "/ˈwɝθləs/",
+   "meaningZh": "毫无价值的",
+   "pos": "adj.",
+   "word": "worthless"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "warning": {
+   "word": "warning",
+   "pos": "n.",
+   "ipa": "/ˈwɔrnɪŋ/",
+   "meaningZh": "警告；警报",
+   "definitionEn": "It is a message about danger or a problem."
+  },
+  "label": {
+   "word": "label",
+   "pos": "n.",
+   "ipa": "/ˈleɪbəl/",
+   "meaningZh": "展签",
+   "definitionEn": "a sign that gives information about an exhibit."
+  },
+  "tell": {
+   "word": "tell",
+   "pos": "v.",
+   "ipa": "/tɛl/",
+   "meaningZh": "告诉",
+   "definitionEn": "to give information in words."
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "skills": {
+   "definitionEn": "They are abilities learned through practice.",
+   "ipa": "/skɪlz/",
+   "meaningZh": "技能（复数）",
+   "pos": "n.",
+   "word": "skills"
+  },
+  "seek": {
+   "definitionEn": "It means to try to find something.",
+   "ipa": "/sik/",
+   "meaningZh": "寻求",
+   "pos": "v.",
+   "word": "seek"
+  },
+  "let": {
+   "definitionEn": "With down, it means to disappoint someone.",
+   "ipa": "/lɛt/",
+   "meaningZh": "使失望（let down）",
+   "pos": "v.",
+   "word": "let"
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  },
+  "missing": {
+   "word": "missing",
+   "pos": "adj.",
+   "ipa": "/ˈmɪsɪŋ/",
+   "meaningZh": "缺失的",
+   "definitionEn": "absent from where it should appear."
+  },
+  "failure": {
+   "word": "failure",
+   "pos": "n.",
+   "ipa": "/ˈfeɪljɚ/",
+   "meaningZh": "失败",
+   "definitionEn": "lack of success."
+  },
+  "heart": {
+   "word": "heart",
+   "pos": "n.",
+   "ipa": "/hɑɹt/",
+   "meaningZh": "心脏",
+   "definitionEn": "the organ that pumps blood."
+  },
+  "fault": {
+   "definitionEn": "It is something wrong in a machine.",
+   "ipa": "/fɔlt/",
+   "meaningZh": "故障",
+   "pos": "n.",
+   "word": "fault"
+  },
+  "lies": {
+   "word": "lies",
+   "pos": "v.",
+   "ipa": "/laɪz/",
+   "meaningZh": "在于",
+   "definitionEn": "exists or is found in something."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "written": {
+   "word": "written",
+   "pos": "adj.",
+   "ipa": "/ˈrɪtən/",
+   "meaningZh": "书面的",
+   "definitionEn": "It describes something expressed in writing."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "fairer": {
+   "definitionEn": "It describes something more just.",
+   "ipa": "/ˈfɛrər/",
+   "meaningZh": "更公平的",
+   "pos": "adj.",
+   "word": "fairer"
+  },
+  "guide": {
+   "word": "guide",
+   "pos": "n.",
+   "ipa": "/ɡaɪd/",
+   "meaningZh": "指南",
+   "definitionEn": "It is a document that explains how to do something."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "read": {
+   "word": "read",
+   "pos": "v.",
+   "ipa": "/rid/",
+   "meaningZh": "识别；读取",
+   "definitionEn": "It means to detect and interpret markings or signals."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "yourself": {
+   "definitionEn": "It refers to the person spoken to.",
+   "ipa": "/jʊrˈsɛlf/",
+   "meaningZh": "你自己",
+   "pos": "pron.",
+   "word": "yourself"
+  },
+  "useful": {
+   "word": "useful",
+   "pos": "adj.",
+   "ipa": "/ˈjusfəl/",
+   "meaningZh": "有用的",
+   "definitionEn": "It describes something that helps achieve a purpose."
+  },
+  "you": {
+   "word": "you",
+   "pos": "pron.",
+   "ipa": "/ju/",
+   "meaningZh": "你；你们",
+   "definitionEn": "the person spoken to."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "deal@3.40": {
+   "word": "deal",
+   "pos": "n.",
+   "ipa": "/dil/",
+   "meaningZh": "交易；协议",
+   "definitionEn": "It is an agreement between people."
+  },
+  "field@3.45": {
+   "word": "field",
+   "pos": "n.",
+   "ipa": "/fild/",
+   "meaningZh": "领域；行业",
+   "definitionEn": "It is an area of work."
+  },
+  "field@3.48": {
+   "word": "field",
+   "pos": "n.",
+   "ipa": "/fild/",
+   "meaningZh": "领域；行业",
+   "definitionEn": "It is an area of work."
+  },
+  "rooms@3.75": {
+   "word": "rooms",
+   "pos": "n.",
+   "ipa": "/rumz/",
+   "meaningZh": "领域；圈子",
+   "definitionEn": "It means the places where such work happens."
+  },
+  "light@4.66": {
+   "word": "light",
+   "pos": "n.",
+   "ipa": "/laɪt/",
+   "meaningZh": "角度；看法（in this light 从这个角度看）",
+   "definitionEn": "In this phrase, it means a way of seeing something."
+  },
+  "rest@2.74": {
+   "word": "rest",
+   "pos": "n.",
+   "ipa": "/rɛst/",
+   "meaningZh": "其余的人",
+   "definitionEn": "It means the others who remain."
+  },
+  "love@3.43": {
+   "word": "love",
+   "pos": "v.",
+   "ipa": "/lʌv/",
+   "meaningZh": "热爱",
+   "definitionEn": "It means to feel deep affection for something."
+  },
+  "love@4.19": {
+   "word": "love",
+   "pos": "v.",
+   "ipa": "/lʌv/",
+   "meaningZh": "热爱",
+   "definitionEn": "It means to feel deep affection for something."
+  },
+  "label@5.20": {
+   "word": "label",
+   "pos": "n.",
+   "ipa": "/ˈleɪbəl/",
+   "meaningZh": "标签",
+   "definitionEn": "It is a note that gives a warning."
+  },
+  "fault@5.58": {
+   "word": "fault",
+   "pos": "n.",
+   "ipa": "/fɔlt/",
+   "meaningZh": "过错；责任",
+   "definitionEn": "It is the blame for something wrong."
+  },
+  "read@5.75": {
+   "word": "read",
+   "pos": "v.",
+   "ipa": "/rid/",
+   "meaningZh": "写着（would read）",
+   "definitionEn": "It means what the words of a text say."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "作者在过去十年里一直劝人做什么？",
+   "options": [
+    "先找一份高薪工作，再考虑兴趣",
+    "追随自己的热爱，金钱自会随之而来",
+    "不要相信任何职业建议",
+    "只选择家人安排好的职业"
+   ],
+   "answer": 1,
+   "explanation": "第一段写道，作者十年来一直说 follow your passion, and the money will follow，即追随热爱，金钱自会随之而来。"
+  },
+  {
+   "prompt": "雇主如何对待热情的员工？",
+   "options": [
+    "给热情员工更高的工资和更短的工时",
+    "把热爱当作工具，以更低的工资和更长工时雇用他们",
+    "拒绝雇用对工作充满热爱的人",
+    "为热情员工提供免费培训"
+   ],
+   "answer": 1,
+   "explanation": "第三段写道，把工作称为使命的工作室可以付更少的钱、要求更长的工作时间，热爱成了廉价劳动力的体面名字。"
+  },
+  {
+   "prompt": "作者认为更公平的职业建议是什么？",
+   "options": [
+    "继续劝所有人追随热爱",
+    "先培养技能、找能谋生的工作，让热爱从擅长的事中生长",
+    "放弃一切梦想，只追求金钱",
+    "只有富裕家庭的孩子才配谈热爱"
+   ],
+   "answer": 1,
+   "explanation": "最后两段指出，更好的路始于技能，作者建议年轻人培养技能、寻找能谋生的工作，让热爱从他们擅长的事情中生长出来。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "access",
+   "pos": "n.",
+   "meaningZh": "门槛；机会；使用权",
+   "exampleEn": "Good schools give all children access to books."
+  },
+  {
+   "word": "safety net",
+   "pos": "n.",
+   "meaningZh": "安全网；保障",
+   "exampleEn": "Savings act as a safety net in hard times."
+  },
+  {
+   "word": "unpaid",
+   "pos": "adj.",
+   "meaningZh": "无报酬的",
+   "exampleEn": "She did unpaid work for the charity."
+  },
+  {
+   "word": "widen",
+   "pos": "v.",
+   "meaningZh": "拉大；加宽",
+   "exampleEn": "The river widens near the sea."
+  },
+  {
+   "word": "eager",
+   "pos": "adj.",
+   "meaningZh": "热切的；渴望的",
+   "exampleEn": "Eager students raised their hands at once."
+  },
+  {
+   "word": "discount",
+   "pos": "n.",
+   "meaningZh": "折扣；减价",
+   "exampleEn": "The shop gave a discount on winter coats."
+  },
+  {
+   "word": "charity",
+   "pos": "n.",
+   "meaningZh": "慈善",
+   "exampleEn": "The charity feeds children in the village."
+  },
+  {
+   "word": "craft",
+   "pos": "n.",
+   "meaningZh": "手艺；工艺",
+   "exampleEn": "He learned the craft of woodwork from his father."
+  },
+  {
+   "word": "plumber",
+   "pos": "n.",
+   "meaningZh": "水管工",
+   "exampleEn": "The plumber fixed the leaking pipe in an hour."
+  },
+  {
+   "word": "worthless",
+   "pos": "adj.",
+   "meaningZh": "毫无价值的",
+   "exampleEn": "The old ticket is worthless now."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2025年6月 Section C Passage 2 改编"
+ }
+}

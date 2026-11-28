@@ -1,0 +1,1511 @@
+{
+ "id": "cet4-202512-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-12",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Take Your Medicine at the Right Hour",
+ "topic": "健康",
+ "bodyEn": [
+  "Most people take their medicine when it is easy to remember: with breakfast, before bed, or when an alarm rings. Few stop to ask whether the hour matters. Yet the human body is not the same machine at every hour of the day. Inside every cell, a 24-hour clock controls when proteins rise and fall. Because of this daily rhythm, the same pill can work well at one hour and poorly at another.",
+  "Dr. Elena Marsh, a drug researcher at a medical school in Boston, spent ten years studying this clock. Her team tracked hundreds of proteins that drugs act upon, and most followed a daily pattern. \"A drug can only work when its target is present and active,\" she explains. \"If the target protein is at its lowest level when the pill arrives, much of the medicine is wasted.\" In one study, a common drug for high cholesterol lowered blood fat far more at night, when the liver makes most cholesterol, than in the morning.",
+  "Timing matters for other illnesses too. Blood pressure often rises sharply in the early morning, so some drugs protect patients better when taken before sleep. Asthma attacks are also more common at night, and an evening dose can reduce the risk of a sudden attack. Even cancer treatment may depend on timing: in a small hospital trial, patients treated in the late afternoon reported fewer side effects than those treated in the morning, although doctors warn that more evidence is needed.",
+  "Surprisingly, most doctors still pay little attention to timing. When they write a prescription, they usually say how many pills to take each day, but not when to take them. Patients follow the printed label and assume that any time will do. Marsh believes this must change. \"Taking medicine at the right time costs nothing,\" she says, \"and it could make the same drug work better for millions of people.\" Her advice is simple: doctors should add the best time of day to every prescription, and patients should ask before they leave the clinic."
+ ],
+ "translationZh": [
+  "大多数人都在容易记住的时候服药：随早餐、睡前，或者闹钟响起时。很少有人停下来问一句，服药的时间是否重要。然而，人体并不是一天中每个小时都相同的机器。在每个细胞内，一个 24 小时生物钟控制着蛋白质何时升高、何时下降。正因为这种日常节律，同一片药在某个时间效果很好，在另一个时间却可能效果很差。",
+  "波士顿一所医学院的药物研究员埃琳娜·马什博士花了十年时间研究这个生物钟。她的团队追踪了数百种药物作用的蛋白质，发现其中大多数都遵循日常规律。“药物只有在其靶点存在且活跃时才能起效，”她解释道，“如果药片到达时靶点蛋白正处于最低水平，那么大部分药物就被浪费了。”在一项研究中，一种常见的降胆固醇药物在夜间服用时降低血脂的效果远好于早上服用，因为肝脏主要在夜间制造胆固醇。",
+  "服药时间对其他疾病也很重要。血压常常在清晨急剧升高，因此一些降压药在睡前服用能更好地保护患者。哮喘发作在夜间也更常见，晚上服药可以降低突发发作的风险。甚至癌症治疗也可能与时间有关：在一项小型医院试验中，下午晚些时候接受治疗的患者报告的副作用比早上接受治疗的患者更少，尽管医生提醒说还需要更多证据。",
+  "令人惊讶的是，大多数医生仍然很少关注服药时间。他们开处方时通常只说每天吃几片，却不说什么时候吃。患者则照着药瓶上的标签服药，想当然地认为任何时间都可以。马什认为这种情况必须改变。“在正确的时间服药不花一分钱，”她说，“却能让同一种药对数百万人更有效。”她的建议很简单：医生应在每张处方上写明一天中的最佳服药时间，患者在离开诊所前也应主动询问。"
+ ],
+ "glossary": {
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "take": {
+   "word": "take",
+   "pos": "v.",
+   "ipa": "/teɪk/",
+   "meaningZh": "服用；拿",
+   "definitionEn": "to swallow medicine; to hold something."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "medicine": {
+   "word": "medicine",
+   "pos": "n.",
+   "ipa": "/ˈmɛdəsən/",
+   "meaningZh": "药",
+   "definitionEn": "something used to treat illness or injury."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "remember": {
+   "word": "remember",
+   "pos": "v.",
+   "ipa": "/rɪˈmɛmbər/",
+   "meaningZh": "记得；想起",
+   "definitionEn": "It means to bring a past fact or event to mind."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "breakfast": {
+   "word": "breakfast",
+   "pos": "n.",
+   "ipa": "/ˈbrɛkfəst/",
+   "meaningZh": "早餐",
+   "definitionEn": "the first meal of the day."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "bed": {
+   "word": "bed",
+   "pos": "n.",
+   "ipa": "/bɛd/",
+   "meaningZh": "床",
+   "definitionEn": "a piece of furniture for sleeping on."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "alarm": {
+   "word": "alarm",
+   "pos": "n.",
+   "ipa": "/əˈlɑrm/",
+   "meaningZh": "闹钟；警报",
+   "definitionEn": "a device that makes a loud sound to wake or warn."
+  },
+  "rings": {
+   "word": "rings",
+   "pos": "v.",
+   "ipa": "/rɪŋz/",
+   "meaningZh": "响起",
+   "definitionEn": "makes a clear sound."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "whether": {
+   "word": "whether",
+   "pos": "conj.",
+   "ipa": "/ˈwɛðər/",
+   "meaningZh": "是否",
+   "definitionEn": "introduces an indirect yes-or-no question."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "hour": {
+   "word": "hour",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚ/",
+   "meaningZh": "小时",
+   "definitionEn": "a period of sixty minutes."
+  },
+  "matters": {
+   "word": "matters",
+   "pos": "v.",
+   "ipa": "/ˈmætərz/",
+   "meaningZh": "重要；有关系",
+   "definitionEn": "It means is important."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  },
+  "body": {
+   "word": "body",
+   "pos": "n.",
+   "ipa": "/ˈbɑdi/",
+   "meaningZh": "身体",
+   "definitionEn": "the physical form of a person."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "machine": {
+   "word": "machine",
+   "pos": "n.",
+   "ipa": "/məˈʃin/",
+   "meaningZh": "机器",
+   "definitionEn": "It is a device that performs work."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "inside": {
+   "word": "inside",
+   "pos": "prep.",
+   "ipa": "/ɪnˈsaɪd/",
+   "meaningZh": "在……里面",
+   "definitionEn": "within something."
+  },
+  "cell": {
+   "word": "cell",
+   "pos": "n.",
+   "ipa": "/sɛl/",
+   "meaningZh": "细胞",
+   "definitionEn": "the smallest unit of living things."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "clock": {
+   "word": "clock",
+   "pos": "n.",
+   "ipa": "/klɑk/",
+   "meaningZh": "钟；生物钟",
+   "definitionEn": "a device that shows time; a natural body rhythm."
+  },
+  "controls": {
+   "word": "controls",
+   "pos": "v.",
+   "ipa": "/kənˈtroʊlz/",
+   "meaningZh": "控制",
+   "definitionEn": "third person singular of control."
+  },
+  "proteins": {
+   "word": "proteins",
+   "pos": "n.",
+   "ipa": "/ˈproʊtinz/",
+   "meaningZh": "蛋白质",
+   "definitionEn": "plural of protein."
+  },
+  "rise": {
+   "word": "rise",
+   "pos": "n.",
+   "ipa": "/ɹaɪz/",
+   "meaningZh": "上升；涨幅",
+   "definitionEn": "an increase in amount."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "daily": {
+   "word": "daily",
+   "pos": "adj.",
+   "ipa": "/ˈdeɪli/",
+   "meaningZh": "日常的",
+   "definitionEn": "happening or experienced every day."
+  },
+  "rhythm": {
+   "word": "rhythm",
+   "pos": "n.",
+   "ipa": "/ˈrɪðəm/",
+   "meaningZh": "节律；节奏",
+   "definitionEn": "a regular pattern of sound or change."
+  },
+  "pill": {
+   "word": "pill",
+   "pos": "n.",
+   "ipa": "/pɪl/",
+   "meaningZh": "药片",
+   "definitionEn": "a small round tablet of medicine."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "poorly": {
+   "word": "poorly",
+   "pos": "adv.",
+   "ipa": "/ˈpʊrli/",
+   "meaningZh": "差；不好",
+   "definitionEn": "in a bad way."
+  },
+  "another": {
+   "word": "another",
+   "pos": "det.",
+   "ipa": "/əˈnʌðər/",
+   "meaningZh": "另一个",
+   "definitionEn": "It identifies a different member of the same kind."
+  },
+  "dr": {
+   "word": "dr",
+   "pos": "n.",
+   "ipa": "/ˈdɑktər/",
+   "meaningZh": "博士；医生",
+   "definitionEn": "short for doctor."
+  },
+  "elena": {
+   "word": "elena",
+   "pos": "n.",
+   "ipa": "/əˈleɪnə/",
+   "meaningZh": "埃琳娜（人名）",
+   "definitionEn": "a woman's first name."
+  },
+  "marsh": {
+   "word": "marsh",
+   "pos": "n.",
+   "ipa": "/mɑrʃ/",
+   "meaningZh": "马什（人名）",
+   "definitionEn": "a family name."
+  },
+  "drug": {
+   "word": "drug",
+   "pos": "n.",
+   "ipa": "/drʌɡ/",
+   "meaningZh": "药物",
+   "definitionEn": "a medicine used to treat illness."
+  },
+  "researcher": {
+   "word": "researcher",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃər/",
+   "meaningZh": "研究者",
+   "definitionEn": "a person who does research."
+  },
+  "medical": {
+   "word": "medical",
+   "pos": "adj.",
+   "ipa": "/ˈmɛdɪkəl/",
+   "meaningZh": "医学的；医疗的",
+   "definitionEn": "relating to medicine."
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "boston": {
+   "word": "boston",
+   "pos": "n.",
+   "ipa": "/ˈbɔstən/",
+   "meaningZh": "波士顿（美国城市）",
+   "definitionEn": "a city in the US state of Massachusetts."
+  },
+  "spent": {
+   "word": "spent",
+   "pos": "v.",
+   "ipa": "/spɛnt/",
+   "meaningZh": "度过",
+   "definitionEn": "passed time in a particular way."
+  },
+  "ten": {
+   "word": "ten",
+   "pos": "num.",
+   "ipa": "/tɛn/",
+   "meaningZh": "十",
+   "definitionEn": "the number 10."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "studying": {
+   "word": "studying",
+   "pos": "v.",
+   "ipa": "/ˈstʌdiɪŋ/",
+   "meaningZh": "学习；研究",
+   "definitionEn": "learning or examining something."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "team": {
+   "word": "team",
+   "pos": "n.",
+   "ipa": "/tim/",
+   "meaningZh": "团队",
+   "definitionEn": "a group working together."
+  },
+  "tracked": {
+   "word": "tracked",
+   "pos": "v.",
+   "ipa": "/trækt/",
+   "meaningZh": "追踪；跟踪",
+   "definitionEn": "followed the movement of something."
+  },
+  "hundreds": {
+   "word": "hundreds",
+   "pos": "n.",
+   "ipa": "/ˈhʌndrədz/",
+   "meaningZh": "数百",
+   "definitionEn": "several hundred."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "drugs": {
+   "word": "drugs",
+   "pos": "n.",
+   "ipa": "/drʌɡz/",
+   "meaningZh": "药物",
+   "definitionEn": "plural of drug."
+  },
+  "act": {
+   "word": "act",
+   "pos": "v.",
+   "ipa": "/ækt/",
+   "meaningZh": "起作用；行动",
+   "definitionEn": "to have an effect; to do something."
+  },
+  "upon": {
+   "word": "upon",
+   "pos": "prep.",
+   "ipa": "/əˈpɑn/",
+   "meaningZh": "在……上面；依赖",
+   "definitionEn": "on; based on."
+  },
+  "followed": {
+   "word": "followed",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊd/",
+   "meaningZh": "在……之后发生",
+   "definitionEn": "It means came after something."
+  },
+  "pattern": {
+   "word": "pattern",
+   "pos": "n.",
+   "ipa": "/ˈpætərn/",
+   "meaningZh": "模式；规律",
+   "definitionEn": "a regular way something happens."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "target": {
+   "word": "target",
+   "pos": "n.",
+   "ipa": "/ˈtɑrɡət/",
+   "meaningZh": "靶点；目标",
+   "definitionEn": "something aimed at; a protein a drug acts on."
+  },
+  "present": {
+   "word": "present",
+   "pos": "adj.",
+   "ipa": "/ˈprɛzənt/",
+   "meaningZh": "存在的；出席的",
+   "definitionEn": "being in a place; existing."
+  },
+  "active": {
+   "word": "active",
+   "pos": "adj.",
+   "ipa": "/ˈæktɪv/",
+   "meaningZh": "身体活动多的",
+   "definitionEn": "engaging in physical movement."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "explains": {
+   "word": "explains",
+   "pos": "v.",
+   "ipa": "/ɪkˈspleɪnz/",
+   "meaningZh": "解释",
+   "definitionEn": "third person singular of explain."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "protein": {
+   "word": "protein",
+   "pos": "n.",
+   "ipa": "/ˈproʊtin/",
+   "meaningZh": "蛋白质",
+   "definitionEn": "a substance in food needed for growth."
+  },
+  "lowest": {
+   "word": "lowest",
+   "pos": "adj.",
+   "ipa": "/ˈloʊəst/",
+   "meaningZh": "最低的",
+   "definitionEn": "smaller than all others."
+  },
+  "level": {
+   "word": "level",
+   "pos": "n.",
+   "ipa": "/ˈlɛvəl/",
+   "meaningZh": "水平；程度",
+   "definitionEn": "the amount or height of something."
+  },
+  "arrives": {
+   "word": "arrives",
+   "pos": "v.",
+   "ipa": "/əˈraɪvz/",
+   "meaningZh": "到达",
+   "definitionEn": "reaches a place."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "wasted": {
+   "word": "wasted",
+   "pos": "adj.",
+   "ipa": "/ˈweɪstəd/",
+   "meaningZh": "浪费的",
+   "definitionEn": "not used well."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "common": {
+   "word": "common",
+   "pos": "adj.",
+   "ipa": "/ˈkɑmən/",
+   "meaningZh": "常见的；普通的",
+   "definitionEn": "usual; found often."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "high": {
+   "word": "high",
+   "pos": "adj.",
+   "ipa": "/haɪ/",
+   "meaningZh": "多的，高的",
+   "definitionEn": "large in amount or number."
+  },
+  "cholesterol": {
+   "word": "cholesterol",
+   "pos": "n.",
+   "ipa": "/kəˈlɛstərɔl/",
+   "meaningZh": "胆固醇",
+   "definitionEn": "a fatty substance in the blood."
+  },
+  "lowered": {
+   "word": "lowered",
+   "pos": "v.",
+   "ipa": "/ˈloʊərd/",
+   "meaningZh": "降低了",
+   "definitionEn": "made smaller or less."
+  },
+  "blood": {
+   "word": "blood",
+   "pos": "n.",
+   "ipa": "/blʌd/",
+   "meaningZh": "血液",
+   "definitionEn": "the red liquid in the body."
+  },
+  "fat": {
+   "word": "fat",
+   "pos": "n.",
+   "ipa": "/fæt/",
+   "meaningZh": "脂肪",
+   "definitionEn": "a substance in food and in the body."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "night": {
+   "word": "night",
+   "pos": "n.",
+   "ipa": "/naɪt/",
+   "meaningZh": "夜晚",
+   "definitionEn": "the dark part of the day."
+  },
+  "liver": {
+   "word": "liver",
+   "pos": "n.",
+   "ipa": "/ˈlɪvər/",
+   "meaningZh": "肝脏",
+   "definitionEn": "the organ that cleans the blood."
+  },
+  "makes": {
+   "word": "makes",
+   "pos": "v.",
+   "ipa": "/meɪks/",
+   "meaningZh": "使得",
+   "definitionEn": "causes something to have a particular quality."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "morning": {
+   "word": "morning",
+   "pos": "n.",
+   "ipa": "/ˈmɔrnɪŋ/",
+   "meaningZh": "早晨",
+   "definitionEn": "It is the early part of the day."
+  },
+  "timing": {
+   "word": "timing",
+   "pos": "n.",
+   "ipa": "/ˈtaɪmɪŋ/",
+   "meaningZh": "时机；时间安排",
+   "definitionEn": "the choice of the right time."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "illnesses": {
+   "word": "illnesses",
+   "pos": "n.",
+   "ipa": "/ˈɪlnəsɪz/",
+   "meaningZh": "疾病",
+   "definitionEn": "plural of illness."
+  },
+  "too": {
+   "word": "too",
+   "pos": "adv.",
+   "ipa": "/tu/",
+   "meaningZh": "也；太",
+   "definitionEn": "as well; more than enough."
+  },
+  "pressure": {
+   "word": "pressure",
+   "pos": "n.",
+   "ipa": "/ˈprɛʃər/",
+   "meaningZh": "压力；血压",
+   "definitionEn": "force on something; blood pressure."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "rises": {
+   "word": "rises",
+   "pos": "v.",
+   "ipa": "/ˈraɪzɪz/",
+   "meaningZh": "上升",
+   "definitionEn": "goes up."
+  },
+  "sharply": {
+   "word": "sharply",
+   "pos": "adv.",
+   "ipa": "/ˈʃɑrpli/",
+   "meaningZh": "急剧地",
+   "definitionEn": "quickly and by a large amount."
+  },
+  "early": {
+   "word": "early",
+   "pos": "adv.",
+   "ipa": "/ˈɝli/",
+   "meaningZh": "提前",
+   "definitionEn": "before the usual or expected time."
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "protect": {
+   "word": "protect",
+   "pos": "v.",
+   "ipa": "/prəˈtɛkt/",
+   "meaningZh": "保护",
+   "definitionEn": "to keep safe from harm."
+  },
+  "patients": {
+   "word": "patients",
+   "pos": "n.",
+   "ipa": "/ˈpeɪʃənts/",
+   "meaningZh": "患者",
+   "definitionEn": "people receiving medical care."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "taken": {
+   "word": "taken",
+   "pos": "v.",
+   "ipa": "/ˈteɪkən/",
+   "meaningZh": "服用",
+   "definitionEn": "swallowed or used a medicine."
+  },
+  "sleep": {
+   "word": "sleep",
+   "pos": "n.",
+   "ipa": "/slip/",
+   "meaningZh": "睡眠",
+   "definitionEn": "the state of resting at night."
+  },
+  "asthma": {
+   "word": "asthma",
+   "pos": "n.",
+   "ipa": "/ˈæzmə/",
+   "meaningZh": "哮喘",
+   "definitionEn": "a disease that makes breathing difficult."
+  },
+  "attacks": {
+   "word": "attacks",
+   "pos": "n.",
+   "ipa": "/əˈtæks/",
+   "meaningZh": "发作",
+   "definitionEn": "plural of attack."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "evening": {
+   "word": "evening",
+   "pos": "n.",
+   "ipa": "/ˈivnɪŋ/",
+   "meaningZh": "晚上",
+   "definitionEn": "the period between late afternoon and night."
+  },
+  "dose": {
+   "word": "dose",
+   "pos": "n.",
+   "ipa": "/doʊs/",
+   "meaningZh": "剂量；一次服药量",
+   "definitionEn": "the amount of a drug taken at one time."
+  },
+  "reduce": {
+   "word": "reduce",
+   "pos": "v.",
+   "ipa": "/rɪˈdus/",
+   "meaningZh": "减少；降低",
+   "definitionEn": "to make smaller."
+  },
+  "risk": {
+   "word": "risk",
+   "pos": "n.",
+   "ipa": "/rɪsk/",
+   "meaningZh": "风险",
+   "definitionEn": "It is the possibility of harm or loss."
+  },
+  "sudden": {
+   "word": "sudden",
+   "pos": "adj.",
+   "ipa": "/ˈsʌdən/",
+   "meaningZh": "突然的",
+   "definitionEn": "happening quickly and without warning."
+  },
+  "attack": {
+   "word": "attack",
+   "pos": "n.",
+   "ipa": "/əˈtæk/",
+   "meaningZh": "发作；攻击",
+   "definitionEn": "a sudden short period of illness."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "cancer": {
+   "word": "cancer",
+   "pos": "n.",
+   "ipa": "/ˈkænsər/",
+   "meaningZh": "癌症",
+   "definitionEn": "a serious disease of abnormal cell growth."
+  },
+  "treatment": {
+   "word": "treatment",
+   "pos": "n.",
+   "ipa": "/ˈtritmənt/",
+   "meaningZh": "治疗",
+   "definitionEn": "medical care for an illness."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "depend": {
+   "word": "depend",
+   "pos": "v.",
+   "ipa": "/dɪˈpɛnd/",
+   "meaningZh": "取决于（depend on）",
+   "definitionEn": "be affected or determined by something."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "hospital": {
+   "word": "hospital",
+   "pos": "n.",
+   "ipa": "/ˈhɑspɪtəl/",
+   "meaningZh": "医院",
+   "definitionEn": "It is a place where ill or injured people receive care."
+  },
+  "trial": {
+   "word": "trial",
+   "pos": "n.",
+   "ipa": "/ˈtraɪəl/",
+   "meaningZh": "试验；试运行",
+   "definitionEn": "It is a test to see whether something works."
+  },
+  "treated": {
+   "word": "treated",
+   "pos": "v.",
+   "ipa": "/ˈtritəd/",
+   "meaningZh": "治疗；对待",
+   "definitionEn": "given medical care."
+  },
+  "late": {
+   "word": "late",
+   "pos": "adj.",
+   "ipa": "/leɪt/",
+   "meaningZh": "晚的；迟的",
+   "definitionEn": "after the usual time."
+  },
+  "afternoon": {
+   "word": "afternoon",
+   "pos": "n.",
+   "ipa": "/ˌæftərˈnun/",
+   "meaningZh": "下午",
+   "definitionEn": "the part of the day after noon and before evening."
+  },
+  "reported": {
+   "word": "reported",
+   "pos": "v.",
+   "ipa": "/rɪˈpɔrtəd/",
+   "meaningZh": "报告；声称",
+   "definitionEn": "said as news; stated."
+  },
+  "fewer": {
+   "word": "fewer",
+   "pos": "det.",
+   "ipa": "/ˈfjuər/",
+   "meaningZh": "更少的",
+   "definitionEn": "a smaller number of things."
+  },
+  "side": {
+   "word": "side",
+   "pos": "n.",
+   "ipa": "/saɪd/",
+   "meaningZh": "一侧（side by side 表示并排）",
+   "definitionEn": "a position next to something."
+  },
+  "effects": {
+   "word": "effects",
+   "pos": "n.",
+   "ipa": "/ɪˈfɛkts/",
+   "meaningZh": "效果；影响",
+   "definitionEn": "results or changes caused by something."
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "although": {
+   "word": "although",
+   "pos": "conj.",
+   "ipa": "/ɔlˈðoʊ/",
+   "meaningZh": "虽然",
+   "definitionEn": "introduces a fact that contrasts with another."
+  },
+  "doctors": {
+   "word": "doctors",
+   "pos": "n.",
+   "ipa": "/ˈdɑktərz/",
+   "meaningZh": "医生",
+   "definitionEn": "people who treat sick people."
+  },
+  "warn": {
+   "word": "warn",
+   "pos": "v.",
+   "ipa": "/wɔrn/",
+   "meaningZh": "警告；提醒",
+   "definitionEn": "to tell someone about danger."
+  },
+  "evidence": {
+   "word": "evidence",
+   "pos": "n.",
+   "ipa": "/ˈɛvɪdəns/",
+   "meaningZh": "证据",
+   "definitionEn": "information supporting a conclusion."
+  },
+  "needed": {
+   "word": "needed",
+   "pos": "adj.",
+   "ipa": "/ˈnidəd/",
+   "meaningZh": "需要的",
+   "definitionEn": "required."
+  },
+  "surprisingly": {
+   "word": "surprisingly",
+   "pos": "adv.",
+   "ipa": "/sərˈpraɪzɪŋli/",
+   "meaningZh": "令人惊讶的是",
+   "definitionEn": "in a surprising way."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "little": {
+   "word": "little",
+   "pos": "pron.",
+   "ipa": "/ˈlɪtəl/",
+   "meaningZh": "很少的信息",
+   "definitionEn": "a small amount."
+  },
+  "attention": {
+   "word": "attention",
+   "pos": "n.",
+   "ipa": "/əˈtɛnʃən/",
+   "meaningZh": "注意力",
+   "definitionEn": "mental focus directed at something."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "write": {
+   "word": "write",
+   "pos": "v.",
+   "ipa": "/raɪt/",
+   "meaningZh": "写",
+   "definitionEn": "to form words on paper."
+  },
+  "prescription": {
+   "word": "prescription",
+   "pos": "n.",
+   "ipa": "/prɪˈskrɪpʃən/",
+   "meaningZh": "处方",
+   "definitionEn": "a doctor's written order for medicine."
+  },
+  "usually": {
+   "word": "usually",
+   "pos": "adv.",
+   "ipa": "/ˈjuʒuəli/",
+   "meaningZh": "通常",
+   "definitionEn": "It means on most occasions."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "pills": {
+   "word": "pills",
+   "pos": "n.",
+   "ipa": "/pɪlz/",
+   "meaningZh": "药片",
+   "definitionEn": "plural of pill."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "printed": {
+   "word": "printed",
+   "pos": "adj.",
+   "ipa": "/ˈprɪntəd/",
+   "meaningZh": "印刷的",
+   "definitionEn": "produced by printing."
+  },
+  "label": {
+   "word": "label",
+   "pos": "n.",
+   "ipa": "/ˈleɪbəl/",
+   "meaningZh": "展签",
+   "definitionEn": "a sign that gives information about an exhibit."
+  },
+  "assume": {
+   "word": "assume",
+   "pos": "v.",
+   "ipa": "/əˈsum/",
+   "meaningZh": "想当然地认为",
+   "definitionEn": "to believe something is true without proof."
+  },
+  "any": {
+   "word": "any",
+   "pos": "det.",
+   "ipa": "/ˈɛni/",
+   "meaningZh": "任何；一些",
+   "definitionEn": "some, no matter which one."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "believes": {
+   "word": "believes",
+   "pos": "v.",
+   "ipa": "/bɪˈlivz/",
+   "meaningZh": "相信；认为",
+   "definitionEn": "thinks something is true."
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "taking": {
+   "word": "taking",
+   "pos": "n.",
+   "ipa": "/ˈteɪkɪŋ/",
+   "meaningZh": "服用",
+   "definitionEn": "the act of taking medicine."
+  },
+  "right": {
+   "word": "right",
+   "pos": "adj.",
+   "ipa": "/raɪt/",
+   "meaningZh": "正确的；合适的",
+   "definitionEn": "correct; suitable."
+  },
+  "costs": {
+   "word": "costs",
+   "pos": "n.",
+   "ipa": "/kɔsts/",
+   "meaningZh": "费用，成本",
+   "definitionEn": "amounts of money paid for something."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "says": {
+   "word": "says",
+   "pos": "v.",
+   "ipa": "/sɛz/",
+   "meaningZh": "说",
+   "definitionEn": "third person singular of say."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "millions": {
+   "word": "millions",
+   "pos": "n.",
+   "ipa": "/ˈmɪljənz/",
+   "meaningZh": "数百万",
+   "definitionEn": "several million."
+  },
+  "advice": {
+   "word": "advice",
+   "pos": "n.",
+   "ipa": "/ədˈvaɪs/",
+   "meaningZh": "建议，经验",
+   "definitionEn": "guidance about what to do."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "add": {
+   "word": "add",
+   "pos": "v.",
+   "ipa": "/æd/",
+   "meaningZh": "添加；补充",
+   "definitionEn": "to put something extra with something else."
+  },
+  "best": {
+   "word": "best",
+   "pos": "adj.",
+   "ipa": "/bɛst/",
+   "meaningZh": "最好的",
+   "definitionEn": "of the highest quality."
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "clinic": {
+   "word": "clinic",
+   "pos": "n.",
+   "ipa": "/ˈklɪnɪk/",
+   "meaningZh": "诊所",
+   "definitionEn": "a place where people receive medical care."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "这篇文章主要想告诉我们什么？",
+   "options": [
+    "服药的时间会影响药效，医生和患者都应重视服药时机",
+    "降胆固醇药只能在夜间服用，早上服用完全无效",
+    "大多数疾病都无法通过药物治愈，只能靠自身节律调节",
+    "医生开处方时故意不写服药时间是为了让患者多复诊"
+   ],
+   "answer": 0,
+   "explanation": "全文围绕“服药时机影响疗效”展开：第二段讲靶点蛋白按昼夜节律波动，第三段举降压药、哮喘药、癌症治疗的例子，末段建议医生在处方上写明最佳服药时间，因此主旨是选项 A。"
+  },
+  {
+   "prompt": "根据第二段，为什么药片有时会“被浪费”？",
+   "options": [
+    "因为患者经常忘记按时服药，导致药片过期失效",
+    "因为药片到达时，其作用的靶点蛋白正处于最低水平",
+    "因为肝脏在夜间制造的胆固醇会分解掉大部分药物",
+    "因为医生开的药量通常不足，达不到治疗所需的剂量"
+   ],
+   "answer": 1,
+   "explanation": "第二段马什说：“如果药片到达时靶点蛋白正处于最低水平，那么大部分药物就被浪费了。”因此选 B。"
+  },
+  {
+   "prompt": "根据文章，医生在开处方时通常存在什么问题？",
+   "options": [
+    "他们只写每天吃几片，却很少写明应在一天中的什么时间吃",
+    "他们开的药片数量太多，患者根本吃不完",
+    "他们从不告诉患者药物的副作用",
+    "他们只给重病患者开处方，轻病患者拿不到药"
+   ],
+   "answer": 0,
+   "explanation": "第四段指出，医生开处方时通常只说每天吃几片，却不说什么时候吃，患者则想当然地认为任何时间都可以，因此选 A。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "rhythm",
+   "pos": "n.",
+   "meaningZh": "节律；节奏",
+   "exampleEn": "Regular sleep helps keep your body rhythm steady."
+  },
+  {
+   "word": "protein",
+   "pos": "n.",
+   "meaningZh": "蛋白质",
+   "exampleEn": "Eggs and beans are rich in protein."
+  },
+  {
+   "word": "target",
+   "pos": "n.",
+   "meaningZh": "靶点；目标",
+   "exampleEn": "The new drug attacks a target inside the cancer cell."
+  },
+  {
+   "word": "cholesterol",
+   "pos": "n.",
+   "meaningZh": "胆固醇",
+   "exampleEn": "Too much cholesterol in the blood can harm the heart."
+  },
+  {
+   "word": "pressure",
+   "pos": "n.",
+   "meaningZh": "血压；压力",
+   "exampleEn": "The nurse checks my blood pressure every month."
+  },
+  {
+   "word": "dose",
+   "pos": "n.",
+   "meaningZh": "剂量；一次服药量",
+   "exampleEn": "Never take a second dose without asking your doctor."
+  },
+  {
+   "word": "prescription",
+   "pos": "n.",
+   "meaningZh": "处方",
+   "exampleEn": "You need a prescription to buy this medicine."
+  },
+  {
+   "word": "assume",
+   "pos": "v.",
+   "meaningZh": "想当然地认为",
+   "exampleEn": "Do not assume the road is safe just because it looks empty."
+  },
+  {
+   "word": "side effect",
+   "pos": "n.",
+   "meaningZh": "副作用",
+   "exampleEn": "One side effect of the drug is feeling sleepy."
+  },
+  {
+   "word": "trial",
+   "pos": "n.",
+   "meaningZh": "试验",
+   "exampleEn": "The new treatment passed its first clinical trial."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2025年12月 Section C Passage 1 改编"
+ }
+}

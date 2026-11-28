@@ -1,0 +1,1102 @@
+{
+  "id": "cet4-d5",
+  "level": "CET-4",
+  "collection": "daily",
+  "day": 5,
+  "type": "真题改编",
+  "title": "More Than a Weekly Call",
+  "topic": "社会",
+  "bodyEn": [
+    "When adult children move away, relatives often urge them to call home more frequently. Yet counting calls can hide what matters during a conversation. At a neighborhood center, older residents kept simple diaries for a month. They wrote down when family members called and how they felt afterward.",
+    "One resident, Helen, received a call from her son every evening after she hurt her knee. He usually asked whether she had taken her medicine. She appreciated his concern, but the calls often ended before she could tell him anything about her day. Another resident heard from her daughter only on Sundays. They both loved gardening and used those calls to exchange advice about growing vegetables.",
+    "The diaries helped staff see why a high number of calls might go together with low spirits. An injury can lead to more calls and also make everyday life harder. Instead of suggesting a fixed schedule, staff encouraged families to leave time for a shared interest or a story. A short talk can feel warm when both people have something to say."
+  ],
+  "translationZh": [
+    "成年子女搬到外地后，亲戚常催他们多往家里打电话。不过，只数通话次数可能会让人忽略交谈中真正重要的东西。在一家社区中心，年长的居民用简单的日记记录了一个月。他们写下家人打来电话的时间以及通话后的感受。",
+    "一位名叫海伦的居民膝盖受伤后，每晚都接到儿子的电话。他通常会问她有没有吃药。她感激儿子的关心，但往往还没来得及和他说说自己一天的情况，电话就已经结束了。另一位居民只有星期日才接到女儿的电话。母女二人都喜欢园艺，会趁着通话交流种菜的经验。",
+    "这些日记让工作人员明白，为什么通话次数多与情绪低落有时会同时出现。受伤可能让人接到更多电话，也会使日常生活变得更困难。工作人员没有建议固定通话时间，而是鼓励家人留点时间聊聊共同的爱好，或者讲个故事。只要双方都有话想说，即使聊得很短，也能让人感到温暖。"
+  ],
+  "glossary": {
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "at the time something happens."
+    },
+    "adult": {
+      "word": "adult",
+      "pos": "adj.",
+      "ipa": "/əˈdʌlt/",
+      "meaningZh": "成年的",
+      "definitionEn": "fully grown."
+    },
+    "children": {
+      "word": "children",
+      "pos": "n.",
+      "ipa": "/ˈtʃɪldrən/",
+      "meaningZh": "子女",
+      "definitionEn": "sons and daughters."
+    },
+    "move": {
+      "word": "move",
+      "pos": "v.",
+      "ipa": "/muv/",
+      "meaningZh": "搬家",
+      "definitionEn": "to change where one lives."
+    },
+    "away": {
+      "word": "away",
+      "pos": "adv.",
+      "ipa": "/əˈweɪ/",
+      "meaningZh": "离开，到外地",
+      "definitionEn": "to a different place."
+    },
+    "relatives": {
+      "word": "relatives",
+      "pos": "n.",
+      "ipa": "/ˈrɛlətɪvz/",
+      "meaningZh": "亲戚",
+      "definitionEn": "people related by family."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔfən/",
+      "meaningZh": "常常",
+      "definitionEn": "many times."
+    },
+    "urge": {
+      "word": "urge",
+      "pos": "v.",
+      "ipa": "/ɝdʒ/",
+      "meaningZh": "力劝，催促",
+      "definitionEn": "to strongly encourage someone to act."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们",
+      "definitionEn": "the people already mentioned."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "call": {
+      "word": "call",
+      "pos": "v.",
+      "ipa": "/kɔl/",
+      "meaningZh": "打电话",
+      "definitionEn": "to contact someone by telephone."
+    },
+    "home": {
+      "word": "home",
+      "pos": "adv.",
+      "ipa": "/hoʊm/",
+      "meaningZh": "向家里",
+      "definitionEn": "toward one's home or family."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔr/",
+      "meaningZh": "更",
+      "definitionEn": "to a greater degree."
+    },
+    "frequently": {
+      "word": "frequently",
+      "pos": "adv.",
+      "ipa": "/ˈfrikwəntli/",
+      "meaningZh": "频繁地",
+      "definitionEn": "often or at short intervals."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "然而",
+      "definitionEn": "used to introduce a contrast."
+    },
+    "counting": {
+      "word": "counting",
+      "pos": "v.",
+      "ipa": "/ˈkaʊntɪŋ/",
+      "meaningZh": "数，统计",
+      "definitionEn": "finding how many there are."
+    },
+    "calls": {
+      "word": "calls",
+      "pos": "n.",
+      "ipa": "/kɔlz/",
+      "meaningZh": "电话，通话",
+      "definitionEn": "conversations by telephone."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "可能，能够",
+      "definitionEn": "used to express possibility or ability."
+    },
+    "hide": {
+      "word": "hide",
+      "pos": "v.",
+      "ipa": "/haɪd/",
+      "meaningZh": "掩盖",
+      "definitionEn": "to keep something from being noticed."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "……的事物",
+      "definitionEn": "the thing that."
+    },
+    "matters": {
+      "word": "matters",
+      "pos": "v.",
+      "ipa": "/ˈmætərz/",
+      "meaningZh": "重要",
+      "definitionEn": "is important."
+    },
+    "during": {
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊrɪŋ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "within the time of an event."
+    },
+    "a": {
+      "word": "a",
+      "pos": "det.",
+      "ipa": "/ə/",
+      "meaningZh": "一个",
+      "definitionEn": "used before a nonspecific singular noun."
+    },
+    "conversation": {
+      "word": "conversation",
+      "pos": "n.",
+      "ipa": "/ˌkɑnvərˈseɪʃən/",
+      "meaningZh": "交谈",
+      "definitionEn": "an exchange of words between people."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在",
+      "definitionEn": "used to indicate a place."
+    },
+    "neighborhood": {
+      "word": "neighborhood",
+      "pos": "n.",
+      "ipa": "/ˈneɪbərˌhʊd/",
+      "meaningZh": "社区",
+      "definitionEn": "a local area where people live."
+    },
+    "center": {
+      "word": "center",
+      "pos": "n.",
+      "ipa": "/ˈsɛntər/",
+      "meaningZh": "中心",
+      "definitionEn": "a place providing a service or activity."
+    },
+    "older": {
+      "word": "older",
+      "pos": "adj.",
+      "ipa": "/ˈoʊldər/",
+      "meaningZh": "年长的",
+      "definitionEn": "of a greater age."
+    },
+    "residents": {
+      "word": "residents",
+      "pos": "n.",
+      "ipa": "/ˈrɛzɪdənts/",
+      "meaningZh": "居民",
+      "definitionEn": "people who live in a place."
+    },
+    "kept": {
+      "word": "kept",
+      "pos": "v.",
+      "ipa": "/kɛpt/",
+      "meaningZh": "持续记录",
+      "definitionEn": "regularly put information in a record."
+    },
+    "simple": {
+      "word": "simple",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmpəl/",
+      "meaningZh": "简单的",
+      "definitionEn": "easy to use or understand."
+    },
+    "diaries": {
+      "word": "diaries",
+      "pos": "n.",
+      "ipa": "/ˈdaɪəriz/",
+      "meaningZh": "日记",
+      "definitionEn": "regular written records of personal experiences."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔr/",
+      "meaningZh": "持续……",
+      "definitionEn": "used to show how long something lasts."
+    },
+    "month": {
+      "word": "month",
+      "pos": "n.",
+      "ipa": "/mʌnθ/",
+      "meaningZh": "月",
+      "definitionEn": "one of the twelve divisions of a year."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们，她们",
+      "definitionEn": "the people already mentioned."
+    },
+    "wrote": {
+      "word": "wrote",
+      "pos": "v.",
+      "ipa": "/roʊt/",
+      "meaningZh": "写下",
+      "definitionEn": "put words in writing."
+    },
+    "down": {
+      "word": "down",
+      "pos": "adv.",
+      "ipa": "/daʊn/",
+      "meaningZh": "下来（指写入记录）",
+      "definitionEn": "used with write to mean recording something."
+    },
+    "family": {
+      "word": "family",
+      "pos": "n.",
+      "ipa": "/ˈfæməli/",
+      "meaningZh": "家庭",
+      "definitionEn": "a group of related people."
+    },
+    "members": {
+      "word": "members",
+      "pos": "n.",
+      "ipa": "/ˈmɛmbərz/",
+      "meaningZh": "成员",
+      "definitionEn": "people belonging to a group."
+    },
+    "called": {
+      "word": "called",
+      "pos": "v.",
+      "ipa": "/kɔld/",
+      "meaningZh": "打了电话",
+      "definitionEn": "made a telephone call."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和，而且",
+      "definitionEn": "links words or ideas."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "怎样",
+      "definitionEn": "in what way or condition."
+    },
+    "felt": {
+      "word": "felt",
+      "pos": "v.",
+      "ipa": "/fɛlt/",
+      "meaningZh": "感到",
+      "definitionEn": "experienced an emotion or sensation."
+    },
+    "afterward": {
+      "word": "afterward",
+      "pos": "adv.",
+      "ipa": "/ˈæftərwərd/",
+      "meaningZh": "之后",
+      "definitionEn": "after the event discussed."
+    },
+    "one": {
+      "word": "one",
+      "pos": "det.",
+      "ipa": "/wʌn/",
+      "meaningZh": "某一个",
+      "definitionEn": "used to identify a single example."
+    },
+    "resident": {
+      "word": "resident",
+      "pos": "n.",
+      "ipa": "/ˈrɛzɪdənt/",
+      "meaningZh": "居民",
+      "definitionEn": "a person who lives in a place."
+    },
+    "helen": {
+      "word": "Helen",
+      "pos": "prop n.",
+      "ipa": "/ˈhɛlən/",
+      "meaningZh": "海伦",
+      "definitionEn": "a given name."
+    },
+    "received": {
+      "word": "received",
+      "pos": "v.",
+      "ipa": "/rɪˈsivd/",
+      "meaningZh": "接到",
+      "definitionEn": "got something that came to one."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "来自",
+      "definitionEn": "used to indicate the source."
+    },
+    "her": {
+      "word": "her",
+      "pos": "det.",
+      "ipa": "/hɝ/",
+      "meaningZh": "她的",
+      "definitionEn": "belonging to the woman mentioned."
+    },
+    "son": {
+      "word": "son",
+      "pos": "n.",
+      "ipa": "/sʌn/",
+      "meaningZh": "儿子",
+      "definitionEn": "a male child in relation to a parent."
+    },
+    "every": {
+      "word": "every",
+      "pos": "det.",
+      "ipa": "/ˈɛvri/",
+      "meaningZh": "每个",
+      "definitionEn": "used to refer to each member of a group."
+    },
+    "evening": {
+      "word": "evening",
+      "pos": "n.",
+      "ipa": "/ˈivnɪŋ/",
+      "meaningZh": "晚上",
+      "definitionEn": "the period between late afternoon and night."
+    },
+    "after": {
+      "word": "after",
+      "pos": "conj.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "following the time when something happened."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃi/",
+      "meaningZh": "她",
+      "definitionEn": "the woman already mentioned."
+    },
+    "hurt": {
+      "word": "hurt",
+      "pos": "v.",
+      "ipa": "/hɝt/",
+      "meaningZh": "弄伤",
+      "definitionEn": "caused an injury to."
+    },
+    "knee": {
+      "word": "knee",
+      "pos": "n.",
+      "ipa": "/ni/",
+      "meaningZh": "膝盖",
+      "definitionEn": "the joint in the middle of the leg."
+    },
+    "he": {
+      "word": "he",
+      "pos": "pron.",
+      "ipa": "/hi/",
+      "meaningZh": "他",
+      "definitionEn": "the man already mentioned."
+    },
+    "usually": {
+      "word": "usually",
+      "pos": "adv.",
+      "ipa": "/ˈjuʒuəli/",
+      "meaningZh": "通常",
+      "definitionEn": "in most cases."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "询问",
+      "definitionEn": "put a question to someone."
+    },
+    "whether": {
+      "word": "whether",
+      "pos": "conj.",
+      "ipa": "/ˈwɛðər/",
+      "meaningZh": "是否",
+      "definitionEn": "introduces an indirect yes-or-no question."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "used with a past participle for an earlier past action."
+    },
+    "taken": {
+      "word": "taken",
+      "pos": "v.",
+      "ipa": "/ˈteɪkən/",
+      "meaningZh": "服用",
+      "definitionEn": "swallowed or used a medicine."
+    },
+    "medicine": {
+      "word": "medicine",
+      "pos": "n.",
+      "ipa": "/ˈmɛdəsən/",
+      "meaningZh": "药",
+      "definitionEn": "something used to treat illness or injury."
+    },
+    "appreciated": {
+      "word": "appreciated",
+      "pos": "v.",
+      "ipa": "/əˈpriʃiˌeɪtɪd/",
+      "meaningZh": "感激",
+      "definitionEn": "felt thankful for something."
+    },
+    "his": {
+      "word": "his",
+      "pos": "det.",
+      "ipa": "/hɪz/",
+      "meaningZh": "他的",
+      "definitionEn": "belonging to the man mentioned."
+    },
+    "concern": {
+      "word": "concern",
+      "pos": "n.",
+      "ipa": "/kənˈsɝn/",
+      "meaningZh": "关心",
+      "definitionEn": "care or worry about someone."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "introduces a contrast."
+    },
+    "the": {
+      "word": "the",
+      "pos": "det.",
+      "ipa": "/ðə/",
+      "meaningZh": "该，这些",
+      "definitionEn": "refers to a specific person or thing."
+    },
+    "ended": {
+      "word": "ended",
+      "pos": "v.",
+      "ipa": "/ˈɛndɪd/",
+      "meaningZh": "结束",
+      "definitionEn": "came to a stop."
+    },
+    "before": {
+      "word": "before",
+      "pos": "conj.",
+      "ipa": "/bɪˈfɔr/",
+      "meaningZh": "在……之前",
+      "definitionEn": "earlier than the time when something happens."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够，有机会",
+      "definitionEn": "expresses past ability or opportunity."
+    },
+    "tell": {
+      "word": "tell",
+      "pos": "v.",
+      "ipa": "/tɛl/",
+      "meaningZh": "告诉",
+      "definitionEn": "to give information in words."
+    },
+    "him": {
+      "word": "him",
+      "pos": "pron.",
+      "ipa": "/hɪm/",
+      "meaningZh": "他（宾格）",
+      "definitionEn": "refers to a male person as an object."
+    },
+    "anything": {
+      "word": "anything",
+      "pos": "pron.",
+      "ipa": "/ˈɛniˌθɪŋ/",
+      "meaningZh": "任何事情",
+      "definitionEn": "any thing at all."
+    },
+    "about": {
+      "word": "about",
+      "pos": "prep.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "关于",
+      "definitionEn": "on the subject of."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "一天",
+      "definitionEn": "a day's events or activities."
+    },
+    "another": {
+      "word": "another",
+      "pos": "det.",
+      "ipa": "/əˈnʌðər/",
+      "meaningZh": "另一位",
+      "definitionEn": "one more or a different one."
+    },
+    "heard": {
+      "word": "heard",
+      "pos": "v.",
+      "ipa": "/hɝd/",
+      "meaningZh": "收到消息（与 from 连用）",
+      "definitionEn": "received news or a message from someone."
+    },
+    "daughter": {
+      "word": "daughter",
+      "pos": "n.",
+      "ipa": "/ˈdɔtər/",
+      "meaningZh": "女儿",
+      "definitionEn": "a female child in relation to a parent."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "只，仅",
+      "definitionEn": "with no other time or thing included."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在（某天）",
+      "definitionEn": "used to indicate a day."
+    },
+    "sundays": {
+      "word": "Sundays",
+      "pos": "n.",
+      "ipa": "/ˈsʌnˌdeɪz/",
+      "meaningZh": "星期日",
+      "definitionEn": "the days between Saturday and Monday."
+    },
+    "both": {
+      "word": "both",
+      "pos": "adv.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两人都",
+      "definitionEn": "applies to each of two people."
+    },
+    "loved": {
+      "word": "loved",
+      "pos": "v.",
+      "ipa": "/lʌvd/",
+      "meaningZh": "很喜欢",
+      "definitionEn": "liked very much."
+    },
+    "gardening": {
+      "word": "gardening",
+      "pos": "n.",
+      "ipa": "/ˈɡɑrdənɪŋ/",
+      "meaningZh": "园艺",
+      "definitionEn": "the activity of growing and caring for plants."
+    },
+    "used": {
+      "word": "used",
+      "pos": "v.",
+      "ipa": "/juzd/",
+      "meaningZh": "利用",
+      "definitionEn": "made use of something for a purpose."
+    },
+    "those": {
+      "word": "those",
+      "pos": "det.",
+      "ipa": "/ðoʊz/",
+      "meaningZh": "那些",
+      "definitionEn": "refers to particular things already mentioned."
+    },
+    "exchange": {
+      "word": "exchange",
+      "pos": "v.",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "meaningZh": "互相交流",
+      "definitionEn": "to give and receive in return."
+    },
+    "advice": {
+      "word": "advice",
+      "pos": "n.",
+      "ipa": "/ədˈvaɪs/",
+      "meaningZh": "建议，经验",
+      "definitionEn": "guidance about what to do."
+    },
+    "growing": {
+      "word": "growing",
+      "pos": "v.",
+      "ipa": "/ˈɡroʊɪŋ/",
+      "meaningZh": "种植",
+      "definitionEn": "raising plants."
+    },
+    "vegetables": {
+      "word": "vegetables",
+      "pos": "n.",
+      "ipa": "/ˈvɛdʒtəbəlz/",
+      "meaningZh": "蔬菜",
+      "definitionEn": "plants or plant parts eaten as food."
+    },
+    "helped": {
+      "word": "helped",
+      "pos": "v.",
+      "ipa": "/hɛlpt/",
+      "meaningZh": "帮助",
+      "definitionEn": "made something easier to do."
+    },
+    "staff": {
+      "word": "staff",
+      "pos": "n.",
+      "ipa": "/stæf/",
+      "meaningZh": "工作人员",
+      "definitionEn": "the people employed at a place."
+    },
+    "see": {
+      "word": "see",
+      "pos": "v.",
+      "ipa": "/si/",
+      "meaningZh": "明白",
+      "definitionEn": "to understand or realize something."
+    },
+    "why": {
+      "word": "why",
+      "pos": "adv.",
+      "ipa": "/waɪ/",
+      "meaningZh": "为什么",
+      "definitionEn": "for what reason."
+    },
+    "high": {
+      "word": "high",
+      "pos": "adj.",
+      "ipa": "/haɪ/",
+      "meaningZh": "多的，高的",
+      "definitionEn": "large in amount or number."
+    },
+    "number": {
+      "word": "number",
+      "pos": "n.",
+      "ipa": "/ˈnʌmbər/",
+      "meaningZh": "数量",
+      "definitionEn": "the count of things."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/əv/",
+      "meaningZh": "……的",
+      "definitionEn": "links a quantity or description to its subject."
+    },
+    "might": {
+      "word": "might",
+      "pos": "aux.",
+      "ipa": "/maɪt/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possibility."
+    },
+    "go": {
+      "word": "go",
+      "pos": "v.",
+      "ipa": "/ɡoʊ/",
+      "meaningZh": "相伴（与 together 连用）",
+      "definitionEn": "to occur alongside something else."
+    },
+    "together": {
+      "word": "together",
+      "pos": "adv.",
+      "ipa": "/təˈɡɛðər/",
+      "meaningZh": "同时，在一起",
+      "definitionEn": "in combination with one another."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "与……一起",
+      "definitionEn": "accompanied by."
+    },
+    "low": {
+      "word": "low",
+      "pos": "adj.",
+      "ipa": "/loʊ/",
+      "meaningZh": "低落的",
+      "definitionEn": "unhappy or down."
+    },
+    "spirits": {
+      "word": "spirits",
+      "pos": "n.",
+      "ipa": "/ˈspɪrɪts/",
+      "meaningZh": "情绪，心情",
+      "definitionEn": "a person's mood."
+    },
+    "an": {
+      "word": "an",
+      "pos": "det.",
+      "ipa": "/ən/",
+      "meaningZh": "一个",
+      "definitionEn": "used before a nonspecific noun starting with a vowel sound."
+    },
+    "injury": {
+      "word": "injury",
+      "pos": "n.",
+      "ipa": "/ˈɪndʒəri/",
+      "meaningZh": "受伤",
+      "definitionEn": "physical harm to the body."
+    },
+    "lead": {
+      "word": "lead",
+      "pos": "v.",
+      "ipa": "/lid/",
+      "meaningZh": "导致（与 to 连用）",
+      "definitionEn": "to cause or bring about."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔlsoʊ/",
+      "meaningZh": "也",
+      "definitionEn": "in addition."
+    },
+    "make": {
+      "word": "make",
+      "pos": "v.",
+      "ipa": "/meɪk/",
+      "meaningZh": "使得",
+      "definitionEn": "to cause something to become a certain way."
+    },
+    "everyday": {
+      "word": "everyday",
+      "pos": "adj.",
+      "ipa": "/ˈɛvriˌdeɪ/",
+      "meaningZh": "日常的",
+      "definitionEn": "ordinary or happening daily."
+    },
+    "life": {
+      "word": "life",
+      "pos": "n.",
+      "ipa": "/laɪf/",
+      "meaningZh": "生活",
+      "definitionEn": "the experience of living."
+    },
+    "harder": {
+      "word": "harder",
+      "pos": "adj.",
+      "ipa": "/ˈhɑrdər/",
+      "meaningZh": "更困难的",
+      "definitionEn": "more difficult."
+    },
+    "instead": {
+      "word": "instead",
+      "pos": "adv.",
+      "ipa": "/ɪnˈstɛd/",
+      "meaningZh": "代替（与 of 连用）",
+      "definitionEn": "in place of another action or thing."
+    },
+    "suggesting": {
+      "word": "suggesting",
+      "pos": "v.",
+      "ipa": "/səɡˈdʒɛstɪŋ/",
+      "meaningZh": "建议",
+      "definitionEn": "putting forward an idea."
+    },
+    "fixed": {
+      "word": "fixed",
+      "pos": "adj.",
+      "ipa": "/fɪkst/",
+      "meaningZh": "固定的",
+      "definitionEn": "set in advance and unchanged."
+    },
+    "schedule": {
+      "word": "schedule",
+      "pos": "n.",
+      "ipa": "/ˈskɛdʒul/",
+      "meaningZh": "时间安排",
+      "definitionEn": "a plan showing when things happen."
+    },
+    "encouraged": {
+      "word": "encouraged",
+      "pos": "v.",
+      "ipa": "/ɪnˈkɝɪdʒd/",
+      "meaningZh": "鼓励",
+      "definitionEn": "gave someone support to do something."
+    },
+    "families": {
+      "word": "families",
+      "pos": "n.",
+      "ipa": "/ˈfæməliz/",
+      "meaningZh": "家庭，家人",
+      "definitionEn": "groups of related people."
+    },
+    "leave": {
+      "word": "leave",
+      "pos": "v.",
+      "ipa": "/liv/",
+      "meaningZh": "留出",
+      "definitionEn": "to keep something free for a purpose."
+    },
+    "time": {
+      "word": "time",
+      "pos": "n.",
+      "ipa": "/taɪm/",
+      "meaningZh": "时间",
+      "definitionEn": "a period available for an activity."
+    },
+    "shared": {
+      "word": "shared",
+      "pos": "adj.",
+      "ipa": "/ʃɛrd/",
+      "meaningZh": "共同的",
+      "definitionEn": "held or enjoyed by more than one person."
+    },
+    "interest": {
+      "word": "interest",
+      "pos": "n.",
+      "ipa": "/ˈɪntrəst/",
+      "meaningZh": "爱好",
+      "definitionEn": "a subject or activity one enjoys."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔr/",
+      "meaningZh": "或者",
+      "definitionEn": "introduces an alternative."
+    },
+    "story": {
+      "word": "story",
+      "pos": "n.",
+      "ipa": "/ˈstɔri/",
+      "meaningZh": "故事",
+      "definitionEn": "an account of events."
+    },
+    "short": {
+      "word": "short",
+      "pos": "adj.",
+      "ipa": "/ʃɔrt/",
+      "meaningZh": "简短的",
+      "definitionEn": "lasting little time."
+    },
+    "talk": {
+      "word": "talk",
+      "pos": "n.",
+      "ipa": "/tɔk/",
+      "meaningZh": "谈话",
+      "definitionEn": "an informal conversation."
+    },
+    "feel": {
+      "word": "feel",
+      "pos": "v.",
+      "ipa": "/fil/",
+      "meaningZh": "给人……的感觉",
+      "definitionEn": "to give a particular impression."
+    },
+    "warm": {
+      "word": "warm",
+      "pos": "adj.",
+      "ipa": "/wɔrm/",
+      "meaningZh": "温暖的，亲切的",
+      "definitionEn": "friendly and affectionate."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "human beings."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "有",
+      "definitionEn": "to possess or have available."
+    },
+    "something": {
+      "word": "something",
+      "pos": "pron.",
+      "ipa": "/ˈsʌmθɪŋ/",
+      "meaningZh": "某些话，某事",
+      "definitionEn": "a thing of an unspecified kind."
+    },
+    "say": {
+      "word": "say",
+      "pos": "v.",
+      "ipa": "/seɪ/",
+      "meaningZh": "说",
+      "definitionEn": "to express something in words."
+    },
+    "call@2.6": {
+      "word": "call",
+      "pos": "n.",
+      "ipa": "/kɔl/",
+      "meaningZh": "一通电话",
+      "definitionEn": "a conversation by telephone."
+    },
+    "more@3.23": {
+      "word": "more",
+      "pos": "det.",
+      "ipa": "/mɔr/",
+      "meaningZh": "更多的",
+      "definitionEn": "a greater number of."
+    },
+    "to@3.22": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "通向（与 lead 连用）",
+      "definitionEn": "introduces the result of an action."
+    },
+    "for@3.43": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔr/",
+      "meaningZh": "为，供",
+      "definitionEn": "used to show a purpose."
+    },
+    "of@3.32": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/əv/",
+      "meaningZh": "代替（与 instead 连用）",
+      "definitionEn": "follows instead to introduce the action not taken."
+    },
+    "from@2.47": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "来自（与 heard 连用）",
+      "definitionEn": "identifies who made contact."
+    },
+    "both@3.57": {
+      "word": "both",
+      "pos": "det.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两个都",
+      "definitionEn": "includes each of two people."
+    },
+    "can@3.53": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "有可能",
+      "definitionEn": "used to indicate what is possible in some circumstances."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "海伦的儿子通常会问她什么？",
+      "options": [
+        "她当天做了什么。",
+        "她有没有吃药。",
+        "她什么时候去社区中心。",
+        "她是怎么种菜的。"
+      ],
+      "answer": 1,
+      "explanation": "第二段说 “He usually asked whether she had taken her medicine.” 因此，他通常问的是母亲是否吃了药。"
+    },
+    {
+      "prompt": "本文主要想说明什么？",
+      "options": [
+        "年长者需要固定的家庭通话时间。",
+        "频繁通话通常会让年长者情绪低落。",
+        "家人应该先谈健康，再谈共同爱好。",
+        "家人通话的质量可能比通话频率更重要。"
+      ],
+      "answer": 3,
+      "explanation": "首段说 “counting calls can hide what matters during a conversation”，结尾又说 “A short talk can feel warm when both people have something to say.” 两处都表明，通话的内容和感受可能比频率更重要。"
+    },
+    {
+      "prompt": "作者为什么在最后一段提到受伤？",
+      "options": [
+        "为了说明同一件事会让通话变多，也会让生活变难。",
+        "为了说明受伤的人为什么通常会避开电话。",
+        "为了说明频繁通话能帮助伤势更快好转。",
+        "为了说明工作人员为什么让家人遵守通话时间表。"
+      ],
+      "answer": 0,
+      "explanation": "末段指出 “An injury can lead to more calls and also make everyday life harder.” 受伤可能同时带来更多问候和生活困难，因此通话频繁与情绪低落并存时，不能把情绪低落归因于通话。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "urge",
+      "pos": "v.",
+      "meaningZh": "力劝，催促",
+      "exampleEn": "Doctors urge patients to drink enough water during hot weather."
+    },
+    {
+      "word": "frequently",
+      "pos": "adv.",
+      "meaningZh": "频繁地",
+      "exampleEn": "The buses run frequently during the morning rush."
+    },
+    {
+      "word": "residents",
+      "pos": "n.",
+      "meaningZh": "居民",
+      "exampleEn": "Local residents voted to keep the park open."
+    },
+    {
+      "word": "appreciated",
+      "pos": "v.",
+      "meaningZh": "感激",
+      "exampleEn": "We appreciated the quiet after a long day in the city."
+    },
+    {
+      "word": "concern",
+      "pos": "n.",
+      "meaningZh": "关心",
+      "exampleEn": "The teacher showed concern for a student who missed class."
+    },
+    {
+      "word": "exchange",
+      "pos": "v.",
+      "meaningZh": "互相交流",
+      "exampleEn": "The two teams met to exchange ideas."
+    },
+    {
+      "word": "injury",
+      "pos": "n.",
+      "meaningZh": "受伤",
+      "exampleEn": "A shoulder injury kept the swimmer out of the race."
+    },
+    {
+      "word": "schedule",
+      "pos": "n.",
+      "meaningZh": "时间安排",
+      "exampleEn": "The library posts its weekly schedule by the entrance."
+    },
+    {
+      "word": "encouraged",
+      "pos": "v.",
+      "meaningZh": "鼓励",
+      "exampleEn": "The coach encouraged everyone to try a new position."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 历年真题·社会类阅读改编"
+  }
+}

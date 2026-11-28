@@ -1,0 +1,1863 @@
+{
+ "id": "cet6-202606-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2026-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Teenagers and Social Media: Ban or Guide?",
+ "topic": "健康",
+ "bodyEn": [
+  "Should teenagers be banned from social media? The question has become louder in recent years, as parents, teachers, and politicians worry about the mental health of young people. The writer's answer is clear: a total ban would be a mistake. Social media is now where teenagers learn, make friends, and find support, and cutting them off entirely would remove real benefits along with the risks. The better question, he argues, is how to reduce the harm without losing the good.",
+  "The harm is real enough. In Britain, studies have found that teenage girls who spend long hours on social media report higher levels of depression than girls who use it less. The link is close and steady: the more hours spent scrolling, the worse the mood tends to be. Researchers also point to two companions of heavy use — online harassment, where cruel messages follow a teenager home from school, and broken sleep, where late-night scrolling steals the hours the brain needs to recover. Together, these forces can weigh heavily on a young mind.",
+  "Yet the writer warns against reading too much into these findings. The studies show a link, not a cause: it is possible that unhappy teenagers turn to social media for comfort, rather than social media making them unhappy. The research cannot settle the question, and the writer is honest about that limit. But he insists that uncertainty is not a reason to do nothing. When a pattern appears again and again across different countries and age groups, its importance should not be underestimated, even if the exact mechanism remains unclear.",
+  "Experts who study young people's health have welcomed recent government guidance, but they say it arrived too late and does too little. The health secretary's proposal — clearer age checks and limits on the most addictive features — is a step forward, yet it leaves the main design of the platforms untouched. Critics add that social media companies are not the only cause of the problem: school pressure, family stress, and a lack of safe places to meet friends offline all shape teenage mental health, and no screen-time rule can fix those on its own.",
+  "The writer ends with a call for balance. Teenagers need adults who understand their online world instead of fearing it, schools that teach them to use social media wisely, and companies that design products with young users' health in mind. A ban would be simple, he concludes, but simplicity is not the same as wisdom. The harder task — guiding teenagers through a connected world rather than shutting them out of it — is the one worth doing."
+ ],
+ "translationZh": [
+  "应该禁止青少年使用社交媒体吗？近年来，随着家长、教师和政界人士对年轻人心理健康的担忧，这个问题被问得越来越响亮。作者的回答很明确：全面禁止将是一个错误。社交媒体如今是青少年学习、交友和寻求支持的地方，彻底切断它会在消除风险的同时也消除真正的好处。他认为，更好的问题是如何在不失去好处的前提下减少伤害。",
+  "伤害是真实存在的。在英国，研究发现，在社交媒体上花很长时间的少女报告的抑郁程度高于使用时间较少的少女。这种关联紧密而稳定：刷屏的时间越长，心情往往越差。研究者还指出了重度使用的两个伴生物——网络骚扰，残忍的信息从学校一路跟到家里；以及睡眠紊乱，深夜刷屏偷走了大脑恢复所需的睡眠时间。这些力量加在一起，会沉重地压在一个年轻人的心头。",
+  "然而，作者提醒不要对这些发现过度解读。研究显示的是一种关联，而不是因果：有可能是不开心的青少年转向社交媒体寻求安慰，而不是社交媒体让他们不开心。研究无法解决这个问题，作者也坦诚地承认了这一局限。但他坚持认为，不确定性不是无所作为的理由。当一种模式在不同国家和年龄组中反复出现时，即使其确切机制仍不清楚，其重要性也不应被低估。",
+  "研究青少年健康的专家对政府最近出台的指引表示欢迎，但他们说指引来得太晚、力度太小。卫生大臣的提议——更明确的年龄核查和对最容易上瘾的功能加以限制——是向前迈出的一步，但它没有触动平台的主要设计。批评者补充说，社交媒体公司不是问题的唯一原因：学业压力、家庭压力以及缺乏安全的线下交友场所，都在塑造青少年的心理健康，任何一条屏幕时间规定都无法单独解决这些问题。",
+  "作者最后呼吁保持平衡。青少年需要理解而不是害怕他们网络世界的成年人，需要教他们明智使用社交媒体的学校，需要在设计产品时把年轻用户健康放在心上的公司。他总结道，禁止很简单，但简单不等于明智。更难的任务——引导青少年穿越互联世界，而不是把他们关在门外——才是值得做的事。"
+ ],
+ "glossary": {
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "teenagers": {
+   "word": "teenagers",
+   "pos": "n.",
+   "ipa": "/ˈtineɪdʒərz/",
+   "meaningZh": "青少年",
+   "definitionEn": "young people aged 13 to 19."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "banned": {
+   "word": "banned",
+   "pos": "adj.",
+   "ipa": "/bænd/",
+   "meaningZh": "被禁止的",
+   "definitionEn": "not allowed."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "social": {
+   "word": "social",
+   "pos": "adj.",
+   "ipa": "/ˈsoʊʃəl/",
+   "meaningZh": "社交的",
+   "definitionEn": "relating to interaction with other people."
+  },
+  "media": {
+   "word": "media",
+   "pos": "n.",
+   "ipa": "/ˈmidiə/",
+   "meaningZh": "媒体",
+   "definitionEn": "means of communication such as TV and the internet."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "become": {
+   "word": "become",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌm/",
+   "meaningZh": "变得",
+   "definitionEn": "come to be in a particular state."
+  },
+  "louder": {
+   "word": "louder",
+   "pos": "adj.",
+   "ipa": "/ˈlaʊdər/",
+   "meaningZh": "更响亮的；更强烈的",
+   "definitionEn": "stronger and more public."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "recent": {
+   "word": "recent",
+   "pos": "adj.",
+   "ipa": "/ˈrisənt/",
+   "meaningZh": "最近的",
+   "definitionEn": "happening not long ago."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "parents": {
+   "word": "parents",
+   "pos": "n.",
+   "ipa": "/ˈpɛrənts/",
+   "meaningZh": "父母",
+   "definitionEn": "a mother and a father."
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "politicians": {
+   "word": "politicians",
+   "pos": "n.",
+   "ipa": "/ˌpɑləˈtɪʃənz/",
+   "meaningZh": "政界人士",
+   "definitionEn": "people who work in politics."
+  },
+  "worry": {
+   "word": "worry",
+   "pos": "v.",
+   "ipa": "/ˈwɜri/",
+   "meaningZh": "担忧",
+   "definitionEn": "to feel troubled."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "mental": {
+   "word": "mental",
+   "pos": "adj.",
+   "ipa": "/ˈmɛntəl/",
+   "meaningZh": "心理的；精神的",
+   "definitionEn": "relating to the mind."
+  },
+  "health": {
+   "word": "health",
+   "pos": "n.",
+   "ipa": "/hɛlθ/",
+   "meaningZh": "健康",
+   "definitionEn": "It is the condition of the body or mind."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "writer's": {
+   "word": "writer's",
+   "pos": "n.",
+   "ipa": "/ˈraɪtərz/",
+   "meaningZh": "作者的",
+   "definitionEn": "belonging to the writer."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "total": {
+   "word": "total",
+   "pos": "adj.",
+   "ipa": "/ˈtoʊtəl/",
+   "meaningZh": "全面的；总的",
+   "definitionEn": "complete; whole."
+  },
+  "ban": {
+   "word": "ban",
+   "pos": "n.",
+   "ipa": "/bæn/",
+   "meaningZh": "禁令",
+   "definitionEn": "It is an official rule against an activity."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "mistake": {
+   "word": "mistake",
+   "pos": "v.",
+   "ipa": "/mɪˈsteɪk/",
+   "meaningZh": "误以为；错把",
+   "definitionEn": "wrongly identify one thing as another."
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "friends": {
+   "word": "friends",
+   "pos": "n.",
+   "ipa": "/fɹɛndz/",
+   "meaningZh": "朋友",
+   "definitionEn": "people who know and like one another."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "support": {
+   "word": "support",
+   "pos": "v.",
+   "ipa": "/səˈpɔrt/",
+   "meaningZh": "支撑",
+   "definitionEn": "It means to bear the weight of something."
+  },
+  "cutting": {
+   "word": "cutting",
+   "pos": "v.",
+   "ipa": "/ˈkʌtɪŋ/",
+   "meaningZh": "切断（cutting off）",
+   "definitionEn": "interrupting a connection when used with off."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "off": {
+   "word": "off",
+   "pos": "adv.",
+   "ipa": "/ɔf/",
+   "meaningZh": "处于某种境况",
+   "definitionEn": "indicates a state of well-being in better off."
+  },
+  "entirely": {
+   "word": "entirely",
+   "pos": "adv.",
+   "ipa": "/ɪnˈtaɪərli/",
+   "meaningZh": "完全地",
+   "definitionEn": "completely."
+  },
+  "remove": {
+   "word": "remove",
+   "pos": "v.",
+   "ipa": "/rɪˈmuv/",
+   "meaningZh": "消除；去除",
+   "definitionEn": "to take away."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "benefits": {
+   "word": "benefits",
+   "pos": "n.",
+   "ipa": "/ˈbɛnəfɪts/",
+   "meaningZh": "好处",
+   "definitionEn": "plural of benefit."
+  },
+  "along": {
+   "word": "along",
+   "pos": "prep.",
+   "ipa": "/əˈlɔŋ/",
+   "meaningZh": "沿着",
+   "definitionEn": "indicates position following the length of something."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "risks": {
+   "word": "risks",
+   "pos": "n.",
+   "ipa": "/rɪsks/",
+   "meaningZh": "风险",
+   "definitionEn": "chances of harm."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "he": {
+   "word": "he",
+   "pos": "pron.",
+   "ipa": "/hi/",
+   "meaningZh": "他",
+   "definitionEn": "It refers to a male person already mentioned."
+  },
+  "argues": {
+   "word": "argues",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjuz/",
+   "meaningZh": "认为；主张",
+   "definitionEn": "gives reasons for an idea."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "reduce": {
+   "word": "reduce",
+   "pos": "v.",
+   "ipa": "/rɪˈdus/",
+   "meaningZh": "减少；降低",
+   "definitionEn": "to make smaller."
+  },
+  "harm": {
+   "word": "harm",
+   "pos": "v.",
+   "ipa": "/hɑrm/",
+   "meaningZh": "伤害",
+   "definitionEn": "to cause damage."
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "losing": {
+   "word": "losing",
+   "pos": "v.",
+   "ipa": "/ˈluzɪŋ/",
+   "meaningZh": "失去",
+   "definitionEn": "not keeping something."
+  },
+  "good": {
+   "word": "good",
+   "pos": "n.",
+   "ipa": "/ɡʊd/",
+   "meaningZh": "善；好处",
+   "definitionEn": "something right or helpful."
+  },
+  "enough": {
+   "word": "enough",
+   "pos": "det.",
+   "ipa": "/ɪˈnʌf/",
+   "meaningZh": "足够的",
+   "definitionEn": "It indicates as much as is needed."
+  },
+  "britain": {
+   "word": "britain",
+   "pos": "n.",
+   "ipa": "/ˈbrɪtən/",
+   "meaningZh": "英国",
+   "definitionEn": "the island containing England, Scotland and Wales."
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "teenage": {
+   "word": "teenage",
+   "pos": "adj.",
+   "ipa": "/ˈtineɪdʒ/",
+   "meaningZh": "青少年的",
+   "definitionEn": "relating to teenagers."
+  },
+  "girls": {
+   "word": "girls",
+   "pos": "n.",
+   "ipa": "/ɡɜrlz/",
+   "meaningZh": "女孩",
+   "definitionEn": "plural of girl."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "spend": {
+   "word": "spend",
+   "pos": "v.",
+   "ipa": "/spɛnd/",
+   "meaningZh": "花费（时间）",
+   "definitionEn": "to use time."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "hours": {
+   "word": "hours",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚz/",
+   "meaningZh": "小时",
+   "definitionEn": "periods of sixty minutes."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "report": {
+   "word": "report",
+   "pos": "v.",
+   "ipa": "/rɪˈpɔrt/",
+   "meaningZh": "报告",
+   "definitionEn": "to tell people about something."
+  },
+  "higher": {
+   "word": "higher",
+   "pos": "adj.",
+   "ipa": "/ˈhaɪɚ/",
+   "meaningZh": "较高的",
+   "definitionEn": "greater in amount or level."
+  },
+  "levels": {
+   "word": "levels",
+   "pos": "n.",
+   "ipa": "/ˈlɛvəlz/",
+   "meaningZh": "水平；程度",
+   "definitionEn": "plural of level."
+  },
+  "depression": {
+   "word": "depression",
+   "pos": "n.",
+   "ipa": "/dɪˈprɛʃən/",
+   "meaningZh": "抑郁",
+   "definitionEn": "a state of deep sadness."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "link": {
+   "word": "link",
+   "pos": "n.",
+   "ipa": "/lɪŋk/",
+   "meaningZh": "关联；联系",
+   "definitionEn": "a connection between things."
+  },
+  "close": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "接近的；紧密的",
+   "definitionEn": "near in amount or relationship."
+  },
+  "steady": {
+   "word": "steady",
+   "pos": "adj.",
+   "ipa": "/ˈstɛdi/",
+   "meaningZh": "稳定的；持续的",
+   "definitionEn": "not changing much."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "spent": {
+   "word": "spent",
+   "pos": "v.",
+   "ipa": "/spɛnt/",
+   "meaningZh": "度过",
+   "definitionEn": "passed time in a particular way."
+  },
+  "scrolling": {
+   "word": "scrolling",
+   "pos": "n.",
+   "ipa": "/ˈskroʊlɪŋ/",
+   "meaningZh": "滚动浏览；刷屏",
+   "definitionEn": "moving through content on a screen."
+  },
+  "worse": {
+   "word": "worse",
+   "pos": "adj.",
+   "ipa": "/wɜrs/",
+   "meaningZh": "更差的",
+   "definitionEn": "less good."
+  },
+  "mood": {
+   "word": "mood",
+   "pos": "n.",
+   "ipa": "/mud/",
+   "meaningZh": "心情",
+   "definitionEn": "the way someone feels."
+  },
+  "tends": {
+   "word": "tends",
+   "pos": "v.",
+   "ipa": "/tɛndz/",
+   "meaningZh": "往往；倾向于",
+   "definitionEn": "usually happens."
+  },
+  "researchers": {
+   "word": "researchers",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃərz/",
+   "meaningZh": "研究者",
+   "definitionEn": "plural of researcher."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "companions": {
+   "word": "companions",
+   "pos": "n.",
+   "ipa": "/kəmˈpænjənz/",
+   "meaningZh": "伴生物；同伴",
+   "definitionEn": "things that go together."
+  },
+  "heavy": {
+   "word": "heavy",
+   "pos": "adj.",
+   "ipa": "/ˈhɛvi/",
+   "meaningZh": "重的；繁重的",
+   "definitionEn": "needing much strength."
+  },
+  "online": {
+   "word": "online",
+   "pos": "adj.",
+   "ipa": "/ˈɔnˌlaɪn/",
+   "meaningZh": "线上的",
+   "definitionEn": "on the internet."
+  },
+  "harassment": {
+   "word": "harassment",
+   "pos": "n.",
+   "ipa": "/həˈræsmənt/",
+   "meaningZh": "骚扰；欺凌",
+   "definitionEn": "repeated unkind behavior toward someone."
+  },
+  "cruel": {
+   "word": "cruel",
+   "pos": "adj.",
+   "ipa": "/ˈkruəl/",
+   "meaningZh": "残忍的",
+   "definitionEn": "causing pain to others."
+  },
+  "messages": {
+   "word": "messages",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒɪz/",
+   "meaningZh": "消息；提示",
+   "definitionEn": "They are pieces of information sent to someone."
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "teenager": {
+   "word": "teenager",
+   "pos": "n.",
+   "ipa": "/ˈtineɪdʒər/",
+   "meaningZh": "青少年",
+   "definitionEn": "a young person aged 13 to 19."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "broken": {
+   "word": "broken",
+   "pos": "adj.",
+   "ipa": "/ˈbroʊkən/",
+   "meaningZh": "破裂的；破碎的",
+   "definitionEn": "damaged; no longer whole."
+  },
+  "sleep": {
+   "word": "sleep",
+   "pos": "n.",
+   "ipa": "/slip/",
+   "meaningZh": "睡眠",
+   "definitionEn": "the state of resting at night."
+  },
+  "late-night": {
+   "word": "late-night",
+   "pos": "adj.",
+   "ipa": "/ˈleɪt ˈnaɪt/",
+   "meaningZh": "深夜的",
+   "definitionEn": "happening late at night."
+  },
+  "steals": {
+   "word": "steals",
+   "pos": "v.",
+   "ipa": "/stilz/",
+   "meaningZh": "偷走",
+   "definitionEn": "takes something without permission."
+  },
+  "brain": {
+   "word": "brain",
+   "pos": "n.",
+   "ipa": "/breɪn/",
+   "meaningZh": "大脑",
+   "definitionEn": "the organ in the head that thinks."
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "recover": {
+   "word": "recover",
+   "pos": "v.",
+   "ipa": "/rɪˈkʌvər/",
+   "meaningZh": "恢复",
+   "definitionEn": "to return to a normal state."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "forces": {
+   "word": "forces",
+   "pos": "n.",
+   "ipa": "/ˈfɔrsɪz/",
+   "meaningZh": "力量",
+   "definitionEn": "powers that act on things."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "weigh": {
+   "word": "weigh",
+   "pos": "v.",
+   "ipa": "/weɪ/",
+   "meaningZh": "压在……心头；称重",
+   "definitionEn": "to press heavily on someone; to measure weight."
+  },
+  "heavily": {
+   "word": "heavily",
+   "pos": "adv.",
+   "ipa": "/ˈhɛvəli/",
+   "meaningZh": "沉重地；大量地",
+   "definitionEn": "to a great degree."
+  },
+  "mind": {
+   "word": "mind",
+   "pos": "n.",
+   "ipa": "/maɪnd/",
+   "meaningZh": "头脑；心智",
+   "definitionEn": "the part of a person that thinks."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "writer": {
+   "word": "writer",
+   "pos": "n.",
+   "ipa": "/ˈraɪtər/",
+   "meaningZh": "作者；作家",
+   "definitionEn": "a person who writes."
+  },
+  "warns": {
+   "word": "warns",
+   "pos": "v.",
+   "ipa": "/wɔrnz/",
+   "meaningZh": "提醒；警告",
+   "definitionEn": "third person singular of warn."
+  },
+  "against": {
+   "word": "against",
+   "pos": "prep.",
+   "ipa": "/əˈɡɛnst/",
+   "meaningZh": "以……为参照",
+   "definitionEn": "indicates a standard for comparison."
+  },
+  "reading": {
+   "word": "reading",
+   "pos": "n.",
+   "ipa": "/ˈridɪŋ/",
+   "meaningZh": "解读；阅读",
+   "definitionEn": "the act of understanding words or results."
+  },
+  "too": {
+   "word": "too",
+   "pos": "adv.",
+   "ipa": "/tu/",
+   "meaningZh": "也；太",
+   "definitionEn": "as well; more than enough."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "findings": {
+   "word": "findings",
+   "pos": "n.",
+   "ipa": "/ˈfaɪndɪŋz/",
+   "meaningZh": "发现；研究结果",
+   "definitionEn": "things discovered by study."
+  },
+  "show": {
+   "word": "show",
+   "pos": "v.",
+   "ipa": "/ʃoʊ/",
+   "meaningZh": "表明",
+   "definitionEn": "make a fact clear."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "cause": {
+   "word": "cause",
+   "pos": "n.",
+   "ipa": "/kɔz/",
+   "meaningZh": "原因；起因",
+   "definitionEn": "something that makes an event happen."
+  },
+  "possible": {
+   "word": "possible",
+   "pos": "adj.",
+   "ipa": "/ˈpɑsəbəl/",
+   "meaningZh": "可能的",
+   "definitionEn": "able to happen."
+  },
+  "unhappy": {
+   "word": "unhappy",
+   "pos": "adj.",
+   "ipa": "/ʌnˈhæpi/",
+   "meaningZh": "不开心的",
+   "definitionEn": "sad."
+  },
+  "turn": {
+   "word": "turn",
+   "pos": "v.",
+   "ipa": "/tɜrn/",
+   "meaningZh": "转向",
+   "definitionEn": "to move toward something."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "comfort": {
+   "word": "comfort",
+   "pos": "n.",
+   "ipa": "/ˈkʌmfərt/",
+   "meaningZh": "安慰；舒适",
+   "definitionEn": "a feeling of being calm and safe."
+  },
+  "rather": {
+   "word": "rather",
+   "pos": "adv.",
+   "ipa": "/ˈɹæðɚ/",
+   "meaningZh": "而不是（rather than）",
+   "definitionEn": "with than, introduces a rejected alternative."
+  },
+  "making": {
+   "word": "making",
+   "pos": "v.",
+   "ipa": "/ˈmeɪkɪŋ/",
+   "meaningZh": "使得",
+   "definitionEn": "causing something to become a certain way."
+  },
+  "research": {
+   "word": "research",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃ/",
+   "meaningZh": "研究",
+   "definitionEn": "careful study of a subject."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "settle": {
+   "word": "settle",
+   "pos": "v.",
+   "ipa": "/ˈsɛtəl/",
+   "meaningZh": "解决；确定",
+   "definitionEn": "to decide something finally."
+  },
+  "honest": {
+   "word": "honest",
+   "pos": "adj.",
+   "ipa": "/ˈɑnəst/",
+   "meaningZh": "诚实的；坦率的",
+   "definitionEn": "truthful."
+  },
+  "limit": {
+   "word": "limit",
+   "pos": "n.",
+   "ipa": "/ˈlɪmɪt/",
+   "meaningZh": "限度；限制",
+   "definitionEn": "the greatest amount allowed."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "insists": {
+   "word": "insists",
+   "pos": "v.",
+   "ipa": "/ɪnˈsɪsts/",
+   "meaningZh": "坚持；坚称",
+   "definitionEn": "third person singular of insist."
+  },
+  "uncertainty": {
+   "word": "uncertainty",
+   "pos": "n.",
+   "ipa": "/ʌnˈsɜrtənti/",
+   "meaningZh": "不确定性",
+   "definitionEn": "the state of not being sure."
+  },
+  "reason": {
+   "word": "reason",
+   "pos": "n.",
+   "ipa": "/ˈrizən/",
+   "meaningZh": "原因",
+   "definitionEn": "It is why something happens."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "pattern": {
+   "word": "pattern",
+   "pos": "n.",
+   "ipa": "/ˈpætərn/",
+   "meaningZh": "模式；规律",
+   "definitionEn": "a regular way something happens."
+  },
+  "appears": {
+   "word": "appears",
+   "pos": "v.",
+   "ipa": "/əˈpɪɹz/",
+   "meaningZh": "出现；印在",
+   "definitionEn": "is visible in a particular place."
+  },
+  "again": {
+   "word": "again",
+   "pos": "adv.",
+   "ipa": "/əˈɡɛn/",
+   "meaningZh": "再次；又",
+   "definitionEn": "one more time."
+  },
+  "across": {
+   "word": "across",
+   "pos": "prep.",
+   "ipa": "/əˈkrɔs/",
+   "meaningZh": "横跨",
+   "definitionEn": "It means from one side to the other."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "countries": {
+   "word": "countries",
+   "pos": "n.",
+   "ipa": "/ˈkʌntɹiz/",
+   "meaningZh": "国家",
+   "definitionEn": "nations or states."
+  },
+  "age": {
+   "word": "age",
+   "pos": "n.",
+   "ipa": "/eɪdʒ/",
+   "meaningZh": "时代；年龄",
+   "definitionEn": "a period of history; how old someone is."
+  },
+  "groups": {
+   "word": "groups",
+   "pos": "n.",
+   "ipa": "/ɡrups/",
+   "meaningZh": "小组",
+   "definitionEn": "They are sets of people working or acting together."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "importance": {
+   "word": "importance",
+   "pos": "n.",
+   "ipa": "/ɪmˈpɔɹtəns/",
+   "meaningZh": "重要性；地位",
+   "definitionEn": "the quality of being significant."
+  },
+  "underestimated": {
+   "word": "underestimated",
+   "pos": "adj.",
+   "ipa": "/ˌʌndərˈɛstəˌmeɪtəd/",
+   "meaningZh": "被低估的",
+   "definitionEn": "judged as less important than it is."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "exact": {
+   "word": "exact",
+   "pos": "adj.",
+   "ipa": "/ɪɡˈzækt/",
+   "meaningZh": "确切的",
+   "definitionEn": "completely correct."
+  },
+  "mechanism": {
+   "word": "mechanism",
+   "pos": "n.",
+   "ipa": "/ˈmɛkəˌnɪzəm/",
+   "meaningZh": "机制；原理",
+   "definitionEn": "the way something works."
+  },
+  "remains": {
+   "word": "remains",
+   "pos": "n.",
+   "ipa": "/rɪˈmeɪnz/",
+   "meaningZh": "残留物",
+   "definitionEn": "substances left after something."
+  },
+  "unclear": {
+   "word": "unclear",
+   "pos": "adj.",
+   "ipa": "/ʌnˈklɪr/",
+   "meaningZh": "不清楚的",
+   "definitionEn": "not easy to understand."
+  },
+  "experts": {
+   "word": "experts",
+   "pos": "n.",
+   "ipa": "/ˈɛkspɜrts/",
+   "meaningZh": "专家",
+   "definitionEn": "people with special knowledge."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "people's": {
+   "word": "people's",
+   "pos": "det.",
+   "ipa": "/ˈpipəlz/",
+   "meaningZh": "人们的",
+   "definitionEn": "belonging to people."
+  },
+  "welcomed": {
+   "word": "welcomed",
+   "pos": "v.",
+   "ipa": "/ˈwɛlkəmd/",
+   "meaningZh": "表示欢迎",
+   "definitionEn": "greeted with pleasure."
+  },
+  "government": {
+   "word": "government",
+   "pos": "n.",
+   "ipa": "/ˈɡʌvərnmənt/",
+   "meaningZh": "政府",
+   "definitionEn": "the group that rules a country."
+  },
+  "guidance": {
+   "word": "guidance",
+   "pos": "n.",
+   "ipa": "/ˈɡaɪdəns/",
+   "meaningZh": "指引；指导",
+   "definitionEn": "advice from an authority."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "arrived": {
+   "word": "arrived",
+   "pos": "v.",
+   "ipa": "/əˈraɪvd/",
+   "meaningZh": "到达了",
+   "definitionEn": "reached a place."
+  },
+  "late": {
+   "word": "late",
+   "pos": "adj.",
+   "ipa": "/leɪt/",
+   "meaningZh": "晚的；迟的",
+   "definitionEn": "after the usual time."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "little": {
+   "word": "little",
+   "pos": "pron.",
+   "ipa": "/ˈlɪtəl/",
+   "meaningZh": "很少的信息",
+   "definitionEn": "a small amount."
+  },
+  "secretary's": {
+   "word": "secretary's",
+   "pos": "n.",
+   "ipa": "/ˈsɛkrəˌtɛriz/",
+   "meaningZh": "大臣的",
+   "definitionEn": "belonging to the secretary."
+  },
+  "proposal": {
+   "word": "proposal",
+   "pos": "n.",
+   "ipa": "/prəˈpoʊzəl/",
+   "meaningZh": "提议；建议",
+   "definitionEn": "a plan put forward for others to consider."
+  },
+  "clearer": {
+   "word": "clearer",
+   "pos": "adj.",
+   "ipa": "/ˈklɪrər/",
+   "meaningZh": "更明确的",
+   "definitionEn": "easier to understand."
+  },
+  "checks": {
+   "word": "checks",
+   "pos": "n.",
+   "ipa": "/tʃɛks/",
+   "meaningZh": "核查；检查",
+   "definitionEn": "careful examinations."
+  },
+  "limits": {
+   "word": "limits",
+   "pos": "n.",
+   "ipa": "/ˈlɪməts/",
+   "meaningZh": "限制",
+   "definitionEn": "rules about the most allowed."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "addictive": {
+   "word": "addictive",
+   "pos": "adj.",
+   "ipa": "/əˈdɪktɪv/",
+   "meaningZh": "容易上瘾的",
+   "definitionEn": "making people want it again and again."
+  },
+  "features": {
+   "word": "features",
+   "pos": "n.",
+   "ipa": "/ˈfitʃərz/",
+   "meaningZh": "功能；特点",
+   "definitionEn": "special qualities of something."
+  },
+  "step": {
+   "word": "step",
+   "pos": "n.",
+   "ipa": "/stɛp/",
+   "meaningZh": "一步；步骤",
+   "definitionEn": "one action in a series."
+  },
+  "forward": {
+   "word": "forward",
+   "pos": "adv.",
+   "ipa": "/ˈfɔrwərd/",
+   "meaningZh": "向前",
+   "definitionEn": "toward the front."
+  },
+  "leaves": {
+   "word": "leaves",
+   "pos": "v.",
+   "ipa": "/livz/",
+   "meaningZh": "遗漏（leaves out）",
+   "definitionEn": "omits something when used with out."
+  },
+  "main": {
+   "word": "main",
+   "pos": "adj.",
+   "ipa": "/meɪn/",
+   "meaningZh": "主要的",
+   "definitionEn": "It describes the most important item of its kind."
+  },
+  "design": {
+   "word": "design",
+   "pos": "n.",
+   "ipa": "/dɪˈzaɪn/",
+   "meaningZh": "设计；设计方案",
+   "definitionEn": "It is a plan for how something is made."
+  },
+  "platforms": {
+   "word": "platforms",
+   "pos": "n.",
+   "ipa": "/ˈplætfɔrmz/",
+   "meaningZh": "平台",
+   "definitionEn": "websites or apps offering a service."
+  },
+  "untouched": {
+   "word": "untouched",
+   "pos": "adj.",
+   "ipa": "/ʌnˈtʌtʃt/",
+   "meaningZh": "未触动的",
+   "definitionEn": "not changed."
+  },
+  "critics": {
+   "word": "critics",
+   "pos": "n.",
+   "ipa": "/ˈkrɪtɪks/",
+   "meaningZh": "批评者",
+   "definitionEn": "people who judge and point out faults."
+  },
+  "add": {
+   "word": "add",
+   "pos": "v.",
+   "ipa": "/æd/",
+   "meaningZh": "添加；补充",
+   "definitionEn": "to put something extra with something else."
+  },
+  "companies": {
+   "word": "companies",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəniz/",
+   "meaningZh": "公司",
+   "definitionEn": "plural of company."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "pressure": {
+   "word": "pressure",
+   "pos": "n.",
+   "ipa": "/ˈprɛʃər/",
+   "meaningZh": "压力；血压",
+   "definitionEn": "force on something; blood pressure."
+  },
+  "family": {
+   "word": "family",
+   "pos": "n.",
+   "ipa": "/ˈfæməli/",
+   "meaningZh": "家庭",
+   "definitionEn": "a group of related people."
+  },
+  "stress": {
+   "word": "stress",
+   "pos": "v.",
+   "ipa": "/strɛs/",
+   "meaningZh": "强调",
+   "definitionEn": "to say something is important."
+  },
+  "lack": {
+   "word": "lack",
+   "pos": "n.",
+   "ipa": "/læk/",
+   "meaningZh": "缺乏",
+   "definitionEn": "the state of not having enough."
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "places": {
+   "word": "places",
+   "pos": "n.",
+   "ipa": "/ˈpleɪsɪz/",
+   "meaningZh": "地方",
+   "definitionEn": "particular areas or locations."
+  },
+  "meet": {
+   "word": "meet",
+   "pos": "v.",
+   "ipa": "/mit/",
+   "meaningZh": "见面",
+   "definitionEn": "come together in person."
+  },
+  "offline": {
+   "word": "offline",
+   "pos": "adj.",
+   "ipa": "/ˈɔfˌlaɪn/",
+   "meaningZh": "线下的",
+   "definitionEn": "not on the internet."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "shape": {
+   "word": "shape",
+   "pos": "n.",
+   "ipa": "/ʃeɪp/",
+   "meaningZh": "形状",
+   "definitionEn": "It is the form or outline of an object."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "screen-time": {
+   "word": "screen-time",
+   "pos": "n.",
+   "ipa": "/ˈskrin ˈtaɪm/",
+   "meaningZh": "屏幕时间",
+   "definitionEn": "time spent using screens."
+  },
+  "rule": {
+   "word": "rule",
+   "pos": "n.",
+   "ipa": "/rul/",
+   "meaningZh": "规定",
+   "definitionEn": "It is an instruction about what is allowed or required."
+  },
+  "fix": {
+   "word": "fix",
+   "pos": "v.",
+   "ipa": "/fɪks/",
+   "meaningZh": "解决；修理",
+   "definitionEn": "to repair or solve something."
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "ends": {
+   "word": "ends",
+   "pos": "v.",
+   "ipa": "/ɛndz/",
+   "meaningZh": "结束",
+   "definitionEn": "third person singular of end."
+  },
+  "call": {
+   "word": "call",
+   "pos": "v.",
+   "ipa": "/kɔl/",
+   "meaningZh": "打电话",
+   "definitionEn": "to contact someone by telephone."
+  },
+  "balance": {
+   "word": "balance",
+   "pos": "n.",
+   "ipa": "/ˈbæləns/",
+   "meaningZh": "平衡",
+   "definitionEn": "a state in which things are equal or steady."
+  },
+  "need": {
+   "word": "need",
+   "pos": "v.",
+   "ipa": "/nid/",
+   "meaningZh": "需要",
+   "definitionEn": "It means to require something."
+  },
+  "adults": {
+   "word": "adults",
+   "pos": "n.",
+   "ipa": "/əˈdʌlts/",
+   "meaningZh": "成年人",
+   "definitionEn": "fully grown people."
+  },
+  "understand": {
+   "word": "understand",
+   "pos": "v.",
+   "ipa": "/ˌʌndərˈstænd/",
+   "meaningZh": "理解",
+   "definitionEn": "to know what something means."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "instead": {
+   "word": "instead",
+   "pos": "adv.",
+   "ipa": "/ɪnˈstɛd/",
+   "meaningZh": "反而；却",
+   "definitionEn": "It introduces what happened in place of something else."
+  },
+  "fearing": {
+   "word": "fearing",
+   "pos": "v.",
+   "ipa": "/ˈfɪrɪŋ/",
+   "meaningZh": "害怕",
+   "definitionEn": "being afraid of something."
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "teach": {
+   "word": "teach",
+   "pos": "v.",
+   "ipa": "/titʃ/",
+   "meaningZh": "教导",
+   "definitionEn": "to help someone learn."
+  },
+  "wisely": {
+   "word": "wisely",
+   "pos": "adv.",
+   "ipa": "/ˈwaɪzli/",
+   "meaningZh": "明智地",
+   "definitionEn": "in a sensible way."
+  },
+  "products": {
+   "word": "products",
+   "pos": "n.",
+   "ipa": "/ˈprɑdəkts/",
+   "meaningZh": "产品",
+   "definitionEn": "things made or sold."
+  },
+  "users": {
+   "word": "users",
+   "pos": "n.",
+   "ipa": "/ˈjuzɚz/",
+   "meaningZh": "用户",
+   "definitionEn": "people who use a tool or service."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "concludes": {
+   "word": "concludes",
+   "pos": "v.",
+   "ipa": "/kənˈkludz/",
+   "meaningZh": "总结；得出结论",
+   "definitionEn": "finishes by saying something."
+  },
+  "simplicity": {
+   "word": "simplicity",
+   "pos": "n.",
+   "ipa": "/sɪmˈplɪsəti/",
+   "meaningZh": "简单",
+   "definitionEn": "the quality of being simple."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "wisdom": {
+   "word": "wisdom",
+   "pos": "n.",
+   "ipa": "/ˈwɪzdəm/",
+   "meaningZh": "明智；智慧",
+   "definitionEn": "good judgment."
+  },
+  "harder": {
+   "word": "harder",
+   "pos": "adj.",
+   "ipa": "/ˈhɑrdər/",
+   "meaningZh": "更难的",
+   "definitionEn": "It describes something that takes more effort."
+  },
+  "task": {
+   "word": "task",
+   "pos": "n.",
+   "ipa": "/tæsk/",
+   "meaningZh": "任务",
+   "definitionEn": "an activity given to someone to do."
+  },
+  "guiding": {
+   "word": "guiding",
+   "pos": "v.",
+   "ipa": "/ˈɡaɪdɪŋ/",
+   "meaningZh": "引导",
+   "definitionEn": "leading someone."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "connected": {
+   "word": "connected",
+   "pos": "adj.",
+   "ipa": "/kəˈnɛktəd/",
+   "meaningZh": "互联的；连接的",
+   "definitionEn": "linked together."
+  },
+  "shutting": {
+   "word": "shutting",
+   "pos": "v.",
+   "ipa": "/ˈʃʌtɪŋ/",
+   "meaningZh": "关闭；关在门外",
+   "definitionEn": "closing something."
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "worth": {
+   "word": "worth",
+   "pos": "adj.",
+   "ipa": "/wɝθ/",
+   "meaningZh": "值……的",
+   "definitionEn": "having a specified value."
+  },
+  "doing": {
+   "word": "doing",
+   "pos": "v.",
+   "ipa": "/ˈduɪŋ/",
+   "meaningZh": "做",
+   "definitionEn": "performing an action."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第一段，作者对全面禁止青少年使用社交媒体持什么看法？",
+   "options": [
+    "全面禁止是个错误，应该在保留好处的前提下减少伤害",
+    "全面禁止是唯一有效的办法，应该立即实施",
+    "社交媒体对青少年只有好处，没有任何风险",
+    "这个问题不重要，不值得讨论"
+   ],
+   "answer": 0,
+   "explanation": "第一段明确写道，作者的回答很清楚：全面禁止将是一个错误；更好的问题是如何在不失去好处的前提下减少伤害，因此选 A。"
+  },
+  {
+   "prompt": "根据第二段，英国关于少女的研究发现了什么？",
+   "options": [
+    "在社交媒体上花很长时间的少女报告的抑郁程度更高",
+    "使用社交媒体的少女成绩普遍比不用者更好",
+    "少女使用社交媒体的时间与心情没有任何关系",
+    "网络骚扰只发生在成年女性身上，与少女无关"
+   ],
+   "answer": 0,
+   "explanation": "第二段指出，英国研究发现，在社交媒体上花很长时间的少女报告的抑郁程度高于使用时间较少的少女，刷屏时间越长心情往往越差，因此选 A。"
+  },
+  {
+   "prompt": "根据第三段，作者如何看待这些研究发现？",
+   "options": [
+    "研究只显示了关联而非因果，但反复出现的模式仍不应被低估",
+    "研究已经证明社交媒体必然导致抑郁",
+    "研究结果毫无价值，应该被完全忽视",
+    "研究证明不开心的青少年从不使用社交媒体"
+   ],
+   "answer": 0,
+   "explanation": "第三段说，研究显示的是关联而不是因果，无法解决因果问题；但作者坚持认为，不确定性不是无所作为的理由，反复出现的模式其重要性不应被低估，因此选 A。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "ban",
+   "pos": "v.",
+   "meaningZh": "禁止",
+   "exampleEn": "The school decided to ban phones during lessons."
+  },
+  {
+   "word": "mental",
+   "pos": "adj.",
+   "meaningZh": "心理的；精神的",
+   "exampleEn": "Regular exercise is good for your mental health."
+  },
+  {
+   "word": "depression",
+   "pos": "n.",
+   "meaningZh": "抑郁",
+   "exampleEn": "Long winters can bring depression to some people."
+  },
+  {
+   "word": "scroll",
+   "pos": "v.",
+   "meaningZh": "滚动浏览；刷屏",
+   "exampleEn": "She scrolled through the news for an hour."
+  },
+  {
+   "word": "harassment",
+   "pos": "n.",
+   "meaningZh": "骚扰；欺凌",
+   "exampleEn": "The school has a strict rule against harassment."
+  },
+  {
+   "word": "cruel",
+   "pos": "adj.",
+   "meaningZh": "残忍的",
+   "exampleEn": "It was cruel to laugh at the new student."
+  },
+  {
+   "word": "mechanism",
+   "pos": "n.",
+   "meaningZh": "机制；原理",
+   "exampleEn": "Scientists still study the mechanism of sleep."
+  },
+  {
+   "word": "underestimate",
+   "pos": "v.",
+   "meaningZh": "低估",
+   "exampleEn": "Do not underestimate the power of a good night's sleep."
+  },
+  {
+   "word": "addictive",
+   "pos": "adj.",
+   "meaningZh": "容易上瘾的",
+   "exampleEn": "Some video games are highly addictive."
+  },
+  {
+   "word": "wisdom",
+   "pos": "n.",
+   "meaningZh": "明智；智慧",
+   "exampleEn": "It takes wisdom to know when to stop arguing."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2026年6月 Section C Passage 1 改编"
+ }
+}

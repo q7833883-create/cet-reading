@@ -1,0 +1,1751 @@
+{
+ "id": "cet6-202506-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "One Unexcused Absence",
+ "topic": "教育",
+ "bodyEn": [
+  "In the United States, millions of students miss weeks of school each year, and the numbers rose. Alarmed, the education secretary wrote to every district, urging schools to bring children back. The letter treated every missed day as equal harm. New research draws a sharp line between two kinds of absence, and the line changes what schools should do. A missed day with a note from home is not the same as a missed day with no note at all. Not all missed days hurt alike.",
+  "The study followed thousands of students across several school years. It sorted their absences into two piles: excused, with a note from a parent, and unexcused, with no note at all. The result surprised even the researchers. Students who missed class with a parent note showed almost no drop in grades. But a single unexcused absence marked a clear fall in scores, and the fall grew with each further day. The gap was not small, and it held across subjects, grades, and family income.",
+  "Why should one note make such a difference? An excused absence usually means a planned event: a family trip or a dentist visit. The parent knows, and the work is caught up. An unexcused absence tells a different story. It often signals trouble outside school: a parent who works nights, a home with no bus fare, or a child who cares for a sick relative. The empty desk is not laziness. It is a message from a family under strain, and it asks for help, not blame.",
+  "The finding challenges the idea behind many school policies. Most rules count all absences the same and punish the family: warning letters, fines, even court dates. The author argues that this approach misses the point. A family that cannot afford a bus ticket will not be helped by a fine. What helps is a question, asked early and kindly: why is the child away? The answer may point to a free meal, a ride to school, or a clinic visit, small fixes that bring the child back.",
+  "Schools that follow this advice see absences fall. A morning call from a teacher, a free bus pass, or a bag of food can do more than a warning letter ever will. The lesson reaches beyond one country: an empty seat is data, but it is also a story. To read only the number is to miss the child who sits behind it. When schools learn to ask why, they stop counting days lost and start winning children back, one morning at a time."
+ ],
+ "translationZh": [
+  "在美国，数百万学生每年缺课数周，而且人数还在上升。感到担忧的教育部长致信每一个学区，敦促学校把孩子们带回课堂。这封信把每一天缺勤都视为同等伤害。新研究在两种缺勤之间划出了一条清晰的界线，而这条界线改变了学校应该怎么做。带着家长假条缺席的一天，与没有任何假条缺席的一天并不相同。并非所有缺席的日子伤害都一样。",
+  "这项研究追踪了数千名学生，跨越好几个学年。它把他们的缺勤分成两类：有家长假条的准假缺勤，和没有任何假条的无故缺勤。结果连研究人员自己都感到意外。带着家长假条缺课的学生，成绩几乎没有下降。但仅一次无故缺勤就标志着分数明显下滑，而且每多缺一天，下滑就加剧。这种差距并不小，而且在各学科、各年级和各家庭收入水平上都存在。",
+  "为什么一张假条会有如此大的差别？准假缺勤通常意味着一件有计划的事：一次家庭旅行或一次看牙医。家长知情，功课也能补上。无故缺勤讲述的却是另一个故事。它常常是校外困境的信号：一位上夜班的家长、一个付不起公交车费的家庭，或一个要照顾生病亲人的孩子。空着的课桌不是懒惰，而是一个承受压力的家庭发出的信息，它寻求的是帮助，而不是责备。",
+  "这一发现挑战了许多学校政策背后的理念。大多数规则把所有缺勤一视同仁，并惩罚家庭：警告信、罚款，甚至出庭传票。作者认为这种做法没有抓住要点。一个连公交车票都买不起的家庭不会因为罚款而得到帮助。有帮助的是一个及早提出的、善意的问题：孩子为什么没来？答案可能指向一顿免费午餐、一次乘车上学，或一次诊所就诊——这些小小的帮助能把孩子带回来。",
+  "遵循这一建议的学校看到缺勤率下降了。老师的一通晨间电话、一张免费公交卡，或一袋食物，能比一封警告信起更大的作用。这一教训超越了一个国家：一张空座位既是数据，也是一个故事。只读数字，就会错过数字背后的孩子。当学校学会问为什么，它们就不再数着失去的日子，而是开始把孩子一个个赢回来，一天一个清晨。"
+ ],
+ "glossary": {
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "united": {
+   "word": "united",
+   "pos": "adj.",
+   "ipa": "/juˈnaɪtəd/",
+   "meaningZh": "联合的；美国的",
+   "definitionEn": "joined together."
+  },
+  "states": {
+   "word": "states",
+   "pos": "n.",
+   "ipa": "/steɪts/",
+   "meaningZh": "美国；各州",
+   "definitionEn": "the United States; plural of state."
+  },
+  "millions": {
+   "word": "millions",
+   "pos": "n.",
+   "ipa": "/ˈmɪljənz/",
+   "meaningZh": "数百万",
+   "definitionEn": "several million."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "miss": {
+   "word": "miss",
+   "pos": "v.",
+   "ipa": "/mɪs/",
+   "meaningZh": "遗漏；未发现",
+   "definitionEn": "It means to fail to notice or include something."
+  },
+  "weeks": {
+   "word": "weeks",
+   "pos": "n.",
+   "ipa": "/wiks/",
+   "meaningZh": "数周",
+   "definitionEn": "periods of seven days."
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "numbers": {
+   "word": "numbers",
+   "pos": "n.",
+   "ipa": "/ˈnʌmbərz/",
+   "meaningZh": "数字",
+   "definitionEn": "plural of number."
+  },
+  "rose": {
+   "word": "rose",
+   "pos": "v.",
+   "ipa": "/ɹoʊz/",
+   "meaningZh": "上升了",
+   "definitionEn": "increased in amount."
+  },
+  "alarmed": {
+   "definitionEn": "It describes a feeling of worry about danger.",
+   "ipa": "/əˈlɑrmd/",
+   "meaningZh": "感到担忧的",
+   "pos": "adj.",
+   "word": "alarmed"
+  },
+  "education": {
+   "word": "education",
+   "pos": "n.",
+   "ipa": "/ˌɛdʒəˈkeɪʃən/",
+   "meaningZh": "教育",
+   "definitionEn": "learning at school or college."
+  },
+  "secretary": {
+   "definitionEn": "It is a minister in charge of a department.",
+   "ipa": "/ˈsɛkrətɛri/",
+   "meaningZh": "部长；秘书",
+   "pos": "n.",
+   "word": "secretary"
+  },
+  "wrote": {
+   "word": "wrote",
+   "pos": "v.",
+   "ipa": "/roʊt/",
+   "meaningZh": "写下（wrote down）",
+   "definitionEn": "With down, it means recorded something in writing."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "district": {
+   "word": "district",
+   "pos": "n.",
+   "ipa": "/ˈdɪstɹɪkt/",
+   "meaningZh": "区域",
+   "definitionEn": "an area of a town or region."
+  },
+  "urging": {
+   "definitionEn": "It is the present participle of urge.",
+   "ipa": "/ˈɝdʒɪŋ/",
+   "meaningZh": "敦促（现在分词）",
+   "pos": "v.",
+   "word": "urging"
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "bring": {
+   "word": "bring",
+   "pos": "v.",
+   "ipa": "/brɪŋ/",
+   "meaningZh": "带来",
+   "definitionEn": "to carry something to a place."
+  },
+  "children": {
+   "word": "children",
+   "pos": "n.",
+   "ipa": "/ˈtʃɪldrən/",
+   "meaningZh": "子女",
+   "definitionEn": "sons and daughters."
+  },
+  "back": {
+   "word": "back",
+   "pos": "adv.",
+   "ipa": "/bæk/",
+   "meaningZh": "回来",
+   "definitionEn": "in the direction of an earlier place."
+  },
+  "letter": {
+   "definitionEn": "It is a written message.",
+   "ipa": "/ˈlɛtər/",
+   "meaningZh": "信",
+   "pos": "n.",
+   "word": "letter"
+  },
+  "treated": {
+   "word": "treated",
+   "pos": "v.",
+   "ipa": "/ˈtritəd/",
+   "meaningZh": "治疗；对待",
+   "definitionEn": "given medical care."
+  },
+  "missed": {
+   "word": "missed",
+   "pos": "v.",
+   "ipa": "/mɪst/",
+   "meaningZh": "错过",
+   "definitionEn": "failed to attend."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "equal": {
+   "definitionEn": "It describes things that are the same in value or rights.",
+   "ipa": "/ˈikwəl/",
+   "meaningZh": "平等的",
+   "pos": "adj.",
+   "word": "equal"
+  },
+  "harm": {
+   "word": "harm",
+   "pos": "v.",
+   "ipa": "/hɑrm/",
+   "meaningZh": "伤害",
+   "definitionEn": "to cause damage."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "research": {
+   "word": "research",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃ/",
+   "meaningZh": "研究",
+   "definitionEn": "careful study of a subject."
+  },
+  "draws": {
+   "definitionEn": "It is the third-person singular of draw.",
+   "ipa": "/drɔz/",
+   "meaningZh": "吸引（draw 的第三人称单数）",
+   "pos": "v.",
+   "word": "draws"
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "sharp": {
+   "definitionEn": "It describes a question that is clever and direct.",
+   "ipa": "/ʃɑrp/",
+   "meaningZh": "犀利的",
+   "pos": "adj.",
+   "word": "sharp"
+  },
+  "line": {
+   "word": "line",
+   "pos": "v.",
+   "ipa": "/laɪn/",
+   "meaningZh": "排队（line up）",
+   "definitionEn": "with up, means form a queue."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "kinds": {
+   "word": "kinds",
+   "pos": "n.",
+   "ipa": "/kaɪndz/",
+   "meaningZh": "种类",
+   "definitionEn": "groups of things sharing characteristics."
+  },
+  "absence": {
+   "definitionEn": "It is the state of something not being there.",
+   "ipa": "/ˈæbsəns/",
+   "meaningZh": "缺失；不存在",
+   "pos": "n.",
+   "word": "absence"
+  },
+  "changes": {
+   "definitionEn": "It is the form of change used with he, she, or it.",
+   "ipa": "/ˈtʃeɪndʒɪz/",
+   "meaningZh": "改变（第三人称单数）",
+   "pos": "v.",
+   "word": "changes"
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "note": {
+   "word": "note",
+   "pos": "n.",
+   "ipa": "/noʊt/",
+   "meaningZh": "简短记录",
+   "definitionEn": "It is a short piece of written information."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "days": {
+   "word": "days",
+   "pos": "n.",
+   "ipa": "/deɪz/",
+   "meaningZh": "日子；天",
+   "definitionEn": "They are periods of twenty-four hours."
+  },
+  "hurt": {
+   "word": "hurt",
+   "pos": "v.",
+   "ipa": "/hɝt/",
+   "meaningZh": "弄伤",
+   "definitionEn": "caused an injury to."
+  },
+  "alike": {
+   "word": "alike",
+   "pos": "adj.",
+   "ipa": "/əˈlaɪk/",
+   "meaningZh": "相似的",
+   "definitionEn": "very similar to each other."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "followed": {
+   "word": "followed",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊd/",
+   "meaningZh": "在……之后发生",
+   "definitionEn": "It means came after something."
+  },
+  "thousands": {
+   "definitionEn": "They are amounts of several thousand.",
+   "ipa": "/ˈθaʊzəndz/",
+   "meaningZh": "数千",
+   "pos": "n.",
+   "word": "thousands"
+  },
+  "across": {
+   "word": "across",
+   "pos": "prep.",
+   "ipa": "/əˈkrɔs/",
+   "meaningZh": "横跨",
+   "definitionEn": "It means from one side to the other."
+  },
+  "several": {
+   "word": "several",
+   "pos": "det.",
+   "ipa": "/ˈsɛvərəl/",
+   "meaningZh": "几次；若干",
+   "definitionEn": "It means more than two but not many."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "sorted": {
+   "definitionEn": "It is the past form of sort.",
+   "ipa": "/ˈsɔrtɪd/",
+   "meaningZh": "分类（过去式）",
+   "pos": "v.",
+   "word": "sorted"
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "absences": {
+   "definitionEn": "They are times when someone is not present.",
+   "ipa": "/ˈæbsənsɪz/",
+   "meaningZh": "缺勤",
+   "pos": "n.",
+   "word": "absences"
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "piles": {
+   "definitionEn": "They are groups sorted together.",
+   "ipa": "/paɪlz/",
+   "meaningZh": "类别；堆",
+   "pos": "n.",
+   "word": "piles"
+  },
+  "excused": {
+   "definitionEn": "It describes an absence allowed by a note.",
+   "ipa": "/ɪkˈskjust/",
+   "meaningZh": "准假的；被允许的",
+   "pos": "adj.",
+   "word": "excused"
+  },
+  "parent": {
+   "definitionEn": "It is a mother or father.",
+   "ipa": "/ˈpɛrənt/",
+   "meaningZh": "父母一方",
+   "pos": "n.",
+   "word": "parent"
+  },
+  "unexcused": {
+   "definitionEn": "It describes an absence with no note.",
+   "ipa": "/ˌʌnɪkˈskjust/",
+   "meaningZh": "无故的；未经准假的",
+   "pos": "adj.",
+   "word": "unexcused"
+  },
+  "result": {
+   "word": "result",
+   "pos": "n.",
+   "ipa": "/rɪˈzʌlt/",
+   "meaningZh": "结果",
+   "definitionEn": "something that happens because of an action."
+  },
+  "surprised": {
+   "word": "surprised",
+   "pos": "adj.",
+   "ipa": "/sərˈpraɪzd/",
+   "meaningZh": "惊讶的",
+   "definitionEn": "It describes a reaction to something unexpected."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "researchers": {
+   "word": "researchers",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃərz/",
+   "meaningZh": "研究者",
+   "definitionEn": "plural of researcher."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "class": {
+   "word": "class",
+   "pos": "n.",
+   "ipa": "/klæs/",
+   "meaningZh": "课堂；课",
+   "definitionEn": "It is a period when a group of students is taught."
+  },
+  "showed": {
+   "word": "showed",
+   "pos": "v.",
+   "ipa": "/ʃoʊd/",
+   "meaningZh": "显示",
+   "definitionEn": "It means displayed something so people could see it."
+  },
+  "almost": {
+   "word": "almost",
+   "pos": "adv.",
+   "ipa": "/ˈɔlmoʊst/",
+   "meaningZh": "几乎；将近",
+   "definitionEn": "means very nearly."
+  },
+  "drop": {
+   "definitionEn": "It means to give up something.",
+   "ipa": "/drɑp/",
+   "meaningZh": "放弃",
+   "pos": "v.",
+   "word": "drop"
+  },
+  "grades": {
+   "word": "grades",
+   "pos": "v.",
+   "ipa": "/ɡreɪdz/",
+   "meaningZh": "批改；评分",
+   "definitionEn": "marks students' work."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "marked": {
+   "word": "marked",
+   "pos": "v.",
+   "ipa": "/mɑɹkt/",
+   "meaningZh": "标出了",
+   "definitionEn": "indicated the location of something."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "scores": {
+   "definitionEn": "They are numbers that show how well someone did.",
+   "ipa": "/skɔrz/",
+   "meaningZh": "得分；分数",
+   "pos": "n.",
+   "word": "scores"
+  },
+  "grew": {
+   "definitionEn": "It is the past form of grow.",
+   "ipa": "/ɡru/",
+   "meaningZh": "生长（过去式）",
+   "pos": "v.",
+   "word": "grew"
+  },
+  "further": {
+   "word": "further",
+   "pos": "adv.",
+   "ipa": "/ˈfɝðɚ/",
+   "meaningZh": "更远；进一步",
+   "definitionEn": "at or to a greater distance."
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "held": {
+   "word": "held",
+   "pos": "v.",
+   "ipa": "/hɛld/",
+   "meaningZh": "维系；持有",
+   "definitionEn": "kept together; past tense of hold."
+  },
+  "subjects": {
+   "definitionEn": "They are areas of study at school.",
+   "ipa": "/ˈsʌbdʒɪkts/",
+   "meaningZh": "学科",
+   "pos": "n.",
+   "word": "subjects"
+  },
+  "family": {
+   "word": "family",
+   "pos": "n.",
+   "ipa": "/ˈfæməli/",
+   "meaningZh": "家庭",
+   "definitionEn": "a group of related people."
+  },
+  "income": {
+   "word": "income",
+   "pos": "n.",
+   "ipa": "/ˈɪnkʌm/",
+   "meaningZh": "收入",
+   "definitionEn": "money received from work or other sources."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "difference": {
+   "word": "difference",
+   "pos": "n.",
+   "ipa": "/ˈdɪfərəns/",
+   "meaningZh": "影响；效果（make a difference）",
+   "definitionEn": "In this phrase, it means a noticeable effect."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "usually": {
+   "word": "usually",
+   "pos": "adv.",
+   "ipa": "/ˈjuʒuəli/",
+   "meaningZh": "通常",
+   "definitionEn": "It means on most occasions."
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "planned": {
+   "definitionEn": "It is the past form of plan.",
+   "ipa": "/plænd/",
+   "meaningZh": "计划（过去式）",
+   "pos": "v.",
+   "word": "planned"
+  },
+  "event": {
+   "definitionEn": "It is something that happens.",
+   "ipa": "/ɪˈvɛnt/",
+   "meaningZh": "事情；事件",
+   "pos": "n.",
+   "word": "event"
+  },
+  "trip": {
+   "definitionEn": "It is a journey to a place.",
+   "ipa": "/trɪp/",
+   "meaningZh": "旅行",
+   "pos": "n.",
+   "word": "trip"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "dentist": {
+   "definitionEn": "It is a doctor for teeth.",
+   "ipa": "/ˈdɛntɪst/",
+   "meaningZh": "牙医",
+   "pos": "n.",
+   "word": "dentist"
+  },
+  "visit": {
+   "word": "visit",
+   "pos": "n.",
+   "ipa": "/ˈvɪzɪt/",
+   "meaningZh": "参观",
+   "definitionEn": "an occasion of going to see a place."
+  },
+  "knows": {
+   "definitionEn": "It is the third-person singular of know.",
+   "ipa": "/noʊz/",
+   "meaningZh": "知道（know 的第三人称单数）",
+   "pos": "v.",
+   "word": "knows"
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "caught": {
+   "word": "caught",
+   "pos": "adj.",
+   "ipa": "/kɔt/",
+   "meaningZh": "陷入的；被困的",
+   "definitionEn": "stuck in a difficult situation."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "story": {
+   "word": "story",
+   "pos": "n.",
+   "ipa": "/ˈstɔri/",
+   "meaningZh": "故事",
+   "definitionEn": "an account of events."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "signals": {
+   "definitionEn": "It is the form of signal used with he, she, or it.",
+   "ipa": "/ˈsɪɡnəlz/",
+   "meaningZh": "表明（第三人称单数）",
+   "pos": "v.",
+   "word": "signals"
+  },
+  "trouble": {
+   "word": "trouble",
+   "pos": "n.",
+   "ipa": "/ˈtrʌbəl/",
+   "meaningZh": "麻烦；故障",
+   "definitionEn": "It is a difficult or problematic situation."
+  },
+  "outside": {
+   "word": "outside",
+   "pos": "prep.",
+   "ipa": "/aʊtˈsaɪd/",
+   "meaningZh": "在……外面",
+   "definitionEn": "It marks a position beyond something."
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "nights": {
+   "definitionEn": "They are the dark parts of days.",
+   "ipa": "/naɪts/",
+   "meaningZh": "夜晚",
+   "pos": "n.",
+   "word": "nights"
+  },
+  "bus": {
+   "word": "bus",
+   "pos": "n.",
+   "ipa": "/bʌs/",
+   "meaningZh": "公交车",
+   "definitionEn": "a large road vehicle that carries passengers."
+  },
+  "fare": {
+   "definitionEn": "It is the price of a bus ride.",
+   "ipa": "/fɛr/",
+   "meaningZh": "车费",
+   "pos": "n.",
+   "word": "fare"
+  },
+  "child": {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "/tʃaɪld/",
+   "meaningZh": "孩子",
+   "definitionEn": "a young person."
+  },
+  "cares": {
+   "definitionEn": "It is the form of care used with he, she, or it.",
+   "ipa": "/kɛrz/",
+   "meaningZh": "照顾（第三人称单数）",
+   "pos": "v.",
+   "word": "cares"
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "sick": {
+   "definitionEn": "It describes a person who is ill.",
+   "ipa": "/sɪk/",
+   "meaningZh": "生病的",
+   "pos": "adj.",
+   "word": "sick"
+  },
+  "relative": {
+   "definitionEn": "It is a member of the family.",
+   "ipa": "/ˈrɛlətɪv/",
+   "meaningZh": "亲人",
+   "pos": "n.",
+   "word": "relative"
+  },
+  "empty": {
+   "word": "empty",
+   "pos": "adj.",
+   "ipa": "/ˈɛmpti/",
+   "meaningZh": "空荡荡的",
+   "definitionEn": "containing nothing or nobody."
+  },
+  "desk": {
+   "definitionEn": "It is a table where people work.",
+   "ipa": "/dɛsk/",
+   "meaningZh": "桌子",
+   "pos": "n.",
+   "word": "desk"
+  },
+  "laziness": {
+   "definitionEn": "It is a lack of willingness to work.",
+   "ipa": "/ˈleɪzinəs/",
+   "meaningZh": "懒惰",
+   "pos": "n.",
+   "word": "laziness"
+  },
+  "message": {
+   "word": "message",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒ/",
+   "meaningZh": "信息；主旨",
+   "definitionEn": "words sent to someone; the main idea."
+  },
+  "under": {
+   "word": "under",
+   "pos": "prep.",
+   "ipa": "/ˈʌndɚ/",
+   "meaningZh": "在……条件下",
+   "definitionEn": "indicates the circumstances in which something occurs."
+  },
+  "strain": {
+   "definitionEn": "It is pressure on a person.",
+   "ipa": "/streɪn/",
+   "meaningZh": "压力；负担",
+   "pos": "n.",
+   "word": "strain"
+  },
+  "asks": {
+   "definitionEn": "It is the third-person singular of ask.",
+   "ipa": "/æsks/",
+   "meaningZh": "问（ask 的第三人称单数）",
+   "pos": "v.",
+   "word": "asks"
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "blame": {
+   "definitionEn": "It is words that say someone is at fault.",
+   "ipa": "/bleɪm/",
+   "meaningZh": "责备",
+   "pos": "n.",
+   "word": "blame"
+  },
+  "finding": {
+   "word": "finding",
+   "pos": "n.",
+   "ipa": "/ˈfaɪndɪŋ/",
+   "meaningZh": "发现",
+   "definitionEn": "something discovered by study."
+  },
+  "challenges": {
+   "definitionEn": "It is the form of challenge used with he, she, or it.",
+   "ipa": "/ˈtʃælɪndʒɪz/",
+   "meaningZh": "挑战；质疑（第三人称单数）",
+   "pos": "v.",
+   "word": "challenges"
+  },
+  "idea": {
+   "word": "idea",
+   "pos": "n.",
+   "ipa": "/aɪˈdiə/",
+   "meaningZh": "想法",
+   "definitionEn": "It is a thought about what to do."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "policies": {
+   "definitionEn": "They are rules set by an organization.",
+   "ipa": "/ˈpɑləsiz/",
+   "meaningZh": "政策",
+   "pos": "n.",
+   "word": "policies"
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "rules": {
+   "word": "rules",
+   "pos": "n.",
+   "ipa": "/rulz/",
+   "meaningZh": "规定",
+   "definitionEn": "instructions that say what people must or may do."
+  },
+  "count": {
+   "definitionEn": "It means to be considered as something.",
+   "ipa": "/kaʊnt/",
+   "meaningZh": "算作",
+   "pos": "v.",
+   "word": "count"
+  },
+  "punish": {
+   "definitionEn": "It means to give a penalty.",
+   "ipa": "/ˈpʌnɪʃ/",
+   "meaningZh": "惩罚",
+   "pos": "v.",
+   "word": "punish"
+  },
+  "warning": {
+   "word": "warning",
+   "pos": "n.",
+   "ipa": "/ˈwɔrnɪŋ/",
+   "meaningZh": "警告；警报",
+   "definitionEn": "It is a message about danger or a problem."
+  },
+  "letters": {
+   "word": "letters",
+   "pos": "n.",
+   "ipa": "/ˈlɛtɚz/",
+   "meaningZh": "信件",
+   "definitionEn": "written messages sent to someone."
+  },
+  "fines": {
+   "definitionEn": "They are sums of money paid as penalties.",
+   "ipa": "/faɪnz/",
+   "meaningZh": "罚款（复数）",
+   "pos": "n.",
+   "word": "fines"
+  },
+  "court": {
+   "definitionEn": "It is a place where law cases are heard.",
+   "ipa": "/kɔrt/",
+   "meaningZh": "法庭",
+   "pos": "n.",
+   "word": "court"
+  },
+  "dates": {
+   "definitionEn": "They are days fixed for events.",
+   "ipa": "/deɪts/",
+   "meaningZh": "日期；出庭日期",
+   "pos": "n.",
+   "word": "dates"
+  },
+  "author": {
+   "word": "author",
+   "pos": "n.",
+   "ipa": "/ˈɔθər/",
+   "meaningZh": "作者",
+   "definitionEn": "a person who writes a book."
+  },
+  "argues": {
+   "word": "argues",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjuz/",
+   "meaningZh": "认为；主张",
+   "definitionEn": "gives reasons for an idea."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "approach": {
+   "word": "approach",
+   "pos": "n.",
+   "ipa": "/əˈpɹoʊtʃ/",
+   "meaningZh": "做法",
+   "definitionEn": "a method of dealing with a problem."
+  },
+  "misses": {
+   "definitionEn": "It is the third-person singular of miss.",
+   "ipa": "/ˈmɪsɪz/",
+   "meaningZh": "错过；忽略（miss 的第三人称单数）",
+   "pos": "v.",
+   "word": "misses"
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "afford": {
+   "word": "afford",
+   "pos": "v.",
+   "ipa": "/əˈfɔrd/",
+   "meaningZh": "负担得起",
+   "definitionEn": "to have enough money or time for something."
+  },
+  "ticket": {
+   "word": "ticket",
+   "pos": "n.",
+   "ipa": "/ˈtɪkət/",
+   "meaningZh": "票",
+   "definitionEn": "a document that allows someone to enter."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "helped": {
+   "word": "helped",
+   "pos": "v.",
+   "ipa": "/hɛlpt/",
+   "meaningZh": "帮助",
+   "definitionEn": "made something easier to do."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "fine": {
+   "definitionEn": "It is money paid as a penalty.",
+   "ipa": "/faɪn/",
+   "meaningZh": "罚款",
+   "pos": "n.",
+   "word": "fine"
+  },
+  "helps": {
+   "word": "helps",
+   "pos": "v.",
+   "ipa": "/hɛlps/",
+   "meaningZh": "帮助",
+   "definitionEn": "third person singular of help."
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "asked": {
+   "word": "asked",
+   "pos": "v.",
+   "ipa": "/æskt/",
+   "meaningZh": "要求；请求",
+   "definitionEn": "It means requested that someone do something."
+  },
+  "early": {
+   "word": "early",
+   "pos": "adv.",
+   "ipa": "/ˈɝli/",
+   "meaningZh": "提前",
+   "definitionEn": "before the usual or expected time."
+  },
+  "kindly": {
+   "definitionEn": "It means in a kind way.",
+   "ipa": "/ˈkaɪndli/",
+   "meaningZh": "善意地；温和地",
+   "pos": "adv.",
+   "word": "kindly"
+  },
+  "away": {
+   "word": "away",
+   "pos": "adv.",
+   "ipa": "/əˈweɪ/",
+   "meaningZh": "离开，到外地",
+   "definitionEn": "to a different place."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "free": {
+   "word": "free",
+   "pos": "adj.",
+   "ipa": "/fɹi/",
+   "meaningZh": "空闲的",
+   "definitionEn": "available for use as one wishes."
+  },
+  "meal": {
+   "definitionEn": "It is food eaten at one time.",
+   "ipa": "/mil/",
+   "meaningZh": "一餐",
+   "pos": "n.",
+   "word": "meal"
+  },
+  "ride": {
+   "definitionEn": "It means to travel on a bicycle or in a vehicle.",
+   "ipa": "/raɪd/",
+   "meaningZh": "骑；乘坐",
+   "pos": "v.",
+   "word": "ride"
+  },
+  "clinic": {
+   "word": "clinic",
+   "pos": "n.",
+   "ipa": "/ˈklɪnɪk/",
+   "meaningZh": "诊所",
+   "definitionEn": "a place where people receive medical care."
+  },
+  "fixes": {
+   "definitionEn": "They are small solutions to problems.",
+   "ipa": "/ˈfɪksɪz/",
+   "meaningZh": "解决办法",
+   "pos": "n.",
+   "word": "fixes"
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "advice": {
+   "word": "advice",
+   "pos": "n.",
+   "ipa": "/ədˈvaɪs/",
+   "meaningZh": "建议，经验",
+   "definitionEn": "guidance about what to do."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "morning": {
+   "word": "morning",
+   "pos": "n.",
+   "ipa": "/ˈmɔrnɪŋ/",
+   "meaningZh": "早晨",
+   "definitionEn": "It is the early part of the day."
+  },
+  "call": {
+   "word": "call",
+   "pos": "v.",
+   "ipa": "/kɔl/",
+   "meaningZh": "打电话",
+   "definitionEn": "to contact someone by telephone."
+  },
+  "teacher": {
+   "word": "teacher",
+   "pos": "n.",
+   "ipa": "/ˈtitʃər/",
+   "meaningZh": "老师",
+   "definitionEn": "It is a person who helps others learn."
+  },
+  "pass": {
+   "definitionEn": "It means to give something to someone.",
+   "ipa": "/pæs/",
+   "meaningZh": "传递；传给",
+   "pos": "v.",
+   "word": "pass"
+  },
+  "bag": {
+   "word": "bag",
+   "pos": "n.",
+   "ipa": "/bæɡ/",
+   "meaningZh": "袋子",
+   "definitionEn": "It is a flexible container used to carry things."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "ever": {
+   "definitionEn": "It means at any time.",
+   "ipa": "/ˈɛvər/",
+   "meaningZh": "曾经；从来",
+   "pos": "adv.",
+   "word": "ever"
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "reaches": {
+   "definitionEn": "It is the third-person singular of reach.",
+   "ipa": "/ˈritʃɪz/",
+   "meaningZh": "伸手去够（reach 的第三人称单数）",
+   "pos": "v.",
+   "word": "reaches"
+  },
+  "beyond": {
+   "definitionEn": "It marks something farther than a limit.",
+   "ipa": "/bɪˈjɑnd/",
+   "meaningZh": "超出；之外",
+   "pos": "prep.",
+   "word": "beyond"
+  },
+  "country": {
+   "word": "country",
+   "pos": "n.",
+   "ipa": "/ˈkʌntri/",
+   "meaningZh": "国家",
+   "definitionEn": "a nation."
+  },
+  "seat": {
+   "definitionEn": "It is a place to sit.",
+   "ipa": "/sit/",
+   "meaningZh": "座位",
+   "pos": "n.",
+   "word": "seat"
+  },
+  "data": {
+   "definitionEn": "They are facts collected for study.",
+   "ipa": "/ˈdeɪtə/",
+   "meaningZh": "数据",
+   "pos": "n.",
+   "word": "data"
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "read": {
+   "word": "read",
+   "pos": "v.",
+   "ipa": "/rid/",
+   "meaningZh": "识别；读取",
+   "definitionEn": "It means to detect and interpret markings or signals."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "number": {
+   "word": "number",
+   "pos": "n.",
+   "ipa": "/ˈnʌmbər/",
+   "meaningZh": "数量",
+   "definitionEn": "the count of things."
+  },
+  "sits": {
+   "definitionEn": "It is the form of sit used with he, she, or it.",
+   "ipa": "/sɪts/",
+   "meaningZh": "坐（第三人称单数）",
+   "pos": "v.",
+   "word": "sits"
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "counting": {
+   "word": "counting",
+   "pos": "v.",
+   "ipa": "/ˈkaʊntɪŋ/",
+   "meaningZh": "数，统计",
+   "definitionEn": "finding how many there are."
+  },
+  "lost": {
+   "word": "lost",
+   "pos": "adj.",
+   "ipa": "/lɔst/",
+   "meaningZh": "失去的",
+   "definitionEn": "no longer having something."
+  },
+  "start": {
+   "word": "start",
+   "pos": "n.",
+   "ipa": "/stɑɹt/",
+   "meaningZh": "开始",
+   "definitionEn": "the beginning of something."
+  },
+  "winning": {
+   "definitionEn": "It is the present participle of win.",
+   "ipa": "/ˈwɪnɪŋ/",
+   "meaningZh": "正在赢",
+   "pos": "v.",
+   "word": "winning"
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "fall@2.60": {
+   "word": "fall",
+   "pos": "n.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降",
+   "definitionEn": "It is a drop in a number."
+  },
+  "drop@2.49": {
+   "word": "drop",
+   "pos": "n.",
+   "ipa": "/drɑp/",
+   "meaningZh": "下降",
+   "definitionEn": "It is a fall in a number."
+  },
+  "grades@2.51": {
+   "word": "grades",
+   "pos": "n.",
+   "ipa": "/ɡreɪdz/",
+   "meaningZh": "成绩",
+   "definitionEn": "They are marks that show how well a student did."
+  },
+  "grades@2.81": {
+   "word": "grades",
+   "pos": "n.",
+   "ipa": "/ɡreɪdz/",
+   "meaningZh": "年级",
+   "definitionEn": "They are levels in school."
+  },
+  "held@2.78": {
+   "word": "held",
+   "pos": "v.",
+   "ipa": "/hɛld/",
+   "meaningZh": "适用；成立（过去式）",
+   "definitionEn": "It means to remain true across cases."
+  },
+  "miss@1.8": {
+   "word": "miss",
+   "pos": "v.",
+   "ipa": "/mɪs/",
+   "meaningZh": "缺席；错过（上课）",
+   "definitionEn": "It means to fail to attend school."
+  },
+  "miss@5.57": {
+   "word": "miss",
+   "pos": "v.",
+   "ipa": "/mɪs/",
+   "meaningZh": "错过；忽视",
+   "definitionEn": "It means to fail to notice someone."
+  },
+  "free@4.71": {
+   "word": "free",
+   "pos": "adj.",
+   "ipa": "/fri/",
+   "meaningZh": "免费的",
+   "definitionEn": "It describes something that costs no money."
+  },
+  "free@5.16": {
+   "word": "free",
+   "pos": "adj.",
+   "ipa": "/fri/",
+   "meaningZh": "免费的",
+   "definitionEn": "It describes something that costs no money."
+  },
+  "pass@5.18": {
+   "word": "pass",
+   "pos": "n.",
+   "ipa": "/pæs/",
+   "meaningZh": "公交卡；通行证",
+   "definitionEn": "It is a card that pays for travel."
+  },
+  "call@5.11": {
+   "word": "call",
+   "pos": "n.",
+   "ipa": "/kɔl/",
+   "meaningZh": "电话",
+   "definitionEn": "It is a phone conversation."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "教育部长在公开信中表达了什么看法？",
+   "options": [
+    "所有缺勤都应一视同仁，每一天缺勤都是同等伤害",
+    "只有无故缺勤才值得关注",
+    "缺勤问题主要由学校造成",
+    "家长假条应该被取消"
+   ],
+   "answer": 0,
+   "explanation": "第一段写道，教育部长的信把每一天缺勤都视为同等伤害（treated every missed day as equal harm），并敦促学校把孩子们带回课堂。"
+  },
+  {
+   "prompt": "研究发现了什么？",
+   "options": [
+    "家长准假的缺勤对成绩几乎无害，仅一次无故缺勤成绩就明显下滑",
+    "所有缺勤都会让成绩大幅下降",
+    "无故缺勤对成绩没有影响",
+    "成绩下滑只与家庭收入有关"
+   ],
+   "answer": 0,
+   "explanation": "第二段写道，带着家长假条缺课的学生成绩几乎没有下降，但仅一次无故缺勤就标志着分数明显下滑。"
+  },
+  {
+   "prompt": "作者建议学校如何应对缺勤问题？",
+   "options": [
+    "对所有缺勤家庭一律罚款",
+    "把缺勤学生直接开除",
+    "问清缺勤原因，提供餐食、交通、医疗等实际帮助",
+    "取消家长假条制度"
+   ],
+   "answer": 2,
+   "explanation": "第四段指出，有帮助的是及早善意地问孩子为什么没来，答案可能指向免费午餐、乘车上学或诊所就诊等实际帮助。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "secretary",
+   "pos": "n.",
+   "meaningZh": "部长；秘书",
+   "exampleEn": "The secretary met the teachers on Monday."
+  },
+  {
+   "word": "district",
+   "pos": "n.",
+   "meaningZh": "学区；地区",
+   "exampleEn": "Our district built two new schools last year."
+  },
+  {
+   "word": "excused",
+   "pos": "adj.",
+   "meaningZh": "准假的；被允许的",
+   "exampleEn": "An excused absence needs a note from home."
+  },
+  {
+   "word": "unexcused",
+   "pos": "adj.",
+   "meaningZh": "无故的；未经准假的",
+   "exampleEn": "One unexcused absence can hurt your grade."
+  },
+  {
+   "word": "bus",
+   "pos": "n.",
+   "meaningZh": "公交车",
+   "exampleEn": "The bus stops at the school gate."
+  },
+  {
+   "word": "meal",
+   "pos": "n.",
+   "meaningZh": "一餐；饭",
+   "exampleEn": "A free meal helps the child learn."
+  },
+  {
+   "word": "strain",
+   "pos": "n.",
+   "meaningZh": "压力；负担",
+   "exampleEn": "The long illness put the family under strain."
+  },
+  {
+   "word": "afford",
+   "pos": "v.",
+   "meaningZh": "负担得起",
+   "exampleEn": "We cannot afford a new car this year."
+  },
+  {
+   "word": "clinic",
+   "pos": "n.",
+   "meaningZh": "诊所",
+   "exampleEn": "The clinic opens at eight every morning."
+  },
+  {
+   "word": "data",
+   "pos": "n.",
+   "meaningZh": "数据；资料",
+   "exampleEn": "The data show a clear rise in sales."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2025年6月 Section C Passage 1 改编"
+ }
+}

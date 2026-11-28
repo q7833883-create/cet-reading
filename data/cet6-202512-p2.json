@@ -1,0 +1,1891 @@
+{
+ "id": "cet6-202512-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2025-12",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Fifty Years After King's Dream",
+ "topic": "社会",
+ "bodyEn": [
+  "More than fifty years have passed since Martin Luther King Jr. accepted the Nobel Peace Prize and spoke of a world where justice would finally reach everyone. His words moved millions, and the laws that followed did change American life. Yet when the writer looks at the country today, he sees a nation still caught between truth and fantasy — a country that celebrates the dream of equality while living with deep inequality.",
+  "The gap is easy to measure in education. Over the past twenty years, black students have made real gains in finishing high school, but their chances of entering a leading university remain far below those of white students from similar backgrounds. The reasons are not hard to find: schools in poor neighborhoods receive less money, experienced teachers leave for richer districts, and college fees keep rising. For many black teenagers, the door to higher education is open in theory but narrow in practice, and the consequences follow them for life — lower incomes, fewer choices, and less security.",
+  "Surveys show that most Americans know something is wrong. When asked about the state of the nation, a majority say the country is divided and moving in the wrong direction. Yet agreement on the problem has not produced agreement on the cure. Some argue that the market alone will close the gaps; others insist that only public action can do it. The writer notes that this disagreement is not new: it has shaped American politics since King's time, and it has often been used as an excuse for doing nothing.",
+  "King's speech offers a different answer. He did not ask Americans to wait for change; he asked them to work for it together. The writer takes the same view: bridging the divide requires joint effort — schools, employers, and government each doing their part, and ordinary citizens willing to listen to experiences unlike their own. No single law or program will finish the job, but each step that narrows the gap is a step toward the country King described.",
+  "The final message is both a warning and a hope. A nation that ignores inequality, the writer argues, will keep paying for it in lost talent and broken trust. But a nation that faces the truth and acts on it can still become what it claims to be: a place where opportunity does not depend on the color of one's skin. Fifty years after King's prize, that promise remains unfinished — and it remains, the writer insists, within reach."
+ ],
+ "translationZh": [
+  "马丁·路德·金接受诺贝尔和平奖、讲述一个正义最终惠及所有人的世界，已经过去五十多年了。他的话打动了数百万人，随后出台的法律也确实改变了美国人的生活。然而，当作者审视今天的这个国家时，他看到的仍是一个夹在真相与幻想之间的国度——一个歌颂平等梦想、却生活在严重不平等之中的国家。",
+  "这种差距在教育领域很容易衡量。过去二十年里，黑人学生在完成高中学业方面取得了真正的进步，但他们进入一流大学的机会仍远低于背景相似的白人学生。原因并不难找：贫困社区的学校获得的资金更少，有经验的教师流向更富裕的学区，大学学费不断上涨。对许多黑人青少年来说，高等教育的大门在理论上敞开，在实践中却很狭窄，而后果将伴随他们一生——收入更低、选择更少、安全感更弱。",
+  "调查显示，大多数美国人都知道有些地方出了问题。当被问及国家现状时，多数人说国家已经分裂，正在朝着错误的方向前进。然而，对问题的共识并没有带来对解决办法的共识。一些人认为单靠市场就能弥合差距；另一些人则坚持只有公共行动才能做到。作者指出，这种分歧并不新鲜：自金所处的时代以来，它就塑造着美国政治，而且常常被用作无所作为的借口。",
+  "金的演讲提供了不同的答案。他没有要求美国人等待变革，而是要求他们共同为变革而努力。作者持有同样的观点：弥合分歧需要共同努力——学校、雇主和政府各尽其责，普通公民愿意倾听与自己不同的经历。没有任何一部法律或一个项目能完成这项工作，但每一步缩小差距的努力，都是朝着金所描述的国家迈出的一步。",
+  "最后的信息既是警告，也是希望。作者认为，一个忽视不平等的国家，将继续为此付出代价——失去人才、破坏信任。但一个直面真相并采取行动的国家，仍然可以成为它自称的样子：一个机会不取决于肤色的地方。金获奖五十年后，这一承诺仍未完成——但作者坚持认为，它仍然在可及的范围之内。"
+ ],
+ "glossary": {
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "fifty": {
+   "word": "fifty",
+   "pos": "num.",
+   "ipa": "/ˈfɪfti/",
+   "meaningZh": "五十",
+   "definitionEn": "the number 50."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "passed": {
+   "word": "passed",
+   "pos": "v.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去了",
+   "definitionEn": "went by."
+  },
+  "since": {
+   "word": "since",
+   "pos": "prep.",
+   "ipa": "/sɪns/",
+   "meaningZh": "自从",
+   "definitionEn": "It marks the start of a period continuing to a reference time."
+  },
+  "martin": {
+   "word": "martin",
+   "pos": "n.",
+   "ipa": "/ˈmɑrtən/",
+   "meaningZh": "马丁（人名）",
+   "definitionEn": "a man's first name."
+  },
+  "luther": {
+   "word": "luther",
+   "pos": "n.",
+   "ipa": "/ˈluθər/",
+   "meaningZh": "路德（人名）",
+   "definitionEn": "a man's first name."
+  },
+  "king": {
+   "word": "king",
+   "pos": "n.",
+   "ipa": "/kɪŋ/",
+   "meaningZh": "金（人名）",
+   "definitionEn": "a family name."
+  },
+  "jr": {
+   "word": "jr",
+   "pos": "n.",
+   "ipa": "/ˈdʒunjər/",
+   "meaningZh": "小（用于父子同名时）",
+   "definitionEn": "junior, used after a son's name."
+  },
+  "accepted": {
+   "word": "accepted",
+   "pos": "v.",
+   "ipa": "/əkˈsɛptəd/",
+   "meaningZh": "接受了",
+   "definitionEn": "took something offered."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "nobel": {
+   "word": "nobel",
+   "pos": "n.",
+   "ipa": "/noʊˈbɛl/",
+   "meaningZh": "诺贝尔（奖）",
+   "definitionEn": "relating to the Nobel Prize."
+  },
+  "peace": {
+   "word": "peace",
+   "pos": "n.",
+   "ipa": "/pis/",
+   "meaningZh": "和平",
+   "definitionEn": "freedom from war or fighting."
+  },
+  "prize": {
+   "word": "prize",
+   "pos": "n.",
+   "ipa": "/praɪz/",
+   "meaningZh": "奖",
+   "definitionEn": "something given for success."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "spoke": {
+   "word": "spoke",
+   "pos": "v.",
+   "ipa": "/spoʊk/",
+   "meaningZh": "讲述了",
+   "definitionEn": "past tense of speak."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "justice": {
+   "word": "justice",
+   "pos": "n.",
+   "ipa": "/ˈdʒʌstɪs/",
+   "meaningZh": "正义；公正",
+   "definitionEn": "fair treatment for everyone."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "finally": {
+   "word": "finally",
+   "pos": "adv.",
+   "ipa": "/ˈfaɪnəli/",
+   "meaningZh": "最终；最后",
+   "definitionEn": "after a long time."
+  },
+  "reach": {
+   "word": "reach",
+   "pos": "v.",
+   "ipa": "/ɹitʃ/",
+   "meaningZh": "到达",
+   "definitionEn": "arrive at a place."
+  },
+  "everyone": {
+   "word": "everyone",
+   "pos": "pron.",
+   "ipa": "/ˈɛvɹiˌwʌn/",
+   "meaningZh": "每个人",
+   "definitionEn": "all people in the group being discussed."
+  },
+  "his": {
+   "word": "his",
+   "pos": "det.",
+   "ipa": "/hɪz/",
+   "meaningZh": "他的",
+   "definitionEn": "It shows that something belongs or relates to him."
+  },
+  "words": {
+   "word": "words",
+   "pos": "n.",
+   "ipa": "/wɜrdz/",
+   "meaningZh": "话语；言辞",
+   "definitionEn": "plural of word."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "millions": {
+   "word": "millions",
+   "pos": "n.",
+   "ipa": "/ˈmɪljənz/",
+   "meaningZh": "数百万",
+   "definitionEn": "several million."
+  },
+  "laws": {
+   "word": "laws",
+   "pos": "n.",
+   "ipa": "/lɔz/",
+   "meaningZh": "法律",
+   "definitionEn": "plural of law."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "followed": {
+   "word": "followed",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊd/",
+   "meaningZh": "在……之后发生",
+   "definitionEn": "It means came after something."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "american": {
+   "word": "american",
+   "pos": "adj.",
+   "ipa": "/əˈmɛrɪkən/",
+   "meaningZh": "美国的",
+   "definitionEn": "relating to the United States."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "writer": {
+   "word": "writer",
+   "pos": "n.",
+   "ipa": "/ˈraɪtər/",
+   "meaningZh": "作者；作家",
+   "definitionEn": "a person who writes."
+  },
+  "looks": {
+   "word": "looks",
+   "pos": "v.",
+   "ipa": "/lʊks/",
+   "meaningZh": "看起来",
+   "definitionEn": "third person singular of look."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "country": {
+   "word": "country",
+   "pos": "n.",
+   "ipa": "/ˈkʌntri/",
+   "meaningZh": "国家",
+   "definitionEn": "a nation."
+  },
+  "today": {
+   "word": "today",
+   "pos": "adv.",
+   "ipa": "/təˈdeɪ/",
+   "meaningZh": "今天；如今",
+   "definitionEn": "on this day; at the present time."
+  },
+  "he": {
+   "word": "he",
+   "pos": "pron.",
+   "ipa": "/hi/",
+   "meaningZh": "他",
+   "definitionEn": "It refers to a male person already mentioned."
+  },
+  "sees": {
+   "word": "sees",
+   "pos": "v.",
+   "ipa": "/siz/",
+   "meaningZh": "看到",
+   "definitionEn": "notices something with the eyes."
+  },
+  "nation": {
+   "word": "nation",
+   "pos": "n.",
+   "ipa": "/ˈneɪʃən/",
+   "meaningZh": "国家；民族",
+   "definitionEn": "a country."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "caught": {
+   "word": "caught",
+   "pos": "adj.",
+   "ipa": "/kɔt/",
+   "meaningZh": "陷入的；被困的",
+   "definitionEn": "stuck in a difficult situation."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "truth": {
+   "word": "truth",
+   "pos": "n.",
+   "ipa": "/truθ/",
+   "meaningZh": "真相；事实",
+   "definitionEn": "what is true."
+  },
+  "fantasy": {
+   "word": "fantasy",
+   "pos": "n.",
+   "ipa": "/ˈfæntəsi/",
+   "meaningZh": "幻想",
+   "definitionEn": "something imagined that is not real."
+  },
+  "celebrates": {
+   "word": "celebrates",
+   "pos": "v.",
+   "ipa": "/ˈsɛləˌbreɪts/",
+   "meaningZh": "庆祝；颂扬",
+   "definitionEn": "praises something happily."
+  },
+  "dream": {
+   "word": "dream",
+   "pos": "n.",
+   "ipa": "/drim/",
+   "meaningZh": "梦想",
+   "definitionEn": "a hope for the future."
+  },
+  "equality": {
+   "word": "equality",
+   "pos": "n.",
+   "ipa": "/ɪˈkwɑləti/",
+   "meaningZh": "平等",
+   "definitionEn": "the state of being equal."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "living": {
+   "word": "living",
+   "pos": "v.",
+   "ipa": "/ˈlɪvɪŋ/",
+   "meaningZh": "生活；活着",
+   "definitionEn": "being alive."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "deep": {
+   "word": "deep",
+   "pos": "adj.",
+   "ipa": "/dip/",
+   "meaningZh": "厚的，深的",
+   "definitionEn": "extending far down from the surface."
+  },
+  "inequality": {
+   "word": "inequality",
+   "pos": "n.",
+   "ipa": "/ˌɪnɪˈkwɑləti/",
+   "meaningZh": "不平等",
+   "definitionEn": "unfair difference between people."
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "easy": {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "/ˈizi/",
+   "meaningZh": "容易的",
+   "definitionEn": "It describes something requiring little effort."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "measure": {
+   "word": "measure",
+   "pos": "n.",
+   "ipa": "/ˈmɛʒɚ/",
+   "meaningZh": "衡量指标",
+   "definitionEn": "a quantity used to describe or evaluate something."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "education": {
+   "word": "education",
+   "pos": "n.",
+   "ipa": "/ˌɛdʒəˈkeɪʃən/",
+   "meaningZh": "教育",
+   "definitionEn": "learning at school or college."
+  },
+  "over": {
+   "word": "over",
+   "pos": "prep.",
+   "ipa": "/ˈoʊvər/",
+   "meaningZh": "在……期间；超过",
+   "definitionEn": "during a period of time."
+  },
+  "past": {
+   "word": "past",
+   "pos": "n.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去",
+   "definitionEn": "time before now."
+  },
+  "twenty": {
+   "word": "twenty",
+   "pos": "num.",
+   "ipa": "/ˈtwɛnti/",
+   "meaningZh": "二十",
+   "definitionEn": "the number 20."
+  },
+  "black": {
+   "word": "black",
+   "pos": "adj.",
+   "ipa": "/blæk/",
+   "meaningZh": "黑人的；黑色的",
+   "definitionEn": "relating to Black people; dark in color."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "made": {
+   "word": "made",
+   "pos": "v.",
+   "ipa": "/meɪd/",
+   "meaningZh": "使得",
+   "definitionEn": "It means caused something to become a certain way."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "gains": {
+   "word": "gains",
+   "pos": "n.",
+   "ipa": "/ɡeɪnz/",
+   "meaningZh": "收益；改善",
+   "definitionEn": "benefits or increases obtained."
+  },
+  "finishing": {
+   "word": "finishing",
+   "pos": "v.",
+   "ipa": "/ˈfɪnɪʃɪŋ/",
+   "meaningZh": "完成",
+   "definitionEn": "completing something."
+  },
+  "high": {
+   "word": "high",
+   "pos": "adj.",
+   "ipa": "/haɪ/",
+   "meaningZh": "多的，高的",
+   "definitionEn": "large in amount or number."
+  },
+  "school": {
+   "word": "school",
+   "pos": "n.",
+   "ipa": "/skul/",
+   "meaningZh": "学校",
+   "definitionEn": "It is a place where students are taught."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "chances": {
+   "word": "chances",
+   "pos": "n.",
+   "ipa": "/ˈtʃænsɪz/",
+   "meaningZh": "机会",
+   "definitionEn": "possibilities of something happening."
+  },
+  "entering": {
+   "word": "entering",
+   "pos": "v.",
+   "ipa": "/ˈɛntərɪŋ/",
+   "meaningZh": "进入",
+   "definitionEn": "going into a place."
+  },
+  "leading": {
+   "word": "leading",
+   "pos": "adj.",
+   "ipa": "/ˈlidɪŋ/",
+   "meaningZh": "一流的；领先的",
+   "definitionEn": "most important."
+  },
+  "university": {
+   "word": "university",
+   "pos": "n.",
+   "ipa": "/ˌjunəˈvɜrsəti/",
+   "meaningZh": "大学",
+   "definitionEn": "a place of higher education."
+  },
+  "remain": {
+   "word": "remain",
+   "pos": "v.",
+   "ipa": "/ɹɪˈmeɪn/",
+   "meaningZh": "仍然处于",
+   "definitionEn": "continue in a particular state."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "below": {
+   "word": "below",
+   "pos": "prep.",
+   "ipa": "/bɪˈloʊ/",
+   "meaningZh": "低于",
+   "definitionEn": "on the lower side of a stated level."
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "white": {
+   "word": "white",
+   "pos": "adj.",
+   "ipa": "/waɪt/",
+   "meaningZh": "白人的；白色的",
+   "definitionEn": "relating to White people; pale in color."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "similar": {
+   "word": "similar",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmələr/",
+   "meaningZh": "类似的",
+   "definitionEn": "alike in important ways."
+  },
+  "backgrounds": {
+   "word": "backgrounds",
+   "pos": "n.",
+   "ipa": "/ˈbækɡraʊndz/",
+   "meaningZh": "背景",
+   "definitionEn": "family and social situations."
+  },
+  "reasons": {
+   "word": "reasons",
+   "pos": "n.",
+   "ipa": "/ˈrizənz/",
+   "meaningZh": "原因",
+   "definitionEn": "explanations for something."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "poor": {
+   "word": "poor",
+   "pos": "adj.",
+   "ipa": "/pʊr/",
+   "meaningZh": "贫困的",
+   "definitionEn": "having little money."
+  },
+  "neighborhoods": {
+   "word": "neighborhoods",
+   "pos": "n.",
+   "ipa": "/ˈneɪbərˌhʊdz/",
+   "meaningZh": "社区；街区",
+   "definitionEn": "areas of a town where people live."
+  },
+  "receive": {
+   "word": "receive",
+   "pos": "v.",
+   "ipa": "/rɪˈsiv/",
+   "meaningZh": "收到；获得",
+   "definitionEn": "to get something."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "experienced": {
+   "word": "experienced",
+   "pos": "adj.",
+   "ipa": "/ɪkˈspɪriənst/",
+   "meaningZh": "有经验的",
+   "definitionEn": "having done something for a long time."
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "richer": {
+   "word": "richer",
+   "pos": "adj.",
+   "ipa": "/ˈrɪtʃər/",
+   "meaningZh": "更富裕的",
+   "definitionEn": "having more money."
+  },
+  "districts": {
+   "word": "districts",
+   "pos": "n.",
+   "ipa": "/ˈdɪstrɪkts/",
+   "meaningZh": "地区；学区",
+   "definitionEn": "areas of a city or country."
+  },
+  "college": {
+   "word": "college",
+   "pos": "n.",
+   "ipa": "/ˈkɑlɪdʒ/",
+   "meaningZh": "大学",
+   "definitionEn": "It is a place where people study after secondary school."
+  },
+  "fees": {
+   "word": "fees",
+   "pos": "n.",
+   "ipa": "/fiz/",
+   "meaningZh": "费用",
+   "definitionEn": "amounts of money paid for a service."
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "rising": {
+   "word": "rising",
+   "pos": "adj.",
+   "ipa": "/ˈraɪzɪŋ/",
+   "meaningZh": "上升的",
+   "definitionEn": "going up."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "teenagers": {
+   "word": "teenagers",
+   "pos": "n.",
+   "ipa": "/ˈtineɪdʒərz/",
+   "meaningZh": "青少年",
+   "definitionEn": "young people aged 13 to 19."
+  },
+  "door": {
+   "word": "door",
+   "pos": "n.",
+   "ipa": "/dɔr/",
+   "meaningZh": "门",
+   "definitionEn": "an entrance to a room or building."
+  },
+  "higher": {
+   "word": "higher",
+   "pos": "adj.",
+   "ipa": "/ˈhaɪɚ/",
+   "meaningZh": "较高的",
+   "definitionEn": "greater in amount or level."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "theory": {
+   "word": "theory",
+   "pos": "n.",
+   "ipa": "/ˈθiəri/",
+   "meaningZh": "理论上",
+   "definitionEn": "an idea that explains something."
+  },
+  "narrow": {
+   "word": "narrow",
+   "pos": "v.",
+   "ipa": "/ˈnæroʊ/",
+   "meaningZh": "缩小",
+   "definitionEn": "to make less wide."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "consequences": {
+   "word": "consequences",
+   "pos": "n.",
+   "ipa": "/ˈkɑnsəˌkwɛnsɪz/",
+   "meaningZh": "后果",
+   "definitionEn": "results of an action."
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "lower": {
+   "word": "lower",
+   "pos": "adj.",
+   "ipa": "/ˈloʊər/",
+   "meaningZh": "更低的",
+   "definitionEn": "less than something else."
+  },
+  "incomes": {
+   "word": "incomes",
+   "pos": "n.",
+   "ipa": "/ˈɪnkʌmz/",
+   "meaningZh": "收入",
+   "definitionEn": "money earned regularly."
+  },
+  "fewer": {
+   "word": "fewer",
+   "pos": "det.",
+   "ipa": "/ˈfjuər/",
+   "meaningZh": "更少的",
+   "definitionEn": "a smaller number of things."
+  },
+  "choices": {
+   "word": "choices",
+   "pos": "n.",
+   "ipa": "/tʃɔɪsɪz/",
+   "meaningZh": "选择",
+   "definitionEn": "plural of choice."
+  },
+  "security": {
+   "word": "security",
+   "pos": "n.",
+   "ipa": "/sɪˈkjʊrəti/",
+   "meaningZh": "安全感；保障",
+   "definitionEn": "the feeling of being safe."
+  },
+  "surveys": {
+   "word": "surveys",
+   "pos": "n.",
+   "ipa": "/ˈsɜrveɪz/",
+   "meaningZh": "调查",
+   "definitionEn": "plural of survey."
+  },
+  "show": {
+   "word": "show",
+   "pos": "v.",
+   "ipa": "/ʃoʊ/",
+   "meaningZh": "表明",
+   "definitionEn": "make a fact clear."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "americans": {
+   "word": "americans",
+   "pos": "n.",
+   "ipa": "/əˈmɛrɪkənz/",
+   "meaningZh": "美国人",
+   "definitionEn": "people from the United States."
+  },
+  "know": {
+   "word": "know",
+   "pos": "v.",
+   "ipa": "/noʊ/",
+   "meaningZh": "知道",
+   "definitionEn": "to have information about something."
+  },
+  "something": {
+   "word": "something",
+   "pos": "pron.",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "meaningZh": "某些话，某事",
+   "definitionEn": "a thing of an unspecified kind."
+  },
+  "wrong": {
+   "word": "wrong",
+   "pos": "adj.",
+   "ipa": "/rɔŋ/",
+   "meaningZh": "错误的；不对的",
+   "definitionEn": "not correct."
+  },
+  "asked": {
+   "word": "asked",
+   "pos": "v.",
+   "ipa": "/æskt/",
+   "meaningZh": "要求；请求",
+   "definitionEn": "It means requested that someone do something."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "state": {
+   "word": "state",
+   "pos": "n.",
+   "ipa": "/steɪt/",
+   "meaningZh": "状态；国家",
+   "definitionEn": "a condition; a nation."
+  },
+  "majority": {
+   "word": "majority",
+   "pos": "n.",
+   "ipa": "/məˈdʒɔrəti/",
+   "meaningZh": "多数；大多数",
+   "definitionEn": "more than half of a group."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "divided": {
+   "word": "divided",
+   "pos": "adj.",
+   "ipa": "/dɪˈvaɪdəd/",
+   "meaningZh": "分裂的",
+   "definitionEn": "split into opposing groups."
+  },
+  "moving": {
+   "word": "moving",
+   "pos": "v.",
+   "ipa": "/ˈmuvɪŋ/",
+   "meaningZh": "前进；移动",
+   "definitionEn": "going forward."
+  },
+  "direction": {
+   "word": "direction",
+   "pos": "n.",
+   "ipa": "/dəˈrɛkʃən/",
+   "meaningZh": "方向",
+   "definitionEn": "the way something moves or points."
+  },
+  "agreement": {
+   "word": "agreement",
+   "pos": "n.",
+   "ipa": "/əˈɡrimənt/",
+   "meaningZh": "共识；协议",
+   "definitionEn": "a shared opinion; a deal."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "produced": {
+   "word": "produced",
+   "pos": "v.",
+   "ipa": "/prəˈdust/",
+   "meaningZh": "产生；导致",
+   "definitionEn": "caused something to happen."
+  },
+  "cure": {
+   "word": "cure",
+   "pos": "n.",
+   "ipa": "/kjʊr/",
+   "meaningZh": "解决办法；治愈",
+   "definitionEn": "something that solves a problem."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "market": {
+   "word": "market",
+   "pos": "n.",
+   "ipa": "/ˈmɑɹkət/",
+   "meaningZh": "市场",
+   "definitionEn": "a place where goods are sold."
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "close": {
+   "word": "close",
+   "pos": "adj.",
+   "ipa": "/kloʊs/",
+   "meaningZh": "接近的；紧密的",
+   "definitionEn": "near in amount or relationship."
+  },
+  "gaps": {
+   "word": "gaps",
+   "pos": "n.",
+   "ipa": "/ɡæps/",
+   "meaningZh": "差距",
+   "definitionEn": "plural of gap."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "insist": {
+   "word": "insist",
+   "pos": "v.",
+   "ipa": "/ɪnˈsɪst/",
+   "meaningZh": "坚持；坚称",
+   "definitionEn": "to say firmly."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "action": {
+   "word": "action",
+   "pos": "n.",
+   "ipa": "/ˈækʃən/",
+   "meaningZh": "行动",
+   "definitionEn": "something done to deal with a problem."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "notes": {
+   "word": "notes",
+   "pos": "n.",
+   "ipa": "/noʊts/",
+   "meaningZh": "记录；笔记",
+   "definitionEn": "They are short pieces of written information."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "disagreement": {
+   "word": "disagreement",
+   "pos": "n.",
+   "ipa": "/ˌdɪsəˈɡrimənt/",
+   "meaningZh": "分歧；不一致",
+   "definitionEn": "a difference of opinion."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "shaped": {
+   "word": "shaped",
+   "pos": "v.",
+   "ipa": "/ʃeɪpt/",
+   "meaningZh": "塑造",
+   "definitionEn": "influenced the form of something."
+  },
+  "politics": {
+   "word": "politics",
+   "pos": "n.",
+   "ipa": "/ˈpɑlətɪks/",
+   "meaningZh": "政治",
+   "definitionEn": "the work of government."
+  },
+  "king's": {
+   "word": "king's",
+   "pos": "n.",
+   "ipa": "/kɪŋz/",
+   "meaningZh": "金的（所有格）",
+   "definitionEn": "possessive form of King."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "been": {
+   "word": "been",
+   "pos": "v.",
+   "ipa": "/bɪn/",
+   "meaningZh": "一直处于（某状态）",
+   "definitionEn": "It is the past participle of be."
+  },
+  "used": {
+   "word": "used",
+   "pos": "v.",
+   "ipa": "/juzd/",
+   "meaningZh": "利用",
+   "definitionEn": "made use of something for a purpose."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "excuse": {
+   "word": "excuse",
+   "pos": "n.",
+   "ipa": "/ɪkˈskjus/",
+   "meaningZh": "借口",
+   "definitionEn": "a reason given to explain a failure."
+  },
+  "doing": {
+   "word": "doing",
+   "pos": "v.",
+   "ipa": "/ˈduɪŋ/",
+   "meaningZh": "做",
+   "definitionEn": "performing an action."
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "speech": {
+   "word": "speech",
+   "pos": "n.",
+   "ipa": "/spitʃ/",
+   "meaningZh": "演讲",
+   "definitionEn": "a talk given to a group."
+  },
+  "offers": {
+   "word": "offers",
+   "pos": "v.",
+   "ipa": "/ˈɔfərz/",
+   "meaningZh": "提供",
+   "definitionEn": "third person singular of offer."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "wait": {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "/weɪt/",
+   "meaningZh": "等待",
+   "definitionEn": "It means to stay or delay acting until something happens."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "takes": {
+   "word": "takes",
+   "pos": "v.",
+   "ipa": "/teɪks/",
+   "meaningZh": "拿；花费",
+   "definitionEn": "third person singular of take."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "view": {
+   "word": "view",
+   "pos": "n.",
+   "ipa": "/vju/",
+   "meaningZh": "看法；观点",
+   "definitionEn": "an opinion or way of thinking."
+  },
+  "bridging": {
+   "word": "bridging",
+   "pos": "v.",
+   "ipa": "/ˈbrɪdʒɪŋ/",
+   "meaningZh": "弥合",
+   "definitionEn": "closing a gap between things."
+  },
+  "divide": {
+   "word": "divide",
+   "pos": "n.",
+   "ipa": "/dɪˈvaɪd/",
+   "meaningZh": "分歧；分裂",
+   "definitionEn": "a split between groups."
+  },
+  "requires": {
+   "word": "requires",
+   "pos": "v.",
+   "ipa": "/rɪˈkwaɪərz/",
+   "meaningZh": "需要",
+   "definitionEn": "needs something."
+  },
+  "joint": {
+   "word": "joint",
+   "pos": "adj.",
+   "ipa": "/dʒɔɪnt/",
+   "meaningZh": "共同的；联合的",
+   "definitionEn": "shared by two or more."
+  },
+  "effort": {
+   "word": "effort",
+   "pos": "n.",
+   "ipa": "/ˈɛfərt/",
+   "meaningZh": "努力",
+   "definitionEn": "hard work."
+  },
+  "employers": {
+   "word": "employers",
+   "pos": "n.",
+   "ipa": "/ɪmˈplɔɪɚz/",
+   "meaningZh": "雇主",
+   "definitionEn": "people or organizations that hire workers."
+  },
+  "government": {
+   "word": "government",
+   "pos": "n.",
+   "ipa": "/ˈɡʌvərnmənt/",
+   "meaningZh": "政府",
+   "definitionEn": "the group that rules a country."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "ordinary": {
+   "word": "ordinary",
+   "pos": "adj.",
+   "ipa": "/ˈɔrdəˌnɛri/",
+   "meaningZh": "普通的",
+   "definitionEn": "It describes something common rather than special."
+  },
+  "citizens": {
+   "word": "citizens",
+   "pos": "n.",
+   "ipa": "/ˈsɪtɪzənz/",
+   "meaningZh": "公民",
+   "definitionEn": "people who belong to a country."
+  },
+  "willing": {
+   "word": "willing",
+   "pos": "adj.",
+   "ipa": "/ˈwɪlɪŋ/",
+   "meaningZh": "愿意的",
+   "definitionEn": "ready to do something."
+  },
+  "listen": {
+   "word": "listen",
+   "pos": "v.",
+   "ipa": "/ˈlɪsən/",
+   "meaningZh": "倾听",
+   "definitionEn": "to pay attention to sound."
+  },
+  "experiences": {
+   "word": "experiences",
+   "pos": "n.",
+   "ipa": "/ɪkˈspɪriənsɪz/",
+   "meaningZh": "经历",
+   "definitionEn": "things that happen to a person."
+  },
+  "unlike": {
+   "word": "unlike",
+   "pos": "prep.",
+   "ipa": "/ʌnˈlaɪk/",
+   "meaningZh": "不像；与……不同",
+   "definitionEn": "different from."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "law": {
+   "word": "law",
+   "pos": "n.",
+   "ipa": "/lɔ/",
+   "meaningZh": "法律",
+   "definitionEn": "a rule made by a government."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "program": {
+   "word": "program",
+   "pos": "n.",
+   "ipa": "/ˈproʊɡræm/",
+   "meaningZh": "项目；计划",
+   "definitionEn": "a planned set of actions."
+  },
+  "finish": {
+   "word": "finish",
+   "pos": "v.",
+   "ipa": "/ˈfɪnɪʃ/",
+   "meaningZh": "完成",
+   "definitionEn": "to bring something to an end."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "step": {
+   "word": "step",
+   "pos": "n.",
+   "ipa": "/stɛp/",
+   "meaningZh": "一步；步骤",
+   "definitionEn": "one action in a series."
+  },
+  "narrows": {
+   "word": "narrows",
+   "pos": "v.",
+   "ipa": "/ˈnæroʊz/",
+   "meaningZh": "缩小",
+   "definitionEn": "third person singular of narrow."
+  },
+  "toward": {
+   "word": "toward",
+   "pos": "prep.",
+   "ipa": "/təˈwɔrd/",
+   "meaningZh": "朝着；向",
+   "definitionEn": "in the direction of."
+  },
+  "described": {
+   "word": "described",
+   "pos": "v.",
+   "ipa": "/dɪˈskraɪbd/",
+   "meaningZh": "描述的",
+   "definitionEn": "past tense of describe."
+  },
+  "final": {
+   "word": "final",
+   "pos": "adj.",
+   "ipa": "/ˈfaɪnəl/",
+   "meaningZh": "期末的；最后的",
+   "definitionEn": "coming at the end of a sequence."
+  },
+  "message": {
+   "word": "message",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒ/",
+   "meaningZh": "信息；主旨",
+   "definitionEn": "words sent to someone; the main idea."
+  },
+  "both": {
+   "word": "both",
+   "pos": "det.",
+   "ipa": "/boʊθ/",
+   "meaningZh": "两者都",
+   "definitionEn": "It includes each of two things."
+  },
+  "warning": {
+   "word": "warning",
+   "pos": "n.",
+   "ipa": "/ˈwɔrnɪŋ/",
+   "meaningZh": "警告；警报",
+   "definitionEn": "It is a message about danger or a problem."
+  },
+  "hope": {
+   "word": "hope",
+   "pos": "n.",
+   "ipa": "/hoʊp/",
+   "meaningZh": "希望",
+   "definitionEn": "a wish for something good."
+  },
+  "ignores": {
+   "word": "ignores",
+   "pos": "v.",
+   "ipa": "/ɪɡˈnɔrz/",
+   "meaningZh": "忽视",
+   "definitionEn": "pays no attention to something."
+  },
+  "argues": {
+   "word": "argues",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjuz/",
+   "meaningZh": "认为；主张",
+   "definitionEn": "gives reasons for an idea."
+  },
+  "paying": {
+   "word": "paying",
+   "pos": "v.",
+   "ipa": "/ˈpeɪɪŋ/",
+   "meaningZh": "支付",
+   "definitionEn": "giving money for something."
+  },
+  "lost": {
+   "word": "lost",
+   "pos": "adj.",
+   "ipa": "/lɔst/",
+   "meaningZh": "失去的",
+   "definitionEn": "no longer having something."
+  },
+  "talent": {
+   "word": "talent",
+   "pos": "n.",
+   "ipa": "/ˈtælənt/",
+   "meaningZh": "人才；才能",
+   "definitionEn": "natural ability."
+  },
+  "broken": {
+   "word": "broken",
+   "pos": "adj.",
+   "ipa": "/ˈbroʊkən/",
+   "meaningZh": "破裂的；破碎的",
+   "definitionEn": "damaged; no longer whole."
+  },
+  "trust": {
+   "word": "trust",
+   "pos": "n.",
+   "ipa": "/trʌst/",
+   "meaningZh": "信任",
+   "definitionEn": "belief that someone is honest."
+  },
+  "faces": {
+   "word": "faces",
+   "pos": "v.",
+   "ipa": "/ˈfeɪsɪz/",
+   "meaningZh": "面对",
+   "definitionEn": "deals with something difficult."
+  },
+  "acts": {
+   "word": "acts",
+   "pos": "v.",
+   "ipa": "/ækts/",
+   "meaningZh": "起作用",
+   "definitionEn": "third person singular of act."
+  },
+  "become": {
+   "word": "become",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌm/",
+   "meaningZh": "变得",
+   "definitionEn": "come to be in a particular state."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "claims": {
+   "word": "claims",
+   "pos": "v.",
+   "ipa": "/kleɪmz/",
+   "meaningZh": "声称；自称",
+   "definitionEn": "says something is true."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "place": {
+   "word": "place",
+   "pos": "n.",
+   "ipa": "/pleɪs/",
+   "meaningZh": "生效（in place）",
+   "definitionEn": "In this phrase, it means established and still operating."
+  },
+  "opportunity": {
+   "word": "opportunity",
+   "pos": "n.",
+   "ipa": "/ˌɑpərˈtunəti/",
+   "meaningZh": "机会",
+   "definitionEn": "a chance to do something."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "depend": {
+   "word": "depend",
+   "pos": "v.",
+   "ipa": "/dɪˈpɛnd/",
+   "meaningZh": "取决于（depend on）",
+   "definitionEn": "be affected or determined by something."
+  },
+  "color": {
+   "word": "color",
+   "pos": "n.",
+   "ipa": "/ˈkʌlɚ/",
+   "meaningZh": "颜色",
+   "definitionEn": "the visual quality that makes something appear red, blue, or another hue."
+  },
+  "one's": {
+   "word": "one's",
+   "pos": "det.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "某人的；自己的",
+   "definitionEn": "belonging to a person."
+  },
+  "skin": {
+   "word": "skin",
+   "pos": "n.",
+   "ipa": "/skɪn/",
+   "meaningZh": "皮肤",
+   "definitionEn": "the outer covering of the body."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "promise": {
+   "word": "promise",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪs/",
+   "meaningZh": "承诺；保证",
+   "definitionEn": "to say something will happen."
+  },
+  "remains": {
+   "word": "remains",
+   "pos": "n.",
+   "ipa": "/rɪˈmeɪnz/",
+   "meaningZh": "残留物",
+   "definitionEn": "substances left after something."
+  },
+  "unfinished": {
+   "word": "unfinished",
+   "pos": "adj.",
+   "ipa": "/ʌnˈfɪnɪʃt/",
+   "meaningZh": "未完成的",
+   "definitionEn": "not yet done."
+  },
+  "insists": {
+   "word": "insists",
+   "pos": "v.",
+   "ipa": "/ɪnˈsɪsts/",
+   "meaningZh": "坚持；坚称",
+   "definitionEn": "third person singular of insist."
+  },
+  "within": {
+   "word": "within",
+   "pos": "prep.",
+   "ipa": "/wɪˈðɪn/",
+   "meaningZh": "在……之内",
+   "definitionEn": "before a stated period has passed."
+  },
+  "close@3.50": {
+   "word": "close",
+   "pos": "v.",
+   "ipa": "/kloʊz/",
+   "meaningZh": "弥合",
+   "definitionEn": "to remove a gap between things."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第二段，黑人学生在高等教育方面面临什么处境？",
+   "options": [
+    "他们进入一流大学的机会仍远低于背景相似的白人学生",
+    "他们完成高中的比例在过去二十年里没有任何进步",
+    "他们支付的大学学费比白人学生低得多",
+    "他们大多数都能轻松进入一流大学"
+   ],
+   "answer": 0,
+   "explanation": "第二段指出，黑人学生完成高中取得了进步，但进入一流大学的机会仍远低于背景相似的白人学生，原因包括学校资金少、教师流失、学费上涨，因此选 A。"
+  },
+  {
+   "prompt": "根据第三段，大多数美国人对国家现状持什么看法？",
+   "options": [
+    "国家已经分裂，正在朝着错误的方向前进",
+    "国家已经完全实现了平等，不再有问题",
+    "市场 alone 已经弥合了所有差距",
+    "所有美国人都对解决办法达成了共识"
+   ],
+   "answer": 0,
+   "explanation": "第三段写道，当被问及国家现状时，多数人说国家已经分裂，正在朝着错误的方向前进；但对解决办法并无共识，因此选 A。"
+  },
+  {
+   "prompt": "根据第四段，作者认为弥合分歧需要什么？",
+   "options": [
+    "等待市场自动解决问题",
+    "学校、雇主、政府各尽其责，公民共同努力",
+    "出台一部法律就能彻底完成这项工作",
+    "让每个人只关注自己的经历"
+   ],
+   "answer": 1,
+   "explanation": "第四段指出，弥合分歧需要共同努力——学校、雇主和政府各尽其责，普通公民愿意倾听与自己不同的经历；没有任何一部法律能单独完成这项工作，因此选 B。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "justice",
+   "pos": "n.",
+   "meaningZh": "正义；公正",
+   "exampleEn": "The court exists to protect justice for all."
+  },
+  {
+   "word": "inequality",
+   "pos": "n.",
+   "meaningZh": "不平等",
+   "exampleEn": "Inequality in pay remains a serious problem."
+  },
+  {
+   "word": "fantasy",
+   "pos": "n.",
+   "meaningZh": "幻想",
+   "exampleEn": "He lives in a fantasy where hard work is never needed."
+  },
+  {
+   "word": "district",
+   "pos": "n.",
+   "meaningZh": "地区；学区",
+   "exampleEn": "Each school district sets its own budget."
+  },
+  {
+   "word": "majority",
+   "pos": "n.",
+   "meaningZh": "多数；大多数",
+   "exampleEn": "The majority of students passed the exam."
+  },
+  {
+   "word": "divide",
+   "pos": "n.",
+   "meaningZh": "分歧；分裂",
+   "exampleEn": "The divide between rich and poor keeps growing."
+  },
+  {
+   "word": "excuse",
+   "pos": "n.",
+   "meaningZh": "借口",
+   "exampleEn": "Being busy is no excuse for rudeness."
+  },
+  {
+   "word": "joint",
+   "pos": "adj.",
+   "meaningZh": "共同的；联合的",
+   "exampleEn": "The two schools made a joint effort to help poor students."
+  },
+  {
+   "word": "narrow",
+   "pos": "v.",
+   "meaningZh": "缩小",
+   "exampleEn": "We must narrow the gap between city and village schools."
+  },
+  {
+   "word": "within reach",
+   "pos": "phr.",
+   "meaningZh": "在可及范围之内",
+   "exampleEn": "With hard work, the prize is within reach."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2025年12月 Section C Passage 2 改编"
+ }
+}

@@ -1,0 +1,1688 @@
+{
+ "id": "cet6-202406-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2024-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Greens Divided Over Nuclear Power",
+ "topic": "环境",
+ "bodyEn": [
+  "Few debates split the green movement as sharply as nuclear power. On one side stand the purists, who hold that only wind, sun, and water can count as clean energy. On the other stand the pragmatists, who argue that the world cannot wait for perfect energy. The two camps share one goal: to cut carbon and stop the warming of the planet. Yet they disagree deeply on the path, and their quarrel has grown louder as the climate clock runs down.",
+  "The purists make a strong moral case. Nuclear plants leave waste that stays dangerous for thousands of years, and no country has built a final home for it. Accidents, though rare, can poison land for decades, as the world saw in Chernobyl and Fukushima. The purists also point to cost: new nuclear plants take many years to build and often run over budget, while wind and solar grow cheaper every year. To embrace nuclear, they say, is to betray the green ideal of living in harmony with nature.",
+  "The pragmatists answer with the clock. The planet is warming fast, and every year of delay adds heat that cannot be taken back. Wind and sun are vital, they say, but they stop when the sky turns dark and the air turns still. A grid needs power on windless nights, and batteries cannot yet store enough for a whole country. Nuclear plants, by contrast, run day and night in all weather. For the pragmatists, to refuse this tool is to choose purity over the planet itself.",
+  "Germany offers the sharpest test of the two views. In its energy transition, the country closed its nuclear plants and built vast wind and solar farms. Yet on dark winter days, coal plants still fill the gap, and carbon output has fallen more slowly than planned. France kept its nuclear fleet and now runs one of the lowest carbon grids in Europe. The German case shows that closing nuclear plants early can keep coal alive. The purists reply that Germany simply needs more time and more grids.",
+  "The split carries a cost of its own. While the two camps argue, the climate does not wait, and the public hears a divided movement. Some voices call for a truce: keep the safe plants running, build wind and solar fast, and let new nuclear designs prove their worth. The green movement was born from a love of the living world. Whether it can hold that love above its own divisions may decide how fast the world turns away from carbon."
+ ],
+ "translationZh": [
+  "很少有争论像核能这样尖锐地分裂环保运动。一边是纯粹派，他们认为只有风能、太阳能和水能才算清洁能源。另一边是务实派，他们认为世界等不起完美的能源。两个阵营有一个共同目标：削减碳排放，阻止地球变暖。然而他们在路径上存在深刻分歧，随着气候时钟不断走动，他们的争吵也越来越响。",
+  "纯粹派提出了一个强有力的道德论据。核电站留下的废料数千年都有危险，还没有哪个国家为它建好最终的归宿。事故虽然罕见，却能让土地数十年受到污染，全世界在切尔诺贝利和福岛都看到了这一点。纯粹派还指出成本问题：新建核电站需要多年建设，而且常常超出预算，而风能和太阳能每年都在变便宜。他们说，拥抱核能就是背叛与自然和谐相处的绿色理想。",
+  "务实派则用时间来回应。地球正在迅速变暖，每拖延一年都会增加无法收回的热量。他们说，风能和太阳能至关重要，但天空变暗、空气静止时它们就停了。电网在无风的夜晚也需要电力，而电池还无法为整个国家储存足够的电量。相比之下，核电站在昼夜和各种天气下都能运行。对务实派来说，拒绝这一工具就是选择纯洁而非地球本身。",
+  "德国为这两种观点提供了最尖锐的检验。在能源转型中，德国关闭了核电站，建设了大规模的风电和太阳能发电场。然而在黑暗的冬日，燃煤电厂仍在填补缺口，碳排放下降的速度比计划慢得多。法国保留了核电机组，如今运行着欧洲碳排放最低的电网之一。德国的例子表明，过早关闭核电站可能让煤炭继续存活。纯粹派回应说，德国只是需要更多时间和更多电网。",
+  "分裂本身也要付出代价。当两个阵营争论不休时，气候不会等待，公众听到的也是一个内部分裂的运动。一些声音呼吁休战：让现有的安全电站继续运行，尽快建设风能和太阳能，让新型核电设计证明自己的价值。绿色运动诞生于对有生命世界的热爱。它能否把这份热爱置于自身的分歧之上，或许将决定世界摆脱碳排放的速度有多快。"
+ ],
+ "glossary": {
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "debates": {
+   "definitionEn": "They are formal talks about a subject.",
+   "ipa": "/dɪˈbeɪts/",
+   "meaningZh": "争论",
+   "pos": "n.",
+   "word": "debates"
+  },
+  "split": {
+   "definitionEn": "It means to divide a group.",
+   "ipa": "/splɪt/",
+   "meaningZh": "分裂",
+   "pos": "v.",
+   "word": "split"
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "green": {
+   "definitionEn": "It is the color of grass and leaves.",
+   "ipa": "/ɡrin/",
+   "meaningZh": "绿色的",
+   "pos": "adj.",
+   "word": "green"
+  },
+  "movement": {
+   "word": "movement",
+   "pos": "n.",
+   "ipa": "/ˈmuvmənt/",
+   "meaningZh": "移动；通行",
+   "definitionEn": "the act of going from one place to another."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "sharply": {
+   "word": "sharply",
+   "pos": "adv.",
+   "ipa": "/ˈʃɑrpli/",
+   "meaningZh": "急剧地",
+   "definitionEn": "quickly and by a large amount."
+  },
+  "nuclear": {
+   "definitionEn": "It describes the power of atoms.",
+   "ipa": "/ˈnukliər/",
+   "meaningZh": "核的；核能的",
+   "pos": "adj.",
+   "word": "nuclear"
+  },
+  "power": {
+   "definitionEn": "It is the ability to do something.",
+   "ipa": "/ˈpaʊər/",
+   "meaningZh": "能力；力量",
+   "pos": "n.",
+   "word": "power"
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "side": {
+   "word": "side",
+   "pos": "n.",
+   "ipa": "/saɪd/",
+   "meaningZh": "一侧（side by side 表示并排）",
+   "definitionEn": "a position next to something."
+  },
+  "stand": {
+   "definitionEn": "It means to be upright on the feet.",
+   "ipa": "/stænd/",
+   "meaningZh": "站；位于",
+   "pos": "v.",
+   "word": "stand"
+  },
+  "purists": {
+   "definitionEn": "They are people who keep to strict rules.",
+   "ipa": "/ˈpjʊrɪsts/",
+   "meaningZh": "纯粹派",
+   "pos": "n.",
+   "word": "purists"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "hold": {
+   "word": "hold",
+   "pos": "v.",
+   "ipa": "/hoʊld/",
+   "meaningZh": "承住；托住",
+   "definitionEn": "It means to support the weight of something."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "wind": {
+   "word": "wind",
+   "pos": "n.",
+   "ipa": "/wɪnd/",
+   "meaningZh": "风",
+   "definitionEn": "moving air."
+  },
+  "sun": {
+   "definitionEn": "It is the star that gives light to the Earth.",
+   "ipa": "/sʌn/",
+   "meaningZh": "太阳",
+   "pos": "n.",
+   "word": "sun"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "water": {
+   "word": "water",
+   "pos": "n.",
+   "ipa": "/ˈwɔtər/",
+   "meaningZh": "水；河水",
+   "definitionEn": "It is the liquid found in rivers and lakes."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "count": {
+   "definitionEn": "It means to be considered as something.",
+   "ipa": "/kaʊnt/",
+   "meaningZh": "算作",
+   "pos": "v.",
+   "word": "count"
+  },
+  "clean": {
+   "definitionEn": "It describes something free of dirt.",
+   "ipa": "/klin/",
+   "meaningZh": "干净的",
+   "pos": "adj.",
+   "word": "clean"
+  },
+  "energy": {
+   "word": "energy",
+   "pos": "n.",
+   "ipa": "/ˈɛnərdʒi/",
+   "meaningZh": "精力；能量",
+   "definitionEn": "the strength to do things."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "pragmatists": {
+   "definitionEn": "They are people who judge by results.",
+   "ipa": "/ˈpræɡmətɪsts/",
+   "meaningZh": "务实派",
+   "pos": "n.",
+   "word": "pragmatists"
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "wait": {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "/weɪt/",
+   "meaningZh": "等待",
+   "definitionEn": "It means to stay or delay acting until something happens."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "perfect": {
+   "definitionEn": "It describes something with no faults.",
+   "ipa": "/ˈpɝfɪkt/",
+   "meaningZh": "完美的",
+   "pos": "adj.",
+   "word": "perfect"
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "camps": {
+   "definitionEn": "They are groups that share an opinion.",
+   "ipa": "/kæmps/",
+   "meaningZh": "阵营",
+   "pos": "n.",
+   "word": "camps"
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "goal": {
+   "word": "goal",
+   "pos": "n.",
+   "ipa": "/ɡoʊl/",
+   "meaningZh": "目标",
+   "definitionEn": "a result that someone aims to achieve."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "cut": {
+   "word": "cut",
+   "pos": "v.",
+   "ipa": "/kʌt/",
+   "meaningZh": "切断",
+   "definitionEn": "to divide or separate."
+  },
+  "carbon": {
+   "definitionEn": "It is an element found in coal and living things.",
+   "ipa": "/ˈkɑrbən/",
+   "meaningZh": "碳",
+   "pos": "n.",
+   "word": "carbon"
+  },
+  "stop": {
+   "word": "stop",
+   "pos": "v.",
+   "ipa": "/stɑp/",
+   "meaningZh": "停下",
+   "definitionEn": "It means to cease moving."
+  },
+  "warming": {
+   "definitionEn": "It is the process of becoming warmer.",
+   "ipa": "/ˈwɔrmɪŋ/",
+   "meaningZh": "变暖",
+   "pos": "n.",
+   "word": "warming"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "planet": {
+   "word": "planet",
+   "pos": "n.",
+   "ipa": "/ˈplænət/",
+   "meaningZh": "行星；地球",
+   "definitionEn": "a large round body in space; the Earth."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "disagree": {
+   "definitionEn": "It means to hold a different opinion.",
+   "ipa": "/ˌdɪsəˈɡri/",
+   "meaningZh": "意见不一致",
+   "pos": "v.",
+   "word": "disagree"
+  },
+  "deeply": {
+   "definitionEn": "It means in a strong or serious way.",
+   "ipa": "/ˈdipli/",
+   "meaningZh": "深刻地",
+   "pos": "adv.",
+   "word": "deeply"
+  },
+  "path": {
+   "word": "path",
+   "pos": "n.",
+   "ipa": "/pæθ/",
+   "meaningZh": "行进路线",
+   "definitionEn": "It is the course along which something moves."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "quarrel": {
+   "definitionEn": "It is an angry argument.",
+   "ipa": "/ˈkwɔrəl/",
+   "meaningZh": "争吵",
+   "pos": "n.",
+   "word": "quarrel"
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "grown": {
+   "word": "grown",
+   "pos": "v.",
+   "ipa": "/ɡroʊn/",
+   "meaningZh": "增长了",
+   "definitionEn": "past participle of grow."
+  },
+  "louder": {
+   "word": "louder",
+   "pos": "adj.",
+   "ipa": "/ˈlaʊdər/",
+   "meaningZh": "更响亮的；更强烈的",
+   "definitionEn": "stronger and more public."
+  },
+  "climate": {
+   "definitionEn": "It is the shared mood or attitude in a group.",
+   "ipa": "/ˈklaɪmət/",
+   "meaningZh": "氛围；风气",
+   "pos": "n.",
+   "word": "climate"
+  },
+  "clock": {
+   "word": "clock",
+   "pos": "n.",
+   "ipa": "/klɑk/",
+   "meaningZh": "钟；生物钟",
+   "definitionEn": "a device that shows time; a natural body rhythm."
+  },
+  "runs": {
+   "definitionEn": "It is the form of run used with he, she, or it.",
+   "ipa": "/rʌnz/",
+   "meaningZh": "跑（第三人称单数）",
+   "pos": "v.",
+   "word": "runs"
+  },
+  "down": {
+   "word": "down",
+   "pos": "adv.",
+   "ipa": "/daʊn/",
+   "meaningZh": "向下；慢下来",
+   "definitionEn": "to a lower speed or level."
+  },
+  "make": {
+   "word": "make",
+   "pos": "v.",
+   "ipa": "/meɪk/",
+   "meaningZh": "使；结交",
+   "definitionEn": "to cause something to happen; to form a friendship."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "strong": {
+   "definitionEn": "It describes something powerful.",
+   "ipa": "/strɔŋ/",
+   "meaningZh": "有力的；强大的",
+   "pos": "adj.",
+   "word": "strong"
+  },
+  "moral": {
+   "definitionEn": "It describes ideas of right and wrong.",
+   "ipa": "/ˈmɔrəl/",
+   "meaningZh": "道德的",
+   "pos": "adj.",
+   "word": "moral"
+  },
+  "case": {
+   "definitionEn": "It is a particular situation.",
+   "ipa": "/keɪs/",
+   "meaningZh": "情况；事例",
+   "pos": "n.",
+   "word": "case"
+  },
+  "plants": {
+   "definitionEn": "They are living things that grow in soil.",
+   "ipa": "/plænts/",
+   "meaningZh": "植物（复数）",
+   "pos": "n.",
+   "word": "plants"
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "waste": {
+   "definitionEn": "It means to use something carelessly.",
+   "ipa": "/weɪst/",
+   "meaningZh": "浪费",
+   "pos": "v.",
+   "word": "waste"
+  },
+  "stays": {
+   "definitionEn": "It is the form of stay used with he, she, or it.",
+   "ipa": "/steɪz/",
+   "meaningZh": "停留（第三人称单数）",
+   "pos": "v.",
+   "word": "stays"
+  },
+  "dangerous": {
+   "definitionEn": "It describes something that can cause harm.",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "meaningZh": "危险的",
+   "pos": "adj.",
+   "word": "dangerous"
+  },
+  "thousands": {
+   "definitionEn": "They are amounts of several thousand.",
+   "ipa": "/ˈθaʊzəndz/",
+   "meaningZh": "数千",
+   "pos": "n.",
+   "word": "thousands"
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "country": {
+   "word": "country",
+   "pos": "n.",
+   "ipa": "/ˈkʌntri/",
+   "meaningZh": "国家",
+   "definitionEn": "a nation."
+  },
+  "built": {
+   "definitionEn": "It is the past form of build.",
+   "ipa": "/bɪlt/",
+   "meaningZh": "构建；形成（build 的过去式）",
+   "pos": "v.",
+   "word": "built"
+  },
+  "final": {
+   "word": "final",
+   "pos": "adj.",
+   "ipa": "/ˈfaɪnəl/",
+   "meaningZh": "期末的；最后的",
+   "definitionEn": "coming at the end of a sequence."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "accidents": {
+   "definitionEn": "They are events that cause harm by chance.",
+   "ipa": "/ˈæksədənts/",
+   "meaningZh": "事故",
+   "pos": "n.",
+   "word": "accidents"
+  },
+  "though": {
+   "word": "though",
+   "pos": "conj.",
+   "ipa": "/ðoʊ/",
+   "meaningZh": "虽然；尽管",
+   "definitionEn": "It introduces a fact that contrasts with another."
+  },
+  "rare": {
+   "definitionEn": "It describes something that does not happen often.",
+   "ipa": "/rɛr/",
+   "meaningZh": "罕见的",
+   "pos": "adj.",
+   "word": "rare"
+  },
+  "poison": {
+   "definitionEn": "It means to make something harmful.",
+   "ipa": "/ˈpɔɪzən/",
+   "meaningZh": "毒害；污染",
+   "pos": "v.",
+   "word": "poison"
+  },
+  "land": {
+   "word": "land",
+   "pos": "n.",
+   "ipa": "/lænd/",
+   "meaningZh": "土地",
+   "definitionEn": "the ground; an area of ground."
+  },
+  "decades": {
+   "definitionEn": "They are periods of ten years.",
+   "ipa": "/ˈdɛkeɪdz/",
+   "meaningZh": "数十年",
+   "pos": "n.",
+   "word": "decades"
+  },
+  "saw": {
+   "definitionEn": "It is the past form of see.",
+   "ipa": "/sɔ/",
+   "meaningZh": "看到（see 的过去式）",
+   "pos": "v.",
+   "word": "saw"
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "chernobyl": {
+   "definitionEn": "It is a place in Ukraine known for a nuclear accident.",
+   "ipa": "/tʃərˈnoʊbəl/",
+   "meaningZh": "切尔诺贝利（地名）",
+   "pos": "n.",
+   "word": "Chernobyl"
+  },
+  "fukushima": {
+   "definitionEn": "It is a place in Japan known for a nuclear accident.",
+   "ipa": "/ˌfukəˈʃimə/",
+   "meaningZh": "福岛（日本地名）",
+   "pos": "n.",
+   "word": "Fukushima"
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "take": {
+   "word": "take",
+   "pos": "v.",
+   "ipa": "/teɪk/",
+   "meaningZh": "服用；拿",
+   "definitionEn": "to swallow medicine; to hold something."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "over": {
+   "word": "over",
+   "pos": "prep.",
+   "ipa": "/ˈoʊvər/",
+   "meaningZh": "在……期间；超过",
+   "definitionEn": "during a period of time."
+  },
+  "budget": {
+   "word": "budget",
+   "pos": "n.",
+   "ipa": "/ˈbʌdʒɪt/",
+   "meaningZh": "预算",
+   "definitionEn": "It is the amount of money available for a purpose."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "solar": {
+   "definitionEn": "It describes power from the sun.",
+   "ipa": "/ˈsoʊlər/",
+   "meaningZh": "太阳能的",
+   "pos": "adj.",
+   "word": "solar"
+  },
+  "grow": {
+   "word": "grow",
+   "pos": "v.",
+   "ipa": "/ɡroʊ/",
+   "meaningZh": "成长；变得",
+   "definitionEn": "to become larger or to develop."
+  },
+  "cheaper": {
+   "word": "cheaper",
+   "pos": "adj.",
+   "ipa": "/ˈtʃipər/",
+   "meaningZh": "运费更低的",
+   "definitionEn": "costing less for the service discussed."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "embrace": {
+   "definitionEn": "It means to accept an idea gladly.",
+   "ipa": "/ɪmˈbreɪs/",
+   "meaningZh": "接受；拥抱",
+   "pos": "v.",
+   "word": "embrace"
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "betray": {
+   "definitionEn": "It means to go against a trust or ideal.",
+   "ipa": "/bɪˈtreɪ/",
+   "meaningZh": "背叛",
+   "pos": "v.",
+   "word": "betray"
+  },
+  "ideal": {
+   "definitionEn": "It is a perfect idea or goal.",
+   "ipa": "/aɪˈdil/",
+   "meaningZh": "理想",
+   "pos": "n.",
+   "word": "ideal"
+  },
+  "living": {
+   "word": "living",
+   "pos": "v.",
+   "ipa": "/ˈlɪvɪŋ/",
+   "meaningZh": "生活；活着",
+   "definitionEn": "being alive."
+  },
+  "harmony": {
+   "definitionEn": "It is a state of peaceful agreement.",
+   "ipa": "/ˈhɑrməni/",
+   "meaningZh": "和谐",
+   "pos": "n.",
+   "word": "harmony"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "nature": {
+   "word": "nature",
+   "pos": "n.",
+   "ipa": "/ˈneɪtʃər/",
+   "meaningZh": "自然；本性",
+   "definitionEn": "the physical world; the basic quality of something."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "fast": {
+   "definitionEn": "It means in a quick way.",
+   "ipa": "/fæst/",
+   "meaningZh": "快速地",
+   "pos": "adv.",
+   "word": "fast"
+  },
+  "delay": {
+   "word": "delay",
+   "pos": "n.",
+   "ipa": "/dɪˈleɪ/",
+   "meaningZh": "延误",
+   "definitionEn": "a wait that makes something happen later than expected."
+  },
+  "adds": {
+   "definitionEn": "It is the third-person singular of add.",
+   "ipa": "/ædz/",
+   "meaningZh": "加收（add 的第三人称单数）",
+   "pos": "v.",
+   "word": "adds"
+  },
+  "heat": {
+   "definitionEn": "It is warmth from a heater or fire.",
+   "ipa": "/hit/",
+   "meaningZh": "暖气；热量",
+   "pos": "n.",
+   "word": "heat"
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "taken": {
+   "word": "taken",
+   "pos": "v.",
+   "ipa": "/ˈteɪkən/",
+   "meaningZh": "服用",
+   "definitionEn": "swallowed or used a medicine."
+  },
+  "back": {
+   "word": "back",
+   "pos": "adv.",
+   "ipa": "/bæk/",
+   "meaningZh": "回来",
+   "definitionEn": "in the direction of an earlier place."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "vital": {
+   "definitionEn": "It describes something needed for life or success.",
+   "ipa": "/ˈvaɪtəl/",
+   "meaningZh": "至关重要的",
+   "pos": "adj.",
+   "word": "vital"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "sky": {
+   "definitionEn": "It is the space above the earth.",
+   "ipa": "/skaɪ/",
+   "meaningZh": "天空",
+   "pos": "n.",
+   "word": "sky"
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "dark": {
+   "definitionEn": "It describes a lack of light.",
+   "ipa": "/dɑrk/",
+   "meaningZh": "黑暗的",
+   "pos": "adj.",
+   "word": "dark"
+  },
+  "air": {
+   "definitionEn": "It is the gas around the Earth, or the open sky.",
+   "ipa": "/ɛr/",
+   "meaningZh": "空气；露天",
+   "pos": "n.",
+   "word": "air"
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "grid": {
+   "definitionEn": "It is the network that carries power to homes.",
+   "ipa": "/ɡrɪd/",
+   "meaningZh": "电网",
+   "pos": "n.",
+   "word": "grid"
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "windless": {
+   "definitionEn": "It describes air with no wind.",
+   "ipa": "/ˈwɪndləs/",
+   "meaningZh": "无风的",
+   "pos": "adj.",
+   "word": "windless"
+  },
+  "nights": {
+   "definitionEn": "They are the dark parts of days.",
+   "ipa": "/naɪts/",
+   "meaningZh": "夜晚",
+   "pos": "n.",
+   "word": "nights"
+  },
+  "batteries": {
+   "definitionEn": "They are devices that store power.",
+   "ipa": "/ˈbætəriz/",
+   "meaningZh": "电池",
+   "pos": "n.",
+   "word": "batteries"
+  },
+  "store": {
+   "definitionEn": "It means to keep something for later use.",
+   "ipa": "/stɔr/",
+   "meaningZh": "储存",
+   "pos": "v.",
+   "word": "store"
+  },
+  "enough": {
+   "word": "enough",
+   "pos": "det.",
+   "ipa": "/ɪˈnʌf/",
+   "meaningZh": "足够的",
+   "definitionEn": "It indicates as much as is needed."
+  },
+  "whole": {
+   "definitionEn": "It describes all of something.",
+   "ipa": "/hoʊl/",
+   "meaningZh": "整个的",
+   "pos": "adj.",
+   "word": "whole"
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "contrast": {
+   "word": "contrast",
+   "pos": "n.",
+   "ipa": "/ˈkɑntræst/",
+   "meaningZh": "对比；对照",
+   "definitionEn": "a clear difference between two things."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "night": {
+   "word": "night",
+   "pos": "n.",
+   "ipa": "/naɪt/",
+   "meaningZh": "夜晚",
+   "definitionEn": "the dark part of the day."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "weather": {
+   "definitionEn": "It is the state of the air, such as rain or sun.",
+   "ipa": "/ˈwɛðər/",
+   "meaningZh": "天气",
+   "pos": "n.",
+   "word": "weather"
+  },
+  "refuse": {
+   "definitionEn": "It means to say no to an offer.",
+   "ipa": "/rɪˈfjuz/",
+   "meaningZh": "拒绝",
+   "pos": "v.",
+   "word": "refuse"
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "tool": {
+   "word": "tool",
+   "pos": "n.",
+   "ipa": "/tul/",
+   "meaningZh": "工具",
+   "definitionEn": "something that helps perform a task."
+  },
+  "choose": {
+   "word": "choose",
+   "pos": "v.",
+   "ipa": "/tʃuz/",
+   "meaningZh": "选择",
+   "definitionEn": "to pick one thing from several."
+  },
+  "purity": {
+   "definitionEn": "It is the state of being pure.",
+   "ipa": "/ˈpjʊrəti/",
+   "meaningZh": "纯洁；纯粹",
+   "pos": "n.",
+   "word": "purity"
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "germany": {
+   "definitionEn": "It is a country in Central Europe.",
+   "ipa": "/ˈdʒɝməni/",
+   "meaningZh": "德国",
+   "pos": "n.",
+   "word": "Germany"
+  },
+  "offers": {
+   "word": "offers",
+   "pos": "v.",
+   "ipa": "/ˈɔfərz/",
+   "meaningZh": "提供",
+   "definitionEn": "third person singular of offer."
+  },
+  "sharpest": {
+   "definitionEn": "It describes the strongest of all.",
+   "ipa": "/ˈʃɑrpəst/",
+   "meaningZh": "最尖锐的",
+   "pos": "adj.",
+   "word": "sharpest"
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "views": {
+   "definitionEn": "They are opinions about a subject.",
+   "ipa": "/vjuz/",
+   "meaningZh": "观点",
+   "pos": "n.",
+   "word": "views"
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "transition": {
+   "definitionEn": "It is a change from one state to another.",
+   "ipa": "/trænˈzɪʃən/",
+   "meaningZh": "转型；过渡",
+   "pos": "n.",
+   "word": "transition"
+  },
+  "closed": {
+   "definitionEn": "It describes something shut.",
+   "ipa": "/kloʊzd/",
+   "meaningZh": "关着的",
+   "pos": "adj.",
+   "word": "closed"
+  },
+  "vast": {
+   "definitionEn": "It describes something very large.",
+   "ipa": "/væst/",
+   "meaningZh": "巨大的；广阔的",
+   "pos": "adj.",
+   "word": "vast"
+  },
+  "farms": {
+   "word": "farms",
+   "pos": "n.",
+   "ipa": "/fɑrmz/",
+   "meaningZh": "农场",
+   "definitionEn": "plural of farm."
+  },
+  "winter": {
+   "definitionEn": "It is the coldest season of the year.",
+   "ipa": "/ˈwɪntər/",
+   "meaningZh": "冬天",
+   "pos": "n.",
+   "word": "winter"
+  },
+  "days": {
+   "word": "days",
+   "pos": "n.",
+   "ipa": "/deɪz/",
+   "meaningZh": "日子；天",
+   "definitionEn": "They are periods of twenty-four hours."
+  },
+  "coal": {
+   "definitionEn": "It is a black rock burned for power.",
+   "ipa": "/koʊl/",
+   "meaningZh": "煤；煤炭",
+   "pos": "n.",
+   "word": "coal"
+  },
+  "fill": {
+   "definitionEn": "It means to take the place of something missing.",
+   "ipa": "/fɪl/",
+   "meaningZh": "填补",
+   "pos": "v.",
+   "word": "fill"
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "output": {
+   "definitionEn": "It is the amount produced or sent out.",
+   "ipa": "/ˈaʊtpʊt/",
+   "meaningZh": "产量；排放量",
+   "pos": "n.",
+   "word": "output"
+  },
+  "fallen": {
+   "word": "fallen",
+   "pos": "v.",
+   "ipa": "/ˈfɔlən/",
+   "meaningZh": "未达到（fallen short）",
+   "definitionEn": "with short, means failed to reach a standard."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "slowly": {
+   "word": "slowly",
+   "pos": "adv.",
+   "ipa": "/ˈsloʊli/",
+   "meaningZh": "慢慢地",
+   "definitionEn": "at a low speed."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "planned": {
+   "definitionEn": "It is the past form of plan.",
+   "ipa": "/plænd/",
+   "meaningZh": "计划（过去式）",
+   "pos": "v.",
+   "word": "planned"
+  },
+  "france": {
+   "definitionEn": "It is a country in Western Europe.",
+   "ipa": "/fræns/",
+   "meaningZh": "法国",
+   "pos": "n.",
+   "word": "France"
+  },
+  "kept": {
+   "word": "kept",
+   "pos": "v.",
+   "ipa": "/kɛpt/",
+   "meaningZh": "持续记录",
+   "definitionEn": "regularly put information in a record."
+  },
+  "fleet": {
+   "definitionEn": "It is a group of similar machines.",
+   "ipa": "/flit/",
+   "meaningZh": "一批；机群",
+   "pos": "n.",
+   "word": "fleet"
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "lowest": {
+   "word": "lowest",
+   "pos": "adj.",
+   "ipa": "/ˈloʊəst/",
+   "meaningZh": "最低的",
+   "definitionEn": "smaller than all others."
+  },
+  "grids": {
+   "definitionEn": "They are networks that carry power to homes.",
+   "ipa": "/ɡrɪdz/",
+   "meaningZh": "电网（复数）",
+   "pos": "n.",
+   "word": "grids"
+  },
+  "europe": {
+   "definitionEn": "It is the name of a continent.",
+   "ipa": "/ˈjʊrəp/",
+   "meaningZh": "欧洲",
+   "pos": "n.",
+   "word": "europe"
+  },
+  "german": {
+   "definitionEn": "It describes something from Germany.",
+   "ipa": "/ˈdʒɝmən/",
+   "meaningZh": "德国的",
+   "pos": "adj.",
+   "word": "German"
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "closing": {
+   "definitionEn": "It means shutting something.",
+   "ipa": "/ˈkloʊzɪŋ/",
+   "meaningZh": "关闭",
+   "pos": "v.",
+   "word": "closing"
+  },
+  "early": {
+   "word": "early",
+   "pos": "adv.",
+   "ipa": "/ˈɝli/",
+   "meaningZh": "提前",
+   "definitionEn": "before the usual or expected time."
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "alive": {
+   "definitionEn": "It describes something living or full of life.",
+   "ipa": "/əˈlaɪv/",
+   "meaningZh": "鲜活的；活着的",
+   "pos": "adj.",
+   "word": "alive"
+  },
+  "reply": {
+   "word": "reply",
+   "pos": "n.",
+   "ipa": "/ɹɪˈplaɪ/",
+   "meaningZh": "回复",
+   "definitionEn": "an answer to a message or remark."
+  },
+  "simply": {
+   "word": "simply",
+   "pos": "adv.",
+   "ipa": "/ˈsɪmpli/",
+   "meaningZh": "只是",
+   "definitionEn": "used to emphasize a straightforward explanation."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "carries": {
+   "word": "carries",
+   "pos": "v.",
+   "ipa": "/ˈkæriz/",
+   "meaningZh": "携带；承载",
+   "definitionEn": "third person singular of carry."
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "hears": {
+   "definitionEn": "It is the form of hear used with he, she, or it.",
+   "ipa": "/hɪrz/",
+   "meaningZh": "听见（第三人称单数）",
+   "pos": "v.",
+   "word": "hears"
+  },
+  "divided": {
+   "word": "divided",
+   "pos": "adj.",
+   "ipa": "/dɪˈvaɪdəd/",
+   "meaningZh": "分裂的",
+   "definitionEn": "split into opposing groups."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "voices": {
+   "definitionEn": "They are opinions expressed by people.",
+   "ipa": "/ˈvɔɪsɪz/",
+   "meaningZh": "声音；呼声",
+   "pos": "n.",
+   "word": "voices"
+  },
+  "call": {
+   "word": "call",
+   "pos": "v.",
+   "ipa": "/kɔl/",
+   "meaningZh": "打电话",
+   "definitionEn": "to contact someone by telephone."
+  },
+  "truce": {
+   "definitionEn": "It is an agreement to stop fighting.",
+   "ipa": "/trus/",
+   "meaningZh": "休战；停战",
+   "pos": "n.",
+   "word": "truce"
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "running": {
+   "definitionEn": "It means working or operating.",
+   "ipa": "/ˈrʌnɪŋ/",
+   "meaningZh": "运转",
+   "pos": "v.",
+   "word": "running"
+  },
+  "let": {
+   "definitionEn": "With down, it means to disappoint someone.",
+   "ipa": "/lɛt/",
+   "meaningZh": "使失望（let down）",
+   "pos": "v.",
+   "word": "let"
+  },
+  "designs": {
+   "word": "designs",
+   "pos": "n.",
+   "ipa": "/dɪˈzaɪnz/",
+   "meaningZh": "设计方案",
+   "definitionEn": "They are plans for how things will be made."
+  },
+  "prove": {
+   "definitionEn": "It means to show that something is true.",
+   "ipa": "/pruv/",
+   "meaningZh": "证明",
+   "pos": "v.",
+   "word": "prove"
+  },
+  "worth": {
+   "word": "worth",
+   "pos": "adj.",
+   "ipa": "/wɝθ/",
+   "meaningZh": "值……的",
+   "definitionEn": "having a specified value."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "born": {
+   "word": "born",
+   "pos": "adj.",
+   "ipa": "/bɔrn/",
+   "meaningZh": "天生的；出生的",
+   "definitionEn": "brought into life; having a quality from birth."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "love": {
+   "definitionEn": "It is a strong liking for something.",
+   "ipa": "/lʌv/",
+   "meaningZh": "喜爱",
+   "pos": "n.",
+   "word": "love"
+  },
+  "whether": {
+   "word": "whether",
+   "pos": "conj.",
+   "ipa": "/ˈwɛðər/",
+   "meaningZh": "是否",
+   "definitionEn": "introduces an indirect yes-or-no question."
+  },
+  "above": {
+   "word": "above",
+   "pos": "prep.",
+   "ipa": "/əˈbʌv/",
+   "meaningZh": "在……上方",
+   "definitionEn": "It marks a higher position."
+  },
+  "divisions": {
+   "definitionEn": "They are splits inside a group.",
+   "ipa": "/dɪˈvɪʒənz/",
+   "meaningZh": "分歧；分裂",
+   "pos": "n.",
+   "word": "divisions"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "decide": {
+   "word": "decide",
+   "pos": "v.",
+   "ipa": "/dɪˈsaɪd/",
+   "meaningZh": "决定；判断",
+   "definitionEn": "It means to make a choice."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "away": {
+   "word": "away",
+   "pos": "adv.",
+   "ipa": "/əˈweɪ/",
+   "meaningZh": "离开，到外地",
+   "definitionEn": "to a different place."
+  },
+  "climate@1.78": {
+   "word": "climate",
+   "pos": "n.",
+   "ipa": "/ˈklaɪmət/",
+   "meaningZh": "气候",
+   "definitionEn": "It is the weather pattern of a place over time."
+  },
+  "climate@5.15": {
+   "word": "climate",
+   "pos": "n.",
+   "ipa": "/ˈklaɪmət/",
+   "meaningZh": "气候",
+   "definitionEn": "It is the weather pattern of a place over time."
+  },
+  "split@5.2": {
+   "word": "split",
+   "pos": "n.",
+   "ipa": "/splɪt/",
+   "meaningZh": "分裂",
+   "definitionEn": "It is a division inside a group."
+  },
+  "cut@1.54": {
+   "word": "cut",
+   "pos": "v.",
+   "ipa": "/kʌt/",
+   "meaningZh": "削减",
+   "definitionEn": "It means to reduce an amount."
+  },
+  "still@3.43": {
+   "word": "still",
+   "pos": "adj.",
+   "ipa": "/stɪl/",
+   "meaningZh": "静止的",
+   "definitionEn": "It describes air with no movement."
+  },
+  "run@2.61": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "超出（预算）",
+   "definitionEn": "With over, it means to spend more than planned."
+  },
+  "run@3.65": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "运行；运转",
+   "definitionEn": "It means to work or operate."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "纯粹派反对核能的主要理由是什么？",
+   "options": [
+    "核电站会让电价大幅上涨",
+    "核废料长期危险、事故后果严重、新建核电站成本高",
+    "风能和太阳能无法满足用电需求",
+    "核能会加剧全球变暖"
+   ],
+   "answer": 1,
+   "explanation": "第二段列出纯粹派的理由：废料数千年都有危险、事故能让土地数十年受污染、新建核电站常常超出预算。"
+  },
+  {
+   "prompt": "德国的例子说明了什么？",
+   "options": [
+    "德国已经完全摆脱了煤炭",
+    "关闭核电站后，煤炭仍在填补缺口，碳排放下降慢于计划",
+    "德国的风电场建设已经停滞",
+    "法国的电网比德国的电网更依赖煤炭"
+   ],
+   "answer": 1,
+   "explanation": "第四段写道，在黑暗的冬日，燃煤电厂仍在填补缺口，碳排放下降的速度比计划慢得多。"
+  },
+  {
+   "prompt": "作者提到法国的目的是什么？",
+   "options": [
+    "说明法国的核电站也存在安全问题",
+    "作为对比，说明保留核电可以实现低碳电网",
+    "证明法国的能源转型比德国更失败",
+    "说明欧洲各国都反对核能"
+   ],
+   "answer": 1,
+   "explanation": "第四段用法国作对比：法国保留了核电机组，如今运行着欧洲碳排放最低的电网之一，与德国关闭核电后仍需烧煤形成对照。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "camps",
+   "pos": "n.",
+   "meaningZh": "阵营",
+   "exampleEn": "The two camps finally reached a deal."
+  },
+  {
+   "word": "carbon",
+   "pos": "n.",
+   "meaningZh": "碳",
+   "exampleEn": "Plants take in carbon from the air."
+  },
+  {
+   "word": "quarrel",
+   "pos": "n.",
+   "meaningZh": "争吵",
+   "exampleEn": "Their quarrel over money lasted for days."
+  },
+  {
+   "word": "betray",
+   "pos": "v.",
+   "meaningZh": "背叛",
+   "exampleEn": "He would never betray the trust of his friends."
+  },
+  {
+   "word": "vital",
+   "pos": "adj.",
+   "meaningZh": "至关重要的",
+   "exampleEn": "Clean water is vital for health."
+  },
+  {
+   "word": "windless",
+   "pos": "adj.",
+   "meaningZh": "无风的",
+   "exampleEn": "On windless days, the sailing boats stay in port."
+  },
+  {
+   "word": "fleet",
+   "pos": "n.",
+   "meaningZh": "一批；舰队",
+   "exampleEn": "The airline added ten planes to its fleet."
+  },
+  {
+   "word": "truce",
+   "pos": "n.",
+   "meaningZh": "休战；停战",
+   "exampleEn": "The two teams called a truce after the long debate."
+  },
+  {
+   "word": "grids",
+   "pos": "n.",
+   "meaningZh": "电网",
+   "exampleEn": "The storm damaged power grids in the city."
+  },
+  {
+   "word": "embrace",
+   "pos": "v.",
+   "meaningZh": "接受；拥抱",
+   "exampleEn": "The town embraced the new library with joy."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2024年6月 Section C Passage 2 改编"
+ }
+}

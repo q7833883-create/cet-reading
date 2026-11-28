@@ -1,0 +1,1758 @@
+{
+ "id": "cet6-202412-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2024-12",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Why We Love to Be Scared",
+ "topic": "文化",
+ "bodyEn": [
+  "Every autumn, crowds line up to pay for fear. They buy tickets to horror films and scream on rides that drop them through the dark. The puzzle is plain: fear is an alarm that tells the body to run, yet millions of people seek it out for fun. Why would a mind that works hard to stay safe spend money to feel unsafe? The answer, scientists say, lies in the gap between real danger and play, a gap the human brain learned to enjoy long ago.",
+  "The roots of the thrill reach back to childhood games. Hide and seek, a game played in almost every culture, is a small rehearsal of the hunt: one child hides in the dark while another searches, heart beating fast. The hider feels fear, yet also delight, because the danger is not real. Evolution, some scientists argue, shaped the brain to practice danger in safe settings. A child who learns to manage fear in play grows into an adult who can stay calm when real trouble comes.",
+  "Horror films work on the same logic, with one added gift: control. The viewer knows that the monster cannot leave the screen, and that turns terror into a game. The body still reacts: the heart pounds and the breath shortens. Then the lights come up, the fear breaks, and relief floods in. That swing from tension to relief feels good, and it teaches a lesson: fear can be faced and survived. Shared screams add a second reward, since fear felt together binds friends closer.",
+  "Not everyone enjoys the game, and the difference matters. Sensation seekers chase strong feelings of all kinds, from fast rides to sharp flavors, while others avoid even mild scares. Studies link this gap to brain chemistry and to past experience: a person who once felt trapped in a real emergency may find horror films unbearable. The key factor is choice. Fear that is chosen feels like play; fear that is forced feels like harm. This is why the same film can thrill one viewer and upset the next.",
+  "The paradox, then, is only half a puzzle. People do not love fear itself; they love the safe taste of it, the chance to test their courage without paying the price. Horror is danger with the edges removed, a game the human brain has played since childhood. To understand why we queue for fright is to understand a wider human habit: we seek strong feelings, not to suffer, but to prove that we can bear them and walk out smiling."
+ ],
+ "translationZh": [
+  "每年秋天，人们排队花钱买恐惧。他们买票看恐怖片，在把他们抛入黑暗的游乐设施上尖叫。谜题很明白：恐惧是告诉身体逃跑的警报，可数以百万计的人却主动寻求它来取乐。一个努力保持安全的大脑，为什么要花钱去感受不安全？科学家说，答案在于真实危险与游戏之间的差距——人类大脑很久以前就学会了享受这种差距。",
+  "这种刺激的根源可以追溯到童年游戏。捉迷藏——一种几乎每种文化里都有的游戏——是一次小小的捕猎演练：一个孩子藏在黑暗中，另一个孩子搜寻，心跳加速。躲藏者感到恐惧，却也感到愉悦，因为危险并不是真的。一些科学家认为，进化塑造了大脑，让它在安全的环境中练习应对危险。在游戏中学会管理恐惧的孩子，长大后能在真正的麻烦来临时保持冷静。",
+  "恐怖片遵循同样的逻辑，还多了一份礼物：控制感。观众知道怪物走不出屏幕，这就把恐怖变成了一场游戏。身体仍会做出反应：心跳加速、呼吸变短。然后灯光亮起，恐惧消散，如释重负的感觉涌来。从紧张到释然的这种摆动感觉很好，它还教给人们一个道理：恐惧可以被面对、被战胜。共同的尖叫又带来第二份回报，因为一起感受的恐惧会让朋友更加亲近。",
+  "并非每个人都喜欢这个游戏，这种差异很重要。感觉寻求者追逐各种强烈的感受，从快速的游乐设施到辛辣的味道，而另一些人连轻微的惊吓都躲避。研究把这种差异与大脑化学物质和过往经历联系起来：一个曾在真实紧急情况中感到被困的人，可能会觉得恐怖片无法忍受。关键因素是选择。自己选择的恐惧感觉像游戏；被迫承受的恐惧感觉像伤害。这就是为什么同一部电影能让一位观众兴奋，却让另一位观众难受。",
+  "那么，这个悖论其实只是一半的谜题。人们爱的不是恐惧本身，而是它安全的滋味，是考验勇气却不必付出代价的机会。恐怖是去掉了锋利边缘的危险，是人类大脑从童年起就一直在玩的游戏。理解我们为什么排队去受惊，就是理解一种更广泛的人类习惯：我们寻求强烈的感受，不是为了受苦，而是为了证明我们能够承受它们，并微笑着走出来。"
+ ],
+ "glossary": {
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "autumn": {
+   "definitionEn": "It is the season after summer.",
+   "ipa": "/ˈɔtəm/",
+   "meaningZh": "秋天",
+   "pos": "n.",
+   "word": "autumn"
+  },
+  "crowds": {
+   "definitionEn": "They are large groups of people.",
+   "ipa": "/kraʊdz/",
+   "meaningZh": "人群",
+   "pos": "n.",
+   "word": "crowds"
+  },
+  "line": {
+   "word": "line",
+   "pos": "v.",
+   "ipa": "/laɪn/",
+   "meaningZh": "排队（line up）",
+   "definitionEn": "with up, means form a queue."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "fear": {
+   "definitionEn": "It is a feeling of worry about danger.",
+   "ipa": "/fɪr/",
+   "meaningZh": "害怕；恐惧",
+   "pos": "n.",
+   "word": "fear"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "buy": {
+   "definitionEn": "It means to get something by paying money.",
+   "ipa": "/baɪ/",
+   "meaningZh": "购买",
+   "pos": "v.",
+   "word": "buy"
+  },
+  "tickets": {
+   "definitionEn": "They are records of a problem to fix.",
+   "ipa": "/ˈtɪkɪts/",
+   "meaningZh": "工单（复数）",
+   "pos": "n.",
+   "word": "tickets"
+  },
+  "horror": {
+   "definitionEn": "It is a strong feeling of fear.",
+   "ipa": "/ˈhɔrər/",
+   "meaningZh": "恐怖",
+   "pos": "n.",
+   "word": "horror"
+  },
+  "films": {
+   "word": "films",
+   "pos": "n.",
+   "ipa": "/fɪlmz/",
+   "meaningZh": "电影",
+   "definitionEn": "plural of film."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "scream": {
+   "definitionEn": "It means to cry out loudly.",
+   "ipa": "/skrim/",
+   "meaningZh": "尖叫",
+   "pos": "v.",
+   "word": "scream"
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "rides": {
+   "definitionEn": "It is the form of ride used with he, she, or it.",
+   "ipa": "/raɪdz/",
+   "meaningZh": "骑（第三人称单数）",
+   "pos": "v.",
+   "word": "rides"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "drop": {
+   "definitionEn": "It means to give up something.",
+   "ipa": "/drɑp/",
+   "meaningZh": "放弃",
+   "pos": "v.",
+   "word": "drop"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "dark": {
+   "definitionEn": "It describes a lack of light.",
+   "ipa": "/dɑrk/",
+   "meaningZh": "黑暗的",
+   "pos": "adj.",
+   "word": "dark"
+  },
+  "puzzle": {
+   "word": "puzzle",
+   "pos": "n.",
+   "ipa": "/ˈpʌzəl/",
+   "meaningZh": "难题；谜",
+   "definitionEn": "a difficult problem."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "plain": {
+   "definitionEn": "It describes something simple and clear.",
+   "ipa": "/pleɪn/",
+   "meaningZh": "实实在在的；简单的",
+   "pos": "adj.",
+   "word": "plain"
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "alarm": {
+   "word": "alarm",
+   "pos": "n.",
+   "ipa": "/əˈlɑrm/",
+   "meaningZh": "闹钟；警报",
+   "definitionEn": "a device that makes a loud sound to wake or warn."
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "body": {
+   "word": "body",
+   "pos": "n.",
+   "ipa": "/ˈbɑdi/",
+   "meaningZh": "身体",
+   "definitionEn": "the physical form of a person."
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "millions": {
+   "word": "millions",
+   "pos": "n.",
+   "ipa": "/ˈmɪljənz/",
+   "meaningZh": "数百万",
+   "definitionEn": "several million."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "seek": {
+   "definitionEn": "It means to try to find something.",
+   "ipa": "/sik/",
+   "meaningZh": "寻求",
+   "pos": "v.",
+   "word": "seek"
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "fun": {
+   "definitionEn": "It is pleasure or play.",
+   "ipa": "/fʌn/",
+   "meaningZh": "乐趣",
+   "pos": "n.",
+   "word": "fun"
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "mind": {
+   "word": "mind",
+   "pos": "n.",
+   "ipa": "/maɪnd/",
+   "meaningZh": "头脑；心智",
+   "definitionEn": "the part of a person that thinks."
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "stay": {
+   "word": "stay",
+   "pos": "v.",
+   "ipa": "/steɪ/",
+   "meaningZh": "留下；停留",
+   "definitionEn": "to remain in a place."
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "spend": {
+   "word": "spend",
+   "pos": "v.",
+   "ipa": "/spɛnd/",
+   "meaningZh": "花费（时间）",
+   "definitionEn": "to use time."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "feel": {
+   "word": "feel",
+   "pos": "v.",
+   "ipa": "/fil/",
+   "meaningZh": "觉得；感到",
+   "definitionEn": "to think or sense something."
+  },
+  "unsafe": {
+   "definitionEn": "It describes something not safe.",
+   "ipa": "/ʌnˈseɪf/",
+   "meaningZh": "不安全的",
+   "pos": "adj.",
+   "word": "unsafe"
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "lies": {
+   "word": "lies",
+   "pos": "v.",
+   "ipa": "/laɪz/",
+   "meaningZh": "在于",
+   "definitionEn": "exists or is found in something."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "gap": {
+   "word": "gap",
+   "pos": "n.",
+   "ipa": "/ɡæp/",
+   "meaningZh": "间隙",
+   "definitionEn": "It is an open space between two things."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "danger": {
+   "definitionEn": "It is the possibility of harm.",
+   "ipa": "/ˈdeɪndʒər/",
+   "meaningZh": "危险",
+   "pos": "n.",
+   "word": "danger"
+  },
+  "play": {
+   "definitionEn": "It is activity done for fun.",
+   "ipa": "/pleɪ/",
+   "meaningZh": "玩耍",
+   "pos": "n.",
+   "word": "play"
+  },
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  },
+  "brain": {
+   "word": "brain",
+   "pos": "n.",
+   "ipa": "/breɪn/",
+   "meaningZh": "大脑",
+   "definitionEn": "the organ in the head that thinks."
+  },
+  "learned": {
+   "definitionEn": "It is the past form of learn.",
+   "ipa": "/lɝnd/",
+   "meaningZh": "学会（learn 的过去式）",
+   "pos": "v.",
+   "word": "learned"
+  },
+  "enjoy": {
+   "word": "enjoy",
+   "pos": "v.",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "meaningZh": "喜欢；享受",
+   "definitionEn": "to get pleasure from something."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "ago": {
+   "word": "ago",
+   "pos": "adv.",
+   "ipa": "/əˈɡoʊ/",
+   "meaningZh": "以前",
+   "definitionEn": "in the past; before now."
+  },
+  "roots": {
+   "word": "roots",
+   "pos": "n.",
+   "ipa": "/ruts/",
+   "meaningZh": "根源",
+   "definitionEn": "origins of something."
+  },
+  "thrill": {
+   "definitionEn": "It is a sudden feeling of excitement.",
+   "ipa": "/θrɪl/",
+   "meaningZh": "刺激；激动",
+   "pos": "n.",
+   "word": "thrill"
+  },
+  "reach": {
+   "word": "reach",
+   "pos": "v.",
+   "ipa": "/ɹitʃ/",
+   "meaningZh": "到达",
+   "definitionEn": "arrive at a place."
+  },
+  "back": {
+   "word": "back",
+   "pos": "adv.",
+   "ipa": "/bæk/",
+   "meaningZh": "回来",
+   "definitionEn": "in the direction of an earlier place."
+  },
+  "childhood": {
+   "definitionEn": "It is the time of being a child.",
+   "ipa": "/ˈtʃaɪldhʊd/",
+   "meaningZh": "童年",
+   "pos": "n.",
+   "word": "childhood"
+  },
+  "games": {
+   "word": "games",
+   "pos": "n.",
+   "ipa": "/ɡeɪmz/",
+   "meaningZh": "游戏",
+   "definitionEn": "activities played for fun."
+  },
+  "hide": {
+   "word": "hide",
+   "pos": "v.",
+   "ipa": "/haɪd/",
+   "meaningZh": "掩盖",
+   "definitionEn": "to keep something from being noticed."
+  },
+  "game": {
+   "definitionEn": "It is an activity played for fun.",
+   "ipa": "/ɡeɪm/",
+   "meaningZh": "游戏",
+   "pos": "n.",
+   "word": "game"
+  },
+  "played": {
+   "word": "played",
+   "pos": "v.",
+   "ipa": "/pleɪd/",
+   "meaningZh": "玩过；进行",
+   "definitionEn": "past tense of play."
+  },
+  "almost": {
+   "word": "almost",
+   "pos": "adv.",
+   "ipa": "/ˈɔlmoʊst/",
+   "meaningZh": "几乎；将近",
+   "definitionEn": "means very nearly."
+  },
+  "culture": {
+   "word": "culture",
+   "pos": "n.",
+   "ipa": "/ˈkʌltʃər/",
+   "meaningZh": "文化",
+   "definitionEn": "the ideas and customs of a group."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "rehearsal": {
+   "definitionEn": "It is practice for a performance.",
+   "ipa": "/rɪˈhɝsəl/",
+   "meaningZh": "演练；排练",
+   "pos": "n.",
+   "word": "rehearsal"
+  },
+  "hunt": {
+   "definitionEn": "It is the act of chasing animals.",
+   "ipa": "/hʌnt/",
+   "meaningZh": "捕猎",
+   "pos": "n.",
+   "word": "hunt"
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "child": {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "/tʃaɪld/",
+   "meaningZh": "孩子",
+   "definitionEn": "a young person."
+  },
+  "hides": {
+   "definitionEn": "It is the form of hide used with he, she, or it.",
+   "ipa": "/haɪdz/",
+   "meaningZh": "躲藏（第三人称单数）",
+   "pos": "v.",
+   "word": "hides"
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "another": {
+   "word": "another",
+   "pos": "det.",
+   "ipa": "/əˈnʌðər/",
+   "meaningZh": "另一个",
+   "definitionEn": "It identifies a different member of the same kind."
+  },
+  "searches": {
+   "definitionEn": "It is the form of search used with he, she, or it.",
+   "ipa": "/ˈsɝtʃɪz/",
+   "meaningZh": "搜寻（第三人称单数）",
+   "pos": "v.",
+   "word": "searches"
+  },
+  "heart": {
+   "word": "heart",
+   "pos": "n.",
+   "ipa": "/hɑɹt/",
+   "meaningZh": "心脏",
+   "definitionEn": "the organ that pumps blood."
+  },
+  "beating": {
+   "definitionEn": "It is the present participle of beat.",
+   "ipa": "/ˈbitɪŋ/",
+   "meaningZh": "跳动（现在分词）",
+   "pos": "v.",
+   "word": "beating"
+  },
+  "fast": {
+   "definitionEn": "It means in a quick way.",
+   "ipa": "/fæst/",
+   "meaningZh": "快速地",
+   "pos": "adv.",
+   "word": "fast"
+  },
+  "hider": {
+   "definitionEn": "It is a person who hides.",
+   "ipa": "/ˈhaɪdər/",
+   "meaningZh": "躲藏者",
+   "pos": "n.",
+   "word": "hider"
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "delight": {
+   "definitionEn": "It is a feeling of great pleasure.",
+   "ipa": "/dɪˈlaɪt/",
+   "meaningZh": "愉悦；欣喜",
+   "pos": "n.",
+   "word": "delight"
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "evolution": {
+   "word": "evolution",
+   "pos": "n.",
+   "ipa": "/ˌɛvəˈluʃən/",
+   "meaningZh": "进化；演变",
+   "definitionEn": "slow change over a long time."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "shaped": {
+   "word": "shaped",
+   "pos": "v.",
+   "ipa": "/ʃeɪpt/",
+   "meaningZh": "塑造",
+   "definitionEn": "influenced the form of something."
+  },
+  "practice": {
+   "word": "practice",
+   "pos": "n.",
+   "ipa": "/ˈpræktɪs/",
+   "meaningZh": "练习",
+   "definitionEn": "It is repeated activity to improve a skill."
+  },
+  "settings": {
+   "definitionEn": "They are places or conditions.",
+   "ipa": "/ˈsɛtɪŋz/",
+   "meaningZh": "环境；场合",
+   "pos": "n.",
+   "word": "settings"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "learns": {
+   "definitionEn": "It is the third-person singular of learn.",
+   "ipa": "/lɝnz/",
+   "meaningZh": "学会；得知（learn 的第三人称单数）",
+   "pos": "v.",
+   "word": "learns"
+  },
+  "manage": {
+   "definitionEn": "It means to deal with something well.",
+   "ipa": "/ˈmænɪdʒ/",
+   "meaningZh": "应对；管理",
+   "pos": "v.",
+   "word": "manage"
+  },
+  "grows": {
+   "definitionEn": "It is the third-person singular of grow.",
+   "ipa": "/ɡroʊz/",
+   "meaningZh": "变大；生长（grow 的第三人称单数）",
+   "pos": "v.",
+   "word": "grows"
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "adult": {
+   "word": "adult",
+   "pos": "adj.",
+   "ipa": "/əˈdʌlt/",
+   "meaningZh": "成年的",
+   "definitionEn": "fully grown."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "calm": {
+   "definitionEn": "It describes a peaceful state.",
+   "ipa": "/kɑm/",
+   "meaningZh": "平静的",
+   "pos": "adj.",
+   "word": "calm"
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "trouble": {
+   "word": "trouble",
+   "pos": "n.",
+   "ipa": "/ˈtrʌbəl/",
+   "meaningZh": "麻烦；故障",
+   "definitionEn": "It is a difficult or problematic situation."
+  },
+  "comes": {
+   "definitionEn": "It is the third-person singular of come.",
+   "ipa": "/kʌmz/",
+   "meaningZh": "来自；到来（come 的第三人称单数）",
+   "pos": "v.",
+   "word": "comes"
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "logic": {
+   "definitionEn": "It is a way of thinking with reason.",
+   "ipa": "/ˈlɑdʒɪk/",
+   "meaningZh": "逻辑；道理",
+   "pos": "n.",
+   "word": "logic"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "added": {
+   "word": "added",
+   "pos": "v.",
+   "ipa": "/ˈædɪd/",
+   "meaningZh": "增设；添加",
+   "definitionEn": "It means included something extra."
+  },
+  "gift": {
+   "definitionEn": "It is something given to someone.",
+   "ipa": "/ɡɪft/",
+   "meaningZh": "礼物",
+   "pos": "n.",
+   "word": "gift"
+  },
+  "control": {
+   "word": "control",
+   "pos": "n.",
+   "ipa": "/kənˈtroʊl/",
+   "meaningZh": "控制权",
+   "definitionEn": "It is the power to direct what something does."
+  },
+  "viewer": {
+   "word": "viewer",
+   "pos": "n.",
+   "ipa": "/ˈvjuɚ/",
+   "meaningZh": "观看者；观众",
+   "definitionEn": "a person looking at something."
+  },
+  "knows": {
+   "definitionEn": "It is the third-person singular of know.",
+   "ipa": "/noʊz/",
+   "meaningZh": "知道（know 的第三人称单数）",
+   "pos": "v.",
+   "word": "knows"
+  },
+  "monster": {
+   "definitionEn": "It is an imaginary frightening creature.",
+   "ipa": "/ˈmɑnstər/",
+   "meaningZh": "怪物",
+   "pos": "n.",
+   "word": "monster"
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "screen": {
+   "word": "screen",
+   "pos": "n.",
+   "ipa": "/skrin/",
+   "meaningZh": "屏幕",
+   "definitionEn": "It is a surface that displays images or information."
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "terror": {
+   "definitionEn": "It is very great fear.",
+   "ipa": "/ˈtɛrər/",
+   "meaningZh": "恐怖；极度恐惧",
+   "pos": "n.",
+   "word": "terror"
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "reacts": {
+   "definitionEn": "It is the form of react used with he, she, or it.",
+   "ipa": "/riˈækts/",
+   "meaningZh": "做出反应（第三人称单数）",
+   "pos": "v.",
+   "word": "reacts"
+  },
+  "pounds": {
+   "definitionEn": "They are units of money in Britain.",
+   "ipa": "/paʊndz/",
+   "meaningZh": "英镑（复数）",
+   "pos": "n.",
+   "word": "pounds"
+  },
+  "breath": {
+   "definitionEn": "It is air taken in and out of the body.",
+   "ipa": "/brɛθ/",
+   "meaningZh": "呼吸",
+   "pos": "n.",
+   "word": "breath"
+  },
+  "shortens": {
+   "definitionEn": "It is the form of shorten used with he, she, or it.",
+   "ipa": "/ˈʃɔrtənz/",
+   "meaningZh": "变短（第三人称单数）",
+   "pos": "v.",
+   "word": "shortens"
+  },
+  "then": {
+   "word": "then",
+   "pos": "adv.",
+   "ipa": "/ðɛn/",
+   "meaningZh": "随后",
+   "definitionEn": "after that."
+  },
+  "lights": {
+   "definitionEn": "They are sources of light.",
+   "ipa": "/laɪts/",
+   "meaningZh": "灯光",
+   "pos": "n.",
+   "word": "lights"
+  },
+  "come": {
+   "definitionEn": "It means to move toward a place.",
+   "ipa": "/kʌm/",
+   "meaningZh": "来",
+   "pos": "v.",
+   "word": "come"
+  },
+  "breaks": {
+   "definitionEn": "It is the form of break used with he, she, or it.",
+   "ipa": "/breɪks/",
+   "meaningZh": "打破（第三人称单数）",
+   "pos": "v.",
+   "word": "breaks"
+  },
+  "relief": {
+   "definitionEn": "It is a feeling of comfort after worry.",
+   "ipa": "/rɪˈlif/",
+   "meaningZh": "释然；缓解",
+   "pos": "n.",
+   "word": "relief"
+  },
+  "floods": {
+   "definitionEn": "It is the form of flood used with he, she, or it.",
+   "ipa": "/flʌdz/",
+   "meaningZh": "涌入（第三人称单数）",
+   "pos": "v.",
+   "word": "floods"
+  },
+  "swing": {
+   "definitionEn": "It is a move from one state to another.",
+   "ipa": "/swɪŋ/",
+   "meaningZh": "摆动；转变",
+   "pos": "n.",
+   "word": "swing"
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "tension": {
+   "definitionEn": "It is a feeling of worry or pressure.",
+   "ipa": "/ˈtɛnʃən/",
+   "meaningZh": "紧张",
+   "pos": "n.",
+   "word": "tension"
+  },
+  "good": {
+   "word": "good",
+   "pos": "n.",
+   "ipa": "/ɡʊd/",
+   "meaningZh": "善；好处",
+   "definitionEn": "something right or helpful."
+  },
+  "teaches": {
+   "definitionEn": "It is the third-person singular of teach.",
+   "ipa": "/ˈtitʃɪz/",
+   "meaningZh": "教会（teach 的第三人称单数）",
+   "pos": "v.",
+   "word": "teaches"
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "faced": {
+   "definitionEn": "It is the past form of face.",
+   "ipa": "/feɪst/",
+   "meaningZh": "面对（过去式）",
+   "pos": "v.",
+   "word": "faced"
+  },
+  "survived": {
+   "definitionEn": "It is the past form of survive.",
+   "ipa": "/sərˈvaɪvd/",
+   "meaningZh": "挺过；幸存（过去式）",
+   "pos": "v.",
+   "word": "survived"
+  },
+  "shared": {
+   "word": "shared",
+   "pos": "v.",
+   "ipa": "/ʃɛrd/",
+   "meaningZh": "分享；分着吃",
+   "definitionEn": "It means divided something among people."
+  },
+  "screams": {
+   "definitionEn": "They are loud cries.",
+   "ipa": "/skrimz/",
+   "meaningZh": "尖叫声",
+   "pos": "n.",
+   "word": "screams"
+  },
+  "add": {
+   "word": "add",
+   "pos": "v.",
+   "ipa": "/æd/",
+   "meaningZh": "添加；补充",
+   "definitionEn": "to put something extra with something else."
+  },
+  "second": {
+   "word": "second",
+   "pos": "adj.",
+   "ipa": "/ˈsɛkənd/",
+   "meaningZh": "第二次的",
+   "definitionEn": "coming immediately after the first."
+  },
+  "reward": {
+   "word": "reward",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrd/",
+   "meaningZh": "回报；奖励",
+   "definitionEn": "something given for good work."
+  },
+  "since": {
+   "word": "since",
+   "pos": "prep.",
+   "ipa": "/sɪns/",
+   "meaningZh": "自从",
+   "definitionEn": "It marks the start of a period continuing to a reference time."
+  },
+  "felt": {
+   "word": "felt",
+   "pos": "v.",
+   "ipa": "/fɛlt/",
+   "meaningZh": "感到",
+   "definitionEn": "experienced an emotion or sensation."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "binds": {
+   "definitionEn": "It is the form of bind used with he, she, or it.",
+   "ipa": "/baɪndz/",
+   "meaningZh": "使紧密相连（第三人称单数）",
+   "pos": "v.",
+   "word": "binds"
+  },
+  "friends": {
+   "word": "friends",
+   "pos": "n.",
+   "ipa": "/fɹɛndz/",
+   "meaningZh": "朋友",
+   "definitionEn": "people who know and like one another."
+  },
+  "closer": {
+   "definitionEn": "It describes people more close in feeling.",
+   "ipa": "/ˈkloʊsər/",
+   "meaningZh": "更亲近的",
+   "pos": "adj.",
+   "word": "closer"
+  },
+  "everyone": {
+   "word": "everyone",
+   "pos": "pron.",
+   "ipa": "/ˈɛvɹiˌwʌn/",
+   "meaningZh": "每个人",
+   "definitionEn": "all people in the group being discussed."
+  },
+  "enjoys": {
+   "definitionEn": "It is the form of enjoy used with he, she, or it.",
+   "ipa": "/ɪnˈdʒɔɪz/",
+   "meaningZh": "享受（第三人称单数）",
+   "pos": "v.",
+   "word": "enjoys"
+  },
+  "difference": {
+   "word": "difference",
+   "pos": "n.",
+   "ipa": "/ˈdɪfərəns/",
+   "meaningZh": "影响；效果（make a difference）",
+   "definitionEn": "In this phrase, it means a noticeable effect."
+  },
+  "matters": {
+   "word": "matters",
+   "pos": "v.",
+   "ipa": "/ˈmætərz/",
+   "meaningZh": "重要；有关系",
+   "definitionEn": "It means is important."
+  },
+  "sensation": {
+   "definitionEn": "It is a feeling from the senses.",
+   "ipa": "/sɛnˈseɪʃən/",
+   "meaningZh": "感觉；刺激",
+   "pos": "n.",
+   "word": "sensation"
+  },
+  "seekers": {
+   "definitionEn": "They are people who look for something.",
+   "ipa": "/ˈsikərz/",
+   "meaningZh": "寻求者",
+   "pos": "n.",
+   "word": "seekers"
+  },
+  "chase": {
+   "word": "chase",
+   "pos": "v.",
+   "ipa": "/tʃeɪs/",
+   "meaningZh": "追逐",
+   "definitionEn": "to run after something."
+  },
+  "strong": {
+   "definitionEn": "It describes something powerful.",
+   "ipa": "/strɔŋ/",
+   "meaningZh": "有力的；强大的",
+   "pos": "adj.",
+   "word": "strong"
+  },
+  "feelings": {
+   "definitionEn": "They are emotions.",
+   "ipa": "/ˈfilɪŋz/",
+   "meaningZh": "感受；情感",
+   "pos": "n.",
+   "word": "feelings"
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "kinds": {
+   "word": "kinds",
+   "pos": "n.",
+   "ipa": "/kaɪndz/",
+   "meaningZh": "种类",
+   "definitionEn": "groups of things sharing characteristics."
+  },
+  "sharp": {
+   "definitionEn": "It describes a question that is clever and direct.",
+   "ipa": "/ʃɑrp/",
+   "meaningZh": "犀利的",
+   "pos": "adj.",
+   "word": "sharp"
+  },
+  "flavors": {
+   "definitionEn": "They are tastes of food or drink.",
+   "ipa": "/ˈfleɪvərz/",
+   "meaningZh": "味道",
+   "pos": "n.",
+   "word": "flavors"
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "avoid": {
+   "word": "avoid",
+   "pos": "v.",
+   "ipa": "/əˈvɔɪd/",
+   "meaningZh": "避免",
+   "definitionEn": "to stay away from something."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "mild": {
+   "definitionEn": "It describes something gentle and not strong.",
+   "ipa": "/maɪld/",
+   "meaningZh": "轻微的",
+   "pos": "adj.",
+   "word": "mild"
+  },
+  "scares": {
+   "definitionEn": "They are sudden frights.",
+   "ipa": "/skɛrz/",
+   "meaningZh": "惊吓",
+   "pos": "n.",
+   "word": "scares"
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "link": {
+   "word": "link",
+   "pos": "n.",
+   "ipa": "/lɪŋk/",
+   "meaningZh": "关联；联系",
+   "definitionEn": "a connection between things."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "chemistry": {
+   "definitionEn": "It is the way the brain works with chemicals.",
+   "ipa": "/ˈkɛmɪstri/",
+   "meaningZh": "化学物质作用",
+   "pos": "n.",
+   "word": "chemistry"
+  },
+  "past": {
+   "word": "past",
+   "pos": "n.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去",
+   "definitionEn": "time before now."
+  },
+  "experience": {
+   "word": "experience",
+   "pos": "n.",
+   "ipa": "/ɪkˈspɪriəns/",
+   "meaningZh": "体验；经历",
+   "definitionEn": "It is something a person takes part in or goes through."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "once": {
+   "word": "once",
+   "pos": "adv.",
+   "ipa": "/wʌns/",
+   "meaningZh": "曾经",
+   "definitionEn": "at some time in the past."
+  },
+  "trapped": {
+   "definitionEn": "It is the past participle of trap.",
+   "ipa": "/træpt/",
+   "meaningZh": "被困住（过去分词）",
+   "pos": "v.",
+   "word": "trapped"
+  },
+  "emergency": {
+   "definitionEn": "It is a sudden dangerous event.",
+   "ipa": "/ɪˈmɝdʒənsi/",
+   "meaningZh": "紧急情况",
+   "pos": "n.",
+   "word": "emergency"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "unbearable": {
+   "definitionEn": "It describes something too hard to accept.",
+   "ipa": "/ʌnˈbɛrəbəl/",
+   "meaningZh": "无法忍受的",
+   "pos": "adj.",
+   "word": "unbearable"
+  },
+  "key": {
+   "word": "key",
+   "pos": "n.",
+   "ipa": "/ki/",
+   "meaningZh": "钥匙",
+   "definitionEn": "an object used to open a lock."
+  },
+  "factor": {
+   "definitionEn": "It is one of the things that causes a result.",
+   "ipa": "/ˈfæktər/",
+   "meaningZh": "因素",
+   "pos": "n.",
+   "word": "factor"
+  },
+  "choice": {
+   "word": "choice",
+   "pos": "n.",
+   "ipa": "/tʃɔɪs/",
+   "meaningZh": "选择",
+   "definitionEn": "the act of choosing between things."
+  },
+  "chosen": {
+   "definitionEn": "It is the past participle of choose.",
+   "ipa": "/ˈtʃoʊzən/",
+   "meaningZh": "被选择的（过去分词）",
+   "pos": "v.",
+   "word": "chosen"
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "forced": {
+   "word": "forced",
+   "pos": "v.",
+   "ipa": "/fɔrst/",
+   "meaningZh": "迫使",
+   "definitionEn": "made someone do something."
+  },
+  "harm": {
+   "word": "harm",
+   "pos": "v.",
+   "ipa": "/hɑrm/",
+   "meaningZh": "伤害",
+   "definitionEn": "to cause damage."
+  },
+  "film": {
+   "definitionEn": "It is a movie.",
+   "ipa": "/fɪlm/",
+   "meaningZh": "电影",
+   "pos": "n.",
+   "word": "film"
+  },
+  "upset": {
+   "definitionEn": "It means to make someone unhappy.",
+   "ipa": "/ʌpˈsɛt/",
+   "meaningZh": "使难受",
+   "pos": "v.",
+   "word": "upset"
+  },
+  "next": {
+   "word": "next",
+   "pos": "adj.",
+   "ipa": "/nɛkst/",
+   "meaningZh": "接下来的",
+   "definitionEn": "It describes what comes immediately after the time mentioned."
+  },
+  "paradox": {
+   "definitionEn": "It is a statement that seems false but may be true.",
+   "ipa": "/ˈpærədɑks/",
+   "meaningZh": "悖论；矛盾现象",
+   "pos": "n.",
+   "word": "paradox"
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "half": {
+   "word": "half",
+   "pos": "n.",
+   "ipa": "/hæf/",
+   "meaningZh": "一半",
+   "definitionEn": "one of two equal parts."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "love": {
+   "definitionEn": "It is a strong liking for something.",
+   "ipa": "/lʌv/",
+   "meaningZh": "喜爱",
+   "pos": "n.",
+   "word": "love"
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "taste": {
+   "word": "taste",
+   "pos": "n.",
+   "ipa": "/teɪst/",
+   "meaningZh": "味道",
+   "definitionEn": "the flavor of food in the mouth."
+  },
+  "chance": {
+   "word": "chance",
+   "pos": "n.",
+   "ipa": "/tʃæns/",
+   "meaningZh": "机会",
+   "definitionEn": "It is an opportunity to do something."
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "courage": {
+   "definitionEn": "It is the ability to face fear.",
+   "ipa": "/ˈkɝrɪdʒ/",
+   "meaningZh": "勇气",
+   "pos": "n.",
+   "word": "courage"
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "paying": {
+   "word": "paying",
+   "pos": "v.",
+   "ipa": "/ˈpeɪɪŋ/",
+   "meaningZh": "支付",
+   "definitionEn": "giving money for something."
+  },
+  "price": {
+   "word": "price",
+   "pos": "n.",
+   "ipa": "/praɪs/",
+   "meaningZh": "价格",
+   "definitionEn": "the amount of money something costs."
+  },
+  "edges": {
+   "definitionEn": "They are the sharp outer parts of things.",
+   "ipa": "/ˈɛdʒɪz/",
+   "meaningZh": "边缘；锋利部分",
+   "pos": "n.",
+   "word": "edges"
+  },
+  "removed": {
+   "definitionEn": "It is the past participle of remove.",
+   "ipa": "/rɪˈmuvd/",
+   "meaningZh": "去掉（过去分词）",
+   "pos": "v.",
+   "word": "removed"
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "understand": {
+   "word": "understand",
+   "pos": "v.",
+   "ipa": "/ˌʌndərˈstænd/",
+   "meaningZh": "理解",
+   "definitionEn": "to know what something means."
+  },
+  "we": {
+   "word": "we",
+   "pos": "pron.",
+   "ipa": "/wi/",
+   "meaningZh": "我们",
+   "definitionEn": "the people speaking."
+  },
+  "queue": {
+   "definitionEn": "It means to wait in a line.",
+   "ipa": "/kju/",
+   "meaningZh": "排队",
+   "pos": "v.",
+   "word": "queue"
+  },
+  "fright": {
+   "definitionEn": "It is a sudden feeling of fear.",
+   "ipa": "/fraɪt/",
+   "meaningZh": "惊吓；恐惧",
+   "pos": "n.",
+   "word": "fright"
+  },
+  "wider": {
+   "definitionEn": "It describes something more broad.",
+   "ipa": "/ˈwaɪdər/",
+   "meaningZh": "更广泛的",
+   "pos": "adj.",
+   "word": "wider"
+  },
+  "habit": {
+   "definitionEn": "It is something done often and without thinking.",
+   "ipa": "/ˈhæbɪt/",
+   "meaningZh": "习惯",
+   "pos": "n.",
+   "word": "habit"
+  },
+  "suffer": {
+   "word": "suffer",
+   "pos": "v.",
+   "ipa": "/ˈsʌfər/",
+   "meaningZh": "受苦；遭受",
+   "definitionEn": "to feel pain or harm."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "prove": {
+   "definitionEn": "It means to show that something is true.",
+   "ipa": "/pruv/",
+   "meaningZh": "证明",
+   "pos": "v.",
+   "word": "prove"
+  },
+  "bear": {
+   "definitionEn": "It means to carry a weight or feeling.",
+   "ipa": "/bɛr/",
+   "meaningZh": "承受",
+   "pos": "v.",
+   "word": "bear"
+  },
+  "walk": {
+   "word": "walk",
+   "pos": "v.",
+   "ipa": "/wɔk/",
+   "meaningZh": "步行",
+   "definitionEn": "move on foot at a regular pace."
+  },
+  "smiling": {
+   "definitionEn": "It means having a smile on the face.",
+   "ipa": "/ˈsmaɪlɪŋ/",
+   "meaningZh": "微笑的",
+   "pos": "adj.",
+   "word": "smiling"
+  },
+  "run@1.39": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "逃跑",
+   "definitionEn": "It means to move away fast from danger."
+  },
+  "hard@1.55": {
+   "word": "hard",
+   "pos": "adv.",
+   "ipa": "/hɑrd/",
+   "meaningZh": "努力地",
+   "definitionEn": "It means with much effort."
+  },
+  "sharp@4.22": {
+   "word": "sharp",
+   "pos": "adj.",
+   "ipa": "/ʃɑrp/",
+   "meaningZh": "辛辣的；强烈的",
+   "definitionEn": "It describes a strong taste."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "捉迷藏在文中起什么作用？",
+   "options": [
+    "证明儿童比成年人更害怕黑暗",
+    "作为捕猎的小小演练，在安全情境中练习应对危险",
+    "说明捉迷藏是世界上最古老的游戏",
+    "证明进化使儿童天生喜欢恐怖片"
+   ],
+   "answer": 1,
+   "explanation": "第二段写道，捉迷藏是一次小小的捕猎演练，躲藏者在安全的情境中感受恐惧，大脑在安全环境中练习应对危险。"
+  },
+  {
+   "prompt": "恐怖片为什么能带来愉悦？",
+   "options": [
+    "因为观众真的相信怪物会走出屏幕",
+    "因为从紧张到释然的摆动让人感觉良好，还能学会面对恐惧",
+    "因为恐怖片的票价比其他电影便宜",
+    "因为看恐怖片可以提高人的智力"
+   ],
+   "answer": 1,
+   "explanation": "第三段写道，从紧张到释然的摆动感觉很好，它还教给人们一个道理：恐惧可以被面对、被战胜。"
+  },
+  {
+   "prompt": "根据文章，决定一个人能否享受恐怖片的关键因素是什么？",
+   "options": [
+    "这个人的年龄大小",
+    "这个人是否看过足够多的恐怖片",
+    "恐惧是自己选择的还是被迫承受的",
+    "电影院的座位是否舒适"
+   ],
+   "answer": 2,
+   "explanation": "第四段指出，关键因素是选择：自己选择的恐惧感觉像游戏，被迫承受的恐惧感觉像伤害。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "alarm",
+   "pos": "n.",
+   "meaningZh": "警报",
+   "exampleEn": "The alarm woke the whole building."
+  },
+  {
+   "word": "puzzle",
+   "pos": "n.",
+   "meaningZh": "谜题；难题",
+   "exampleEn": "The puzzle took her a whole evening to solve."
+  },
+  {
+   "word": "rehearsal",
+   "pos": "n.",
+   "meaningZh": "演练；排练",
+   "exampleEn": "The band held a final rehearsal before the show."
+  },
+  {
+   "word": "delight",
+   "pos": "n.",
+   "meaningZh": "愉悦；欣喜",
+   "exampleEn": "The news filled the whole class with delight."
+  },
+  {
+   "word": "tension",
+   "pos": "n.",
+   "meaningZh": "紧张",
+   "exampleEn": "The tension in the room eased after the joke."
+  },
+  {
+   "word": "relief",
+   "pos": "n.",
+   "meaningZh": "释然；缓解",
+   "exampleEn": "She felt great relief when the exam ended."
+  },
+  {
+   "word": "sensation",
+   "pos": "n.",
+   "meaningZh": "感觉；刺激",
+   "exampleEn": "The new ride gave him a strong sensation of speed."
+  },
+  {
+   "word": "unbearable",
+   "pos": "adj.",
+   "meaningZh": "无法忍受的",
+   "exampleEn": "The heat in the small room was unbearable."
+  },
+  {
+   "word": "paradox",
+   "pos": "n.",
+   "meaningZh": "悖论；矛盾现象",
+   "exampleEn": "It is a paradox that more choice can make us less happy."
+  },
+  {
+   "word": "courage",
+   "pos": "n.",
+   "meaningZh": "勇气",
+   "exampleEn": "It took courage to speak in front of the crowd."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2024年12月（第1套）Section C Passage 1 改编"
+ }
+}

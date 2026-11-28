@@ -1,0 +1,1406 @@
+{
+ "id": "cet4-202206-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2022-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Science Arguing in Public",
+ "topic": "科技",
+ "bodyEn": [
+  "For a long time, scientists argued with each other in private. They wrote papers, waited months for replies, and settled their disagreements in journals that few people ever read. Today, the argument has moved into the open. On blogs and social media, researchers debate new findings in front of everyone, sometimes within hours of a paper's release and before any editor has checked it. Many experts worry that the public will be confused by this noise.",
+  "Yet open debate can speed up science. When a study makes a bold claim, hundreds of experts can read it at once and point out its flaws. A few years ago, a team announced a new drug that seemed to cure a common illness. Within days, other scientists online found errors in the data, and the claim was withdrawn. In the old system, that correction might have taken a year. In public, it took a week.",
+  "The public also gains from watching science argue with itself. People learn that disagreement is normal in science, and that evidence, not fame, decides who is right. A reader who follows a debate sees how a weak claim falls apart and how a strong one survives testing. That is a better lesson than a neat headline. It teaches people to ask for proof instead of simply trusting an expert's name.",
+  "The worries about public debate are therefore too strong. Confusion is possible, but silence is worse: when scientists hide their disagreements, the public imagines that science speaks with one voice, and any later change of mind looks like a trick. Open debate shows science as it really is: a slow search for truth, carried out in public, where mistakes can be caught and corrected. Experts should not fear the open argument. They should learn to argue well in front of everyone."
+ ],
+ "translationZh": [
+  "很长一段时间里，科学家们私下里互相争论。他们写论文，等上数月才得到回复，在很少有人阅读的期刊上解决分歧。如今，争论已经走向公开。在博客和社交媒体上，研究人员当着所有人的面辩论新的发现，有时就在论文发表几小时之后，甚至在任何编辑审阅之前。许多专家担心公众会被这种喧闹弄糊涂。",
+  "然而，公开辩论可以加速科学发展。当一项研究提出大胆主张时，数百名专家可以同时阅读它并指出其中的缺陷。几年前，一个团队宣布了一种似乎能治愈常见病的新药。几天之内，其他科学家就在网上发现了数据中的错误，该主张被撤回。在旧体制下，这样的纠正可能需要一年时间。而在公开场合，只用了一周。",
+  "公众观看科学自我争论也能获益。人们了解到，分歧在科学中是正常的，决定谁对谁错的是证据，而不是名气。关注一场辩论的读者会看到，一个薄弱的主张如何瓦解，一个有力的主张如何经受住检验。这比一条整洁的标题更有教育意义。它教会人们要求证据，而不是简单地相信专家的名头。",
+  "因此，对公开辩论的担忧过头了。困惑是可能的，但沉默更糟：当科学家隐藏分歧时，公众会以为科学只有一个声音，而后来任何观点的改变看起来都像是一种欺骗。公开辩论展现了科学真实的样子：一场缓慢的求真探索，在公开场合进行，错误可以被发现和纠正。专家不应害怕公开争论，而应当学会在所有人面前好好争论。"
+ ],
+ "glossary": {
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "argued": {
+   "word": "argued",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjud/",
+   "meaningZh": "争论过；认为",
+   "definitionEn": "past tense of argue."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "private": {
+   "word": "private",
+   "pos": "adj.",
+   "ipa": "/ˈpɹaɪvət/",
+   "meaningZh": "私下的",
+   "definitionEn": "shared with particular people and kept from a wider audience."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "wrote": {
+   "word": "wrote",
+   "pos": "v.",
+   "ipa": "/roʊt/",
+   "meaningZh": "写下（wrote down）",
+   "definitionEn": "With down, it means recorded something in writing."
+  },
+  "papers": {
+   "word": "papers",
+   "pos": "n.",
+   "ipa": "/ˈpeɪpərz/",
+   "meaningZh": "试卷；论文",
+   "definitionEn": "written work by students."
+  },
+  "waited": {
+   "word": "waited",
+   "pos": "v.",
+   "ipa": "/ˈweɪtɪd/",
+   "meaningZh": "等待，晚些行动",
+   "definitionEn": "delayed an action until a later time."
+  },
+  "months": {
+   "definitionEn": "They are periods of about four weeks.",
+   "ipa": "/mʌnθs/",
+   "meaningZh": "月（复数）",
+   "pos": "n.",
+   "word": "months"
+  },
+  "replies": {
+   "definitionEn": "They are answers to letters or questions.",
+   "ipa": "/rɪˈplaɪz/",
+   "meaningZh": "回复（复数）",
+   "pos": "n.",
+   "word": "replies"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "settled": {
+   "definitionEn": "It is the past form of settle.",
+   "ipa": "/ˈsɛtəld/",
+   "meaningZh": "解决（settle 的过去式）",
+   "pos": "v.",
+   "word": "settled"
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "disagreements": {
+   "definitionEn": "They are situations in which people hold different views.",
+   "ipa": "/ˌdɪsəˈɡrimənts/",
+   "meaningZh": "分歧（复数）",
+   "pos": "n.",
+   "word": "disagreements"
+  },
+  "journals": {
+   "definitionEn": "They are magazines for academic writing.",
+   "ipa": "/ˈdʒɝnəlz/",
+   "meaningZh": "期刊（复数）",
+   "pos": "n.",
+   "word": "journals"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "ever": {
+   "definitionEn": "It means at any time.",
+   "ipa": "/ˈɛvər/",
+   "meaningZh": "曾经；从来",
+   "pos": "adv.",
+   "word": "ever"
+  },
+  "read": {
+   "word": "read",
+   "pos": "v.",
+   "ipa": "/rid/",
+   "meaningZh": "识别；读取",
+   "definitionEn": "It means to detect and interpret markings or signals."
+  },
+  "today": {
+   "word": "today",
+   "pos": "adv.",
+   "ipa": "/təˈdeɪ/",
+   "meaningZh": "今天；如今",
+   "definitionEn": "on this day; at the present time."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "argument": {
+   "definitionEn": "It is a discussion in which people disagree.",
+   "ipa": "/ˈɑrɡjumənt/",
+   "meaningZh": "争论",
+   "pos": "n.",
+   "word": "argument"
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "blogs": {
+   "definitionEn": "They are websites with regular written posts.",
+   "ipa": "/blɔɡz/",
+   "meaningZh": "博客（复数）",
+   "pos": "n.",
+   "word": "blogs"
+  },
+  "social": {
+   "word": "social",
+   "pos": "adj.",
+   "ipa": "/ˈsoʊʃəl/",
+   "meaningZh": "社交的",
+   "definitionEn": "relating to interaction with other people."
+  },
+  "media": {
+   "word": "media",
+   "pos": "n.",
+   "ipa": "/ˈmidiə/",
+   "meaningZh": "媒体",
+   "definitionEn": "means of communication such as TV and the internet."
+  },
+  "researchers": {
+   "word": "researchers",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃərz/",
+   "meaningZh": "研究者",
+   "definitionEn": "plural of researcher."
+  },
+  "debate": {
+   "word": "debate",
+   "pos": "n.",
+   "ipa": "/dɪˈbeɪt/",
+   "meaningZh": "讨论",
+   "definitionEn": "an exchange of views on an issue."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "findings": {
+   "word": "findings",
+   "pos": "n.",
+   "ipa": "/ˈfaɪndɪŋz/",
+   "meaningZh": "发现；研究结果",
+   "definitionEn": "things discovered by study."
+  },
+  "front": {
+   "definitionEn": "With in, it means before other people.",
+   "ipa": "/frʌnt/",
+   "meaningZh": "面前（in front of）",
+   "pos": "n.",
+   "word": "front"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "everyone": {
+   "word": "everyone",
+   "pos": "pron.",
+   "ipa": "/ˈɛvɹiˌwʌn/",
+   "meaningZh": "每个人",
+   "definitionEn": "all people in the group being discussed."
+  },
+  "sometimes": {
+   "word": "sometimes",
+   "pos": "adv.",
+   "ipa": "/ˈsʌmtaɪmz/",
+   "meaningZh": "有时",
+   "definitionEn": "It means on some occasions."
+  },
+  "within": {
+   "word": "within",
+   "pos": "prep.",
+   "ipa": "/wɪˈðɪn/",
+   "meaningZh": "在……之内",
+   "definitionEn": "before a stated period has passed."
+  },
+  "hours": {
+   "word": "hours",
+   "pos": "n.",
+   "ipa": "/ˈaʊɚz/",
+   "meaningZh": "小时",
+   "definitionEn": "periods of sixty minutes."
+  },
+  "paper's": {
+   "definitionEn": "It shows that something belongs to a paper.",
+   "ipa": "/ˈpeɪpərz/",
+   "meaningZh": "论文的（所有格）",
+   "pos": "n.",
+   "word": "paper's"
+  },
+  "release": {
+   "definitionEn": "It is the act of making something public.",
+   "ipa": "/rɪˈlis/",
+   "meaningZh": "发表；发布",
+   "pos": "n.",
+   "word": "release"
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "any": {
+   "word": "any",
+   "pos": "det.",
+   "ipa": "/ˈɛni/",
+   "meaningZh": "任何；一些",
+   "definitionEn": "some, no matter which one."
+  },
+  "editor": {
+   "definitionEn": "It is a person who checks writing before it is published.",
+   "ipa": "/ˈɛdɪtər/",
+   "meaningZh": "编辑",
+   "pos": "n.",
+   "word": "editor"
+  },
+  "checked": {
+   "word": "checked",
+   "pos": "v.",
+   "ipa": "/tʃɛkt/",
+   "meaningZh": "核查",
+   "definitionEn": "looked into something to find out the facts."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "experts": {
+   "word": "experts",
+   "pos": "n.",
+   "ipa": "/ˈɛkspɜrts/",
+   "meaningZh": "专家",
+   "definitionEn": "people with special knowledge."
+  },
+  "worry": {
+   "word": "worry",
+   "pos": "v.",
+   "ipa": "/ˈwɜri/",
+   "meaningZh": "担忧",
+   "definitionEn": "to feel troubled."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "confused": {
+   "definitionEn": "It describes someone unable to understand.",
+   "ipa": "/kənˈfjuzd/",
+   "meaningZh": "困惑的",
+   "pos": "adj.",
+   "word": "confused"
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "noise": {
+   "definitionEn": "It is a loud or unpleasant sound.",
+   "ipa": "/nɔɪz/",
+   "meaningZh": "喧闹；噪音",
+   "pos": "n.",
+   "word": "noise"
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "speed": {
+   "definitionEn": "It is the quality of being fast.",
+   "ipa": "/spid/",
+   "meaningZh": "速度",
+   "pos": "n.",
+   "word": "speed"
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "science": {
+   "word": "science",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəns/",
+   "meaningZh": "科学",
+   "definitionEn": "It is the study of the natural world through evidence and testing."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "makes": {
+   "word": "makes",
+   "pos": "v.",
+   "ipa": "/meɪks/",
+   "meaningZh": "使得",
+   "definitionEn": "causes something to have a particular quality."
+  },
+  "bold": {
+   "definitionEn": "It describes a brave and surprising idea.",
+   "ipa": "/boʊld/",
+   "meaningZh": "大胆的",
+   "pos": "adj.",
+   "word": "bold"
+  },
+  "claim": {
+   "definitionEn": "It is a statement that something is true.",
+   "ipa": "/kleɪm/",
+   "meaningZh": "主张；断言",
+   "pos": "n.",
+   "word": "claim"
+  },
+  "hundreds": {
+   "word": "hundreds",
+   "pos": "n.",
+   "ipa": "/ˈhʌndrədz/",
+   "meaningZh": "数百",
+   "definitionEn": "several hundred."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "once": {
+   "word": "once",
+   "pos": "adv.",
+   "ipa": "/wʌns/",
+   "meaningZh": "曾经",
+   "definitionEn": "at some time in the past."
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "flaws": {
+   "definitionEn": "They are faults or weaknesses.",
+   "ipa": "/flɔz/",
+   "meaningZh": "缺陷（复数）",
+   "pos": "n.",
+   "word": "flaws"
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "ago": {
+   "word": "ago",
+   "pos": "adv.",
+   "ipa": "/əˈɡoʊ/",
+   "meaningZh": "以前",
+   "definitionEn": "in the past; before now."
+  },
+  "team": {
+   "word": "team",
+   "pos": "n.",
+   "ipa": "/tim/",
+   "meaningZh": "团队",
+   "definitionEn": "a group working together."
+  },
+  "announced": {
+   "definitionEn": "It is the past form of announce.",
+   "ipa": "/əˈnaʊnst/",
+   "meaningZh": "宣布（announce 的过去式）",
+   "pos": "v.",
+   "word": "announced"
+  },
+  "drug": {
+   "word": "drug",
+   "pos": "n.",
+   "ipa": "/drʌɡ/",
+   "meaningZh": "药物",
+   "definitionEn": "a medicine used to treat illness."
+  },
+  "seemed": {
+   "word": "seemed",
+   "pos": "v.",
+   "ipa": "/simd/",
+   "meaningZh": "似乎",
+   "definitionEn": "past tense of seem."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "cure": {
+   "word": "cure",
+   "pos": "n.",
+   "ipa": "/kjʊr/",
+   "meaningZh": "解决办法；治愈",
+   "definitionEn": "something that solves a problem."
+  },
+  "common": {
+   "word": "common",
+   "pos": "adj.",
+   "ipa": "/ˈkɑmən/",
+   "meaningZh": "常见的；普通的",
+   "definitionEn": "usual; found often."
+  },
+  "illness": {
+   "definitionEn": "It is the state of being sick.",
+   "ipa": "/ˈɪlnəs/",
+   "meaningZh": "疾病",
+   "pos": "n.",
+   "word": "illness"
+  },
+  "days": {
+   "word": "days",
+   "pos": "n.",
+   "ipa": "/deɪz/",
+   "meaningZh": "日子；天",
+   "definitionEn": "They are periods of twenty-four hours."
+  },
+  "online": {
+   "word": "online",
+   "pos": "adj.",
+   "ipa": "/ˈɔnˌlaɪn/",
+   "meaningZh": "线上的",
+   "definitionEn": "on the internet."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "errors": {
+   "word": "errors",
+   "pos": "n.",
+   "ipa": "/ˈɛɹɚz/",
+   "meaningZh": "错误",
+   "definitionEn": "instances of something being incorrect."
+  },
+  "data": {
+   "definitionEn": "They are facts collected for study.",
+   "ipa": "/ˈdeɪtə/",
+   "meaningZh": "数据",
+   "pos": "n.",
+   "word": "data"
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "withdrawn": {
+   "definitionEn": "It is the past participle of withdraw.",
+   "ipa": "/wɪðˈdrɔn/",
+   "meaningZh": "被撤回（withdraw 的过去分词）",
+   "pos": "v.",
+   "word": "withdrawn"
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "system": {
+   "word": "system",
+   "pos": "n.",
+   "ipa": "/ˈsɪstəm/",
+   "meaningZh": "系统",
+   "definitionEn": "a set of components operating together."
+  },
+  "correction": {
+   "definitionEn": "It is a change that makes something right.",
+   "ipa": "/kəˈrɛkʃən/",
+   "meaningZh": "纠正",
+   "pos": "n.",
+   "word": "correction"
+  },
+  "might": {
+   "word": "might",
+   "pos": "aux.",
+   "ipa": "/maɪt/",
+   "meaningZh": "可能",
+   "definitionEn": "It expresses possibility."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "taken": {
+   "word": "taken",
+   "pos": "v.",
+   "ipa": "/ˈteɪkən/",
+   "meaningZh": "服用",
+   "definitionEn": "swallowed or used a medicine."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "took": {
+   "word": "took",
+   "pos": "v.",
+   "ipa": "/tʊk/",
+   "meaningZh": "耗费（时间）",
+   "definitionEn": "required a certain amount of time."
+  },
+  "week": {
+   "word": "week",
+   "pos": "n.",
+   "ipa": "/wik/",
+   "meaningZh": "一周",
+   "definitionEn": "It is a period of seven days."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "gains": {
+   "word": "gains",
+   "pos": "n.",
+   "ipa": "/ɡeɪnz/",
+   "meaningZh": "收益；改善",
+   "definitionEn": "benefits or increases obtained."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "watching": {
+   "definitionEn": "It means looking at something.",
+   "ipa": "/ˈwɑtʃɪŋ/",
+   "meaningZh": "观看",
+   "pos": "v.",
+   "word": "watching"
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "disagreement": {
+   "word": "disagreement",
+   "pos": "n.",
+   "ipa": "/ˌdɪsəˈɡrimənt/",
+   "meaningZh": "分歧；不一致",
+   "definitionEn": "a difference of opinion."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "normal": {
+   "definitionEn": "It describes something usual.",
+   "ipa": "/ˈnɔrməl/",
+   "meaningZh": "正常的；通常的",
+   "pos": "adj.",
+   "word": "normal"
+  },
+  "evidence": {
+   "word": "evidence",
+   "pos": "n.",
+   "ipa": "/ˈɛvɪdəns/",
+   "meaningZh": "证据",
+   "definitionEn": "information supporting a conclusion."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "fame": {
+   "definitionEn": "It is the state of being known by many people.",
+   "ipa": "/feɪm/",
+   "meaningZh": "名气",
+   "pos": "n.",
+   "word": "fame"
+  },
+  "decides": {
+   "word": "decides",
+   "pos": "v.",
+   "ipa": "/dɪˈsaɪdz/",
+   "meaningZh": "决定",
+   "definitionEn": "third person singular of decide."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "right": {
+   "word": "right",
+   "pos": "adj.",
+   "ipa": "/raɪt/",
+   "meaningZh": "正确的；合适的",
+   "definitionEn": "correct; suitable."
+  },
+  "reader": {
+   "definitionEn": "It is a person who reads something.",
+   "ipa": "/ˈridər/",
+   "meaningZh": "读者",
+   "pos": "n.",
+   "word": "reader"
+  },
+  "follows": {
+   "definitionEn": "It is the third-person singular of follow.",
+   "ipa": "/ˈfɑloʊz/",
+   "meaningZh": "关注；跟随（follow 的第三人称单数）",
+   "pos": "v.",
+   "word": "follows"
+  },
+  "sees": {
+   "word": "sees",
+   "pos": "v.",
+   "ipa": "/siz/",
+   "meaningZh": "看到",
+   "definitionEn": "notices something with the eyes."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "weak": {
+   "definitionEn": "It describes something not strong.",
+   "ipa": "/wik/",
+   "meaningZh": "薄弱的",
+   "pos": "adj.",
+   "word": "weak"
+  },
+  "falls": {
+   "definitionEn": "With apart, it means breaks into pieces.",
+   "ipa": "/fɔlz/",
+   "meaningZh": "瓦解（fall apart）",
+   "pos": "v.",
+   "word": "falls"
+  },
+  "apart": {
+   "definitionEn": "With fall, it means to break into pieces.",
+   "ipa": "/əˈpɑrt/",
+   "meaningZh": "成碎片（fall apart）",
+   "pos": "adv.",
+   "word": "apart"
+  },
+  "strong": {
+   "definitionEn": "It describes something powerful.",
+   "ipa": "/strɔŋ/",
+   "meaningZh": "有力的；强大的",
+   "pos": "adj.",
+   "word": "strong"
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "survives": {
+   "definitionEn": "It is the third-person singular of survive.",
+   "ipa": "/sərˈvaɪvz/",
+   "meaningZh": "经受住；幸存（survive 的第三人称单数）",
+   "pos": "v.",
+   "word": "survives"
+  },
+  "testing": {
+   "definitionEn": "It is the act of checking how something works.",
+   "ipa": "/ˈtɛstɪŋ/",
+   "meaningZh": "测试",
+   "pos": "n.",
+   "word": "testing"
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "neat": {
+   "definitionEn": "It describes something tidy and simple.",
+   "ipa": "/nit/",
+   "meaningZh": "整洁的；简洁的",
+   "pos": "adj.",
+   "word": "neat"
+  },
+  "headline": {
+   "word": "headline",
+   "pos": "adj.",
+   "ipa": "/ˈhɛdˌlaɪn/",
+   "meaningZh": "最受关注的",
+   "definitionEn": "prominently presented as the main figure."
+  },
+  "teaches": {
+   "definitionEn": "It is the third-person singular of teach.",
+   "ipa": "/ˈtitʃɪz/",
+   "meaningZh": "教会（teach 的第三人称单数）",
+   "pos": "v.",
+   "word": "teaches"
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "proof": {
+   "definitionEn": "It is facts that show something is true.",
+   "ipa": "/pruf/",
+   "meaningZh": "证据；证明",
+   "pos": "n.",
+   "word": "proof"
+  },
+  "instead": {
+   "word": "instead",
+   "pos": "adv.",
+   "ipa": "/ɪnˈstɛd/",
+   "meaningZh": "反而；却",
+   "definitionEn": "It introduces what happened in place of something else."
+  },
+  "simply": {
+   "word": "simply",
+   "pos": "adv.",
+   "ipa": "/ˈsɪmpli/",
+   "meaningZh": "只是",
+   "definitionEn": "used to emphasize a straightforward explanation."
+  },
+  "trusting": {
+   "word": "trusting",
+   "pos": "adj.",
+   "ipa": "/ˈtrʌstɪŋ/",
+   "meaningZh": "信任的；信赖他人的",
+   "definitionEn": "believing others are honest."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "expert's": {
+   "definitionEn": "It shows that something belongs to an expert.",
+   "ipa": "/ˈɛkspɝts/",
+   "meaningZh": "专家的（所有格）",
+   "pos": "n.",
+   "word": "expert's"
+  },
+  "name": {
+   "word": "name",
+   "pos": "v.",
+   "ipa": "/neɪm/",
+   "meaningZh": "说出名称；说出是什么",
+   "definitionEn": "It means to identify something by saying what it is."
+  },
+  "worries": {
+   "definitionEn": "They are feelings of being troubled.",
+   "ipa": "/ˈwɝiz/",
+   "meaningZh": "担忧（复数）",
+   "pos": "n.",
+   "word": "worries"
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "therefore": {
+   "word": "therefore",
+   "pos": "adv.",
+   "ipa": "/ˈðɛrˌfɔr/",
+   "meaningZh": "因此",
+   "definitionEn": "It introduces a result or conclusion."
+  },
+  "too": {
+   "word": "too",
+   "pos": "adv.",
+   "ipa": "/tu/",
+   "meaningZh": "也；太",
+   "definitionEn": "as well; more than enough."
+  },
+  "confusion": {
+   "definitionEn": "It is the state of being unable to understand.",
+   "ipa": "/kənˈfjuʒən/",
+   "meaningZh": "困惑；混乱",
+   "pos": "n.",
+   "word": "confusion"
+  },
+  "possible": {
+   "word": "possible",
+   "pos": "adj.",
+   "ipa": "/ˈpɑsəbəl/",
+   "meaningZh": "可能的",
+   "definitionEn": "able to happen."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "silence": {
+   "definitionEn": "It is the state of being quiet.",
+   "ipa": "/ˈsaɪləns/",
+   "meaningZh": "沉默",
+   "pos": "n.",
+   "word": "silence"
+  },
+  "worse": {
+   "word": "worse",
+   "pos": "adj.",
+   "ipa": "/wɜrs/",
+   "meaningZh": "更差的",
+   "definitionEn": "less good."
+  },
+  "hide": {
+   "word": "hide",
+   "pos": "v.",
+   "ipa": "/haɪd/",
+   "meaningZh": "掩盖",
+   "definitionEn": "to keep something from being noticed."
+  },
+  "imagines": {
+   "definitionEn": "It is the third-person singular of imagine.",
+   "ipa": "/ɪˈmædʒɪnz/",
+   "meaningZh": "想象（imagine 的第三人称单数）",
+   "pos": "v.",
+   "word": "imagines"
+  },
+  "speaks": {
+   "definitionEn": "It is the third-person singular of speak.",
+   "ipa": "/spiks/",
+   "meaningZh": "说话（speak 的第三人称单数）",
+   "pos": "v.",
+   "word": "speaks"
+  },
+  "voice": {
+   "definitionEn": "It is the sound made when speaking.",
+   "ipa": "/vɔɪs/",
+   "meaningZh": "声音",
+   "pos": "n.",
+   "word": "voice"
+  },
+  "later": {
+   "word": "later",
+   "pos": "adv.",
+   "ipa": "/ˈleɪtər/",
+   "meaningZh": "后来；以后",
+   "definitionEn": "at a time after now."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "mind": {
+   "word": "mind",
+   "pos": "n.",
+   "ipa": "/maɪnd/",
+   "meaningZh": "头脑；心智",
+   "definitionEn": "the part of a person that thinks."
+  },
+  "looks": {
+   "word": "looks",
+   "pos": "v.",
+   "ipa": "/lʊks/",
+   "meaningZh": "看起来",
+   "definitionEn": "third person singular of look."
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "trick": {
+   "definitionEn": "It is an act meant to fool someone.",
+   "ipa": "/trɪk/",
+   "meaningZh": "欺骗；诡计",
+   "pos": "n.",
+   "word": "trick"
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "really": {
+   "definitionEn": "It means in fact.",
+   "ipa": "/ˈriəli/",
+   "meaningZh": "真正地；实际上",
+   "pos": "adv.",
+   "word": "really"
+  },
+  "slow": {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "/sloʊ/",
+   "meaningZh": "缓慢的",
+   "definitionEn": "not fast."
+  },
+  "search": {
+   "word": "search",
+   "pos": "v.",
+   "ipa": "/sɝtʃ/",
+   "meaningZh": "检索；搜索",
+   "definitionEn": "look through material to find information."
+  },
+  "truth": {
+   "word": "truth",
+   "pos": "n.",
+   "ipa": "/truθ/",
+   "meaningZh": "真相；事实",
+   "definitionEn": "what is true."
+  },
+  "carried": {
+   "word": "carried",
+   "pos": "v.",
+   "ipa": "/ˈkærid/",
+   "meaningZh": "运送",
+   "definitionEn": "It means transported people or things."
+  },
+  "where": {
+   "word": "where",
+   "pos": "adv.",
+   "ipa": "/wɛr/",
+   "meaningZh": "在……的地方",
+   "definitionEn": "It introduces a clause about a place."
+  },
+  "mistakes": {
+   "word": "mistakes",
+   "pos": "n.",
+   "ipa": "/mɪˈsteɪks/",
+   "meaningZh": "错误",
+   "definitionEn": "instances of something being done incorrectly."
+  },
+  "caught": {
+   "word": "caught",
+   "pos": "adj.",
+   "ipa": "/kɔt/",
+   "meaningZh": "陷入的；被困的",
+   "definitionEn": "stuck in a difficult situation."
+  },
+  "corrected": {
+   "definitionEn": "It is the past form of correct.",
+   "ipa": "/kəˈrɛktɪd/",
+   "meaningZh": "纠正（correct 的过去式）",
+   "pos": "v.",
+   "word": "corrected"
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "fear": {
+   "definitionEn": "It means to be afraid of something.",
+   "ipa": "/fɪr/",
+   "meaningZh": "害怕",
+   "pos": "v.",
+   "word": "fear"
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "公开辩论如何加速科学发展？",
+   "options": [
+    "科学家不再需要写论文。",
+    "众多专家可以同时审阅新研究并快速指出错误。",
+    "公众可以直接决定哪项研究正确。",
+    "期刊不再发表任何文章。"
+   ],
+   "answer": 1,
+   "explanation": "第二段说新主张提出后，“hundreds of experts can read it at once and point out its flaws”，新药的例子中纠正只用了一周。"
+  },
+  {
+   "prompt": "根据文章，公众从观看科学辩论中得到什么？",
+   "options": [
+    "学会相信所有专家的说法。",
+    "了解到分歧是正常的、证据决定对错，并学会要求证据。",
+    "发现科学永远不会犯错。",
+    "学会了如何写科研论文。"
+   ],
+   "answer": 1,
+   "explanation": "第三段说人们了解到“disagreement is normal in science, and that evidence, not fame, decides who is right”，辩论教会人们“to ask for proof”。"
+  },
+  {
+   "prompt": "作者如何看待专家对公开辩论的担忧？",
+   "options": [
+    "担忧完全正确，应当禁止公开辩论。",
+    "担忧过头了；公开辩论利大于弊，沉默的危害更大。",
+    "担忧无关紧要，因为公众根本不关心科学。",
+    "只有资深专家才有资格担心公开辩论。"
+   ],
+   "answer": 1,
+   "explanation": "第四段说“The worries about public debate are therefore too strong”，沉默更糟，公开辩论能让错误被发现和纠正。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "debate",
+   "pos": "n.",
+   "meaningZh": "辩论",
+   "exampleEn": "The debate about the new law lasted for hours."
+  },
+  {
+   "word": "release",
+   "pos": "n.",
+   "meaningZh": "发表；发布",
+   "exampleEn": "The release of the report caused much talk."
+  },
+  {
+   "word": "flaws",
+   "pos": "n.",
+   "meaningZh": "缺陷（复数）",
+   "exampleEn": "The plan has several flaws that need fixing."
+  },
+  {
+   "word": "withdrawn",
+   "pos": "v.",
+   "meaningZh": "被撤回（withdraw 的过去分词）",
+   "exampleEn": "The wrong claim was soon withdrawn."
+  },
+  {
+   "word": "evidence",
+   "pos": "n.",
+   "meaningZh": "证据",
+   "exampleEn": "We need more evidence before we decide."
+  },
+  {
+   "word": "survives",
+   "pos": "v.",
+   "meaningZh": "经受住；幸存（survive 的第三人称单数）",
+   "exampleEn": "Only the strongest idea survives the test."
+  },
+  {
+   "word": "headline",
+   "pos": "n.",
+   "meaningZh": "标题",
+   "exampleEn": "The news headline caught my eye."
+  },
+  {
+   "word": "silence",
+   "pos": "n.",
+   "meaningZh": "沉默",
+   "exampleEn": "After the question, there was a long silence."
+  },
+  {
+   "word": "corrected",
+   "pos": "v.",
+   "meaningZh": "被纠正（correct 的过去分词）",
+   "exampleEn": "The mistake was corrected the next day."
+  },
+  {
+   "word": "argue",
+   "pos": "v.",
+   "meaningZh": "争论",
+   "exampleEn": "Friends often argue about small things."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2022年6月 Section C Passage 2 改编"
+ }
+}

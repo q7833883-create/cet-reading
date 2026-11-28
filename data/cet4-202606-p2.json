@@ -1,0 +1,1560 @@
+{
+ "id": "cet4-202606-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2026-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Are We Born Selfish or Kind?",
+ "topic": "社会",
+ "bodyEn": [
+  "Are people born selfish or kind? The question sounds simple, but scientists have argued about it for centuries. A selfish person grabs the largest share and lets others do the work. A generous person shares food, helps strangers, and trusts others to do the same. In daily life we meet both kinds of people. New research suggests that both tendencies are part of human nature, and that each of us carries a mix of the two.",
+  "In the short term, selfishness often wins. Imagine a group of fishermen sharing one lake. A fisherman who takes as much as he can will earn more today than his careful neighbors. But if everyone behaves that way, the lake will soon be empty, and all of them will suffer. Cooperation, by contrast, pays slowly: fishermen who agree to limit their catch keep the lake full year after year. Scientists who study evolution say this pattern explains much of human history: selfish acts bring quick rewards, while cooperation brings lasting ones.",
+  "Twin studies add another piece to the puzzle. Researchers have compared identical twins, who share all their genes, with other twins, who share only half. When the twins played games that tested sharing, identical twins behaved more alike than other twins did. The finding suggests that generous and selfish behavior both have roots in our genes. More recent work has even found small differences in DNA that are linked to how willing a person is to help others, although scientists stress that no single gene decides the matter.",
+  "What does this mean for ordinary life? It means that kindness is not simply a choice, and selfishness is not simply a failure. Each person is born with a different balance, and experience can shift that balance in either direction. A child raised in a trusting neighborhood may grow more generous; one raised among cheats may learn to guard what is his. The lesson, researchers say, is hopeful: because cooperation helped our ancestors survive, the wish to work together is written into human nature, and it can be strengthened by the world around us."
+ ],
+ "translationZh": [
+  "人是天生自私还是天生善良？这个问题听起来简单，但科学家们已经为此争论了几个世纪。自私的人抢走最大的一份，让别人去干活。慷慨的人分享食物、帮助陌生人，并相信别人也会这样做。在日常生活中，我们会遇到这两种人。新研究表明，这两种倾向都是人性的一部分，每个人身上都混合着两者。",
+  "从短期来看，自私常常占上风。想象一群渔民共用一个湖。拼命多捞的渔民今天会比谨慎的邻居赚得更多。但如果人人都这样，湖很快就会被捞空，所有人都会遭殃。相比之下，合作的回报来得慢：同意限制捕捞量的渔民能让湖年年鱼满。研究进化的科学家说，这种模式解释了人类历史的大部分：自私行为带来快速的回报，而合作带来持久的回报。",
+  "双生子研究为这个谜题又添了一块拼图。研究者比较了共享全部基因的同卵双胞胎和只共享一半基因的其他双胞胎。当双胞胎玩测试分享行为的游戏时，同卵双胞胎的表现比其他双胞胎更相似。这一发现表明，慷慨和自私的行为都根植于我们的基因。更新的研究甚至发现了 DNA 上的微小差异与一个人是否愿意帮助他人有关，尽管科学家强调，没有任何单一基因能决定这件事。",
+  "这对日常生活意味着什么？这意味着善良不只是一个选择，自私也不只是一种失败。每个人天生都有不同的平衡点，而经历可以把这个平衡点推向任何一方。在相互信任的社区长大的孩子可能变得更慷慨；在骗子中间长大的孩子可能学会守住自己的东西。研究者说，这个结论令人充满希望：因为合作帮助我们的祖先生存下来，所以合作的愿望已经写进了人性，并且可以被周围的世界强化。"
+ ],
+ "glossary": {
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "born": {
+   "word": "born",
+   "pos": "adj.",
+   "ipa": "/bɔrn/",
+   "meaningZh": "天生的；出生的",
+   "definitionEn": "brought into life; having a quality from birth."
+  },
+  "selfish": {
+   "word": "selfish",
+   "pos": "adj.",
+   "ipa": "/ˈsɛlfɪʃ/",
+   "meaningZh": "自私的",
+   "definitionEn": "caring only about oneself."
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "kind": {
+   "word": "kind",
+   "pos": "n.",
+   "ipa": "/kaɪnd/",
+   "meaningZh": "种类",
+   "definitionEn": "It is a type of person or thing."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "question": {
+   "word": "question",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃən/",
+   "meaningZh": "问题",
+   "definitionEn": "It is a sentence or request used to ask for information."
+  },
+  "sounds": {
+   "word": "sounds",
+   "pos": "v.",
+   "ipa": "/saʊndz/",
+   "meaningZh": "听起来",
+   "definitionEn": "seems a certain way from what is said."
+  },
+  "simple": {
+   "word": "simple",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmpəl/",
+   "meaningZh": "简单的",
+   "definitionEn": "It describes something easy to make, understand, or use."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "argued": {
+   "word": "argued",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡjud/",
+   "meaningZh": "争论过；认为",
+   "definitionEn": "past tense of argue."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "centuries": {
+   "word": "centuries",
+   "pos": "n.",
+   "ipa": "/ˈsɛntʃəriz/",
+   "meaningZh": "世纪",
+   "definitionEn": "periods of one hundred years."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "person": {
+   "word": "person",
+   "pos": "n.",
+   "ipa": "/ˈpɝsən/",
+   "meaningZh": "人；个人",
+   "definitionEn": "an individual human being."
+  },
+  "grabs": {
+   "word": "grabs",
+   "pos": "v.",
+   "ipa": "/ɡræbz/",
+   "meaningZh": "抓取；抢夺",
+   "definitionEn": "takes quickly and roughly."
+  },
+  "largest": {
+   "word": "largest",
+   "pos": "adj.",
+   "ipa": "/ˈlɑrdʒəst/",
+   "meaningZh": "最大的",
+   "definitionEn": "bigger than all others."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "lets": {
+   "word": "lets",
+   "pos": "v.",
+   "ipa": "/lɛts/",
+   "meaningZh": "让；允许",
+   "definitionEn": "allows someone to do something."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "generous": {
+   "word": "generous",
+   "pos": "adj.",
+   "ipa": "/ˈdʒɛnərəs/",
+   "meaningZh": "慷慨的",
+   "definitionEn": "willing to give more than expected."
+  },
+  "shares": {
+   "word": "shares",
+   "pos": "v.",
+   "ipa": "/ʃɛrz/",
+   "meaningZh": "分享",
+   "definitionEn": "gives part of something to others."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "helps": {
+   "word": "helps",
+   "pos": "v.",
+   "ipa": "/hɛlps/",
+   "meaningZh": "帮助",
+   "definitionEn": "third person singular of help."
+  },
+  "strangers": {
+   "word": "strangers",
+   "pos": "n.",
+   "ipa": "/ˈstɹeɪndʒɚz/",
+   "meaningZh": "陌生人",
+   "definitionEn": "people one does not know."
+  },
+  "trusts": {
+   "word": "trusts",
+   "pos": "v.",
+   "ipa": "/trʌsts/",
+   "meaningZh": "信任",
+   "definitionEn": "believes someone is honest."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "daily": {
+   "word": "daily",
+   "pos": "adj.",
+   "ipa": "/ˈdeɪli/",
+   "meaningZh": "日常的",
+   "definitionEn": "happening or experienced every day."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "we": {
+   "word": "we",
+   "pos": "pron.",
+   "ipa": "/wi/",
+   "meaningZh": "我们",
+   "definitionEn": "the people speaking."
+  },
+  "meet": {
+   "word": "meet",
+   "pos": "v.",
+   "ipa": "/mit/",
+   "meaningZh": "见面",
+   "definitionEn": "come together in person."
+  },
+  "both": {
+   "word": "both",
+   "pos": "det.",
+   "ipa": "/boʊθ/",
+   "meaningZh": "两者都",
+   "definitionEn": "It includes each of two things."
+  },
+  "kinds": {
+   "word": "kinds",
+   "pos": "n.",
+   "ipa": "/kaɪndz/",
+   "meaningZh": "种类",
+   "definitionEn": "groups of things sharing characteristics."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "research": {
+   "word": "research",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃ/",
+   "meaningZh": "研究",
+   "definitionEn": "careful study of a subject."
+  },
+  "suggests": {
+   "word": "suggests",
+   "pos": "v.",
+   "ipa": "/səˈdʒɛsts/",
+   "meaningZh": "表明；建议",
+   "definitionEn": "third person singular of suggest."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "tendencies": {
+   "word": "tendencies",
+   "pos": "n.",
+   "ipa": "/ˈtɛndənsiz/",
+   "meaningZh": "倾向",
+   "definitionEn": "plural of tendency."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  },
+  "nature": {
+   "word": "nature",
+   "pos": "n.",
+   "ipa": "/ˈneɪtʃər/",
+   "meaningZh": "自然；本性",
+   "definitionEn": "the physical world; the basic quality of something."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "us": {
+   "word": "us",
+   "pos": "pron.",
+   "ipa": "/ʌs/",
+   "meaningZh": "我们（宾格）",
+   "definitionEn": "the object form of we."
+  },
+  "carries": {
+   "word": "carries",
+   "pos": "v.",
+   "ipa": "/ˈkæriz/",
+   "meaningZh": "携带；承载",
+   "definitionEn": "third person singular of carry."
+  },
+  "mix": {
+   "word": "mix",
+   "pos": "n.",
+   "ipa": "/mɪks/",
+   "meaningZh": "混合",
+   "definitionEn": "a combination of different things."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "short": {
+   "word": "short",
+   "pos": "adj.",
+   "ipa": "/ʃɔrt/",
+   "meaningZh": "简短的",
+   "definitionEn": "It describes something lasting little time."
+  },
+  "term": {
+   "word": "term",
+   "pos": "n.",
+   "ipa": "/tɜrm/",
+   "meaningZh": "时期；术语",
+   "definitionEn": "a period of time; a word with a special meaning."
+  },
+  "selfishness": {
+   "word": "selfishness",
+   "pos": "n.",
+   "ipa": "/ˈsɛlfɪʃnəs/",
+   "meaningZh": "自私",
+   "definitionEn": "the quality of caring only about oneself."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "wins": {
+   "word": "wins",
+   "pos": "v.",
+   "ipa": "/wɪnz/",
+   "meaningZh": "获胜",
+   "definitionEn": "third person singular of win."
+  },
+  "imagine": {
+   "word": "imagine",
+   "pos": "v.",
+   "ipa": "/ɪˈmædʒɪn/",
+   "meaningZh": "想象",
+   "definitionEn": "to form a picture in the mind."
+  },
+  "group": {
+   "word": "group",
+   "pos": "n.",
+   "ipa": "/ɡrup/",
+   "meaningZh": "小组",
+   "definitionEn": "It is a set of people doing something together."
+  },
+  "fishermen": {
+   "word": "fishermen",
+   "pos": "n.",
+   "ipa": "/ˈfɪʃərmən/",
+   "meaningZh": "渔民",
+   "definitionEn": "plural of fisherman."
+  },
+  "sharing": {
+   "word": "sharing",
+   "pos": "n.",
+   "ipa": "/ˈʃɛrɪŋ/",
+   "meaningZh": "分享",
+   "definitionEn": "giving part of something to others."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "lake": {
+   "word": "lake",
+   "pos": "n.",
+   "ipa": "/leɪk/",
+   "meaningZh": "湖",
+   "definitionEn": "a large area of water with land around it."
+  },
+  "fisherman": {
+   "word": "fisherman",
+   "pos": "n.",
+   "ipa": "/ˈfɪʃərmən/",
+   "meaningZh": "渔民",
+   "definitionEn": "a person who catches fish."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "takes": {
+   "word": "takes",
+   "pos": "v.",
+   "ipa": "/teɪks/",
+   "meaningZh": "拿；花费",
+   "definitionEn": "third person singular of take."
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "he": {
+   "word": "he",
+   "pos": "pron.",
+   "ipa": "/hi/",
+   "meaningZh": "他",
+   "definitionEn": "It refers to a male person already mentioned."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "earn": {
+   "word": "earn",
+   "pos": "v.",
+   "ipa": "/ɜrn/",
+   "meaningZh": "挣得；获得",
+   "definitionEn": "to get money by working."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "today": {
+   "word": "today",
+   "pos": "adv.",
+   "ipa": "/təˈdeɪ/",
+   "meaningZh": "今天；如今",
+   "definitionEn": "on this day; at the present time."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "his": {
+   "word": "his",
+   "pos": "det.",
+   "ipa": "/hɪz/",
+   "meaningZh": "他的",
+   "definitionEn": "It shows that something belongs or relates to him."
+  },
+  "careful": {
+   "word": "careful",
+   "pos": "adj.",
+   "ipa": "/ˈkɛrfəl/",
+   "meaningZh": "仔细的",
+   "definitionEn": "It describes something done with close attention."
+  },
+  "neighbors": {
+   "word": "neighbors",
+   "pos": "n.",
+   "ipa": "/ˈneɪbɚz/",
+   "meaningZh": "邻居",
+   "definitionEn": "people who live nearby."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "everyone": {
+   "word": "everyone",
+   "pos": "pron.",
+   "ipa": "/ˈɛvɹiˌwʌn/",
+   "meaningZh": "每个人",
+   "definitionEn": "all people in the group being discussed."
+  },
+  "behaves": {
+   "word": "behaves",
+   "pos": "v.",
+   "ipa": "/bɪˈheɪvz/",
+   "meaningZh": "表现",
+   "definitionEn": "third person singular of behave."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "soon": {
+   "word": "soon",
+   "pos": "adv.",
+   "ipa": "/sun/",
+   "meaningZh": "一……就（as soon as）",
+   "definitionEn": "In this phrase, it means immediately after something happens."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "empty": {
+   "word": "empty",
+   "pos": "adj.",
+   "ipa": "/ˈɛmpti/",
+   "meaningZh": "空荡荡的",
+   "definitionEn": "containing nothing or nobody."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "suffer": {
+   "word": "suffer",
+   "pos": "v.",
+   "ipa": "/ˈsʌfər/",
+   "meaningZh": "受苦；遭受",
+   "definitionEn": "to feel pain or harm."
+  },
+  "cooperation": {
+   "word": "cooperation",
+   "pos": "n.",
+   "ipa": "/koʊˌɑpəˈreɪʃən/",
+   "meaningZh": "合作",
+   "definitionEn": "working together toward a shared goal."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "contrast": {
+   "word": "contrast",
+   "pos": "n.",
+   "ipa": "/ˈkɑntræst/",
+   "meaningZh": "对比；对照",
+   "definitionEn": "a clear difference between two things."
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "slowly": {
+   "word": "slowly",
+   "pos": "adv.",
+   "ipa": "/ˈsloʊli/",
+   "meaningZh": "慢慢地",
+   "definitionEn": "at a low speed."
+  },
+  "agree": {
+   "word": "agree",
+   "pos": "v.",
+   "ipa": "/əˈɡri/",
+   "meaningZh": "同意；达成一致",
+   "definitionEn": "to have the same opinion as someone else."
+  },
+  "limit": {
+   "word": "limit",
+   "pos": "n.",
+   "ipa": "/ˈlɪmɪt/",
+   "meaningZh": "限度；限制",
+   "definitionEn": "the greatest amount allowed."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "catch": {
+   "word": "catch",
+   "pos": "n.",
+   "ipa": "/kætʃ/",
+   "meaningZh": "捕获量",
+   "definitionEn": "the amount of fish caught."
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "full": {
+   "word": "full",
+   "pos": "adj.",
+   "ipa": "/fʊl/",
+   "meaningZh": "满的；充满的",
+   "definitionEn": "holding as much as possible."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "evolution": {
+   "word": "evolution",
+   "pos": "n.",
+   "ipa": "/ˌɛvəˈluʃən/",
+   "meaningZh": "进化；演变",
+   "definitionEn": "slow change over a long time."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "pattern": {
+   "word": "pattern",
+   "pos": "n.",
+   "ipa": "/ˈpætərn/",
+   "meaningZh": "模式；规律",
+   "definitionEn": "a regular way something happens."
+  },
+  "explains": {
+   "word": "explains",
+   "pos": "v.",
+   "ipa": "/ɪkˈspleɪnz/",
+   "meaningZh": "解释",
+   "definitionEn": "third person singular of explain."
+  },
+  "history": {
+   "word": "history",
+   "pos": "n.",
+   "ipa": "/ˈhɪstəri/",
+   "meaningZh": "历史",
+   "definitionEn": "It is the record of past events."
+  },
+  "acts": {
+   "word": "acts",
+   "pos": "v.",
+   "ipa": "/ækts/",
+   "meaningZh": "起作用",
+   "definitionEn": "third person singular of act."
+  },
+  "bring": {
+   "word": "bring",
+   "pos": "v.",
+   "ipa": "/brɪŋ/",
+   "meaningZh": "带来",
+   "definitionEn": "to carry something to a place."
+  },
+  "quick": {
+   "word": "quick",
+   "pos": "adj.",
+   "ipa": "/kwɪk/",
+   "meaningZh": "快速的",
+   "definitionEn": "happening in a short time."
+  },
+  "rewards": {
+   "word": "rewards",
+   "pos": "n.",
+   "ipa": "/rɪˈwɔrdz/",
+   "meaningZh": "回报",
+   "definitionEn": "plural of reward."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "brings": {
+   "word": "brings",
+   "pos": "v.",
+   "ipa": "/bɹɪŋz/",
+   "meaningZh": "带来",
+   "definitionEn": "carries or takes something to a place."
+  },
+  "lasting": {
+   "word": "lasting",
+   "pos": "adj.",
+   "ipa": "/ˈlæstɪŋ/",
+   "meaningZh": "持久的",
+   "definitionEn": "continuing for a long time."
+  },
+  "ones": {
+   "word": "ones",
+   "pos": "n.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "那些",
+   "definitionEn": "people or things already mentioned."
+  },
+  "twin": {
+   "word": "twin",
+   "pos": "n.",
+   "ipa": "/twɪn/",
+   "meaningZh": "双胞胎之一",
+   "definitionEn": "one of two children born together."
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "add": {
+   "word": "add",
+   "pos": "v.",
+   "ipa": "/æd/",
+   "meaningZh": "添加；补充",
+   "definitionEn": "to put something extra with something else."
+  },
+  "another": {
+   "word": "another",
+   "pos": "det.",
+   "ipa": "/əˈnʌðər/",
+   "meaningZh": "另一个",
+   "definitionEn": "It identifies a different member of the same kind."
+  },
+  "piece": {
+   "word": "piece",
+   "pos": "n.",
+   "ipa": "/pis/",
+   "meaningZh": "一块；一部分",
+   "definitionEn": "a part of something."
+  },
+  "puzzle": {
+   "word": "puzzle",
+   "pos": "n.",
+   "ipa": "/ˈpʌzəl/",
+   "meaningZh": "难题；谜",
+   "definitionEn": "a difficult problem."
+  },
+  "researchers": {
+   "word": "researchers",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃərz/",
+   "meaningZh": "研究者",
+   "definitionEn": "plural of researcher."
+  },
+  "compared": {
+   "word": "compared",
+   "pos": "v.",
+   "ipa": "/kəmˈpɛrd/",
+   "meaningZh": "比较",
+   "definitionEn": "It means looked at things to see how they differ or match."
+  },
+  "identical": {
+   "word": "identical",
+   "pos": "adj.",
+   "ipa": "/aɪˈdɛntɪkəl/",
+   "meaningZh": "完全相同的",
+   "definitionEn": "exactly the same."
+  },
+  "twins": {
+   "word": "twins",
+   "pos": "n.",
+   "ipa": "/twɪnz/",
+   "meaningZh": "双胞胎",
+   "definitionEn": "plural of twin."
+  },
+  "genes": {
+   "word": "genes",
+   "pos": "n.",
+   "ipa": "/dʒinz/",
+   "meaningZh": "基因",
+   "definitionEn": "plural of gene."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "half": {
+   "word": "half",
+   "pos": "n.",
+   "ipa": "/hæf/",
+   "meaningZh": "一半",
+   "definitionEn": "one of two equal parts."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "played": {
+   "word": "played",
+   "pos": "v.",
+   "ipa": "/pleɪd/",
+   "meaningZh": "玩过；进行",
+   "definitionEn": "past tense of play."
+  },
+  "games": {
+   "word": "games",
+   "pos": "n.",
+   "ipa": "/ɡeɪmz/",
+   "meaningZh": "游戏",
+   "definitionEn": "activities played for fun."
+  },
+  "tested": {
+   "word": "tested",
+   "pos": "v.",
+   "ipa": "/ˈtɛstɪd/",
+   "meaningZh": "试用",
+   "definitionEn": "It means tried something to see how it worked."
+  },
+  "behaved": {
+   "word": "behaved",
+   "pos": "v.",
+   "ipa": "/bɪˈheɪvd/",
+   "meaningZh": "表现",
+   "definitionEn": "past tense of behave."
+  },
+  "alike": {
+   "word": "alike",
+   "pos": "adj.",
+   "ipa": "/əˈlaɪk/",
+   "meaningZh": "相似的",
+   "definitionEn": "very similar to each other."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "finding": {
+   "word": "finding",
+   "pos": "n.",
+   "ipa": "/ˈfaɪndɪŋ/",
+   "meaningZh": "发现",
+   "definitionEn": "something discovered by study."
+  },
+  "behavior": {
+   "word": "behavior",
+   "pos": "n.",
+   "ipa": "/bɪˈheɪvjər/",
+   "meaningZh": "行为",
+   "definitionEn": "the way someone acts."
+  },
+  "roots": {
+   "word": "roots",
+   "pos": "n.",
+   "ipa": "/ruts/",
+   "meaningZh": "根源",
+   "definitionEn": "origins of something."
+  },
+  "our": {
+   "word": "our",
+   "pos": "det.",
+   "ipa": "/ˈaʊər/",
+   "meaningZh": "我们的",
+   "definitionEn": "belonging to us."
+  },
+  "recent": {
+   "word": "recent",
+   "pos": "adj.",
+   "ipa": "/ˈrisənt/",
+   "meaningZh": "最近的",
+   "definitionEn": "happening not long ago."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "differences": {
+   "word": "differences",
+   "pos": "n.",
+   "ipa": "/ˈdɪfɚənsɪz/",
+   "meaningZh": "差异",
+   "definitionEn": "ways in which things are unlike."
+  },
+  "dna": {
+   "word": "dna",
+   "pos": "n.",
+   "ipa": "/ˌdi ɛn ˈeɪ/",
+   "meaningZh": "脱氧核糖核酸",
+   "definitionEn": "the material carrying genetic information."
+  },
+  "linked": {
+   "word": "linked",
+   "pos": "v.",
+   "ipa": "/lɪŋkt/",
+   "meaningZh": "与……相关",
+   "definitionEn": "It means connected two things."
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "willing": {
+   "word": "willing",
+   "pos": "adj.",
+   "ipa": "/ˈwɪlɪŋ/",
+   "meaningZh": "愿意的",
+   "definitionEn": "ready to do something."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "although": {
+   "word": "although",
+   "pos": "conj.",
+   "ipa": "/ɔlˈðoʊ/",
+   "meaningZh": "虽然",
+   "definitionEn": "introduces a fact that contrasts with another."
+  },
+  "stress": {
+   "word": "stress",
+   "pos": "v.",
+   "ipa": "/strɛs/",
+   "meaningZh": "强调",
+   "definitionEn": "to say something is important."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "gene": {
+   "word": "gene",
+   "pos": "n.",
+   "ipa": "/dʒin/",
+   "meaningZh": "基因",
+   "definitionEn": "a unit of DNA passed from parent to child."
+  },
+  "decides": {
+   "word": "decides",
+   "pos": "v.",
+   "ipa": "/dɪˈsaɪdz/",
+   "meaningZh": "决定",
+   "definitionEn": "third person singular of decide."
+  },
+  "matter": {
+   "word": "matter",
+   "pos": "n.",
+   "ipa": "/ˈmætər/",
+   "meaningZh": "事情；问题",
+   "definitionEn": "a subject or situation."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "mean": {
+   "word": "mean",
+   "pos": "v.",
+   "ipa": "/min/",
+   "meaningZh": "意味着",
+   "definitionEn": "to have a particular meaning."
+  },
+  "ordinary": {
+   "word": "ordinary",
+   "pos": "adj.",
+   "ipa": "/ˈɔrdəˌnɛri/",
+   "meaningZh": "普通的",
+   "definitionEn": "It describes something common rather than special."
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "kindness": {
+   "word": "kindness",
+   "pos": "n.",
+   "ipa": "/ˈkaɪndnəs/",
+   "meaningZh": "善良；仁慈",
+   "definitionEn": "the quality of being kind."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "simply": {
+   "word": "simply",
+   "pos": "adv.",
+   "ipa": "/ˈsɪmpli/",
+   "meaningZh": "只是",
+   "definitionEn": "used to emphasize a straightforward explanation."
+  },
+  "choice": {
+   "word": "choice",
+   "pos": "n.",
+   "ipa": "/tʃɔɪs/",
+   "meaningZh": "选择",
+   "definitionEn": "the act of choosing between things."
+  },
+  "failure": {
+   "word": "failure",
+   "pos": "n.",
+   "ipa": "/ˈfeɪljɚ/",
+   "meaningZh": "失败",
+   "definitionEn": "lack of success."
+  },
+  "different": {
+   "word": "different",
+   "pos": "adj.",
+   "ipa": "/ˈdɪfərənt/",
+   "meaningZh": "不同的",
+   "definitionEn": "It describes something that is unlike another thing."
+  },
+  "balance": {
+   "word": "balance",
+   "pos": "n.",
+   "ipa": "/ˈbæləns/",
+   "meaningZh": "平衡",
+   "definitionEn": "a state in which things are equal or steady."
+  },
+  "experience": {
+   "word": "experience",
+   "pos": "n.",
+   "ipa": "/ɪkˈspɪriəns/",
+   "meaningZh": "体验；经历",
+   "definitionEn": "It is something a person takes part in or goes through."
+  },
+  "shift": {
+   "word": "shift",
+   "pos": "n.",
+   "ipa": "/ʃɪft/",
+   "meaningZh": "班次",
+   "definitionEn": "It is a scheduled period of work."
+  },
+  "either": {
+   "word": "either",
+   "pos": "adv.",
+   "ipa": "/ˈiðər/",
+   "meaningZh": "也（不）；二者之一",
+   "definitionEn": "one or the other; also, in a negative sentence."
+  },
+  "direction": {
+   "word": "direction",
+   "pos": "n.",
+   "ipa": "/dəˈrɛkʃən/",
+   "meaningZh": "方向",
+   "definitionEn": "the way something moves or points."
+  },
+  "child": {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "/tʃaɪld/",
+   "meaningZh": "孩子",
+   "definitionEn": "a young person."
+  },
+  "raised": {
+   "word": "raised",
+   "pos": "v.",
+   "ipa": "/reɪzd/",
+   "meaningZh": "抚养；养育",
+   "definitionEn": "brought up a child."
+  },
+  "trusting": {
+   "word": "trusting",
+   "pos": "adj.",
+   "ipa": "/ˈtrʌstɪŋ/",
+   "meaningZh": "信任的；信赖他人的",
+   "definitionEn": "believing others are honest."
+  },
+  "neighborhood": {
+   "word": "neighborhood",
+   "pos": "n.",
+   "ipa": "/ˈneɪbərˌhʊd/",
+   "meaningZh": "社区",
+   "definitionEn": "a local area where people live."
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "grow": {
+   "word": "grow",
+   "pos": "v.",
+   "ipa": "/ɡroʊ/",
+   "meaningZh": "成长；变得",
+   "definitionEn": "to become larger or to develop."
+  },
+  "among": {
+   "word": "among",
+   "pos": "prep.",
+   "ipa": "/əˈmʌŋ/",
+   "meaningZh": "在……之中",
+   "definitionEn": "indicates membership in a group."
+  },
+  "cheats": {
+   "word": "cheats",
+   "pos": "n.",
+   "ipa": "/tʃits/",
+   "meaningZh": "骗子",
+   "definitionEn": "people who act dishonestly."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "guard": {
+   "word": "guard",
+   "pos": "v.",
+   "ipa": "/ɡɑrd/",
+   "meaningZh": "守护；保护",
+   "definitionEn": "to protect something."
+  },
+  "lesson": {
+   "word": "lesson",
+   "pos": "n.",
+   "ipa": "/ˈlɛsən/",
+   "meaningZh": "一堂课",
+   "definitionEn": "It is a period of teaching or an activity for learning."
+  },
+  "hopeful": {
+   "word": "hopeful",
+   "pos": "adj.",
+   "ipa": "/ˈhoʊpfəl/",
+   "meaningZh": "充满希望的",
+   "definitionEn": "feeling that good things will happen."
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "helped": {
+   "word": "helped",
+   "pos": "v.",
+   "ipa": "/hɛlpt/",
+   "meaningZh": "帮助",
+   "definitionEn": "made something easier to do."
+  },
+  "ancestors": {
+   "word": "ancestors",
+   "pos": "n.",
+   "ipa": "/ˈænsɛstərz/",
+   "meaningZh": "祖先",
+   "definitionEn": "people in your family who lived long ago."
+  },
+  "survive": {
+   "word": "survive",
+   "pos": "v.",
+   "ipa": "/sərˈvaɪv/",
+   "meaningZh": "存活；生存",
+   "definitionEn": "to continue to live."
+  },
+  "wish": {
+   "word": "wish",
+   "pos": "v.",
+   "ipa": "/wɪʃ/",
+   "meaningZh": "祝愿",
+   "definitionEn": "to express a hope for someone's good fortune."
+  },
+  "together": {
+   "word": "together",
+   "pos": "adv.",
+   "ipa": "/təˈɡɛðər/",
+   "meaningZh": "同时，在一起",
+   "definitionEn": "in combination with one another."
+  },
+  "written": {
+   "word": "written",
+   "pos": "adj.",
+   "ipa": "/ˈrɪtən/",
+   "meaningZh": "书面的",
+   "definitionEn": "It describes something expressed in writing."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "strengthened": {
+   "word": "strengthened",
+   "pos": "v.",
+   "ipa": "/ˈstrɛŋθənd/",
+   "meaningZh": "加强了",
+   "definitionEn": "made stronger."
+  },
+  "world": {
+   "word": "world",
+   "pos": "n.",
+   "ipa": "/wɝld/",
+   "meaningZh": "世界；全球",
+   "definitionEn": "the Earth and its people."
+  },
+  "around": {
+   "word": "around",
+   "pos": "adv.",
+   "ipa": "/əˈɹaʊnd/",
+   "meaningZh": "大约",
+   "definitionEn": "means approximately."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据第二段，渔民的例子说明了什么？",
+   "options": [
+    "自私行为带来快速回报，而合作带来持久回报",
+    "渔民比其他职业的人更自私",
+    "湖里的鱼迟早会被捞空，无法避免",
+    "限制捕捞量会让渔民立刻赚到更多钱"
+   ],
+   "answer": 0,
+   "explanation": "第二段用渔民共用湖泊的例子说明：多捞者今天赚得更多，但人人都这样湖就会空；限制捕捞则能让湖年年鱼满，即自私带来快速回报、合作带来持久回报，因此选 A。"
+  },
+  {
+   "prompt": "根据第三段，双生子研究发现了什么？",
+   "options": [
+    "同卵双胞胎在分享游戏中的表现比其他双胞胎更相似",
+    "双胞胎都比独生子女更慷慨",
+    "基因对人的行为没有任何影响",
+    "某一个基因决定了一个人是否善良"
+   ],
+   "answer": 0,
+   "explanation": "第三段指出，玩分享游戏时，同卵双胞胎的表现比其他双胞胎更相似，这表明慷慨与自私行为都有基因根源；文中还强调没有任何单一基因能决定此事，因此选 A。"
+  },
+  {
+   "prompt": "从文章末段可以推断出什么？",
+   "options": [
+    "人的善良或自私完全由基因决定，环境毫无作用",
+    "合作的愿望根植于人性，并可被周围环境强化",
+    "在骗子中间长大的孩子注定会成为骗子",
+    "自私是一种失败，应该被彻底消除"
+   ],
+   "answer": 1,
+   "explanation": "末段说，合作帮助祖先生存下来，所以合作的愿望写进了人性，并且可以被周围的世界强化；同时经历可以把平衡推向任何一方，因此选 B。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "selfish",
+   "pos": "adj.",
+   "meaningZh": "自私的",
+   "exampleEn": "It is selfish to take all the food and leave none."
+  },
+  {
+   "word": "generous",
+   "pos": "adj.",
+   "meaningZh": "慷慨的",
+   "exampleEn": "She is generous with her time and always helps others."
+  },
+  {
+   "word": "tendency",
+   "pos": "n.",
+   "meaningZh": "倾向；趋势",
+   "exampleEn": "He has a tendency to arrive late on Mondays."
+  },
+  {
+   "word": "cooperation",
+   "pos": "n.",
+   "meaningZh": "合作",
+   "exampleEn": "The project succeeded thanks to close cooperation."
+  },
+  {
+   "word": "evolution",
+   "pos": "n.",
+   "meaningZh": "进化；演变",
+   "exampleEn": "The evolution of birds from dinosaurs took millions of years."
+  },
+  {
+   "word": "reward",
+   "pos": "n.",
+   "meaningZh": "回报；奖励",
+   "exampleEn": "Hard work often brings its own reward."
+  },
+  {
+   "word": "identical",
+   "pos": "adj.",
+   "meaningZh": "完全相同的",
+   "exampleEn": "The two sisters wore identical dresses."
+  },
+  {
+   "word": "gene",
+   "pos": "n.",
+   "meaningZh": "基因",
+   "exampleEn": "Eye color is passed on through genes."
+  },
+  {
+   "word": "ancestor",
+   "pos": "n.",
+   "meaningZh": "祖先",
+   "exampleEn": "Our ancestors lived by hunting and farming."
+  },
+  {
+   "word": "strengthen",
+   "pos": "v.",
+   "meaningZh": "加强；强化",
+   "exampleEn": "Daily practice will strengthen your memory."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2026年6月 Section C Passage 2 改编"
+ }
+}

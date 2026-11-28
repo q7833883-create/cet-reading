@@ -1,0 +1,1059 @@
+{
+  "id": "cet6-d4",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 4,
+  "type": "原创故事",
+  "title": "The Empty Square",
+  "topic": "教育",
+  "bodyEn": [
+    "For her final assignment in a course on teaching, Nila prepared a lesson on scale using a map she had drawn herself. The map showed a neighborhood with a bakery, a school, and a square that looked empty. During a practice lesson, she asked a group of children to calculate the shortest route to school. Idris turned the sheet sideways and traced a longer route with his finger.",
+    "Nila started to correct his calculation, but Idris interrupted. The shortcut, he explained, crossed the square on a market day, when stalls blocked the entrance. Although the neighborhood was imaginary, he had recognized the layout of the streets near his home. Nila realized that the blank square on her map implied a freedom of movement that the people who lived there did not always have.",
+    "For the next lesson, she brought two copies of the map and asked the children to draw obstacles on one of them. They exchanged maps and compared routes, explaining why the same distance could require different amounts of time. When her tutor came to observe, Nila kept both maps on the wall. Her original map helped the children practice measurement. The altered map gave them a reason to question what they were measuring. By the end, Idris was the first to reach for a ruler."
+  ],
+  "translationZh": [
+    "妮拉在一门教学法课程的期末作业中，用自己画的地图准备了一堂讲解比例尺的课。地图画的是一个街区，里面有面包店、学校和一处看起来空荡荡的广场。试讲时，她让一群孩子算出到学校的最短路线。伊德里斯把纸横过来，用手指划了一条更长的路线。",
+    "妮拉正要纠正他的计算，伊德里斯打断了她。他解释说，抄近路要穿过广场，可赶集那天，摊位会堵住入口。虽然这个街区是虚构的，他却认出了自己家附近街道的布局。妮拉意识到，地图上那块空白的广场仿佛意味着人可以自由通行，可住在那里的人并不总能如此。",
+    "下一堂课上，她带来两份地图，请孩子们在其中一张上画出障碍物。他们交换地图、比较路线，解释为什么同样的距离可能需要不同的时间。导师来听课时，妮拉把两张地图都留在墙上。原来的地图帮助孩子们练习测量。改过的地图让他们有理由追问自己究竟在测量什么。到快下课时，第一个伸手拿尺子的正是伊德里斯。"
+  ],
+  "glossary": {
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "为；给",
+      "definitionEn": "indicates a purpose or intended recipient."
+    },
+    "her": {
+      "word": "her",
+      "pos": "det.",
+      "ipa": "/hɝ/",
+      "meaningZh": "她的",
+      "definitionEn": "indicates possession by a female person."
+    },
+    "final": {
+      "word": "final",
+      "pos": "adj.",
+      "ipa": "/ˈfaɪnəl/",
+      "meaningZh": "期末的；最后的",
+      "definitionEn": "coming at the end of a sequence."
+    },
+    "assignment": {
+      "word": "assignment",
+      "pos": "n.",
+      "ipa": "/əˈsaɪnmənt/",
+      "meaningZh": "作业",
+      "definitionEn": "a task given to a student."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "indicates location within something."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；某个",
+      "definitionEn": "introduces one member of a group."
+    },
+    "course": {
+      "word": "course",
+      "pos": "n.",
+      "ipa": "/kɔɹs/",
+      "meaningZh": "课程",
+      "definitionEn": "a series of lessons on a subject."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "关于",
+      "definitionEn": "indicates the subject of a lesson or course."
+    },
+    "teaching": {
+      "word": "teaching",
+      "pos": "n.",
+      "ipa": "/ˈtitʃɪŋ/",
+      "meaningZh": "教学",
+      "definitionEn": "the activity of helping people learn."
+    },
+    "nila": {
+      "word": "Nila",
+      "pos": "n.",
+      "ipa": "/ˈnilə/",
+      "meaningZh": "妮拉（人名）",
+      "definitionEn": "the name of the trainee teacher."
+    },
+    "prepared": {
+      "word": "prepared",
+      "pos": "v.",
+      "ipa": "/pɹɪˈpɛɹd/",
+      "meaningZh": "准备了",
+      "definitionEn": "made something ready."
+    },
+    "lesson": {
+      "word": "lesson",
+      "pos": "n.",
+      "ipa": "/ˈlɛsən/",
+      "meaningZh": "课",
+      "definitionEn": "a period devoted to learning or instruction."
+    },
+    "scale": {
+      "word": "scale",
+      "pos": "n.",
+      "ipa": "/skeɪl/",
+      "meaningZh": "比例尺",
+      "definitionEn": "the ratio between distance on a map and actual distance."
+    },
+    "using": {
+      "word": "using",
+      "pos": "v.",
+      "ipa": "/ˈjuzɪŋ/",
+      "meaningZh": "使用",
+      "definitionEn": "making use of something for a purpose."
+    },
+    "map": {
+      "word": "map",
+      "pos": "n.",
+      "ipa": "/mæp/",
+      "meaningZh": "地图",
+      "definitionEn": "a representation of an area."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃi/",
+      "meaningZh": "她",
+      "definitionEn": "refers to a female person."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "与过去分词构成过去完成时",
+      "definitionEn": "marks an event earlier than another past event."
+    },
+    "drawn": {
+      "word": "drawn",
+      "pos": "v.",
+      "ipa": "/dɹɔn/",
+      "meaningZh": "画出",
+      "definitionEn": "made a picture with lines or marks."
+    },
+    "herself": {
+      "word": "herself",
+      "pos": "pron.",
+      "ipa": "/hɝˈsɛlf/",
+      "meaningZh": "她自己；亲自",
+      "definitionEn": "emphasizes that she did something personally."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "该；这个",
+      "definitionEn": "identifies something specific."
+    },
+    "showed": {
+      "word": "showed",
+      "pos": "v.",
+      "ipa": "/ʃoʊd/",
+      "meaningZh": "画出；呈现",
+      "definitionEn": "represented something visually."
+    },
+    "neighborhood": {
+      "word": "neighborhood",
+      "pos": "n.",
+      "ipa": "/ˈneɪbɚˌhʊd/",
+      "meaningZh": "街区",
+      "definitionEn": "a local area where people live."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "与；带有",
+      "definitionEn": "indicates accompaniment or association."
+    },
+    "bakery": {
+      "word": "bakery",
+      "pos": "n.",
+      "ipa": "/ˈbeɪkɚi/",
+      "meaningZh": "面包店",
+      "definitionEn": "a place that makes or sells baked goods."
+    },
+    "school": {
+      "word": "school",
+      "pos": "n.",
+      "ipa": "/skul/",
+      "meaningZh": "学校",
+      "definitionEn": "a place where children are taught."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "joins related words or ideas."
+    },
+    "square": {
+      "word": "square",
+      "pos": "n.",
+      "ipa": "/skwɛɹ/",
+      "meaningZh": "广场",
+      "definitionEn": "an open public area in a town."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "looked": {
+      "word": "looked",
+      "pos": "v.",
+      "ipa": "/lʊkt/",
+      "meaningZh": "看起来",
+      "definitionEn": "seemed to be a certain way."
+    },
+    "empty": {
+      "word": "empty",
+      "pos": "adj.",
+      "ipa": "/ˈɛmpti/",
+      "meaningZh": "空荡荡的",
+      "definitionEn": "containing nothing or nobody."
+    },
+    "during": {
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊɹɪŋ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "indicates time within an event."
+    },
+    "practice": {
+      "word": "practice",
+      "pos": "n.",
+      "ipa": "/ˈpɹæktəs/",
+      "meaningZh": "练习；试讲",
+      "definitionEn": "an activity performed to develop a skill."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "请；要求",
+      "definitionEn": "requested that someone do something."
+    },
+    "group": {
+      "word": "group",
+      "pos": "n.",
+      "ipa": "/ɡɹup/",
+      "meaningZh": "一群",
+      "definitionEn": "a number of people considered together."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "links something to what it belongs to or concerns."
+    },
+    "children": {
+      "word": "children",
+      "pos": "n.",
+      "ipa": "/ˈtʃɪldɹən/",
+      "meaningZh": "孩子们",
+      "definitionEn": "young people who are not adults."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词不定式",
+      "definitionEn": "introduces the base form of a verb."
+    },
+    "calculate": {
+      "word": "calculate",
+      "pos": "v.",
+      "ipa": "/ˈkælkjəˌleɪt/",
+      "meaningZh": "计算",
+      "definitionEn": "find something by working with numbers."
+    },
+    "shortest": {
+      "word": "shortest",
+      "pos": "adj.",
+      "ipa": "/ˈʃɔɹtəst/",
+      "meaningZh": "最短的",
+      "definitionEn": "covering the least distance."
+    },
+    "route": {
+      "word": "route",
+      "pos": "n.",
+      "ipa": "/ɹut/",
+      "meaningZh": "路线",
+      "definitionEn": "a path from one place to another."
+    },
+    "idris": {
+      "word": "Idris",
+      "pos": "n.",
+      "ipa": "/ˈɪdɹɪs/",
+      "meaningZh": "伊德里斯（人名）",
+      "definitionEn": "the name of a child in the lesson."
+    },
+    "turned": {
+      "word": "turned",
+      "pos": "v.",
+      "ipa": "/tɝnd/",
+      "meaningZh": "转动了",
+      "definitionEn": "moved something into a different position."
+    },
+    "sheet": {
+      "word": "sheet",
+      "pos": "n.",
+      "ipa": "/ʃit/",
+      "meaningZh": "一张纸",
+      "definitionEn": "a single piece of paper."
+    },
+    "sideways": {
+      "word": "sideways",
+      "pos": "adv.",
+      "ipa": "/ˈsaɪdˌweɪz/",
+      "meaningZh": "横过来；侧向",
+      "definitionEn": "toward or facing one side."
+    },
+    "traced": {
+      "word": "traced",
+      "pos": "v.",
+      "ipa": "/tɹeɪst/",
+      "meaningZh": "沿着……划过",
+      "definitionEn": "followed the shape or path of something."
+    },
+    "longer": {
+      "word": "longer",
+      "pos": "adj.",
+      "ipa": "/ˈlɔŋɡɚ/",
+      "meaningZh": "更长的",
+      "definitionEn": "covering a greater distance."
+    },
+    "his": {
+      "word": "his",
+      "pos": "det.",
+      "ipa": "/hɪz/",
+      "meaningZh": "他的",
+      "definitionEn": "indicates possession by a male person."
+    },
+    "finger": {
+      "word": "finger",
+      "pos": "n.",
+      "ipa": "/ˈfɪŋɡɚ/",
+      "meaningZh": "手指",
+      "definitionEn": "one of the digits of the hand."
+    },
+    "started": {
+      "word": "started",
+      "pos": "v.",
+      "ipa": "/ˈstɑɹtɪd/",
+      "meaningZh": "开始",
+      "definitionEn": "began an action."
+    },
+    "correct": {
+      "word": "correct",
+      "pos": "v.",
+      "ipa": "/kəˈɹɛkt/",
+      "meaningZh": "纠正",
+      "definitionEn": "fix a mistake."
+    },
+    "calculation": {
+      "word": "calculation",
+      "pos": "n.",
+      "ipa": "/ˌkælkjəˈleɪʃən/",
+      "meaningZh": "计算",
+      "definitionEn": "the process or result of working with numbers."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "introduces a contrast."
+    },
+    "interrupted": {
+      "word": "interrupted",
+      "pos": "v.",
+      "ipa": "/ˌɪntəˈɹʌptɪd/",
+      "meaningZh": "打断",
+      "definitionEn": "stopped someone before they finished speaking."
+    },
+    "shortcut": {
+      "word": "shortcut",
+      "pos": "n.",
+      "ipa": "/ˈʃɔɹtˌkʌt/",
+      "meaningZh": "近路",
+      "definitionEn": "a route that reduces the distance traveled."
+    },
+    "he": {
+      "word": "he",
+      "pos": "pron.",
+      "ipa": "/hi/",
+      "meaningZh": "他",
+      "definitionEn": "refers to a male person."
+    },
+    "explained": {
+      "word": "explained",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪnd/",
+      "meaningZh": "解释了",
+      "definitionEn": "made something clear by giving details."
+    },
+    "crossed": {
+      "word": "crossed",
+      "pos": "v.",
+      "ipa": "/kɹɔst/",
+      "meaningZh": "穿过",
+      "definitionEn": "went from one side of something to the other."
+    },
+    "market": {
+      "word": "market",
+      "pos": "n.",
+      "ipa": "/ˈmɑɹkət/",
+      "meaningZh": "集市（market day 表示赶集日）",
+      "definitionEn": "an event where people buy and sell goods."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "日子",
+      "definitionEn": "a particular day on the calendar."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "introduces the time of an event."
+    },
+    "stalls": {
+      "word": "stalls",
+      "pos": "n.",
+      "ipa": "/stɔlz/",
+      "meaningZh": "摊位",
+      "definitionEn": "small stands from which goods are sold."
+    },
+    "blocked": {
+      "word": "blocked",
+      "pos": "v.",
+      "ipa": "/blɑkt/",
+      "meaningZh": "堵住了",
+      "definitionEn": "prevented passage through a place."
+    },
+    "entrance": {
+      "word": "entrance",
+      "pos": "n.",
+      "ipa": "/ˈɛntɹəns/",
+      "meaningZh": "入口",
+      "definitionEn": "a place through which people enter."
+    },
+    "although": {
+      "word": "although",
+      "pos": "conj.",
+      "ipa": "/ɔlˈðoʊ/",
+      "meaningZh": "虽然",
+      "definitionEn": "introduces a fact that contrasts with another."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "expresses a past state or identity."
+    },
+    "imaginary": {
+      "word": "imaginary",
+      "pos": "adj.",
+      "ipa": "/ɪˈmædʒəˌnɛɹi/",
+      "meaningZh": "虚构的",
+      "definitionEn": "existing only in the imagination."
+    },
+    "recognized": {
+      "word": "recognized",
+      "pos": "v.",
+      "ipa": "/ˈɹɛkəɡˌnaɪzd/",
+      "meaningZh": "认出了",
+      "definitionEn": "identified something from previous experience."
+    },
+    "layout": {
+      "word": "layout",
+      "pos": "n.",
+      "ipa": "/ˈleɪˌaʊt/",
+      "meaningZh": "布局",
+      "definitionEn": "the arrangement of parts in a space."
+    },
+    "streets": {
+      "word": "streets",
+      "pos": "n.",
+      "ipa": "/stɹits/",
+      "meaningZh": "街道",
+      "definitionEn": "public roads in a built-up area."
+    },
+    "near": {
+      "word": "near",
+      "pos": "prep.",
+      "ipa": "/nɪɹ/",
+      "meaningZh": "在……附近",
+      "definitionEn": "indicates a short distance from something."
+    },
+    "home": {
+      "word": "home",
+      "pos": "n.",
+      "ipa": "/hoʊm/",
+      "meaningZh": "家",
+      "definitionEn": "the place where someone lives."
+    },
+    "realized": {
+      "word": "realized",
+      "pos": "v.",
+      "ipa": "/ˈɹiəˌlaɪzd/",
+      "meaningZh": "意识到",
+      "definitionEn": "became aware of something."
+    },
+    "blank": {
+      "word": "blank",
+      "pos": "adj.",
+      "ipa": "/blæŋk/",
+      "meaningZh": "空白的",
+      "definitionEn": "having no marks or information on it."
+    },
+    "implied": {
+      "word": "implied",
+      "pos": "v.",
+      "ipa": "/ɪmˈplaɪd/",
+      "meaningZh": "暗示；意味着",
+      "definitionEn": "suggested something without stating it directly."
+    },
+    "freedom": {
+      "word": "freedom",
+      "pos": "n.",
+      "ipa": "/ˈfɹidəm/",
+      "meaningZh": "自由",
+      "definitionEn": "the ability to act without restriction."
+    },
+    "movement": {
+      "word": "movement",
+      "pos": "n.",
+      "ipa": "/ˈmuvmənt/",
+      "meaningZh": "移动；通行",
+      "definitionEn": "the act of going from one place to another."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "human beings considered as a group."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "……的人",
+      "definitionEn": "introduces a clause describing a person."
+    },
+    "lived": {
+      "word": "lived",
+      "pos": "v.",
+      "ipa": "/lɪvd/",
+      "meaningZh": "居住",
+      "definitionEn": "had a home in a place."
+    },
+    "there": {
+      "word": "there",
+      "pos": "adv.",
+      "ipa": "/ðɛɹ/",
+      "meaningZh": "在那里",
+      "definitionEn": "refers to a place already mentioned."
+    },
+    "did": {
+      "word": "did",
+      "pos": "aux.",
+      "ipa": "/dɪd/",
+      "meaningZh": "构成过去时否定",
+      "definitionEn": "supports negation in the simple past."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "makes a statement negative."
+    },
+    "always": {
+      "word": "always",
+      "pos": "adv.",
+      "ipa": "/ˈɔlweɪz/",
+      "meaningZh": "总是",
+      "definitionEn": "on every occasion."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "拥有；享有",
+      "definitionEn": "possess or experience something."
+    },
+    "next": {
+      "word": "next",
+      "pos": "adj.",
+      "ipa": "/nɛkst/",
+      "meaningZh": "下一次的",
+      "definitionEn": "coming immediately afterward."
+    },
+    "brought": {
+      "word": "brought",
+      "pos": "v.",
+      "ipa": "/bɹɔt/",
+      "meaningZh": "带来了",
+      "definitionEn": "carried something to a place."
+    },
+    "two": {
+      "word": "two",
+      "pos": "num.",
+      "ipa": "/tu/",
+      "meaningZh": "二；两个",
+      "definitionEn": "the number after one."
+    },
+    "copies": {
+      "word": "copies",
+      "pos": "n.",
+      "ipa": "/ˈkɑpiz/",
+      "meaningZh": "副本；份",
+      "definitionEn": "reproductions of an original."
+    },
+    "draw": {
+      "word": "draw",
+      "pos": "v.",
+      "ipa": "/dɹɔ/",
+      "meaningZh": "画",
+      "definitionEn": "make a picture with lines or marks."
+    },
+    "obstacles": {
+      "word": "obstacles",
+      "pos": "n.",
+      "ipa": "/ˈɑbstəkəlz/",
+      "meaningZh": "障碍物",
+      "definitionEn": "things that block movement or progress."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "其中一个",
+      "definitionEn": "stands for one member of a group."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们（宾格）",
+      "definitionEn": "refers to people or things as an object."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "refers to people or things already mentioned."
+    },
+    "exchanged": {
+      "word": "exchanged",
+      "pos": "v.",
+      "ipa": "/ɪksˈtʃeɪndʒd/",
+      "meaningZh": "交换了",
+      "definitionEn": "gave things to one another in return."
+    },
+    "maps": {
+      "word": "maps",
+      "pos": "n.",
+      "ipa": "/mæps/",
+      "meaningZh": "地图",
+      "definitionEn": "representations of areas."
+    },
+    "compared": {
+      "word": "compared",
+      "pos": "v.",
+      "ipa": "/kəmˈpɛɹd/",
+      "meaningZh": "比较了",
+      "definitionEn": "examined similarities and differences."
+    },
+    "routes": {
+      "word": "routes",
+      "pos": "n.",
+      "ipa": "/ɹuts/",
+      "meaningZh": "路线",
+      "definitionEn": "paths between places."
+    },
+    "explaining": {
+      "word": "explaining",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪnɪŋ/",
+      "meaningZh": "解释",
+      "definitionEn": "making something clear by giving details."
+    },
+    "why": {
+      "word": "why",
+      "pos": "adv.",
+      "ipa": "/waɪ/",
+      "meaningZh": "为什么",
+      "definitionEn": "introduces a question or statement about a reason."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的",
+      "definitionEn": "identical in the respect being discussed."
+    },
+    "distance": {
+      "word": "distance",
+      "pos": "n.",
+      "ipa": "/ˈdɪstəns/",
+      "meaningZh": "距离",
+      "definitionEn": "the amount of space between two points."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "require": {
+      "word": "require",
+      "pos": "v.",
+      "ipa": "/ɹɪˈkwaɪɚ/",
+      "meaningZh": "需要",
+      "definitionEn": "need something for a particular purpose."
+    },
+    "different": {
+      "word": "different",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfɹənt/",
+      "meaningZh": "不同的",
+      "definitionEn": "not the same."
+    },
+    "amounts": {
+      "word": "amounts",
+      "pos": "n.",
+      "ipa": "/əˈmaʊnts/",
+      "meaningZh": "量",
+      "definitionEn": "quantities of something."
+    },
+    "time": {
+      "word": "time",
+      "pos": "n.",
+      "ipa": "/taɪm/",
+      "meaningZh": "时间",
+      "definitionEn": "the duration of an activity."
+    },
+    "tutor": {
+      "word": "tutor",
+      "pos": "n.",
+      "ipa": "/ˈtutɚ/",
+      "meaningZh": "导师",
+      "definitionEn": "a teacher who guides a learner."
+    },
+    "came": {
+      "word": "came",
+      "pos": "v.",
+      "ipa": "/keɪm/",
+      "meaningZh": "来了",
+      "definitionEn": "moved toward or arrived at a place."
+    },
+    "observe": {
+      "word": "observe",
+      "pos": "v.",
+      "ipa": "/əbˈzɝv/",
+      "meaningZh": "观摩；听课",
+      "definitionEn": "watch something carefully to learn about it."
+    },
+    "kept": {
+      "word": "kept",
+      "pos": "v.",
+      "ipa": "/kɛpt/",
+      "meaningZh": "保留；让……留在",
+      "definitionEn": "allowed something to remain in place."
+    },
+    "both": {
+      "word": "both",
+      "pos": "det.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两个都",
+      "definitionEn": "includes each of two people or things."
+    },
+    "wall": {
+      "word": "wall",
+      "pos": "n.",
+      "ipa": "/wɔl/",
+      "meaningZh": "墙",
+      "definitionEn": "an upright structure forming a side of a room."
+    },
+    "original": {
+      "word": "original",
+      "pos": "adj.",
+      "ipa": "/əˈɹɪdʒənəl/",
+      "meaningZh": "最初的",
+      "definitionEn": "existing before any later changes."
+    },
+    "helped": {
+      "word": "helped",
+      "pos": "v.",
+      "ipa": "/hɛlpt/",
+      "meaningZh": "帮助了",
+      "definitionEn": "made it easier for someone to do something."
+    },
+    "measurement": {
+      "word": "measurement",
+      "pos": "n.",
+      "ipa": "/ˈmɛʒɚmənt/",
+      "meaningZh": "测量",
+      "definitionEn": "the process of finding the size or extent of something."
+    },
+    "altered": {
+      "word": "altered",
+      "pos": "adj.",
+      "ipa": "/ˈɔltɚd/",
+      "meaningZh": "修改过的",
+      "definitionEn": "changed from its earlier form."
+    },
+    "gave": {
+      "word": "gave",
+      "pos": "v.",
+      "ipa": "/ɡeɪv/",
+      "meaningZh": "给了",
+      "definitionEn": "provided something to someone."
+    },
+    "reason": {
+      "word": "reason",
+      "pos": "n.",
+      "ipa": "/ˈɹizən/",
+      "meaningZh": "理由",
+      "definitionEn": "a cause or explanation for an action."
+    },
+    "question": {
+      "word": "question",
+      "pos": "v.",
+      "ipa": "/ˈkwɛstʃən/",
+      "meaningZh": "质疑；追问",
+      "definitionEn": "examine something critically."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "……的事物；什么",
+      "definitionEn": "refers to an unspecified thing."
+    },
+    "were": {
+      "word": "were",
+      "pos": "aux.",
+      "ipa": "/wɝ/",
+      "meaningZh": "与现在分词构成过去进行时",
+      "definitionEn": "helps form the past progressive."
+    },
+    "measuring": {
+      "word": "measuring",
+      "pos": "v.",
+      "ipa": "/ˈmɛʒɚɪŋ/",
+      "meaningZh": "正在测量",
+      "definitionEn": "finding the size or extent of something."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "到……时",
+      "definitionEn": "indicates a time limit."
+    },
+    "end": {
+      "word": "end",
+      "pos": "n.",
+      "ipa": "/ɛnd/",
+      "meaningZh": "结束；末尾",
+      "definitionEn": "the final part of an event."
+    },
+    "first": {
+      "word": "first",
+      "pos": "adj.",
+      "ipa": "/fɝst/",
+      "meaningZh": "第一个的",
+      "definitionEn": "coming before all others in order."
+    },
+    "reach": {
+      "word": "reach",
+      "pos": "v.",
+      "ipa": "/ɹitʃ/",
+      "meaningZh": "伸手去拿（reach for）",
+      "definitionEn": "extend a hand toward something."
+    },
+    "ruler": {
+      "word": "ruler",
+      "pos": "n.",
+      "ipa": "/ˈɹulɚ/",
+      "meaningZh": "直尺",
+      "definitionEn": "a straight tool with marks for measuring length."
+    },
+    "on@2.17": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在某一天",
+      "definitionEn": "indicates a particular day."
+    },
+    "on@2.48": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates a surface."
+    },
+    "on@3.19": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates a surface."
+    },
+    "on@3.50": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates a surface."
+    },
+    "that@2.44": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引出从句",
+      "definitionEn": "introduces a clause."
+    },
+    "to@1.54": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "到；前往",
+      "definitionEn": "indicates a destination."
+    },
+    "with@1.66": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "用；借助",
+      "definitionEn": "indicates an instrument or means."
+    },
+    "practice@3.59": {
+      "word": "practice",
+      "pos": "v.",
+      "ipa": "/ˈpɹæktəs/",
+      "meaningZh": "练习",
+      "definitionEn": "perform a skill repeatedly to improve it."
+    },
+    "for@3.83": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "朝……伸手",
+      "definitionEn": "indicates the object someone reaches toward."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "伊德里斯为什么选了一条较长的路线？",
+      "options": [
+        "他误读了地图上的比例尺。",
+        "他以为老师要求经过面包店。",
+        "他想到赶集时摊位会堵住近路的入口。",
+        "他认为广场离学校比街道更远。"
+      ],
+      "answer": 2,
+      "explanation": "第二段说近路要穿过广场，而集市当天“stalls blocked the entrance”。伊德里斯考虑了地图上没有画出的障碍。"
+    },
+    {
+      "prompt": "妮拉第二堂课的设计主要体现了怎样的教学思路？",
+      "options": [
+        "让孩子先背下街区的路线，再练习比例尺换算。",
+        "让孩子运用测量技能，同时考察现实条件如何影响路线选择。",
+        "让孩子根据导师的示范，画出与原图相同的地图。",
+        "让孩子用估计用时完全代替距离测量。"
+      ],
+      "answer": 1,
+      "explanation": "末段说原图让孩子“practice measurement”，改过的地图则让他们“question what they were measuring”。两张地图一起帮助孩子练习测量，并思考实际通行条件。"
+    },
+    {
+      "prompt": "故事结尾写伊德里斯第一个伸手拿尺子，最可能暗示什么？",
+      "options": [
+        "他想证明赶集时的路线也一定最短。",
+        "他已经记住了两张图上的所有距离。",
+        "他愿意用测量来探究自己注意到的实际问题。",
+        "他打算按妮拉最初的要求抄下正确路线。"
+      ],
+      "answer": 2,
+      "explanation": "首段写伊德里斯用手指划出较长路线，末段写他“was the first to reach for a ruler”。加入实际障碍后，他主动拿起测量工具，暗示他愿意用测量继续探究路线问题。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "assignment",
+      "pos": "n.",
+      "meaningZh": "作业",
+      "exampleEn": "The final assignment asked students to compare two sources."
+    },
+    {
+      "word": "scale",
+      "pos": "n.",
+      "meaningZh": "比例尺",
+      "exampleEn": "At this scale, a centimeter on the chart represents a kilometer on the ground."
+    },
+    {
+      "word": "calculation",
+      "pos": "n.",
+      "meaningZh": "计算",
+      "exampleEn": "A small error in the calculation affected the final estimate."
+    },
+    {
+      "word": "imaginary",
+      "pos": "adj.",
+      "meaningZh": "虚构的",
+      "exampleEn": "The novel is set in an imaginary town on the coast."
+    },
+    {
+      "word": "layout",
+      "pos": "n.",
+      "meaningZh": "布局",
+      "exampleEn": "The new layout makes the exhibition easier to navigate."
+    },
+    {
+      "word": "implied",
+      "pos": "v.",
+      "meaningZh": "暗示；意味着",
+      "exampleEn": "His reply implied that the schedule was open to negotiation."
+    },
+    {
+      "word": "obstacles",
+      "pos": "n.",
+      "meaningZh": "障碍物",
+      "exampleEn": "The cyclists marked several obstacles along the proposed trail."
+    },
+    {
+      "word": "measurement",
+      "pos": "n.",
+      "meaningZh": "测量",
+      "exampleEn": "The engineer took a second measurement to confirm the result."
+    }
+  ],
+  "source": {}
+}

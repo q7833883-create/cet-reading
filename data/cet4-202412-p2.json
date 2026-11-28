@@ -1,0 +1,1567 @@
+{
+ "id": "cet4-202412-p2",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2024-12",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "The Women Who Opened the Door",
+ "topic": "社会",
+ "bodyEn": [
+  "In the nineteen seventies, a young woman who walked into an engineering class in the United States often sat alone. Women formed less than one percent of engineering students then, and most classes had no other woman. By the end of that decade, the share had grown to nine percent. Yet the rise soon slowed, and today women still hold only about twenty one percent of engineering jobs in the country. The road that opened in the seventies has not yet led to equal ground.",
+  "Researchers spoke with two hundred fifty one women who earned engineering degrees then. Their stories agree on one point: talent was never the problem. Helen Brooks recalls being the only woman among eighty students. Teachers turned to the men first, and her lab partners gave her the simplest tasks. Maria Chen remembers a manager who told her the firm had no place for a woman engineer. Both stayed and built long careers, but each says the early years demanded far more effort than skill alone.",
+  "Life for women engineers has changed in clear ways. Universities now run clubs that pair new students with working engineers. Large firms publish pay data and hire more women. Yet old habits die hard. Women still face doubts about their skill, and they hold far fewer senior posts than men with the same years of service. Many also carry a heavy load at home, and some leave when work and home collide. The numbers have grown, but the culture has moved more slowly.",
+  "The pioneers have clear advice for young women who follow them. Find a mentor early, keep a record of your work, and speak up when your ideas are passed over. Do not wait for the field to change. Their message is not only for women: firms that welcome diverse minds build better bridges and safer plants. The first women engineers opened a door with great effort. The task now is to walk through it and hold it open for those who come after."
+ ],
+ "translationZh": [
+  "二十世纪七十年代，一位年轻女性走进美国的工程课堂时常常独自一人。当时女性在工程专业学生中所占比例不到百分之一，大多数班级里没有其他女性。到那个十年结束时，这一比例已增长到百分之九。然而上升很快放缓，如今女性在美国工程岗位中仍只占约百分之二十一。七十年代打开的那条路，尚未通向平等的彼岸。",
+  "研究人员访谈了二百五十一位在当时获得工程学位的女性。她们的故事在一个观点上一致：天赋从来不是问题。海伦·布鲁克斯回忆说，她是八十名学生中唯一的女性。老师总是先提问男生，她的实验搭档只给她最简单的任务。玛丽亚·陈记得一位经理告诉她，公司没有女性工程师的位置。两人都坚持下来并建立了长久的职业生涯，但每人都说，早年的付出远远超过了仅凭技能应有的程度。",
+  "女性工程师的生活已经在明显改变。大学现在开设社团，把新生与在职工程师结成师徒。大公司公布薪酬数据，雇用更多女性。然而旧习惯很难改掉。女性仍然面临对其能力的怀疑，担任高级职务的人数远远少于服务年限相同的男性。许多人还在家里承担沉重的负担，有些人在工作与家庭冲突时选择离开。人数增长了，但行业文化的改变要慢得多。",
+  "先驱们给后来年轻女性提出了明确的建议：尽早找一位导师，记录自己的工作成果，在想法被忽视时大声说出来。不要等待行业自己改变。她们的信息不仅是给女性的：欢迎多元思维的公司能建造更好的桥梁和更安全的工厂。第一代女性工程师费尽力气打开了一扇门。现在的任务是走过这扇门，并为后来者把它撑住。"
+ ],
+ "glossary": {
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "nineteen": {
+   "definitionEn": "It is the number 19.",
+   "ipa": "/ˈnaɪntin/",
+   "meaningZh": "十九",
+   "pos": "num.",
+   "word": "nineteen"
+  },
+  "seventies": {
+   "word": "seventies",
+   "pos": "n.",
+   "ipa": "/ˈsɛvəntiz/",
+   "meaningZh": "七十多岁；七十年代",
+   "definitionEn": "the years from 70 to 79."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "woman": {
+   "definitionEn": "It is an adult female human.",
+   "ipa": "/ˈwʊmən/",
+   "meaningZh": "女性；女人",
+   "pos": "n.",
+   "word": "woman"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "walked": {
+   "word": "walked",
+   "pos": "v.",
+   "ipa": "/wɔkt/",
+   "meaningZh": "陪……步行",
+   "definitionEn": "went somewhere on foot with someone."
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "engineering": {
+   "definitionEn": "It is the study of designing and building things.",
+   "ipa": "/ˌɛndʒəˈnɪrɪŋ/",
+   "meaningZh": "工程学",
+   "pos": "n.",
+   "word": "engineering"
+  },
+  "class": {
+   "word": "class",
+   "pos": "n.",
+   "ipa": "/klæs/",
+   "meaningZh": "课堂；课",
+   "definitionEn": "It is a period when a group of students is taught."
+  },
+  "united": {
+   "word": "united",
+   "pos": "adj.",
+   "ipa": "/juˈnaɪtəd/",
+   "meaningZh": "联合的；美国的",
+   "definitionEn": "joined together."
+  },
+  "states": {
+   "word": "states",
+   "pos": "n.",
+   "ipa": "/steɪts/",
+   "meaningZh": "美国；各州",
+   "definitionEn": "the United States; plural of state."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "sat": {
+   "definitionEn": "It is the past form of sit.",
+   "ipa": "/sæt/",
+   "meaningZh": "坐（过去式）",
+   "pos": "v.",
+   "word": "sat"
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "women": {
+   "word": "women",
+   "pos": "n.",
+   "ipa": "/ˈwɪmɪn/",
+   "meaningZh": "女性；成年女子",
+   "definitionEn": "adult female people."
+  },
+  "formed": {
+   "definitionEn": "It is the past form of form.",
+   "ipa": "/fɔrmd/",
+   "meaningZh": "形成；组成（过去式）",
+   "pos": "v.",
+   "word": "formed"
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "percent": {
+   "word": "percent",
+   "pos": "n.",
+   "ipa": "/pɚˈsɛnt/",
+   "meaningZh": "百分之……",
+   "definitionEn": "a unit equal to one part in a hundred."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "then": {
+   "word": "then",
+   "pos": "adv.",
+   "ipa": "/ðɛn/",
+   "meaningZh": "随后",
+   "definitionEn": "after that."
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "most": {
+   "word": "most",
+   "pos": "det.",
+   "ipa": "/moʊst/",
+   "meaningZh": "大部分",
+   "definitionEn": "It means more than half or nearly all."
+  },
+  "classes": {
+   "word": "classes",
+   "pos": "n.",
+   "ipa": "/ˈklæsɪz/",
+   "meaningZh": "一节节课",
+   "definitionEn": "They are periods of instruction."
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "end": {
+   "word": "end",
+   "pos": "n.",
+   "ipa": "/ɛnd/",
+   "meaningZh": "结束；末尾",
+   "definitionEn": "It is the last part of a period or activity."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "decade": {
+   "word": "decade",
+   "pos": "n.",
+   "ipa": "/ˈdɛkeɪd/",
+   "meaningZh": "十年",
+   "definitionEn": "a period of ten years."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "grown": {
+   "word": "grown",
+   "pos": "v.",
+   "ipa": "/ɡroʊn/",
+   "meaningZh": "增长了",
+   "definitionEn": "past participle of grow."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "nine": {
+   "definitionEn": "It is the number 9.",
+   "ipa": "/naɪn/",
+   "meaningZh": "九",
+   "pos": "num.",
+   "word": "nine"
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "rise": {
+   "word": "rise",
+   "pos": "n.",
+   "ipa": "/ɹaɪz/",
+   "meaningZh": "上升；涨幅",
+   "definitionEn": "an increase in amount."
+  },
+  "soon": {
+   "word": "soon",
+   "pos": "adv.",
+   "ipa": "/sun/",
+   "meaningZh": "一……就（as soon as）",
+   "definitionEn": "In this phrase, it means immediately after something happens."
+  },
+  "slowed": {
+   "definitionEn": "It is the past form of slow.",
+   "ipa": "/sloʊd/",
+   "meaningZh": "放缓（过去式）",
+   "pos": "v.",
+   "word": "slowed"
+  },
+  "today": {
+   "word": "today",
+   "pos": "adv.",
+   "ipa": "/təˈdeɪ/",
+   "meaningZh": "今天；如今",
+   "definitionEn": "on this day; at the present time."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "hold": {
+   "word": "hold",
+   "pos": "v.",
+   "ipa": "/hoʊld/",
+   "meaningZh": "承住；托住",
+   "definitionEn": "It means to support the weight of something."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "twenty": {
+   "word": "twenty",
+   "pos": "num.",
+   "ipa": "/ˈtwɛnti/",
+   "meaningZh": "二十",
+   "definitionEn": "the number 20."
+  },
+  "jobs": {
+   "word": "jobs",
+   "pos": "n.",
+   "ipa": "/dʒɑbz/",
+   "meaningZh": "工作",
+   "definitionEn": "plural of job."
+  },
+  "country": {
+   "word": "country",
+   "pos": "n.",
+   "ipa": "/ˈkʌntri/",
+   "meaningZh": "国家",
+   "definitionEn": "a nation."
+  },
+  "road": {
+   "word": "road",
+   "pos": "n.",
+   "ipa": "/roʊd/",
+   "meaningZh": "道路",
+   "definitionEn": "It is a prepared surface for travel."
+  },
+  "opened": {
+   "word": "opened",
+   "pos": "v.",
+   "ipa": "/ˈoʊpənd/",
+   "meaningZh": "开放",
+   "definitionEn": "It means made a place available for use."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "led": {
+   "word": "led",
+   "pos": "v.",
+   "ipa": "/lɛd/",
+   "meaningZh": "促成；引出",
+   "definitionEn": "brought about a result."
+  },
+  "equal": {
+   "definitionEn": "It describes things that are the same in value or rights.",
+   "ipa": "/ˈikwəl/",
+   "meaningZh": "平等的",
+   "pos": "adj.",
+   "word": "equal"
+  },
+  "ground": {
+   "definitionEn": "It is a state or position reached.",
+   "ipa": "/ɡraʊnd/",
+   "meaningZh": "境地；地面",
+   "pos": "n.",
+   "word": "ground"
+  },
+  "researchers": {
+   "word": "researchers",
+   "pos": "n.",
+   "ipa": "/rɪˈsɜrtʃərz/",
+   "meaningZh": "研究者",
+   "definitionEn": "plural of researcher."
+  },
+  "spoke": {
+   "word": "spoke",
+   "pos": "v.",
+   "ipa": "/spoʊk/",
+   "meaningZh": "讲述了",
+   "definitionEn": "past tense of speak."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "hundred": {
+   "word": "hundred",
+   "pos": "num.",
+   "ipa": "/ˈhʌndrəd/",
+   "meaningZh": "百",
+   "definitionEn": "ten groups of ten."
+  },
+  "fifty": {
+   "word": "fifty",
+   "pos": "num.",
+   "ipa": "/ˈfɪfti/",
+   "meaningZh": "五十",
+   "definitionEn": "the number 50."
+  },
+  "earned": {
+   "word": "earned",
+   "pos": "v.",
+   "ipa": "/ɝnd/",
+   "meaningZh": "挣得",
+   "definitionEn": "obtained in return for work."
+  },
+  "degrees": {
+   "definitionEn": "They are titles given after study at a university.",
+   "ipa": "/dɪˈɡriz/",
+   "meaningZh": "学位",
+   "pos": "n.",
+   "word": "degrees"
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "stories": {
+   "word": "stories",
+   "pos": "n.",
+   "ipa": "/ˈstɔriz/",
+   "meaningZh": "故事",
+   "definitionEn": "plural of story."
+  },
+  "agree": {
+   "word": "agree",
+   "pos": "v.",
+   "ipa": "/əˈɡri/",
+   "meaningZh": "同意；达成一致",
+   "definitionEn": "to have the same opinion as someone else."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "talent": {
+   "word": "talent",
+   "pos": "n.",
+   "ipa": "/ˈtælənt/",
+   "meaningZh": "人才；才能",
+   "definitionEn": "natural ability."
+  },
+  "was": {
+   "word": "was",
+   "pos": "v.",
+   "ipa": "/wʌz/",
+   "meaningZh": "是（过去式）",
+   "definitionEn": "It links a past subject to its description."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "helen": {
+   "word": "Helen",
+   "pos": "prop n.",
+   "ipa": "/ˈhɛlən/",
+   "meaningZh": "海伦",
+   "definitionEn": "a given name."
+  },
+  "brooks": {
+   "definitionEn": "It is a family name.",
+   "ipa": "/brʊks/",
+   "meaningZh": "布鲁克斯（姓氏）",
+   "pos": "n.",
+   "word": "Brooks"
+  },
+  "recalls": {
+   "definitionEn": "It is the form of recall used with he, she, or it.",
+   "ipa": "/rɪˈkɔlz/",
+   "meaningZh": "回忆起（第三人称单数）",
+   "pos": "v.",
+   "word": "recalls"
+  },
+  "being": {
+   "word": "being",
+   "pos": "n.",
+   "ipa": "/ˈbiɪŋ/",
+   "meaningZh": "存在；作为",
+   "definitionEn": "the state of existing."
+  },
+  "among": {
+   "word": "among",
+   "pos": "prep.",
+   "ipa": "/əˈmʌŋ/",
+   "meaningZh": "在……之中",
+   "definitionEn": "indicates membership in a group."
+  },
+  "eighty": {
+   "definitionEn": "It is the number 80.",
+   "ipa": "/ˈeɪti/",
+   "meaningZh": "八十",
+   "pos": "num.",
+   "word": "eighty"
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "turned": {
+   "word": "turned",
+   "pos": "v.",
+   "ipa": "/tɝnd/",
+   "meaningZh": "转动",
+   "definitionEn": "moved something around."
+  },
+  "men": {
+   "word": "men",
+   "pos": "n.",
+   "ipa": "/mɛn/",
+   "meaningZh": "男性；成年男子",
+   "definitionEn": "adult male people."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "lab": {
+   "definitionEn": "It is a room for scientific work.",
+   "ipa": "/læb/",
+   "meaningZh": "实验室",
+   "pos": "n.",
+   "word": "lab"
+  },
+  "partners": {
+   "definitionEn": "They are people who work together.",
+   "ipa": "/ˈpɑrtnərz/",
+   "meaningZh": "搭档",
+   "pos": "n.",
+   "word": "partners"
+  },
+  "gave": {
+   "word": "gave",
+   "pos": "v.",
+   "ipa": "/ɡeɪv/",
+   "meaningZh": "给了",
+   "definitionEn": "It means handed or provided something to someone."
+  },
+  "simplest": {
+   "definitionEn": "It describes the easiest thing of all.",
+   "ipa": "/ˈsɪmpləst/",
+   "meaningZh": "最简单的",
+   "pos": "adj.",
+   "word": "simplest"
+  },
+  "tasks": {
+   "definitionEn": "They are pieces of work to be done.",
+   "ipa": "/tæsks/",
+   "meaningZh": "任务",
+   "pos": "n.",
+   "word": "tasks"
+  },
+  "maria": {
+   "word": "maria",
+   "pos": "n.",
+   "ipa": "/məˈriə/",
+   "meaningZh": "玛丽亚（人名）",
+   "definitionEn": "a woman's first name."
+  },
+  "chen": {
+   "definitionEn": "It is a family name.",
+   "ipa": "/tʃɛn/",
+   "meaningZh": "陈（姓氏）",
+   "pos": "n.",
+   "word": "Chen"
+  },
+  "remembers": {
+   "definitionEn": "It is the third-person singular of remember.",
+   "ipa": "/rɪˈmɛmbərz/",
+   "meaningZh": "记得（remember 的第三人称单数）",
+   "pos": "v.",
+   "word": "remembers"
+  },
+  "manager": {
+   "word": "manager",
+   "pos": "n.",
+   "ipa": "/ˈmænɪdʒər/",
+   "meaningZh": "经理",
+   "definitionEn": "a person responsible for running part or all of a business."
+  },
+  "told": {
+   "word": "told",
+   "pos": "v.",
+   "ipa": "/toʊld/",
+   "meaningZh": "告诉，讲述",
+   "definitionEn": "gave information in words."
+  },
+  "firm": {
+   "definitionEn": "It is a business company.",
+   "ipa": "/fɝm/",
+   "meaningZh": "公司",
+   "pos": "n.",
+   "word": "firm"
+  },
+  "place": {
+   "word": "place",
+   "pos": "n.",
+   "ipa": "/pleɪs/",
+   "meaningZh": "生效（in place）",
+   "definitionEn": "In this phrase, it means established and still operating."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "engineer": {
+   "definitionEn": "It is a person who designs machines or structures.",
+   "ipa": "/ˌɛndʒəˈnɪr/",
+   "meaningZh": "工程师",
+   "pos": "n.",
+   "word": "engineer"
+  },
+  "both": {
+   "word": "both",
+   "pos": "det.",
+   "ipa": "/boʊθ/",
+   "meaningZh": "两者都",
+   "definitionEn": "It includes each of two things."
+  },
+  "stayed": {
+   "word": "stayed",
+   "pos": "v.",
+   "ipa": "/steɪd/",
+   "meaningZh": "保持",
+   "definitionEn": "It means continued to be in the same condition."
+  },
+  "built": {
+   "definitionEn": "It is the past form of build.",
+   "ipa": "/bɪlt/",
+   "meaningZh": "构建；形成（build 的过去式）",
+   "pos": "v.",
+   "word": "built"
+  },
+  "long": {
+   "word": "long",
+   "pos": "adj.",
+   "ipa": "/lɔŋ/",
+   "meaningZh": "长的；长久的",
+   "definitionEn": "lasting a great amount of time."
+  },
+  "careers": {
+   "definitionEn": "They are jobs held over a long time.",
+   "ipa": "/kəˈrɪrz/",
+   "meaningZh": "职业生涯",
+   "pos": "n.",
+   "word": "careers"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "says": {
+   "word": "says",
+   "pos": "v.",
+   "ipa": "/sɛz/",
+   "meaningZh": "说",
+   "definitionEn": "third person singular of say."
+  },
+  "early": {
+   "word": "early",
+   "pos": "adv.",
+   "ipa": "/ˈɝli/",
+   "meaningZh": "提前",
+   "definitionEn": "before the usual or expected time."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "demanded": {
+   "definitionEn": "It is the past form of demand.",
+   "ipa": "/dɪˈmændɪd/",
+   "meaningZh": "要求；需要（过去式）",
+   "pos": "v.",
+   "word": "demanded"
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "effort": {
+   "word": "effort",
+   "pos": "n.",
+   "ipa": "/ˈɛfərt/",
+   "meaningZh": "努力",
+   "definitionEn": "hard work."
+  },
+  "skill": {
+   "definitionEn": "It is an ability learned through practice.",
+   "ipa": "/skɪl/",
+   "meaningZh": "技能",
+   "pos": "n.",
+   "word": "skill"
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "engineers": {
+   "word": "engineers",
+   "pos": "n.",
+   "ipa": "/ˌɛndʒəˈnɪɹz/",
+   "meaningZh": "工程师",
+   "definitionEn": "people who design or maintain technical systems."
+  },
+  "changed": {
+   "word": "changed",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒd/",
+   "meaningZh": "改变了",
+   "definitionEn": "became different."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "ways": {
+   "word": "ways",
+   "pos": "n.",
+   "ipa": "/weɪz/",
+   "meaningZh": "方式；方法",
+   "definitionEn": "methods of doing something."
+  },
+  "universities": {
+   "definitionEn": "They are schools for higher study.",
+   "ipa": "/ˌjunəˈvɝsətiz/",
+   "meaningZh": "大学（复数）",
+   "pos": "n.",
+   "word": "universities"
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "clubs": {
+   "definitionEn": "They are groups that meet for a shared interest.",
+   "ipa": "/klʌbz/",
+   "meaningZh": "社团",
+   "pos": "n.",
+   "word": "clubs"
+  },
+  "pair": {
+   "word": "pair",
+   "pos": "n.",
+   "ipa": "/pɛr/",
+   "meaningZh": "一双",
+   "definitionEn": "two matching things used together."
+  },
+  "new": {
+   "word": "new",
+   "pos": "adj.",
+   "ipa": "/nu/",
+   "meaningZh": "新的",
+   "definitionEn": "It describes something that has just begun or appeared."
+  },
+  "working": {
+   "word": "working",
+   "pos": "adj.",
+   "ipa": "/ˈwɝkɪŋ/",
+   "meaningZh": "仍正常运作的",
+   "definitionEn": "It describes something that continues to serve a practical purpose."
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "firms": {
+   "definitionEn": "They are business companies.",
+   "ipa": "/fɝmz/",
+   "meaningZh": "公司（复数）",
+   "pos": "n.",
+   "word": "firms"
+  },
+  "publish": {
+   "definitionEn": "It means to make information public.",
+   "ipa": "/ˈpʌblɪʃ/",
+   "meaningZh": "公布",
+   "pos": "v.",
+   "word": "publish"
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "data": {
+   "definitionEn": "They are facts collected for study.",
+   "ipa": "/ˈdeɪtə/",
+   "meaningZh": "数据",
+   "pos": "n.",
+   "word": "data"
+  },
+  "hire": {
+   "definitionEn": "It means to give someone a job.",
+   "ipa": "/haɪər/",
+   "meaningZh": "雇用",
+   "pos": "v.",
+   "word": "hire"
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "habits": {
+   "word": "habits",
+   "pos": "n.",
+   "ipa": "/ˈhæbəts/",
+   "meaningZh": "习惯",
+   "definitionEn": "They are things people do regularly."
+  },
+  "die": {
+   "definitionEn": "It means to stop living.",
+   "ipa": "/daɪ/",
+   "meaningZh": "死",
+   "pos": "v.",
+   "word": "die"
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "face": {
+   "word": "face",
+   "pos": "n.",
+   "ipa": "/feɪs/",
+   "meaningZh": "脸；面孔",
+   "definitionEn": "It is the front part of the head."
+  },
+  "doubts": {
+   "definitionEn": "They are feelings of uncertainty.",
+   "ipa": "/daʊts/",
+   "meaningZh": "怀疑",
+   "pos": "n.",
+   "word": "doubts"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "fewer": {
+   "word": "fewer",
+   "pos": "det.",
+   "ipa": "/ˈfjuər/",
+   "meaningZh": "更少的",
+   "definitionEn": "a smaller number of things."
+  },
+  "senior": {
+   "definitionEn": "It describes a higher rank or longer service.",
+   "ipa": "/ˈsinjər/",
+   "meaningZh": "高级的；资深的",
+   "pos": "adj.",
+   "word": "senior"
+  },
+  "posts": {
+   "word": "posts",
+   "pos": "n.",
+   "ipa": "/poʊsts/",
+   "meaningZh": "帖子；动态",
+   "definitionEn": "messages or items published online."
+  },
+  "same": {
+   "word": "same",
+   "pos": "adj.",
+   "ipa": "/seɪm/",
+   "meaningZh": "相同的",
+   "definitionEn": "It describes something identical to another."
+  },
+  "service": {
+   "word": "service",
+   "pos": "n.",
+   "ipa": "/ˈsɝvɪs/",
+   "meaningZh": "服务",
+   "definitionEn": "work offered to help or serve someone."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "carry": {
+   "word": "carry",
+   "pos": "v.",
+   "ipa": "/ˈkæri/",
+   "meaningZh": "传递；携带",
+   "definitionEn": "to take something from one place to another."
+  },
+  "heavy": {
+   "word": "heavy",
+   "pos": "adj.",
+   "ipa": "/ˈhɛvi/",
+   "meaningZh": "重的；繁重的",
+   "definitionEn": "needing much strength."
+  },
+  "load": {
+   "definitionEn": "It is a heavy weight to carry.",
+   "ipa": "/loʊd/",
+   "meaningZh": "负担",
+   "pos": "n.",
+   "word": "load"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "leave": {
+   "word": "leave",
+   "pos": "v.",
+   "ipa": "/liv/",
+   "meaningZh": "离开",
+   "definitionEn": "to go away from a place."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "collide": {
+   "definitionEn": "It means to come into conflict.",
+   "ipa": "/kəˈlaɪd/",
+   "meaningZh": "冲突；碰撞",
+   "pos": "v.",
+   "word": "collide"
+  },
+  "numbers": {
+   "word": "numbers",
+   "pos": "n.",
+   "ipa": "/ˈnʌmbərz/",
+   "meaningZh": "数字",
+   "definitionEn": "plural of number."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "culture": {
+   "word": "culture",
+   "pos": "n.",
+   "ipa": "/ˈkʌltʃər/",
+   "meaningZh": "文化",
+   "definitionEn": "the ideas and customs of a group."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "slowly": {
+   "word": "slowly",
+   "pos": "adv.",
+   "ipa": "/ˈsloʊli/",
+   "meaningZh": "慢慢地",
+   "definitionEn": "at a low speed."
+  },
+  "pioneers": {
+   "definitionEn": "They are people who are first to do something.",
+   "ipa": "/ˌpaɪəˈnɪrz/",
+   "meaningZh": "先驱；开拓者",
+   "pos": "n.",
+   "word": "pioneers"
+  },
+  "advice": {
+   "word": "advice",
+   "pos": "n.",
+   "ipa": "/ədˈvaɪs/",
+   "meaningZh": "建议，经验",
+   "definitionEn": "guidance about what to do."
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "mentor": {
+   "definitionEn": "It is an experienced person who guides a younger one.",
+   "ipa": "/ˈmɛntɔr/",
+   "meaningZh": "导师",
+   "pos": "n.",
+   "word": "mentor"
+  },
+  "keep": {
+   "word": "keep",
+   "pos": "v.",
+   "ipa": "/kip/",
+   "meaningZh": "保持；继续",
+   "definitionEn": "to continue doing something."
+  },
+  "record": {
+   "word": "record",
+   "pos": "n.",
+   "ipa": "/ˈrɛkərd/",
+   "meaningZh": "记录",
+   "definitionEn": "It is information kept so it can be checked later."
+  },
+  "your": {
+   "word": "your",
+   "pos": "det.",
+   "ipa": "/jʊr/",
+   "meaningZh": "你的",
+   "definitionEn": "It shows that something belongs to the reader."
+  },
+  "speak": {
+   "word": "speak",
+   "pos": "v.",
+   "ipa": "/spik/",
+   "meaningZh": "说；谈论",
+   "definitionEn": "to use words."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "ideas": {
+   "definitionEn": "They are thoughts or plans.",
+   "ipa": "/aɪˈdiəz/",
+   "meaningZh": "想法（复数）",
+   "pos": "n.",
+   "word": "ideas"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "passed": {
+   "word": "passed",
+   "pos": "v.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去了",
+   "definitionEn": "went by."
+  },
+  "over": {
+   "word": "over",
+   "pos": "prep.",
+   "ipa": "/ˈoʊvər/",
+   "meaningZh": "在……期间；超过",
+   "definitionEn": "during a period of time."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "wait": {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "/weɪt/",
+   "meaningZh": "等待",
+   "definitionEn": "It means to stay or delay acting until something happens."
+  },
+  "field": {
+   "definitionEn": "It is an area of open land used for farming.",
+   "ipa": "/fild/",
+   "meaningZh": "田地",
+   "pos": "n.",
+   "word": "field"
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "message": {
+   "word": "message",
+   "pos": "n.",
+   "ipa": "/ˈmɛsɪdʒ/",
+   "meaningZh": "信息；主旨",
+   "definitionEn": "words sent to someone; the main idea."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "welcome": {
+   "definitionEn": "It means to accept someone warmly.",
+   "ipa": "/ˈwɛlkəm/",
+   "meaningZh": "欢迎",
+   "pos": "v.",
+   "word": "welcome"
+  },
+  "diverse": {
+   "definitionEn": "It describes many different kinds.",
+   "ipa": "/daɪˈvɝs/",
+   "meaningZh": "多元的；不同的",
+   "pos": "adj.",
+   "word": "diverse"
+  },
+  "minds": {
+   "definitionEn": "They are the parts of people that think.",
+   "ipa": "/maɪndz/",
+   "meaningZh": "头脑；心智（复数）",
+   "pos": "n.",
+   "word": "minds"
+  },
+  "build": {
+   "word": "build",
+   "pos": "v.",
+   "ipa": "/bɪld/",
+   "meaningZh": "建造；搭建",
+   "definitionEn": "It means to make something by putting parts together."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "bridges": {
+   "word": "bridges",
+   "pos": "n.",
+   "ipa": "/ˈbrɪdʒɪz/",
+   "meaningZh": "桥梁",
+   "definitionEn": "structures built over rivers or roads."
+  },
+  "safer": {
+   "definitionEn": "It describes something with less danger.",
+   "ipa": "/ˈseɪfər/",
+   "meaningZh": "更安全的",
+   "pos": "adj.",
+   "word": "safer"
+  },
+  "plants": {
+   "definitionEn": "They are living things that grow in soil.",
+   "ipa": "/plænts/",
+   "meaningZh": "植物（复数）",
+   "pos": "n.",
+   "word": "plants"
+  },
+  "door": {
+   "word": "door",
+   "pos": "n.",
+   "ipa": "/dɔr/",
+   "meaningZh": "门",
+   "definitionEn": "an entrance to a room or building."
+  },
+  "great": {
+   "word": "great",
+   "pos": "adj.",
+   "ipa": "/ɡreɪt/",
+   "meaningZh": "伟大的；巨大的",
+   "definitionEn": "very large or important."
+  },
+  "task": {
+   "word": "task",
+   "pos": "n.",
+   "ipa": "/tæsk/",
+   "meaningZh": "任务",
+   "definitionEn": "an activity given to someone to do."
+  },
+  "walk": {
+   "word": "walk",
+   "pos": "v.",
+   "ipa": "/wɔk/",
+   "meaningZh": "步行",
+   "definitionEn": "move on foot at a regular pace."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "those": {
+   "word": "those",
+   "pos": "det.",
+   "ipa": "/ðoʊz/",
+   "meaningZh": "那些",
+   "definitionEn": "refers to particular things already mentioned."
+  },
+  "come": {
+   "definitionEn": "It means to move toward a place.",
+   "ipa": "/kʌm/",
+   "meaningZh": "来",
+   "pos": "v.",
+   "word": "come"
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "run@3.12": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "开办；运营",
+   "definitionEn": "It means to organize and manage an activity."
+  },
+  "hard@3.34": {
+   "word": "hard",
+   "pos": "adv.",
+   "ipa": "/hɑrd/",
+   "meaningZh": "难以（die hard 难以消亡）",
+   "definitionEn": "With die, it means not easily ended."
+  },
+  "face@3.37": {
+   "word": "face",
+   "pos": "v.",
+   "ipa": "/feɪs/",
+   "meaningZh": "面对",
+   "definitionEn": "It means to deal with something difficult."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "到二十世纪七十年代末，女性占工程专业学生的比例是多少？",
+   "options": [
+    "不到百分之一",
+    "百分之九",
+    "百分之二十一",
+    "百分之五十"
+   ],
+   "answer": 1,
+   "explanation": "第一段写道，到那个十年结束时，这一比例已增长到百分之九（the share had grown to nine percent）。"
+  },
+  {
+   "prompt": "玛丽亚·陈在求职时遭遇了什么？",
+   "options": [
+    "一位经理告诉她公司没有女性工程师的位置",
+    "她的实验搭档抢走了她的研究成果",
+    "大学拒绝授予她工程学位",
+    "她的导师劝她转去学习医学"
+   ],
+   "answer": 0,
+   "explanation": "第二段写道，玛丽亚·陈记得一位经理告诉她，公司没有女性工程师的位置（the firm had no place for a woman engineer）。"
+  },
+  {
+   "prompt": "根据文章，先驱们认为年轻女性应该怎么做？",
+   "options": [
+    "等待行业文化自然改变",
+    "尽早找导师、记录工作成果、为自己的想法发声",
+    "只选择女性占多数的工程领域",
+    "把家庭负担完全交给别人"
+   ],
+   "answer": 1,
+   "explanation": "最后一段给出先驱们的建议：Find a mentor early, keep a record of your work, and speak up when your ideas are passed over，即尽早找导师、记录工作成果、为自己的想法发声。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "decade",
+   "pos": "n.",
+   "meaningZh": "十年",
+   "exampleEn": "The city changed a lot over the past decade."
+  },
+  {
+   "word": "share",
+   "pos": "n.",
+   "meaningZh": "份额；比例",
+   "exampleEn": "Her share of the cake was the largest."
+  },
+  {
+   "word": "point",
+   "pos": "n.",
+   "meaningZh": "观点；要点",
+   "exampleEn": "You made a good point in the meeting."
+  },
+  {
+   "word": "class",
+   "pos": "n.",
+   "meaningZh": "班级；课堂",
+   "exampleEn": "Our class has thirty students."
+  },
+  {
+   "word": "mentor",
+   "pos": "n.",
+   "meaningZh": "导师",
+   "exampleEn": "Every new teacher in the school gets a mentor."
+  },
+  {
+   "word": "senior",
+   "pos": "adj.",
+   "meaningZh": "高级的；资深的",
+   "exampleEn": "The senior doctor leads the morning meeting."
+  },
+  {
+   "word": "collide",
+   "pos": "v.",
+   "meaningZh": "冲突；碰撞",
+   "exampleEn": "Their plans collided on the same weekend."
+  },
+  {
+   "word": "diverse",
+   "pos": "adj.",
+   "meaningZh": "多元的；不同的",
+   "exampleEn": "The class brings together students from diverse backgrounds."
+  },
+  {
+   "word": "advice",
+   "pos": "n.",
+   "meaningZh": "建议",
+   "exampleEn": "His advice helped me a lot."
+  },
+  {
+   "word": "equal",
+   "pos": "adj.",
+   "meaningZh": "平等的",
+   "exampleEn": "All players should get equal time on the field."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2024年12月（第1套）Section C Passage 2 改编"
+ }
+}

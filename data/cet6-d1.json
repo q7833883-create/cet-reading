@@ -1,0 +1,1320 @@
+{
+  "id": "cet6-d1",
+  "level": "CET-6",
+  "collection": "daily",
+  "day": 1,
+  "type": "真题改编",
+  "title": "What a Pay Rise Leaves Out",
+  "topic": "经济",
+  "bodyEn": [
+    "Suppose a coastal town reports that household earnings rose by eight percent after a distribution center opened. Local officials regard the increase as evidence that families are better off. Yet the figure describes money received and reveals little about the conditions under which it was earned. A household that brings home more because both adults now work evenings may have less time for childcare or rest.",
+    "Consider a nearby town where earnings rose by only four percent. There, a new bus route shortened the commute to the industrial district, and employers introduced schedules that workers could see weeks in advance. The smaller pay rise might look disappointing, but residents gained hours they could use as they pleased and could arrange care without paying extra for last-minute help. Once those gains are counted, the apparent advantage of the coastal town becomes less convincing.",
+    "A broader assessment would track disposable income alongside commuting time and the predictability of shifts. It would also show how gains were distributed, since an average can rise even when most families see little improvement. No such assessment can determine exactly how much an hour of free time is worth to every worker. Its value lies in making the trade-offs visible, so that a debate about prosperity can include the costs that the headline figure leaves out."
+  ],
+  "translationZh": [
+    "假设某沿海小镇报告说，一座配送中心开业后，家庭收入增长了百分之八。当地官员把这一增幅视为家庭经济状况好转的证据。然而，这个数字只反映了到手的钱，几乎没有说明这些钱是在什么条件下挣来的。如果家里两名成年人如今都要上晚班，即使他们带回家的钱更多，可用来照顾孩子或休息的时间也可能更少。",
+    "再看附近另一个小镇，那里的收入仅增长了百分之四。当地一条新公交线路缩短了前往工业区的通勤时间，雇主也推出了可提前数周查看的排班表。较小的加薪幅度或许令人失望，但居民多了可以自由支配的时间，也可以事先安排照护，无须为临时求助多付钱。把这些收益算进去后，沿海小镇表面上的优势就没那么有说服力了。",
+    "更全面的评估应同时追踪可支配收入、通勤时间和轮班的可预见性。它还应说明收益如何分配，因为即便大多数家庭几乎没有改善，平均值仍可能上升。任何这类评估都无法准确算出一小时空闲时间对每名劳动者究竟值多少钱。它的价值在于把这些取舍摆到明面上，让人们讨论经济繁荣时，也能纳入醒目数字所遗漏的成本。"
+  ],
+  "glossary": {
+    "suppose": {
+      "word": "suppose",
+      "pos": "v.",
+      "ipa": "/səˈpoʊz/",
+      "meaningZh": "假设",
+      "definitionEn": "imagine something as a possibility."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；某个",
+      "definitionEn": "introduces one member of a group."
+    },
+    "coastal": {
+      "word": "coastal",
+      "pos": "adj.",
+      "ipa": "/ˈkoʊstəl/",
+      "meaningZh": "沿海的",
+      "definitionEn": "located near the sea."
+    },
+    "town": {
+      "word": "town",
+      "pos": "n.",
+      "ipa": "/taʊn/",
+      "meaningZh": "小镇",
+      "definitionEn": "a community larger than a village."
+    },
+    "reports": {
+      "word": "reports",
+      "pos": "v.",
+      "ipa": "/ɹɪˈpɔɹts/",
+      "meaningZh": "报告；公布",
+      "definitionEn": "makes information known."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引出从句",
+      "definitionEn": "introduces a clause."
+    },
+    "household": {
+      "word": "household",
+      "pos": "adj.",
+      "ipa": "/ˈhaʊsˌhoʊld/",
+      "meaningZh": "家庭的",
+      "definitionEn": "relating to the people who live together."
+    },
+    "earnings": {
+      "word": "earnings",
+      "pos": "n.",
+      "ipa": "/ˈɝnɪŋz/",
+      "meaningZh": "收入",
+      "definitionEn": "money received for work."
+    },
+    "rose": {
+      "word": "rose",
+      "pos": "v.",
+      "ipa": "/ɹoʊz/",
+      "meaningZh": "上升了",
+      "definitionEn": "increased in amount."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "增长了……（表示幅度）",
+      "definitionEn": "indicates the amount of change."
+    },
+    "eight": {
+      "word": "eight",
+      "pos": "num.",
+      "ipa": "/eɪt/",
+      "meaningZh": "八",
+      "definitionEn": "the number after seven."
+    },
+    "percent": {
+      "word": "percent",
+      "pos": "n.",
+      "ipa": "/pɚˈsɛnt/",
+      "meaningZh": "百分之……",
+      "definitionEn": "a unit equal to one part in a hundred."
+    },
+    "after": {
+      "word": "after",
+      "pos": "prep.",
+      "ipa": "/ˈæftɚ/",
+      "meaningZh": "在……之后",
+      "definitionEn": "indicates a later time."
+    },
+    "distribution": {
+      "word": "distribution",
+      "pos": "n.",
+      "ipa": "/ˌdɪstɹəˈbjuʃən/",
+      "meaningZh": "配送",
+      "definitionEn": "the movement of goods to destinations."
+    },
+    "center": {
+      "word": "center",
+      "pos": "n.",
+      "ipa": "/ˈsɛntɚ/",
+      "meaningZh": "中心",
+      "definitionEn": "a facility for a particular activity."
+    },
+    "opened": {
+      "word": "opened",
+      "pos": "v.",
+      "ipa": "/ˈoʊpənd/",
+      "meaningZh": "开始营业",
+      "definitionEn": "began operating."
+    },
+    "local": {
+      "word": "local",
+      "pos": "adj.",
+      "ipa": "/ˈloʊkəl/",
+      "meaningZh": "当地的",
+      "definitionEn": "relating to a particular area."
+    },
+    "officials": {
+      "word": "officials",
+      "pos": "n.",
+      "ipa": "/əˈfɪʃəlz/",
+      "meaningZh": "官员",
+      "definitionEn": "people holding public positions of authority."
+    },
+    "regard": {
+      "word": "regard",
+      "pos": "v.",
+      "ipa": "/ɹɪˈɡɑɹd/",
+      "meaningZh": "把……视为",
+      "definitionEn": "consider something in a particular way."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "该；这个",
+      "definitionEn": "identifies something specific."
+    },
+    "increase": {
+      "word": "increase",
+      "pos": "n.",
+      "ipa": "/ˈɪnkɹis/",
+      "meaningZh": "增长；增幅",
+      "definitionEn": "a rise in amount."
+    },
+    "as": {
+      "word": "as",
+      "pos": "prep.",
+      "ipa": "/æz/",
+      "meaningZh": "作为",
+      "definitionEn": "indicates the role assigned to something."
+    },
+    "evidence": {
+      "word": "evidence",
+      "pos": "n.",
+      "ipa": "/ˈɛvɪdəns/",
+      "meaningZh": "证据",
+      "definitionEn": "information supporting a conclusion."
+    },
+    "families": {
+      "word": "families",
+      "pos": "n.",
+      "ipa": "/ˈfæməliz/",
+      "meaningZh": "家庭",
+      "definitionEn": "groups of people related to one another."
+    },
+    "are": {
+      "word": "are",
+      "pos": "v.",
+      "ipa": "/ɑɹ/",
+      "meaningZh": "是；处于",
+      "definitionEn": "expresses a present state or identity."
+    },
+    "better": {
+      "word": "better",
+      "pos": "adv.",
+      "ipa": "/ˈbɛtɚ/",
+      "meaningZh": "更好地",
+      "definitionEn": "in a more favorable way."
+    },
+    "off": {
+      "word": "off",
+      "pos": "adv.",
+      "ipa": "/ɔf/",
+      "meaningZh": "处于某种境况",
+      "definitionEn": "indicates a state of well-being in better off."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "然而",
+      "definitionEn": "introduces a contrast."
+    },
+    "figure": {
+      "word": "figure",
+      "pos": "n.",
+      "ipa": "/ˈfɪɡjɚ/",
+      "meaningZh": "数字",
+      "definitionEn": "a number representing an amount."
+    },
+    "describes": {
+      "word": "describes",
+      "pos": "v.",
+      "ipa": "/dɪˈskɹaɪbz/",
+      "meaningZh": "描述；反映",
+      "definitionEn": "represents what something is like."
+    },
+    "money": {
+      "word": "money",
+      "pos": "n.",
+      "ipa": "/ˈmʌni/",
+      "meaningZh": "钱",
+      "definitionEn": "what people use to pay for things."
+    },
+    "received": {
+      "word": "received",
+      "pos": "v.",
+      "ipa": "/ɹɪˈsivd/",
+      "meaningZh": "收到的",
+      "definitionEn": "obtained from a source."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "joins related words or ideas."
+    },
+    "reveals": {
+      "word": "reveals",
+      "pos": "v.",
+      "ipa": "/ɹɪˈvilz/",
+      "meaningZh": "揭示",
+      "definitionEn": "makes information known."
+    },
+    "little": {
+      "word": "little",
+      "pos": "pron.",
+      "ipa": "/ˈlɪtəl/",
+      "meaningZh": "很少的信息",
+      "definitionEn": "a small amount."
+    },
+    "about": {
+      "word": "about",
+      "pos": "prep.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "关于",
+      "definitionEn": "indicates a subject."
+    },
+    "conditions": {
+      "word": "conditions",
+      "pos": "n.",
+      "ipa": "/kənˈdɪʃənz/",
+      "meaningZh": "条件",
+      "definitionEn": "circumstances affecting a situation."
+    },
+    "under": {
+      "word": "under",
+      "pos": "prep.",
+      "ipa": "/ˈʌndɚ/",
+      "meaningZh": "在……条件下",
+      "definitionEn": "indicates the circumstances in which something occurs."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "……的事物",
+      "definitionEn": "introduces a clause describing a thing."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "refers to a thing or situation."
+    },
+    "was": {
+      "word": "was",
+      "pos": "aux.",
+      "ipa": "/wʌz/",
+      "meaningZh": "与过去分词构成被动",
+      "definitionEn": "helps form the past passive."
+    },
+    "earned": {
+      "word": "earned",
+      "pos": "v.",
+      "ipa": "/ɝnd/",
+      "meaningZh": "挣得",
+      "definitionEn": "obtained in return for work."
+    },
+    "household@1.48": {
+      "word": "household",
+      "pos": "n.",
+      "ipa": "/ˈhaʊsˌhoʊld/",
+      "meaningZh": "家庭；住户",
+      "definitionEn": "the people living together in a home."
+    },
+    "that@1.49": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "brings": {
+      "word": "brings",
+      "pos": "v.",
+      "ipa": "/bɹɪŋz/",
+      "meaningZh": "带来",
+      "definitionEn": "carries or takes something to a place."
+    },
+    "home": {
+      "word": "home",
+      "pos": "adv.",
+      "ipa": "/hoʊm/",
+      "meaningZh": "回家；到家",
+      "definitionEn": "to the place where one lives."
+    },
+    "more": {
+      "word": "more",
+      "pos": "pron.",
+      "ipa": "/mɔɹ/",
+      "meaningZh": "更多的钱",
+      "definitionEn": "a greater amount."
+    },
+    "because": {
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkʌz/",
+      "meaningZh": "因为",
+      "definitionEn": "introduces a reason."
+    },
+    "both": {
+      "word": "both",
+      "pos": "det.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两个都",
+      "definitionEn": "includes each of two people or things."
+    },
+    "adults": {
+      "word": "adults",
+      "pos": "n.",
+      "ipa": "/əˈdʌlts/",
+      "meaningZh": "成年人",
+      "definitionEn": "fully grown people."
+    },
+    "now": {
+      "word": "now",
+      "pos": "adv.",
+      "ipa": "/naʊ/",
+      "meaningZh": "如今",
+      "definitionEn": "at the present time."
+    },
+    "work": {
+      "word": "work",
+      "pos": "v.",
+      "ipa": "/wɝk/",
+      "meaningZh": "工作",
+      "definitionEn": "perform tasks as part of a job."
+    },
+    "evenings": {
+      "word": "evenings",
+      "pos": "n.",
+      "ipa": "/ˈivnɪŋz/",
+      "meaningZh": "晚上",
+      "definitionEn": "periods between late afternoon and bedtime."
+    },
+    "may": {
+      "word": "may",
+      "pos": "aux.",
+      "ipa": "/meɪ/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possibility."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "拥有；有",
+      "definitionEn": "possess or have available."
+    },
+    "less": {
+      "word": "less",
+      "pos": "det.",
+      "ipa": "/lɛs/",
+      "meaningZh": "较少的",
+      "definitionEn": "indicates a smaller amount."
+    },
+    "time": {
+      "word": "time",
+      "pos": "n.",
+      "ipa": "/taɪm/",
+      "meaningZh": "时间",
+      "definitionEn": "a period available for an activity."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "用于",
+      "definitionEn": "indicates what time is available for."
+    },
+    "childcare": {
+      "word": "childcare",
+      "pos": "n.",
+      "ipa": "/ˈtʃaɪldˌkɛɹ/",
+      "meaningZh": "儿童照护",
+      "definitionEn": "the supervision and care of children."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔɹ/",
+      "meaningZh": "或者",
+      "definitionEn": "introduces an alternative."
+    },
+    "rest": {
+      "word": "rest",
+      "pos": "n.",
+      "ipa": "/ɹɛst/",
+      "meaningZh": "休息",
+      "definitionEn": "a period of relaxation."
+    },
+    "consider": {
+      "word": "consider",
+      "pos": "v.",
+      "ipa": "/kənˈsɪdɚ/",
+      "meaningZh": "考虑；以……为例",
+      "definitionEn": "think about something carefully."
+    },
+    "nearby": {
+      "word": "nearby",
+      "pos": "adj.",
+      "ipa": "/ˌnɪɹˈbaɪ/",
+      "meaningZh": "附近的",
+      "definitionEn": "located close to a place."
+    },
+    "where": {
+      "word": "where",
+      "pos": "adv.",
+      "ipa": "/wɛɹ/",
+      "meaningZh": "在……的地方",
+      "definitionEn": "introduces a clause describing a place."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "仅仅；只",
+      "definitionEn": "limits the statement to what is specified."
+    },
+    "four": {
+      "word": "four",
+      "pos": "num.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "四",
+      "definitionEn": "the number after three."
+    },
+    "there": {
+      "word": "there",
+      "pos": "adv.",
+      "ipa": "/ðɛɹ/",
+      "meaningZh": "在那里",
+      "definitionEn": "refers to a place already mentioned."
+    },
+    "new": {
+      "word": "new",
+      "pos": "adj.",
+      "ipa": "/nu/",
+      "meaningZh": "新的",
+      "definitionEn": "recently introduced or created."
+    },
+    "bus": {
+      "word": "bus",
+      "pos": "n.",
+      "ipa": "/bʌs/",
+      "meaningZh": "公交车",
+      "definitionEn": "a large road vehicle that carries passengers."
+    },
+    "route": {
+      "word": "route",
+      "pos": "n.",
+      "ipa": "/ɹut/",
+      "meaningZh": "线路",
+      "definitionEn": "a regular path between places."
+    },
+    "shortened": {
+      "word": "shortened",
+      "pos": "v.",
+      "ipa": "/ˈʃɔɹtənd/",
+      "meaningZh": "缩短了",
+      "definitionEn": "made shorter."
+    },
+    "commute": {
+      "word": "commute",
+      "pos": "n.",
+      "ipa": "/kəˈmjut/",
+      "meaningZh": "通勤",
+      "definitionEn": "a regular journey between home and work."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词不定式",
+      "definitionEn": "introduces the base form of a verb."
+    },
+    "to@2.20": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "到；前往",
+      "definitionEn": "indicates a destination."
+    },
+    "industrial": {
+      "word": "industrial",
+      "pos": "adj.",
+      "ipa": "/ɪnˈdʌstɹiəl/",
+      "meaningZh": "工业的",
+      "definitionEn": "connected with industry."
+    },
+    "district": {
+      "word": "district",
+      "pos": "n.",
+      "ipa": "/ˈdɪstɹɪkt/",
+      "meaningZh": "区域",
+      "definitionEn": "an area of a town or region."
+    },
+    "employers": {
+      "word": "employers",
+      "pos": "n.",
+      "ipa": "/ɪmˈplɔɪɚz/",
+      "meaningZh": "雇主",
+      "definitionEn": "people or organizations that hire workers."
+    },
+    "introduced": {
+      "word": "introduced",
+      "pos": "v.",
+      "ipa": "/ˌɪntɹəˈdust/",
+      "meaningZh": "推出",
+      "definitionEn": "put something into use."
+    },
+    "schedules": {
+      "word": "schedules",
+      "pos": "n.",
+      "ipa": "/ˈskɛdʒulz/",
+      "meaningZh": "排班表",
+      "definitionEn": "plans showing when work takes place."
+    },
+    "that@2.28": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "workers": {
+      "word": "workers",
+      "pos": "n.",
+      "ipa": "/ˈwɝkɚz/",
+      "meaningZh": "劳动者；员工",
+      "definitionEn": "people who do paid work."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "see": {
+      "word": "see",
+      "pos": "v.",
+      "ipa": "/si/",
+      "meaningZh": "查看",
+      "definitionEn": "look at or consult something."
+    },
+    "weeks": {
+      "word": "weeks",
+      "pos": "n.",
+      "ipa": "/wiks/",
+      "meaningZh": "数周",
+      "definitionEn": "periods of seven days."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "预先（in advance）",
+      "definitionEn": "forms the expression in advance."
+    },
+    "advance": {
+      "word": "advance",
+      "pos": "n.",
+      "ipa": "/ədˈvæns/",
+      "meaningZh": "预先（in advance）",
+      "definitionEn": "an earlier time in the phrase in advance."
+    },
+    "smaller": {
+      "word": "smaller",
+      "pos": "adj.",
+      "ipa": "/ˈsmɔlɚ/",
+      "meaningZh": "较小的",
+      "definitionEn": "lower in size or amount."
+    },
+    "pay": {
+      "word": "pay",
+      "pos": "n.",
+      "ipa": "/peɪ/",
+      "meaningZh": "工资",
+      "definitionEn": "money earned for work."
+    },
+    "rise": {
+      "word": "rise",
+      "pos": "n.",
+      "ipa": "/ɹaɪz/",
+      "meaningZh": "上升；涨幅",
+      "definitionEn": "an increase in amount."
+    },
+    "might": {
+      "word": "might",
+      "pos": "aux.",
+      "ipa": "/maɪt/",
+      "meaningZh": "可能",
+      "definitionEn": "expresses a possibility."
+    },
+    "look": {
+      "word": "look",
+      "pos": "v.",
+      "ipa": "/lʊk/",
+      "meaningZh": "显得",
+      "definitionEn": "seem to be a certain way."
+    },
+    "disappointing": {
+      "word": "disappointing",
+      "pos": "adj.",
+      "ipa": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "meaningZh": "令人失望的",
+      "definitionEn": "falling short of expectations."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "introduces a contrast."
+    },
+    "residents": {
+      "word": "residents",
+      "pos": "n.",
+      "ipa": "/ˈɹɛzɪdənts/",
+      "meaningZh": "居民",
+      "definitionEn": "people who live in a place."
+    },
+    "gained": {
+      "word": "gained",
+      "pos": "v.",
+      "ipa": "/ɡeɪnd/",
+      "meaningZh": "获得",
+      "definitionEn": "obtained something additional."
+    },
+    "hours": {
+      "word": "hours",
+      "pos": "n.",
+      "ipa": "/ˈaʊɚz/",
+      "meaningZh": "小时",
+      "definitionEn": "periods of sixty minutes."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "refers to people or things already mentioned."
+    },
+    "use": {
+      "word": "use",
+      "pos": "v.",
+      "ipa": "/juz/",
+      "meaningZh": "利用",
+      "definitionEn": "put something to a purpose."
+    },
+    "as@2.49": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "按照；如同",
+      "definitionEn": "introduces the manner of an action."
+    },
+    "pleased": {
+      "word": "pleased",
+      "pos": "v.",
+      "ipa": "/plizd/",
+      "meaningZh": "愿意；喜欢",
+      "definitionEn": "wished or chose to do something."
+    },
+    "arrange": {
+      "word": "arrange",
+      "pos": "v.",
+      "ipa": "/əˈɹeɪndʒ/",
+      "meaningZh": "安排",
+      "definitionEn": "make plans for something."
+    },
+    "care": {
+      "word": "care",
+      "pos": "n.",
+      "ipa": "/kɛɹ/",
+      "meaningZh": "照护",
+      "definitionEn": "help given to someone who needs looking after."
+    },
+    "without": {
+      "word": "without",
+      "pos": "prep.",
+      "ipa": "/wɪˈðaʊt/",
+      "meaningZh": "无需；没有",
+      "definitionEn": "indicates the absence of an action or thing."
+    },
+    "paying": {
+      "word": "paying",
+      "pos": "v.",
+      "ipa": "/ˈpeɪɪŋ/",
+      "meaningZh": "支付",
+      "definitionEn": "giving money for something."
+    },
+    "extra": {
+      "word": "extra",
+      "pos": "adv.",
+      "ipa": "/ˈɛkstɹə/",
+      "meaningZh": "额外地",
+      "definitionEn": "beyond the usual amount."
+    },
+    "for@2.59": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔɹ/",
+      "meaningZh": "为……付费",
+      "definitionEn": "indicates what a payment buys."
+    },
+    "last-minute": {
+      "word": "last-minute",
+      "pos": "adj.",
+      "ipa": "/ˌlæstˈmɪnət/",
+      "meaningZh": "临时的；最后一刻的",
+      "definitionEn": "arranged shortly before it is needed."
+    },
+    "help": {
+      "word": "help",
+      "pos": "n.",
+      "ipa": "/hɛlp/",
+      "meaningZh": "帮助",
+      "definitionEn": "assistance with a task or problem."
+    },
+    "once": {
+      "word": "once",
+      "pos": "conj.",
+      "ipa": "/wʌns/",
+      "meaningZh": "一旦",
+      "definitionEn": "introduces a condition that must first be met."
+    },
+    "those": {
+      "word": "those",
+      "pos": "det.",
+      "ipa": "/ðoʊz/",
+      "meaningZh": "那些",
+      "definitionEn": "points to things already mentioned."
+    },
+    "gains": {
+      "word": "gains",
+      "pos": "n.",
+      "ipa": "/ɡeɪnz/",
+      "meaningZh": "收益；改善",
+      "definitionEn": "benefits or increases obtained."
+    },
+    "are@2.65": {
+      "word": "are",
+      "pos": "aux.",
+      "ipa": "/ɑɹ/",
+      "meaningZh": "与过去分词构成被动",
+      "definitionEn": "helps form the present passive."
+    },
+    "counted": {
+      "word": "counted",
+      "pos": "v.",
+      "ipa": "/ˈkaʊntɪd/",
+      "meaningZh": "被计入",
+      "definitionEn": "included in an assessment."
+    },
+    "apparent": {
+      "word": "apparent",
+      "pos": "adj.",
+      "ipa": "/əˈpɛɹənt/",
+      "meaningZh": "表面上的",
+      "definitionEn": "seeming to be true at first."
+    },
+    "advantage": {
+      "word": "advantage",
+      "pos": "n.",
+      "ipa": "/ədˈvæntɪdʒ/",
+      "meaningZh": "优势",
+      "definitionEn": "a condition that puts someone in a better position."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "links something to what it belongs to or concerns."
+    },
+    "becomes": {
+      "word": "becomes",
+      "pos": "v.",
+      "ipa": "/bɪˈkʌmz/",
+      "meaningZh": "变得",
+      "definitionEn": "comes to be."
+    },
+    "less@2.75": {
+      "word": "less",
+      "pos": "adv.",
+      "ipa": "/lɛs/",
+      "meaningZh": "较不",
+      "definitionEn": "indicates a smaller degree."
+    },
+    "convincing": {
+      "word": "convincing",
+      "pos": "adj.",
+      "ipa": "/kənˈvɪnsɪŋ/",
+      "meaningZh": "有说服力的",
+      "definitionEn": "able to make people believe something."
+    },
+    "broader": {
+      "word": "broader",
+      "pos": "adj.",
+      "ipa": "/ˈbɹɔdɚ/",
+      "meaningZh": "更全面的",
+      "definitionEn": "covering a wider range."
+    },
+    "assessment": {
+      "word": "assessment",
+      "pos": "n.",
+      "ipa": "/əˈsɛsmənt/",
+      "meaningZh": "评估",
+      "definitionEn": "an evaluation based on available information."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "将会；会",
+      "definitionEn": "expresses an expected or hypothetical result."
+    },
+    "track": {
+      "word": "track",
+      "pos": "v.",
+      "ipa": "/tɹæk/",
+      "meaningZh": "持续记录",
+      "definitionEn": "follow and record changes."
+    },
+    "disposable": {
+      "word": "disposable",
+      "pos": "adj.",
+      "ipa": "/dɪˈspoʊzəbəl/",
+      "meaningZh": "可支配的",
+      "definitionEn": "available to spend or save after taxes."
+    },
+    "income": {
+      "word": "income",
+      "pos": "n.",
+      "ipa": "/ˈɪnkʌm/",
+      "meaningZh": "收入",
+      "definitionEn": "money received from work or other sources."
+    },
+    "alongside": {
+      "word": "alongside",
+      "pos": "prep.",
+      "ipa": "/əˌlɔŋˈsaɪd/",
+      "meaningZh": "与……一同",
+      "definitionEn": "together with something else."
+    },
+    "commuting": {
+      "word": "commuting",
+      "pos": "adj.",
+      "ipa": "/kəˈmjutɪŋ/",
+      "meaningZh": "通勤的",
+      "definitionEn": "relating to travel between home and work."
+    },
+    "predictability": {
+      "word": "predictability",
+      "pos": "n.",
+      "ipa": "/pɹɪˌdɪktəˈbɪləti/",
+      "meaningZh": "可预见性",
+      "definitionEn": "the degree to which something can be known in advance."
+    },
+    "shifts": {
+      "word": "shifts",
+      "pos": "n.",
+      "ipa": "/ʃɪfts/",
+      "meaningZh": "轮班；班次",
+      "definitionEn": "scheduled periods of work."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "adds another fact."
+    },
+    "show": {
+      "word": "show",
+      "pos": "v.",
+      "ipa": "/ʃoʊ/",
+      "meaningZh": "表明",
+      "definitionEn": "make a fact clear."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何",
+      "definitionEn": "introduces the manner in which something happens."
+    },
+    "were": {
+      "word": "were",
+      "pos": "aux.",
+      "ipa": "/wɝ/",
+      "meaningZh": "与过去分词构成被动",
+      "definitionEn": "helps form the past passive."
+    },
+    "distributed": {
+      "word": "distributed",
+      "pos": "v.",
+      "ipa": "/dɪˈstɹɪbjutɪd/",
+      "meaningZh": "被分配",
+      "definitionEn": "shared among people or groups."
+    },
+    "since": {
+      "word": "since",
+      "pos": "conj.",
+      "ipa": "/sɪns/",
+      "meaningZh": "因为",
+      "definitionEn": "introduces a reason."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；某个",
+      "definitionEn": "introduces one member of a group."
+    },
+    "average": {
+      "word": "average",
+      "pos": "n.",
+      "ipa": "/ˈævəɹɪdʒ/",
+      "meaningZh": "平均值",
+      "definitionEn": "a total divided by the number of values."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够；可能",
+      "definitionEn": "expresses ability or possibility."
+    },
+    "rise@3.28": {
+      "word": "rise",
+      "pos": "v.",
+      "ipa": "/ɹaɪz/",
+      "meaningZh": "上升",
+      "definitionEn": "increase in amount."
+    },
+    "even": {
+      "word": "even",
+      "pos": "adv.",
+      "ipa": "/ˈivən/",
+      "meaningZh": "甚至；即使",
+      "definitionEn": "emphasizes an unexpected case."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "introduces the time of an event."
+    },
+    "most": {
+      "word": "most",
+      "pos": "det.",
+      "ipa": "/moʊst/",
+      "meaningZh": "大多数",
+      "definitionEn": "the greater part of a group."
+    },
+    "see@3.33": {
+      "word": "see",
+      "pos": "v.",
+      "ipa": "/si/",
+      "meaningZh": "经历；感受到",
+      "definitionEn": "experience a change."
+    },
+    "little@3.34": {
+      "word": "little",
+      "pos": "det.",
+      "ipa": "/ˈlɪtəl/",
+      "meaningZh": "很少的",
+      "definitionEn": "indicates a small amount."
+    },
+    "improvement": {
+      "word": "improvement",
+      "pos": "n.",
+      "ipa": "/ɪmˈpɹuvmənt/",
+      "meaningZh": "改善",
+      "definitionEn": "a change that makes something better."
+    },
+    "no": {
+      "word": "no",
+      "pos": "det.",
+      "ipa": "/noʊ/",
+      "meaningZh": "没有",
+      "definitionEn": "indicates the absence of something."
+    },
+    "such": {
+      "word": "such",
+      "pos": "det.",
+      "ipa": "/sʌtʃ/",
+      "meaningZh": "这类的",
+      "definitionEn": "of the type just mentioned."
+    },
+    "determine": {
+      "word": "determine",
+      "pos": "v.",
+      "ipa": "/dɪˈtɝmɪn/",
+      "meaningZh": "确定",
+      "definitionEn": "find out precisely."
+    },
+    "exactly": {
+      "word": "exactly",
+      "pos": "adv.",
+      "ipa": "/ɪɡˈzæktli/",
+      "meaningZh": "准确地",
+      "definitionEn": "with full precision."
+    },
+    "much": {
+      "word": "much",
+      "pos": "pron.",
+      "ipa": "/mʌtʃ/",
+      "meaningZh": "多少",
+      "definitionEn": "an amount in the expression how much."
+    },
+    "hour": {
+      "word": "hour",
+      "pos": "n.",
+      "ipa": "/ˈaʊɚ/",
+      "meaningZh": "小时",
+      "definitionEn": "a period of sixty minutes."
+    },
+    "free": {
+      "word": "free",
+      "pos": "adj.",
+      "ipa": "/fɹi/",
+      "meaningZh": "空闲的",
+      "definitionEn": "available for use as one wishes."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是；处于",
+      "definitionEn": "expresses a present state or identity."
+    },
+    "worth": {
+      "word": "worth",
+      "pos": "adj.",
+      "ipa": "/wɝθ/",
+      "meaningZh": "值……的",
+      "definitionEn": "having a specified value."
+    },
+    "to@3.51": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "对……而言",
+      "definitionEn": "indicates who assigns a value."
+    },
+    "every": {
+      "word": "every",
+      "pos": "det.",
+      "ipa": "/ˈɛvɹi/",
+      "meaningZh": "每个",
+      "definitionEn": "includes all members of a group individually."
+    },
+    "worker": {
+      "word": "worker",
+      "pos": "n.",
+      "ipa": "/ˈwɝkɚ/",
+      "meaningZh": "劳动者",
+      "definitionEn": "a person who does paid work."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "indicates possession by a thing."
+    },
+    "value": {
+      "word": "value",
+      "pos": "n.",
+      "ipa": "/ˈvælju/",
+      "meaningZh": "价值；益处",
+      "definitionEn": "the usefulness of something."
+    },
+    "lies": {
+      "word": "lies",
+      "pos": "v.",
+      "ipa": "/laɪz/",
+      "meaningZh": "在于",
+      "definitionEn": "exists or is found in something."
+    },
+    "making": {
+      "word": "making",
+      "pos": "v.",
+      "ipa": "/ˈmeɪkɪŋ/",
+      "meaningZh": "使得",
+      "definitionEn": "causing something to become a certain way."
+    },
+    "trade-offs": {
+      "word": "trade-offs",
+      "pos": "n.",
+      "ipa": "/ˈtɹeɪdˌɔfs/",
+      "meaningZh": "取舍",
+      "definitionEn": "exchanges in which a gain comes at a cost."
+    },
+    "visible": {
+      "word": "visible",
+      "pos": "adj.",
+      "ipa": "/ˈvɪzəbəl/",
+      "meaningZh": "显而易见的",
+      "definitionEn": "easy to see or recognize."
+    },
+    "so": {
+      "word": "so",
+      "pos": "conj.",
+      "ipa": "/soʊ/",
+      "meaningZh": "因此",
+      "definitionEn": "introduces a result."
+    },
+    "debate": {
+      "word": "debate",
+      "pos": "n.",
+      "ipa": "/dɪˈbeɪt/",
+      "meaningZh": "讨论",
+      "definitionEn": "an exchange of views on an issue."
+    },
+    "prosperity": {
+      "word": "prosperity",
+      "pos": "n.",
+      "ipa": "/pɹɑˈspɛɹəti/",
+      "meaningZh": "经济繁荣",
+      "definitionEn": "a state of economic success."
+    },
+    "include": {
+      "word": "include",
+      "pos": "v.",
+      "ipa": "/ɪnˈklud/",
+      "meaningZh": "纳入",
+      "definitionEn": "take in as part of a whole."
+    },
+    "costs": {
+      "word": "costs",
+      "pos": "n.",
+      "ipa": "/kɔsts/",
+      "meaningZh": "成本；代价",
+      "definitionEn": "things given up or paid to obtain something."
+    },
+    "that@3.72": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "……的（引出定语从句）",
+      "definitionEn": "introduces a clause describing a noun."
+    },
+    "headline": {
+      "word": "headline",
+      "pos": "adj.",
+      "ipa": "/ˈhɛdˌlaɪn/",
+      "meaningZh": "最受关注的",
+      "definitionEn": "prominently presented as the main figure."
+    },
+    "leaves": {
+      "word": "leaves",
+      "pos": "v.",
+      "ipa": "/livz/",
+      "meaningZh": "遗漏（leaves out）",
+      "definitionEn": "omits something when used with out."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "不计入（leave out）",
+      "definitionEn": "marks exclusion in the phrase leave out."
+    },
+    "in@3.57": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在于（lie in）",
+      "definitionEn": "introduces the source of value in the phrase lie in."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "附近小镇的居民为什么更容易提前安排照护？",
+      "options": [
+        "当地雇主提前公布排班。",
+        "配送中心为夜班员工提供照护。",
+        "家庭收入增幅超过沿海小镇。",
+        "当地雇主缩短了所有轮班的工时。"
+      ],
+      "answer": 0,
+      "explanation": "第二段说，雇主推出了“schedules that workers could see weeks in advance”，接着指出居民能提前安排照护，避免为临时求助多花钱。"
+    },
+    {
+      "prompt": "作者想用两个小镇的对比说明什么？",
+      "options": [
+        "改善交通总能带来加薪。",
+        "小镇的经济表现主要取决于工业区规模。",
+        "收入涨幅本身不足以衡量家庭经济福祉。",
+        "家庭平均收入下降时，空闲时间才会增加。"
+      ],
+      "answer": 2,
+      "explanation": "第一段指出收入数字几乎没有说明挣钱的条件。第二段说“Once those gains are counted”，沿海小镇的优势就没那么有说服力。两段合起来表明，收入涨幅之外还需考虑时间和排班等因素。"
+    },
+    {
+      "prompt": "作者对更全面的经济评估持什么态度？",
+      "options": [
+        "只有能为每个人的空闲时间定价，评估才有价值。",
+        "它能揭示值得讨论的取舍，但精确度有局限。",
+        "它适合比较个人偏好，却无法反映收益如何分配。",
+        "它应把工资数字从经济讨论中剔除。"
+      ],
+      "answer": 1,
+      "explanation": "第三段用“determine exactly”说明评估无法精确为每人的空闲时间定价，再以“making the trade-offs visible”指出它的价值。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "earnings",
+      "pos": "n.",
+      "meaningZh": "收入",
+      "exampleEn": "Seasonal workers set aside part of their earnings for the winter."
+    },
+    {
+      "word": "commute",
+      "pos": "n.",
+      "meaningZh": "通勤",
+      "exampleEn": "A direct train made her commute much shorter."
+    },
+    {
+      "word": "apparent",
+      "pos": "adj.",
+      "meaningZh": "表面上的",
+      "exampleEn": "The apparent simplicity of the task concealed a serious technical problem."
+    },
+    {
+      "word": "assessment",
+      "pos": "n.",
+      "meaningZh": "评估",
+      "exampleEn": "The insurer requested an independent assessment of the damage."
+    },
+    {
+      "word": "disposable",
+      "pos": "adj.",
+      "meaningZh": "可支配的",
+      "exampleEn": "Rising food prices left some households with less disposable income."
+    },
+    {
+      "word": "predictability",
+      "pos": "n.",
+      "meaningZh": "可预见性",
+      "exampleEn": "A regular maintenance schedule improves the predictability of service."
+    },
+    {
+      "word": "trade-offs",
+      "pos": "n.",
+      "meaningZh": "取舍",
+      "exampleEn": "The design team discussed the trade-offs between speed and battery life."
+    },
+    {
+      "word": "prosperity",
+      "pos": "n.",
+      "meaningZh": "经济繁荣",
+      "exampleEn": "The port brought decades of prosperity to the region."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 历年真题·经济类阅读改编"
+  }
+}

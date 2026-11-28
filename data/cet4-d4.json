@@ -1,0 +1,998 @@
+{
+  "id": "cet4-d4",
+  "level": "CET-4",
+  "collection": "daily",
+  "day": 4,
+  "type": "真题改编",
+  "title": "The Snacks We Forget",
+  "topic": "健康",
+  "bodyEn": [
+    "At a college health workshop, students were asked to list everything they had eaten the day before. Most could name their main meals, but the details were harder to remember. One student wrote down a sandwich from lunch and forgot the biscuits she had shared during a study break. Another remembered his dinner but left out the sweet drink he bought on the way home.",
+    "The next week, the group tried a different method. Each student made a brief note just after eating or drinking. When they reviewed their notes, several were surprised by how often they had grabbed a bite between classes. These were usually small items, but they were easy to overlook when students relied on memory at the end of a busy day.",
+    "A simple record can reveal habits that a single question about meals might miss. The point of the workshop was to help students see patterns in what they ate. A useful record therefore needs to include both snacks and drinks as well as meals."
+  ],
+  "translationZh": [
+    "在一次大学健康工作坊上，学生们被要求列出前一天吃过的所有东西。多数人能说出自己正餐吃了什么，但细节比较难回忆。一名学生记下了午饭吃的三明治，却忘了自己在学习休息时和别人分着吃的饼干。另一名学生记得晚饭，却漏掉了回家路上买的甜饮料。",
+    "第二周，这组学生试了另一种方法。每人一吃完或喝完就简单记上一笔。翻看记录时，有几名学生惊讶地发现，自己常在两节课之间随便吃几口。这些通常是些分量小的东西，但学生们在忙碌了一天结束时只凭记忆回想，很容易漏掉它们。",
+    "简单的记录可以揭示单问正餐可能发现不了的习惯。这次工作坊旨在帮助学生看清自己的饮食规律。因此，一份有用的记录既要包括正餐，也要记下零食和饮料。"
+  ],
+  "glossary": {
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在（活动中）",
+      "definitionEn": "It indicates the event at which something happens."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一辆",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "college": {
+      "word": "college",
+      "pos": "n.",
+      "ipa": "/ˈkɑlɪdʒ/",
+      "meaningZh": "大学",
+      "definitionEn": "It is a place where people study after secondary school."
+    },
+    "health": {
+      "word": "health",
+      "pos": "n.",
+      "ipa": "/hɛlθ/",
+      "meaningZh": "健康",
+      "definitionEn": "It is the condition of the body or mind."
+    },
+    "workshop": {
+      "word": "workshop",
+      "pos": "n.",
+      "ipa": "/ˈwɝkʃɑp/",
+      "meaningZh": "工作坊；研习活动",
+      "definitionEn": "It is a meeting where people learn through discussion or practice."
+    },
+    "students": {
+      "word": "students",
+      "pos": "n.",
+      "ipa": "/ˈstudənts/",
+      "meaningZh": "学生",
+      "definitionEn": "They are people who study at a school or other institution."
+    },
+    "were": {
+      "word": "were",
+      "pos": "aux.",
+      "ipa": "/wɝ/",
+      "meaningZh": "构成过去时被动语态",
+      "definitionEn": "It combines with a participle to form a past passive."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "要求；请",
+      "definitionEn": "It means requested that someone do something."
+    },
+    "to": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "list": {
+      "word": "list",
+      "pos": "v.",
+      "ipa": "/lɪst/",
+      "meaningZh": "列出",
+      "definitionEn": "It means to write things as separate entries."
+    },
+    "everything": {
+      "word": "everything",
+      "pos": "pron.",
+      "ipa": "/ˈɛvriθɪŋ/",
+      "meaningZh": "所有东西",
+      "definitionEn": "It means all the things in a given situation."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "It combines with a past participle to describe an earlier past event."
+    },
+    "eaten": {
+      "word": "eaten",
+      "pos": "v.",
+      "ipa": "/ˈitən/",
+      "meaningZh": "吃过",
+      "definitionEn": "It is the past participle of eat."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "day": {
+      "word": "day",
+      "pos": "n.",
+      "ipa": "/deɪ/",
+      "meaningZh": "一天",
+      "definitionEn": "It is a period of twenty-four hours."
+    },
+    "before": {
+      "word": "before",
+      "pos": "adv.",
+      "ipa": "/bɪˈfɔr/",
+      "meaningZh": "先前；以前",
+      "definitionEn": "It means at an earlier time."
+    },
+    "most": {
+      "word": "most",
+      "pos": "pron.",
+      "ipa": "/moʊst/",
+      "meaningZh": "大多数人",
+      "definitionEn": "It refers to more than half of a group."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses past ability."
+    },
+    "name": {
+      "word": "name",
+      "pos": "v.",
+      "ipa": "/neɪm/",
+      "meaningZh": "说出名称；说出是什么",
+      "definitionEn": "It means to identify something by saying what it is."
+    },
+    "their": {
+      "word": "their",
+      "pos": "det.",
+      "ipa": "/ðɛr/",
+      "meaningZh": "他们的",
+      "definitionEn": "It shows that something belongs or relates to them."
+    },
+    "main": {
+      "word": "main",
+      "pos": "adj.",
+      "ipa": "/meɪn/",
+      "meaningZh": "主要的",
+      "definitionEn": "It describes the most important item of its kind."
+    },
+    "meals": {
+      "word": "meals",
+      "pos": "n.",
+      "ipa": "/milz/",
+      "meaningZh": "正餐",
+      "definitionEn": "They are occasions such as breakfast, lunch, and dinner when food is eaten."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It introduces a contrast."
+    },
+    "details": {
+      "word": "details",
+      "pos": "n.",
+      "ipa": "/ˈditeɪlz/",
+      "meaningZh": "细节",
+      "definitionEn": "They are individual facts or features of something."
+    },
+    "harder": {
+      "word": "harder",
+      "pos": "adj.",
+      "ipa": "/ˈhɑrdər/",
+      "meaningZh": "更难的",
+      "definitionEn": "It describes something that takes more effort."
+    },
+    "remember": {
+      "word": "remember",
+      "pos": "v.",
+      "ipa": "/rɪˈmɛmbər/",
+      "meaningZh": "记得；想起",
+      "definitionEn": "It means to bring a past fact or event to mind."
+    },
+    "one": {
+      "word": "one",
+      "pos": "num.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个",
+      "definitionEn": "It indicates a single thing."
+    },
+    "student": {
+      "word": "student",
+      "pos": "n.",
+      "ipa": "/ˈstudənt/",
+      "meaningZh": "学生",
+      "definitionEn": "It is a person who studies at a school or other institution."
+    },
+    "wrote": {
+      "word": "wrote",
+      "pos": "v.",
+      "ipa": "/roʊt/",
+      "meaningZh": "写下（wrote down）",
+      "definitionEn": "With down, it means recorded something in writing."
+    },
+    "down": {
+      "word": "down",
+      "pos": "adv.",
+      "ipa": "/daʊn/",
+      "meaningZh": "记下（write down）",
+      "definitionEn": "With write, it indicates putting information into a written record."
+    },
+    "sandwich": {
+      "word": "sandwich",
+      "pos": "n.",
+      "ipa": "/ˈsændwɪtʃ/",
+      "meaningZh": "三明治",
+      "definitionEn": "It is food made with a filling between pieces of bread."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "来自；出自",
+      "definitionEn": "It marks a source."
+    },
+    "lunch": {
+      "word": "lunch",
+      "pos": "n.",
+      "ipa": "/lʌntʃ/",
+      "meaningZh": "午餐",
+      "definitionEn": "It is a meal eaten around the middle of the day."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "It joins words or ideas."
+    },
+    "forgot": {
+      "word": "forgot",
+      "pos": "v.",
+      "ipa": "/fərˈɡɑt/",
+      "meaningZh": "忘记了",
+      "definitionEn": "It means failed to remember something."
+    },
+    "biscuits": {
+      "word": "biscuits",
+      "pos": "n.",
+      "ipa": "/ˈbɪskəts/",
+      "meaningZh": "饼干（英式用法）",
+      "definitionEn": "In British usage, they are small baked snacks similar to cookies."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃi/",
+      "meaningZh": "她",
+      "definitionEn": "It refers to a female person already mentioned."
+    },
+    "shared": {
+      "word": "shared",
+      "pos": "v.",
+      "ipa": "/ʃɛrd/",
+      "meaningZh": "分享；分着吃",
+      "definitionEn": "It means divided something among people."
+    },
+    "during": {
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊrɪŋ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "It means within a period or event."
+    },
+    "study": {
+      "word": "study",
+      "pos": "n.",
+      "ipa": "/ˈstʌdi/",
+      "meaningZh": "学习",
+      "definitionEn": "It is the activity of trying to learn something."
+    },
+    "break": {
+      "word": "break",
+      "pos": "n.",
+      "ipa": "/breɪk/",
+      "meaningZh": "休息",
+      "definitionEn": "It is a short pause in an activity."
+    },
+    "another": {
+      "word": "another",
+      "pos": "pron.",
+      "ipa": "/əˈnʌðər/",
+      "meaningZh": "另一个人",
+      "definitionEn": "It refers to a different member of the same group."
+    },
+    "remembered": {
+      "word": "remembered",
+      "pos": "v.",
+      "ipa": "/rɪˈmɛmbərd/",
+      "meaningZh": "记得",
+      "definitionEn": "It means brought a past event or fact to mind."
+    },
+    "his": {
+      "word": "his",
+      "pos": "det.",
+      "ipa": "/hɪz/",
+      "meaningZh": "他的",
+      "definitionEn": "It shows that something belongs or relates to him."
+    },
+    "dinner": {
+      "word": "dinner",
+      "pos": "n.",
+      "ipa": "/ˈdɪnər/",
+      "meaningZh": "晚饭",
+      "definitionEn": "It is the main meal of the day, often eaten in the evening."
+    },
+    "left": {
+      "word": "left",
+      "pos": "v.",
+      "ipa": "/lɛft/",
+      "meaningZh": "漏掉（left out）",
+      "definitionEn": "With out, it means failed to include something."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "漏掉（leave out）",
+      "definitionEn": "With leave, it indicates omitting something."
+    },
+    "sweet": {
+      "word": "sweet",
+      "pos": "adj.",
+      "ipa": "/swit/",
+      "meaningZh": "甜的",
+      "definitionEn": "It describes something that tastes like sugar."
+    },
+    "drink": {
+      "word": "drink",
+      "pos": "n.",
+      "ipa": "/drɪŋk/",
+      "meaningZh": "饮料",
+      "definitionEn": "It is a liquid intended for drinking."
+    },
+    "he": {
+      "word": "he",
+      "pos": "pron.",
+      "ipa": "/hi/",
+      "meaningZh": "他",
+      "definitionEn": "It refers to a male person already mentioned."
+    },
+    "bought": {
+      "word": "bought",
+      "pos": "v.",
+      "ipa": "/bɔt/",
+      "meaningZh": "买了",
+      "definitionEn": "It means got something by paying for it."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……期间；在……途中",
+      "definitionEn": "It indicates when something occurs in an ongoing activity."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "路上；途中（on the way）",
+      "definitionEn": "In this phrase, it refers to a journey toward a place."
+    },
+    "home": {
+      "word": "home",
+      "pos": "adv.",
+      "ipa": "/hoʊm/",
+      "meaningZh": "回家",
+      "definitionEn": "It means toward the place where someone lives."
+    },
+    "next": {
+      "word": "next",
+      "pos": "adj.",
+      "ipa": "/nɛkst/",
+      "meaningZh": "接下来的",
+      "definitionEn": "It describes what comes immediately after the time mentioned."
+    },
+    "week": {
+      "word": "week",
+      "pos": "n.",
+      "ipa": "/wik/",
+      "meaningZh": "一周",
+      "definitionEn": "It is a period of seven days."
+    },
+    "group": {
+      "word": "group",
+      "pos": "n.",
+      "ipa": "/ɡrup/",
+      "meaningZh": "小组",
+      "definitionEn": "It is a set of people doing something together."
+    },
+    "tried": {
+      "word": "tried",
+      "pos": "v.",
+      "ipa": "/traɪd/",
+      "meaningZh": "试用；尝试",
+      "definitionEn": "It means did or used something to see whether it worked."
+    },
+    "different": {
+      "word": "different",
+      "pos": "adj.",
+      "ipa": "/ˈdɪfərənt/",
+      "meaningZh": "不同的",
+      "definitionEn": "It describes something that is unlike another thing."
+    },
+    "method": {
+      "word": "method",
+      "pos": "n.",
+      "ipa": "/ˈmɛθəd/",
+      "meaningZh": "方法",
+      "definitionEn": "It is a particular way of doing something."
+    },
+    "each": {
+      "word": "each",
+      "pos": "det.",
+      "ipa": "/itʃ/",
+      "meaningZh": "每个",
+      "definitionEn": "It refers to every member separately."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "写下；做了（笔记）",
+      "definitionEn": "It means created a written record."
+    },
+    "brief": {
+      "word": "brief",
+      "pos": "adj.",
+      "ipa": "/brif/",
+      "meaningZh": "简短的",
+      "definitionEn": "It describes something short in length or time."
+    },
+    "note": {
+      "word": "note",
+      "pos": "n.",
+      "ipa": "/noʊt/",
+      "meaningZh": "简短记录",
+      "definitionEn": "It is a short piece of written information."
+    },
+    "just": {
+      "word": "just",
+      "pos": "adv.",
+      "ipa": "/dʒʌst/",
+      "meaningZh": "紧接着；刚刚",
+      "definitionEn": "It indicates that only a short time separates two events."
+    },
+    "after": {
+      "word": "after",
+      "pos": "prep.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "It means later than an event or action."
+    },
+    "eating": {
+      "word": "eating",
+      "pos": "v.",
+      "ipa": "/ˈitɪŋ/",
+      "meaningZh": "吃东西",
+      "definitionEn": "It means taking food into the body through the mouth."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔr/",
+      "meaningZh": "或者",
+      "definitionEn": "It connects alternatives."
+    },
+    "drinking": {
+      "word": "drinking",
+      "pos": "v.",
+      "ipa": "/ˈdrɪŋkɪŋ/",
+      "meaningZh": "喝东西",
+      "definitionEn": "It means swallowing a liquid."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces the time of an event."
+    },
+    "reviewed": {
+      "word": "reviewed",
+      "pos": "v.",
+      "ipa": "/rɪˈvjud/",
+      "meaningZh": "翻看；回顾",
+      "definitionEn": "It means looked at something again."
+    },
+    "notes": {
+      "word": "notes",
+      "pos": "n.",
+      "ipa": "/noʊts/",
+      "meaningZh": "记录；笔记",
+      "definitionEn": "They are short pieces of written information."
+    },
+    "several": {
+      "word": "several",
+      "pos": "pron.",
+      "ipa": "/ˈsɛvərəl/",
+      "meaningZh": "几个人",
+      "definitionEn": "It refers to more than two but not many members of a group."
+    },
+    "surprised": {
+      "word": "surprised",
+      "pos": "adj.",
+      "ipa": "/sərˈpraɪzd/",
+      "meaningZh": "惊讶的",
+      "definitionEn": "It describes a reaction to something unexpected."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "因；由于",
+      "definitionEn": "It introduces the cause of a feeling or reaction."
+    },
+    "how": {
+      "word": "how",
+      "pos": "adv.",
+      "ipa": "/haʊ/",
+      "meaningZh": "如何",
+      "definitionEn": "It introduces the way something happens."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔfən/",
+      "meaningZh": "经常；多常",
+      "definitionEn": "It refers to the frequency of an action."
+    },
+    "grabbed": {
+      "word": "grabbed",
+      "pos": "v.",
+      "ipa": "/ɡræbd/",
+      "meaningZh": "匆匆吃了（grab a bite）",
+      "definitionEn": "In this phrase, it means got something quick to eat."
+    },
+    "bite": {
+      "word": "bite",
+      "pos": "n.",
+      "ipa": "/baɪt/",
+      "meaningZh": "少量食物（grab a bite）",
+      "definitionEn": "In this phrase, it means a small amount of food eaten quickly."
+    },
+    "between": {
+      "word": "between",
+      "pos": "prep.",
+      "ipa": "/bɪˈtwin/",
+      "meaningZh": "在……之间",
+      "definitionEn": "It marks the space separating two things."
+    },
+    "classes": {
+      "word": "classes",
+      "pos": "n.",
+      "ipa": "/ˈklæsɪz/",
+      "meaningZh": "一节节课",
+      "definitionEn": "They are periods of instruction."
+    },
+    "these": {
+      "word": "these",
+      "pos": "pron.",
+      "ipa": "/ðiz/",
+      "meaningZh": "这些",
+      "definitionEn": "It refers to plural things just mentioned."
+    },
+    "usually": {
+      "word": "usually",
+      "pos": "adv.",
+      "ipa": "/ˈjuʒuəli/",
+      "meaningZh": "通常",
+      "definitionEn": "It means on most occasions."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔl/",
+      "meaningZh": "小的",
+      "definitionEn": "It describes something below the usual size."
+    },
+    "items": {
+      "word": "items",
+      "pos": "n.",
+      "ipa": "/ˈaɪtəmz/",
+      "meaningZh": "东西；食品",
+      "definitionEn": "They are individual things in a group or list."
+    },
+    "easy": {
+      "word": "easy",
+      "pos": "adj.",
+      "ipa": "/ˈizi/",
+      "meaningZh": "容易的",
+      "definitionEn": "It describes something requiring little effort."
+    },
+    "overlook": {
+      "word": "overlook",
+      "pos": "v.",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "meaningZh": "忽略；漏掉",
+      "definitionEn": "It means to fail to notice or consider something."
+    },
+    "relied": {
+      "word": "relied",
+      "pos": "v.",
+      "ipa": "/rɪˈlaɪd/",
+      "meaningZh": "依靠（relied on）",
+      "definitionEn": "With on, it means depended on something."
+    },
+    "memory": {
+      "word": "memory",
+      "pos": "n.",
+      "ipa": "/ˈmɛməri/",
+      "meaningZh": "记忆",
+      "definitionEn": "It is the ability to remember past events or information."
+    },
+    "end": {
+      "word": "end",
+      "pos": "n.",
+      "ipa": "/ɛnd/",
+      "meaningZh": "结束；末尾",
+      "definitionEn": "It is the last part of a period or activity."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "It links a thing to its subject, whole, or owner."
+    },
+    "busy": {
+      "word": "busy",
+      "pos": "adj.",
+      "ipa": "/ˈbɪzi/",
+      "meaningZh": "忙碌的",
+      "definitionEn": "It describes a time filled with tasks or activity."
+    },
+    "simple": {
+      "word": "simple",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmpəl/",
+      "meaningZh": "简单的",
+      "definitionEn": "It describes something easy to make, understand, or use."
+    },
+    "record": {
+      "word": "record",
+      "pos": "n.",
+      "ipa": "/ˈrɛkərd/",
+      "meaningZh": "记录",
+      "definitionEn": "It is information kept so it can be checked later."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses ability or possibility."
+    },
+    "reveal": {
+      "word": "reveal",
+      "pos": "v.",
+      "ipa": "/rɪˈvil/",
+      "meaningZh": "揭示；使显现",
+      "definitionEn": "It means to make something known or visible."
+    },
+    "habits": {
+      "word": "habits",
+      "pos": "n.",
+      "ipa": "/ˈhæbəts/",
+      "meaningZh": "习惯",
+      "definitionEn": "They are things people do regularly."
+    },
+    "that": {
+      "word": "that",
+      "pos": "conj.",
+      "ipa": "/ðæt/",
+      "meaningZh": "引出所发现的内容",
+      "definitionEn": "It introduces a clause giving a fact or idea."
+    },
+    "single": {
+      "word": "single",
+      "pos": "adj.",
+      "ipa": "/ˈsɪŋɡəl/",
+      "meaningZh": "单独一个的",
+      "definitionEn": "It means only one."
+    },
+    "question": {
+      "word": "question",
+      "pos": "n.",
+      "ipa": "/ˈkwɛstʃən/",
+      "meaningZh": "问题",
+      "definitionEn": "It is a sentence or request used to ask for information."
+    },
+    "about": {
+      "word": "about",
+      "pos": "prep.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "关于",
+      "definitionEn": "It introduces the subject under discussion."
+    },
+    "might": {
+      "word": "might",
+      "pos": "aux.",
+      "ipa": "/maɪt/",
+      "meaningZh": "可能",
+      "definitionEn": "It expresses possibility."
+    },
+    "miss": {
+      "word": "miss",
+      "pos": "v.",
+      "ipa": "/mɪs/",
+      "meaningZh": "遗漏；未发现",
+      "definitionEn": "It means to fail to notice or include something."
+    },
+    "point": {
+      "word": "point",
+      "pos": "n.",
+      "ipa": "/pɔɪnt/",
+      "meaningZh": "目的；用意",
+      "definitionEn": "It is the purpose of doing something."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It links a past subject to its purpose or description."
+    },
+    "help": {
+      "word": "help",
+      "pos": "v.",
+      "ipa": "/hɛlp/",
+      "meaningZh": "帮助",
+      "definitionEn": "It means to make it easier for someone to do something."
+    },
+    "see": {
+      "word": "see",
+      "pos": "v.",
+      "ipa": "/si/",
+      "meaningZh": "看出；理解",
+      "definitionEn": "It means to notice or understand something."
+    },
+    "patterns": {
+      "word": "patterns",
+      "pos": "n.",
+      "ipa": "/ˈpætərnz/",
+      "meaningZh": "规律；模式",
+      "definitionEn": "They are ways in which things regularly happen."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "It marks a time, situation, or setting."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么；所……的事",
+      "definitionEn": "It introduces the thing being described or asked about."
+    },
+    "ate": {
+      "word": "ate",
+      "pos": "v.",
+      "ipa": "/eɪt/",
+      "meaningZh": "吃了",
+      "definitionEn": "It means took food into the body through the mouth."
+    },
+    "useful": {
+      "word": "useful",
+      "pos": "adj.",
+      "ipa": "/ˈjusfəl/",
+      "meaningZh": "有用的",
+      "definitionEn": "It describes something that helps achieve a purpose."
+    },
+    "therefore": {
+      "word": "therefore",
+      "pos": "adv.",
+      "ipa": "/ˈðɛrˌfɔr/",
+      "meaningZh": "因此",
+      "definitionEn": "It introduces a result or conclusion."
+    },
+    "needs": {
+      "word": "needs",
+      "pos": "v.",
+      "ipa": "/nidz/",
+      "meaningZh": "需要；必须",
+      "definitionEn": "It means requires something."
+    },
+    "include": {
+      "word": "include",
+      "pos": "v.",
+      "ipa": "/ɪnˈklud/",
+      "meaningZh": "包括",
+      "definitionEn": "It means to contain something as part of a whole."
+    },
+    "snacks": {
+      "word": "snacks",
+      "pos": "n.",
+      "ipa": "/snæks/",
+      "meaningZh": "零食；小吃",
+      "definitionEn": "They are small amounts of food eaten between meals."
+    },
+    "drinks": {
+      "word": "drinks",
+      "pos": "n.",
+      "ipa": "/drɪŋks/",
+      "meaningZh": "饮料",
+      "definitionEn": "They are liquids intended for drinking."
+    },
+    "as": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "也；以及（as well as）",
+      "definitionEn": "In this phrase, it helps introduce an additional item."
+    },
+    "well": {
+      "word": "well",
+      "pos": "adv.",
+      "ipa": "/wɛl/",
+      "meaningZh": "也（as well as）",
+      "definitionEn": "In this phrase, it helps introduce something additional."
+    },
+    "both": {
+      "word": "both",
+      "pos": "det.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两者都",
+      "definitionEn": "It includes each of two things."
+    },
+    "at@2.55": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在（某个时点）",
+      "definitionEn": "It identifies a particular point in time."
+    },
+    "were@1.27": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɝ/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "It links a past plural subject to a description."
+    },
+    "were@2.27": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɝ/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "It links a past plural subject to a description."
+    },
+    "were@2.40": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɝ/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "It links a past plural subject to a description."
+    },
+    "were@2.46": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɝ/",
+      "meaningZh": "是；处于（过去式）",
+      "definitionEn": "It links a past plural subject to a description."
+    },
+    "on@2.53": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "依靠（rely on）",
+      "definitionEn": "With rely, it introduces what someone depends on."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "第二周，学生用什么方式记录饮食？",
+      "options": [
+        "在每次吃喝后立即做简短记录。",
+        "在晚饭后统一填写当天的记录。",
+        "请同伴回忆自己当天吃过的食物。",
+        "只在下课后登记当天的正餐。"
+      ],
+      "answer": 0,
+      "explanation": "第二段写道“made a brief note just after eating or drinking”，说明学生每次吃喝后就立即做了记录。"
+    },
+    {
+      "prompt": "文章主要说明了什么？",
+      "options": [
+        "在正餐之间进食主要源于课程过多。",
+        "只记录正餐就能看清饮食习惯。",
+        "只有专业人士才能准确分析日常饮食。",
+        "及时记下零食和饮料，有助于发现只靠回忆容易忽视的饮食习惯。"
+      ],
+      "answer": 3,
+      "explanation": "第二段说明零碎食物在“relied on memory”时容易被漏掉，第三段总结“A simple record can reveal habits”，并明确建议把零食和饮料记进去。"
+    },
+    {
+      "prompt": "第二段的“overlook”在文中指什么？",
+      "options": [
+        "重新核对食物的分量",
+        "没留意或没记下某些食物",
+        "刻意改变进食时间",
+        "比较不同食物的味道"
+      ],
+      "answer": 1,
+      "explanation": "第二段用“relied on memory”交代原因，第一段用“forgot the biscuits”和“left out the sweet drink”给出例子，都是说回忆时无意间漏掉了食物或饮料。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "workshop",
+      "pos": "n.",
+      "meaningZh": "工作坊；研习活动",
+      "exampleEn": "The museum offers a workshop on drawing plants."
+    },
+    {
+      "word": "shared",
+      "pos": "v.",
+      "meaningZh": "分享；分着吃",
+      "exampleEn": "We shared a bowl of soup at lunch."
+    },
+    {
+      "word": "method",
+      "pos": "n.",
+      "meaningZh": "方法",
+      "exampleEn": "This method uses less water than the old one."
+    },
+    {
+      "word": "brief",
+      "pos": "adj.",
+      "meaningZh": "简短的",
+      "exampleEn": "He gave a brief account of the meeting."
+    },
+    {
+      "word": "overlook",
+      "pos": "v.",
+      "meaningZh": "忽略；漏掉",
+      "exampleEn": "It is easy to overlook small errors on a crowded page."
+    },
+    {
+      "word": "record",
+      "pos": "n.",
+      "meaningZh": "记录",
+      "exampleEn": "The gardener kept a record of rainfall."
+    },
+    {
+      "word": "reveal",
+      "pos": "v.",
+      "meaningZh": "揭示；使显现",
+      "exampleEn": "The survey may reveal why fewer people use the bus."
+    },
+    {
+      "word": "patterns",
+      "pos": "n.",
+      "meaningZh": "规律；模式",
+      "exampleEn": "The map shows patterns in how people travel."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 历年真题·健康类阅读改编"
+  }
+}

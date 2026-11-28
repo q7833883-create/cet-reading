@@ -1,0 +1,1914 @@
+{
+ "id": "cet6-202206-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2022-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Common Sense Is Not Enough",
+ "topic": "科技",
+ "bodyEn": [
+  "Common sense sounds safe. Trust your gut, believe what everyone knows, and you will not go far wrong. Yet much of what passes for common sense is habit, not truth. The sun seems to move across the sky, but it is the earth that turns. Heavy objects seem to fall faster than light ones, but they do not. For years, people believed that spicy food caused stomach ulcers, because the pain came after a hot meal. They were wrong on all three counts.",
+  "Science corrects such mistakes by testing them. When two Australian doctors suggested forty years ago that ulcers were caused by bacteria, not by food or worry, their fellow doctors laughed. The idea went against everything common sense said. But the doctors tested their claim, found the bacteria, and cured patients with medicine that killed it. The two men later won a Nobel Prize, not for trusting their gut, but for proving it wrong.",
+  "Common sense fails so often because the human mind evolved for quick survival, not for truth. We notice the examples that agree with what we already believe, and we forget the rest. One cold winter seems to disprove global warming, while years of rising temperatures are forgotten. Personal experience feels stronger than statistics, so a single story from a friend can outweigh a study of ten thousand people. This bias is natural, but it makes feeling a poor guide to fact.",
+  "Health gives another example. Many parents believe that sugar makes children wild and restless, because a child often seems excited after birthday cake. Careful studies, however, find no link between sugar and behavior. The excitement comes from the party itself: the games, the friends, the late night. The belief survives because every parent can recall one wild afternoon, while no one remembers the quiet ones. Feeling wins again, and the fact is forgotten.",
+  "Science works differently because it is social. A claim must survive the checks of other scientists, who repeat the test, look for errors, and argue in public. No single person's gut decides the answer. Mistakes are still made, but they are found and fixed in the open, and the picture slowly becomes clearer. That is why science can correct itself, while common sense usually cannot.",
+  "None of this means common sense is useless. It serves us well in daily life: look both ways before you cross a road, and do not touch a hot stove. But for the large questions, health, climate, the economy, feeling is not enough. There, the tested claims of science deserve more trust than the voice in our heads that says, everyone knows."
+ ],
+ "translationZh": [
+  "常识听起来很可靠。相信直觉，相信大家都知道的事，你就不会大错特错。然而，许多被当作常识的东西只是习惯，而非真理。太阳似乎在天空中移动，实际上是地球在转动。重物似乎比轻物落得更快，但事实并非如此。多年来，人们相信辛辣食物导致胃溃疡，因为疼痛总是在吃过热辣的食物后出现。这三件事他们全都错了。",
+  "科学通过检验来纠正这类错误。当两位澳大利亚医生在大约四十年前提出溃疡是由细菌而非食物或焦虑引起时，同行们都笑了。这个想法违背了常识所说的一切。但这两位医生检验了自己的主张，找到了细菌，并用杀死细菌的药物治愈了病人。两人后来获得了诺贝尔奖，不是因为相信直觉，而是因为证明了直觉是错的。",
+  "常识之所以常常失灵，是因为人类的大脑是为快速生存而进化来的，而不是为求真。我们会注意到与已有信念一致的例子，而忘记其余部分。一个寒冷的冬天似乎就能推翻全球变暖，而多年来气温上升的事实却被遗忘了。个人经历感觉上比统计数据更有力，所以朋友讲的一个故事就能压过一项一万人的研究。这种偏见是自然的，但它使感觉成为判断事实的糟糕向导。",
+  "健康方面还有另一个例子。许多父母相信糖会让孩子变得狂野不安，因为孩子在生日蛋糕之后常常显得很兴奋。然而，严谨的研究发现糖与行为之间并无关联。兴奋来自聚会本身：游戏、朋友和深夜。这一信念之所以存活，是因为每位父母都能想起一个狂野的下午，却没有人记得那些安静的下午。感觉又赢了，而事实被遗忘了。",
+  "科学的运作方式不同，因为它是社会性的。一项主张必须经受住其他科学家的检验，他们重复实验、寻找错误、公开争论。没有哪个人的直觉能决定答案。错误仍然会发生，但它们会在公开场合被发现和纠正，图景也随之慢慢变得清晰。这就是科学能够自我纠正、而常识通常做不到的原因。",
+  "这些并不意味着常识毫无用处。它在日常生活中很有帮助：过马路前左右看看，不要碰滚烫的炉灶。但对于重大问题——健康、气候、经济——光靠感觉是不够的。在这些问题上，经过检验的科学主张比我们脑海中那个说“大家都知道”的声音更值得信赖。"
+ ],
+ "glossary": {
+  "common": {
+   "word": "common",
+   "pos": "adj.",
+   "ipa": "/ˈkɑmən/",
+   "meaningZh": "常见的；普通的",
+   "definitionEn": "usual; found often."
+  },
+  "sense": {
+   "word": "sense",
+   "pos": "n.",
+   "ipa": "/sɛns/",
+   "meaningZh": "含义；意义",
+   "definitionEn": "a particular way of understanding a word or idea."
+  },
+  "sounds": {
+   "word": "sounds",
+   "pos": "v.",
+   "ipa": "/saʊndz/",
+   "meaningZh": "听起来",
+   "definitionEn": "seems a certain way from what is said."
+  },
+  "safe": {
+   "word": "safe",
+   "pos": "adj.",
+   "ipa": "/seɪf/",
+   "meaningZh": "安全的",
+   "definitionEn": "free from harm or danger."
+  },
+  "trust": {
+   "word": "trust",
+   "pos": "n.",
+   "ipa": "/trʌst/",
+   "meaningZh": "信任",
+   "definitionEn": "belief that someone is honest."
+  },
+  "your": {
+   "word": "your",
+   "pos": "det.",
+   "ipa": "/jʊr/",
+   "meaningZh": "你的",
+   "definitionEn": "It shows that something belongs to the reader."
+  },
+  "gut": {
+   "definitionEn": "It is a person's feeling from inside.",
+   "ipa": "/ɡʌt/",
+   "meaningZh": "直觉",
+   "pos": "n.",
+   "word": "gut"
+  },
+  "believe": {
+   "definitionEn": "It means to accept that something is true.",
+   "ipa": "/bɪˈliv/",
+   "meaningZh": "相信",
+   "pos": "v.",
+   "word": "believe"
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "everyone": {
+   "word": "everyone",
+   "pos": "pron.",
+   "ipa": "/ˈɛvɹiˌwʌn/",
+   "meaningZh": "每个人",
+   "definitionEn": "all people in the group being discussed."
+  },
+  "knows": {
+   "definitionEn": "It is the third-person singular of know.",
+   "ipa": "/noʊz/",
+   "meaningZh": "知道（know 的第三人称单数）",
+   "pos": "v.",
+   "word": "knows"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "you": {
+   "word": "you",
+   "pos": "pron.",
+   "ipa": "/ju/",
+   "meaningZh": "你；你们",
+   "definitionEn": "the person spoken to."
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "go": {
+   "word": "go",
+   "pos": "v.",
+   "ipa": "/ɡoʊ/",
+   "meaningZh": "相伴（与 together 连用）",
+   "definitionEn": "to occur alongside something else."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "wrong": {
+   "word": "wrong",
+   "pos": "adj.",
+   "ipa": "/rɔŋ/",
+   "meaningZh": "错误的；不对的",
+   "definitionEn": "not correct."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "passes": {
+   "definitionEn": "It is the third-person singular of pass.",
+   "ipa": "/ˈpæsɪz/",
+   "meaningZh": "被当作（pass 的第三人称单数）",
+   "pos": "v.",
+   "word": "passes"
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "habit": {
+   "definitionEn": "It is something done regularly.",
+   "ipa": "/ˈhæbɪt/",
+   "meaningZh": "习惯",
+   "pos": "n.",
+   "word": "habit"
+  },
+  "truth": {
+   "word": "truth",
+   "pos": "n.",
+   "ipa": "/truθ/",
+   "meaningZh": "真相；事实",
+   "definitionEn": "what is true."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "sun": {
+   "definitionEn": "It is the star that gives light to the earth.",
+   "ipa": "/sʌn/",
+   "meaningZh": "太阳",
+   "pos": "n.",
+   "word": "sun"
+  },
+  "seems": {
+   "definitionEn": "It is the third-person singular of seem.",
+   "ipa": "/simz/",
+   "meaningZh": "似乎（seem 的第三人称单数）",
+   "pos": "v.",
+   "word": "seems"
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "move": {
+   "word": "move",
+   "pos": "v.",
+   "ipa": "/muv/",
+   "meaningZh": "搬家",
+   "definitionEn": "to change where one lives."
+  },
+  "across": {
+   "word": "across",
+   "pos": "prep.",
+   "ipa": "/əˈkrɔs/",
+   "meaningZh": "横跨",
+   "definitionEn": "It means from one side to the other."
+  },
+  "sky": {
+   "definitionEn": "It is the space above the earth.",
+   "ipa": "/skaɪ/",
+   "meaningZh": "天空",
+   "pos": "n.",
+   "word": "sky"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "earth": {
+   "definitionEn": "It is the planet we live on.",
+   "ipa": "/ɝθ/",
+   "meaningZh": "地球",
+   "pos": "n.",
+   "word": "earth"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "turns": {
+   "definitionEn": "It is the third-person singular of turn.",
+   "ipa": "/tɝnz/",
+   "meaningZh": "变成（turn 的第三人称单数）",
+   "pos": "v.",
+   "word": "turns"
+  },
+  "heavy": {
+   "word": "heavy",
+   "pos": "adj.",
+   "ipa": "/ˈhɛvi/",
+   "meaningZh": "重的；繁重的",
+   "definitionEn": "needing much strength."
+  },
+  "objects": {
+   "definitionEn": "They are things that can be seen or touched.",
+   "ipa": "/ˈɑbdʒɪkts/",
+   "meaningZh": "物体；东西（复数）",
+   "pos": "n.",
+   "word": "objects"
+  },
+  "seem": {
+   "word": "seem",
+   "pos": "v.",
+   "ipa": "/sim/",
+   "meaningZh": "似乎；看来",
+   "definitionEn": "to appear to be true."
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "faster": {
+   "word": "faster",
+   "pos": "adv.",
+   "ipa": "/ˈfæstər/",
+   "meaningZh": "更快地",
+   "definitionEn": "more quickly."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "light": {
+   "definitionEn": "It is the brightness that lets us see.",
+   "ipa": "/laɪt/",
+   "meaningZh": "照明；光",
+   "pos": "n.",
+   "word": "light"
+  },
+  "ones": {
+   "word": "ones",
+   "pos": "n.",
+   "ipa": "/wʌnz/",
+   "meaningZh": "那些",
+   "definitionEn": "people or things already mentioned."
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "believed": {
+   "definitionEn": "It is the past form of believe.",
+   "ipa": "/bɪˈlivd/",
+   "meaningZh": "相信（believe 的过去式）",
+   "pos": "v.",
+   "word": "believed"
+  },
+  "spicy": {
+   "definitionEn": "It describes food with a hot taste.",
+   "ipa": "/ˈspaɪsi/",
+   "meaningZh": "辛辣的",
+   "pos": "adj.",
+   "word": "spicy"
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "caused": {
+   "definitionEn": "It is the past form of cause.",
+   "ipa": "/kɔzd/",
+   "meaningZh": "引起（cause 的过去式）",
+   "pos": "v.",
+   "word": "caused"
+  },
+  "stomach": {
+   "definitionEn": "It is the part of the body where food is digested.",
+   "ipa": "/ˈstʌmək/",
+   "meaningZh": "胃",
+   "pos": "n.",
+   "word": "stomach"
+  },
+  "ulcers": {
+   "definitionEn": "They are painful sores inside the body.",
+   "ipa": "/ˈʌlsərz/",
+   "meaningZh": "溃疡（复数）",
+   "pos": "n.",
+   "word": "ulcers"
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "pain": {
+   "definitionEn": "It is a bad feeling in the body.",
+   "ipa": "/peɪn/",
+   "meaningZh": "疼痛",
+   "pos": "n.",
+   "word": "pain"
+  },
+  "came": {
+   "word": "came",
+   "pos": "v.",
+   "ipa": "/keɪm/",
+   "meaningZh": "来了",
+   "definitionEn": "moved toward or arrived at a place."
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "hot": {
+   "definitionEn": "It describes something with a high temperature.",
+   "ipa": "/hɑt/",
+   "meaningZh": "热的；滚烫的",
+   "pos": "adj.",
+   "word": "hot"
+  },
+  "meal": {
+   "definitionEn": "It is food eaten at one time.",
+   "ipa": "/mil/",
+   "meaningZh": "一顿饭",
+   "pos": "n.",
+   "word": "meal"
+  },
+  "were": {
+   "word": "were",
+   "pos": "v.",
+   "ipa": "/wɝ/",
+   "meaningZh": "处于；是（过去式）",
+   "definitionEn": "It links a past plural subject to a description."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "three": {
+   "word": "three",
+   "pos": "num.",
+   "ipa": "/θri/",
+   "meaningZh": "三",
+   "definitionEn": "It is the number after two."
+  },
+  "counts": {
+   "word": "counts",
+   "pos": "v.",
+   "ipa": "/kaʊnts/",
+   "meaningZh": "算作（counts as）",
+   "definitionEn": "qualifies as a member of a category."
+  },
+  "science": {
+   "word": "science",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəns/",
+   "meaningZh": "科学",
+   "definitionEn": "It is the study of the natural world through evidence and testing."
+  },
+  "corrects": {
+   "definitionEn": "It is the third-person singular of correct.",
+   "ipa": "/kəˈrɛkts/",
+   "meaningZh": "纠正（correct 的第三人称单数）",
+   "pos": "v.",
+   "word": "corrects"
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "mistakes": {
+   "word": "mistakes",
+   "pos": "n.",
+   "ipa": "/mɪˈsteɪks/",
+   "meaningZh": "错误",
+   "definitionEn": "instances of something being done incorrectly."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "testing": {
+   "definitionEn": "It is the act of checking how something works.",
+   "ipa": "/ˈtɛstɪŋ/",
+   "meaningZh": "测试",
+   "pos": "n.",
+   "word": "testing"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "australian": {
+   "definitionEn": "It describes something from Australia.",
+   "ipa": "/ɔˈstreɪliən/",
+   "meaningZh": "澳大利亚的",
+   "pos": "adj.",
+   "word": "australian"
+  },
+  "doctors": {
+   "word": "doctors",
+   "pos": "n.",
+   "ipa": "/ˈdɑktərz/",
+   "meaningZh": "医生",
+   "definitionEn": "people who treat sick people."
+  },
+  "suggested": {
+   "definitionEn": "It is the past form of suggest.",
+   "ipa": "/səˈdʒɛstɪd/",
+   "meaningZh": "提出（suggest 的过去式）",
+   "pos": "v.",
+   "word": "suggested"
+  },
+  "forty": {
+   "word": "forty",
+   "pos": "num.",
+   "ipa": "/ˈfɔrti/",
+   "meaningZh": "四十",
+   "definitionEn": "the number 40."
+  },
+  "ago": {
+   "word": "ago",
+   "pos": "adv.",
+   "ipa": "/əˈɡoʊ/",
+   "meaningZh": "以前",
+   "definitionEn": "in the past; before now."
+  },
+  "bacteria": {
+   "definitionEn": "They are tiny living things, some causing illness.",
+   "ipa": "/bækˈtɪriə/",
+   "meaningZh": "细菌（复数）",
+   "pos": "n.",
+   "word": "bacteria"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "worry": {
+   "word": "worry",
+   "pos": "v.",
+   "ipa": "/ˈwɜri/",
+   "meaningZh": "担忧",
+   "definitionEn": "to feel troubled."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "fellow": {
+   "definitionEn": "It describes people of the same group.",
+   "ipa": "/ˈfɛloʊ/",
+   "meaningZh": "同行的；同类的",
+   "pos": "adj.",
+   "word": "fellow"
+  },
+  "laughed": {
+   "definitionEn": "It is the past form of laugh.",
+   "ipa": "/læft/",
+   "meaningZh": "笑（laugh 的过去式）",
+   "pos": "v.",
+   "word": "laughed"
+  },
+  "idea": {
+   "word": "idea",
+   "pos": "n.",
+   "ipa": "/aɪˈdiə/",
+   "meaningZh": "想法",
+   "definitionEn": "It is a thought about what to do."
+  },
+  "went": {
+   "word": "went",
+   "pos": "v.",
+   "ipa": "/wɛnt/",
+   "meaningZh": "违背（go against）",
+   "definitionEn": "With against, it means to be opposite to something."
+  },
+  "against": {
+   "word": "against",
+   "pos": "prep.",
+   "ipa": "/əˈɡɛnst/",
+   "meaningZh": "以……为参照",
+   "definitionEn": "indicates a standard for comparison."
+  },
+  "everything": {
+   "word": "everything",
+   "pos": "pron.",
+   "ipa": "/ˈɛvriθɪŋ/",
+   "meaningZh": "所有东西",
+   "definitionEn": "It means all the things in a given situation."
+  },
+  "said": {
+   "word": "said",
+   "pos": "v.",
+   "ipa": "/sɛd/",
+   "meaningZh": "说；表示",
+   "definitionEn": "It means expressed something in words."
+  },
+  "tested": {
+   "word": "tested",
+   "pos": "v.",
+   "ipa": "/ˈtɛstɪd/",
+   "meaningZh": "试用",
+   "definitionEn": "It means tried something to see how it worked."
+  },
+  "claim": {
+   "definitionEn": "It is a statement that something is true.",
+   "ipa": "/kleɪm/",
+   "meaningZh": "主张；断言",
+   "pos": "n.",
+   "word": "claim"
+  },
+  "found": {
+   "word": "found",
+   "pos": "v.",
+   "ipa": "/faʊnd/",
+   "meaningZh": "发现",
+   "definitionEn": "It means learned something through observation or experience."
+  },
+  "cured": {
+   "definitionEn": "It is the past form of cure.",
+   "ipa": "/kjʊrd/",
+   "meaningZh": "治愈（cure 的过去式）",
+   "pos": "v.",
+   "word": "cured"
+  },
+  "patients": {
+   "word": "patients",
+   "pos": "n.",
+   "ipa": "/ˈpeɪʃənts/",
+   "meaningZh": "患者",
+   "definitionEn": "people receiving medical care."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "medicine": {
+   "word": "medicine",
+   "pos": "n.",
+   "ipa": "/ˈmɛdəsən/",
+   "meaningZh": "药",
+   "definitionEn": "something used to treat illness or injury."
+  },
+  "killed": {
+   "definitionEn": "It is the past form of kill.",
+   "ipa": "/kɪld/",
+   "meaningZh": "杀死（kill 的过去式）",
+   "pos": "v.",
+   "word": "killed"
+  },
+  "men": {
+   "word": "men",
+   "pos": "n.",
+   "ipa": "/mɛn/",
+   "meaningZh": "男性；成年男子",
+   "definitionEn": "adult male people."
+  },
+  "later": {
+   "word": "later",
+   "pos": "adv.",
+   "ipa": "/ˈleɪtər/",
+   "meaningZh": "后来；以后",
+   "definitionEn": "at a time after now."
+  },
+  "won": {
+   "definitionEn": "It is the past form of win.",
+   "ipa": "/wʌn/",
+   "meaningZh": "获得（win 的过去式）",
+   "pos": "v.",
+   "word": "won"
+  },
+  "nobel": {
+   "word": "nobel",
+   "pos": "n.",
+   "ipa": "/noʊˈbɛl/",
+   "meaningZh": "诺贝尔（奖）",
+   "definitionEn": "relating to the Nobel Prize."
+  },
+  "prize": {
+   "word": "prize",
+   "pos": "n.",
+   "ipa": "/praɪz/",
+   "meaningZh": "奖",
+   "definitionEn": "something given for success."
+  },
+  "trusting": {
+   "word": "trusting",
+   "pos": "adj.",
+   "ipa": "/ˈtrʌstɪŋ/",
+   "meaningZh": "信任的；信赖他人的",
+   "definitionEn": "believing others are honest."
+  },
+  "proving": {
+   "definitionEn": "It means showing that something is true.",
+   "ipa": "/ˈpruvɪŋ/",
+   "meaningZh": "证明",
+   "pos": "v.",
+   "word": "proving"
+  },
+  "fails": {
+   "definitionEn": "It is the third-person singular of fail.",
+   "ipa": "/feɪlz/",
+   "meaningZh": "失灵；失败（fail 的第三人称单数）",
+   "pos": "v.",
+   "word": "fails"
+  },
+  "so": {
+   "word": "so",
+   "pos": "conj.",
+   "ipa": "/soʊ/",
+   "meaningZh": "因此",
+   "definitionEn": "introduces a result."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "human": {
+   "word": "human",
+   "pos": "adj.",
+   "ipa": "/ˈhjumən/",
+   "meaningZh": "人类的；人的",
+   "definitionEn": "relating to people."
+  },
+  "mind": {
+   "word": "mind",
+   "pos": "n.",
+   "ipa": "/maɪnd/",
+   "meaningZh": "头脑；心智",
+   "definitionEn": "the part of a person that thinks."
+  },
+  "evolved": {
+   "definitionEn": "It is the past form of evolve.",
+   "ipa": "/ɪˈvɑlvd/",
+   "meaningZh": "进化而来（evolve 的过去式）",
+   "pos": "v.",
+   "word": "evolved"
+  },
+  "quick": {
+   "word": "quick",
+   "pos": "adj.",
+   "ipa": "/kwɪk/",
+   "meaningZh": "快速的",
+   "definitionEn": "happening in a short time."
+  },
+  "survival": {
+   "definitionEn": "It is the act of staying alive.",
+   "ipa": "/sərˈvaɪvəl/",
+   "meaningZh": "生存",
+   "pos": "n.",
+   "word": "survival"
+  },
+  "we": {
+   "word": "we",
+   "pos": "pron.",
+   "ipa": "/wi/",
+   "meaningZh": "我们",
+   "definitionEn": "the people speaking."
+  },
+  "notice": {
+   "word": "notice",
+   "pos": "v.",
+   "ipa": "/ˈnoʊtɪs/",
+   "meaningZh": "留意；观察",
+   "definitionEn": "It means to become aware of something."
+  },
+  "examples": {
+   "definitionEn": "They are cases that show a general idea.",
+   "ipa": "/ɪɡˈzæmpəlz/",
+   "meaningZh": "例子（复数）",
+   "pos": "n.",
+   "word": "examples"
+  },
+  "agree": {
+   "word": "agree",
+   "pos": "v.",
+   "ipa": "/əˈɡri/",
+   "meaningZh": "同意；达成一致",
+   "definitionEn": "to have the same opinion as someone else."
+  },
+  "already": {
+   "word": "already",
+   "pos": "adv.",
+   "ipa": "/ɔlˈɹɛdi/",
+   "meaningZh": "已经；原本就",
+   "definitionEn": "before or by the time in question."
+  },
+  "forget": {
+   "definitionEn": "It means to fail to remember.",
+   "ipa": "/fərˈɡɛt/",
+   "meaningZh": "忘记",
+   "pos": "v.",
+   "word": "forget"
+  },
+  "rest": {
+   "word": "rest",
+   "pos": "n.",
+   "ipa": "/ɹɛst/",
+   "meaningZh": "休息",
+   "definitionEn": "a period of relaxation."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "cold": {
+   "definitionEn": "It describes a low temperature.",
+   "ipa": "/koʊld/",
+   "meaningZh": "寒冷的",
+   "pos": "adj.",
+   "word": "cold"
+  },
+  "winter": {
+   "definitionEn": "It is the coldest season of the year.",
+   "ipa": "/ˈwɪntər/",
+   "meaningZh": "冬天",
+   "pos": "n.",
+   "word": "winter"
+  },
+  "disprove": {
+   "definitionEn": "It means to show that something is false.",
+   "ipa": "/dɪsˈpruv/",
+   "meaningZh": "推翻；证明……错误",
+   "pos": "v.",
+   "word": "disprove"
+  },
+  "global": {
+   "word": "global",
+   "pos": "adj.",
+   "ipa": "/ˈɡloʊbəl/",
+   "meaningZh": "全球的",
+   "definitionEn": "relating to the whole world."
+  },
+  "warming": {
+   "definitionEn": "It is a rise in temperature.",
+   "ipa": "/ˈwɔrmɪŋ/",
+   "meaningZh": "变暖",
+   "pos": "n.",
+   "word": "warming"
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "rising": {
+   "word": "rising",
+   "pos": "adj.",
+   "ipa": "/ˈraɪzɪŋ/",
+   "meaningZh": "上升的",
+   "definitionEn": "going up."
+  },
+  "temperatures": {
+   "definitionEn": "They are measures of how hot or cold things are.",
+   "ipa": "/ˈtɛmprətʃərz/",
+   "meaningZh": "温度（复数）",
+   "pos": "n.",
+   "word": "temperatures"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "forgotten": {
+   "definitionEn": "It is the past participle of forget.",
+   "ipa": "/fərˈɡɑtən/",
+   "meaningZh": "被遗忘（forget 的过去分词）",
+   "pos": "v.",
+   "word": "forgotten"
+  },
+  "personal": {
+   "word": "personal",
+   "pos": "adj.",
+   "ipa": "/ˈpɝsənəl/",
+   "meaningZh": "个人的",
+   "definitionEn": "relating to a particular person."
+  },
+  "experience": {
+   "word": "experience",
+   "pos": "n.",
+   "ipa": "/ɪkˈspɪriəns/",
+   "meaningZh": "体验；经历",
+   "definitionEn": "It is something a person takes part in or goes through."
+  },
+  "feels": {
+   "word": "feels",
+   "pos": "v.",
+   "ipa": "/filz/",
+   "meaningZh": "感觉",
+   "definitionEn": "third person singular of feel."
+  },
+  "stronger": {
+   "word": "stronger",
+   "pos": "adj.",
+   "ipa": "/ˈstrɔŋɡər/",
+   "meaningZh": "更强的",
+   "definitionEn": "having more strength."
+  },
+  "statistics": {
+   "definitionEn": "They are numbers collected for study.",
+   "ipa": "/stəˈtɪstɪks/",
+   "meaningZh": "统计数据（复数）",
+   "pos": "n.",
+   "word": "statistics"
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "story": {
+   "word": "story",
+   "pos": "n.",
+   "ipa": "/ˈstɔri/",
+   "meaningZh": "故事",
+   "definitionEn": "an account of events."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "friend": {
+   "definitionEn": "It is a person you like and trust.",
+   "ipa": "/frɛnd/",
+   "meaningZh": "朋友",
+   "pos": "n.",
+   "word": "friend"
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "outweigh": {
+   "definitionEn": "It means to be more important than something.",
+   "ipa": "/ˌaʊtˈweɪ/",
+   "meaningZh": "超过；胜过",
+   "pos": "v.",
+   "word": "outweigh"
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "ten": {
+   "word": "ten",
+   "pos": "num.",
+   "ipa": "/tɛn/",
+   "meaningZh": "十",
+   "definitionEn": "the number 10."
+  },
+  "thousand": {
+   "definitionEn": "It is the number 1,000.",
+   "ipa": "/ˈθaʊzənd/",
+   "meaningZh": "一千",
+   "pos": "num.",
+   "word": "thousand"
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "bias": {
+   "definitionEn": "It is an unfair favour for one side.",
+   "ipa": "/ˈbaɪəs/",
+   "meaningZh": "偏见",
+   "pos": "n.",
+   "word": "bias"
+  },
+  "natural": {
+   "word": "natural",
+   "pos": "adj.",
+   "ipa": "/ˈnætʃərəl/",
+   "meaningZh": "自然的；理所当然的",
+   "definitionEn": "normal; coming from nature."
+  },
+  "makes": {
+   "word": "makes",
+   "pos": "v.",
+   "ipa": "/meɪks/",
+   "meaningZh": "使得",
+   "definitionEn": "causes something to have a particular quality."
+  },
+  "feeling": {
+   "definitionEn": "It means having a sense or opinion about something.",
+   "ipa": "/ˈfilɪŋ/",
+   "meaningZh": "觉得；感到",
+   "pos": "v.",
+   "word": "feeling"
+  },
+  "poor": {
+   "word": "poor",
+   "pos": "adj.",
+   "ipa": "/pʊr/",
+   "meaningZh": "贫困的",
+   "definitionEn": "having little money."
+  },
+  "guide": {
+   "word": "guide",
+   "pos": "n.",
+   "ipa": "/ɡaɪd/",
+   "meaningZh": "指南",
+   "definitionEn": "It is a document that explains how to do something."
+  },
+  "fact": {
+   "word": "fact",
+   "pos": "n.",
+   "ipa": "/fækt/",
+   "meaningZh": "事实（in fact 表示实际上）",
+   "definitionEn": "something known to be true."
+  },
+  "health": {
+   "word": "health",
+   "pos": "n.",
+   "ipa": "/hɛlθ/",
+   "meaningZh": "健康",
+   "definitionEn": "It is the condition of the body or mind."
+  },
+  "gives": {
+   "word": "gives",
+   "pos": "v.",
+   "ipa": "/ɡɪvz/",
+   "meaningZh": "给予；提供",
+   "definitionEn": "It means provides something to someone."
+  },
+  "another": {
+   "word": "another",
+   "pos": "det.",
+   "ipa": "/əˈnʌðər/",
+   "meaningZh": "另一个",
+   "definitionEn": "It identifies a different member of the same kind."
+  },
+  "example": {
+   "definitionEn": "It is a case that shows a general idea.",
+   "ipa": "/ɪɡˈzæmpəl/",
+   "meaningZh": "例子",
+   "pos": "n.",
+   "word": "example"
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "parents": {
+   "word": "parents",
+   "pos": "n.",
+   "ipa": "/ˈpɛrənts/",
+   "meaningZh": "父母",
+   "definitionEn": "a mother and a father."
+  },
+  "sugar": {
+   "definitionEn": "It is a sweet substance used in food.",
+   "ipa": "/ˈʃʊɡər/",
+   "meaningZh": "糖",
+   "pos": "n.",
+   "word": "sugar"
+  },
+  "children": {
+   "word": "children",
+   "pos": "n.",
+   "ipa": "/ˈtʃɪldrən/",
+   "meaningZh": "子女",
+   "definitionEn": "sons and daughters."
+  },
+  "wild": {
+   "definitionEn": "It describes something uncontrolled.",
+   "ipa": "/waɪld/",
+   "meaningZh": "疯狂的；不受控制的",
+   "pos": "adj.",
+   "word": "wild"
+  },
+  "restless": {
+   "definitionEn": "It describes someone unable to stay still.",
+   "ipa": "/ˈrɛstləs/",
+   "meaningZh": "不安的；烦躁的",
+   "pos": "adj.",
+   "word": "restless"
+  },
+  "child": {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "/tʃaɪld/",
+   "meaningZh": "孩子",
+   "definitionEn": "a young person."
+  },
+  "excited": {
+   "definitionEn": "It describes someone full of energy and joy.",
+   "ipa": "/ɪkˈsaɪtɪd/",
+   "meaningZh": "兴奋的",
+   "pos": "adj.",
+   "word": "excited"
+  },
+  "birthday": {
+   "definitionEn": "It is the day a person was born.",
+   "ipa": "/ˈbɝθˌdeɪ/",
+   "meaningZh": "生日",
+   "pos": "n.",
+   "word": "birthday"
+  },
+  "cake": {
+   "definitionEn": "It is a sweet food made from flour and sugar.",
+   "ipa": "/keɪk/",
+   "meaningZh": "蛋糕",
+   "pos": "n.",
+   "word": "cake"
+  },
+  "careful": {
+   "word": "careful",
+   "pos": "adj.",
+   "ipa": "/ˈkɛrfəl/",
+   "meaningZh": "仔细的",
+   "definitionEn": "It describes something done with close attention."
+  },
+  "studies": {
+   "word": "studies",
+   "pos": "n.",
+   "ipa": "/ˈstʌdiz/",
+   "meaningZh": "研究",
+   "definitionEn": "plural of study."
+  },
+  "however": {
+   "word": "however",
+   "pos": "adv.",
+   "ipa": "/haʊˈɛvər/",
+   "meaningZh": "然而",
+   "definitionEn": "It signals a contrast."
+  },
+  "find": {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "/faɪnd/",
+   "meaningZh": "找到",
+   "definitionEn": "discover the location of something."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "link": {
+   "word": "link",
+   "pos": "n.",
+   "ipa": "/lɪŋk/",
+   "meaningZh": "关联；联系",
+   "definitionEn": "a connection between things."
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "behavior": {
+   "word": "behavior",
+   "pos": "n.",
+   "ipa": "/bɪˈheɪvjər/",
+   "meaningZh": "行为",
+   "definitionEn": "the way someone acts."
+  },
+  "excitement": {
+   "definitionEn": "It is a feeling of great joy.",
+   "ipa": "/ɪkˈsaɪtmənt/",
+   "meaningZh": "兴奋",
+   "pos": "n.",
+   "word": "excitement"
+  },
+  "comes": {
+   "definitionEn": "It is the third-person singular of come.",
+   "ipa": "/kʌmz/",
+   "meaningZh": "来自；到来（come 的第三人称单数）",
+   "pos": "v.",
+   "word": "comes"
+  },
+  "party": {
+   "definitionEn": "It is a social event with food and drink.",
+   "ipa": "/ˈpɑrti/",
+   "meaningZh": "聚会；派对",
+   "pos": "n.",
+   "word": "party"
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "games": {
+   "word": "games",
+   "pos": "n.",
+   "ipa": "/ɡeɪmz/",
+   "meaningZh": "游戏",
+   "definitionEn": "activities played for fun."
+  },
+  "friends": {
+   "word": "friends",
+   "pos": "n.",
+   "ipa": "/fɹɛndz/",
+   "meaningZh": "朋友",
+   "definitionEn": "people who know and like one another."
+  },
+  "late": {
+   "word": "late",
+   "pos": "adj.",
+   "ipa": "/leɪt/",
+   "meaningZh": "晚的；迟的",
+   "definitionEn": "after the usual time."
+  },
+  "night": {
+   "word": "night",
+   "pos": "n.",
+   "ipa": "/naɪt/",
+   "meaningZh": "夜晚",
+   "definitionEn": "the dark part of the day."
+  },
+  "belief": {
+   "definitionEn": "It is an idea that someone accepts as true.",
+   "ipa": "/bɪˈlif/",
+   "meaningZh": "信念；看法",
+   "pos": "n.",
+   "word": "belief"
+  },
+  "survives": {
+   "definitionEn": "It is the third-person singular of survive.",
+   "ipa": "/sərˈvaɪvz/",
+   "meaningZh": "经受住；幸存（survive 的第三人称单数）",
+   "pos": "v.",
+   "word": "survives"
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "parent": {
+   "definitionEn": "It is a mother or father.",
+   "ipa": "/ˈpɛrənt/",
+   "meaningZh": "父母一方",
+   "pos": "n.",
+   "word": "parent"
+  },
+  "recall": {
+   "definitionEn": "It means to remember something.",
+   "ipa": "/rɪˈkɔl/",
+   "meaningZh": "想起；记得",
+   "pos": "v.",
+   "word": "recall"
+  },
+  "afternoon": {
+   "word": "afternoon",
+   "pos": "n.",
+   "ipa": "/ˌæftərˈnun/",
+   "meaningZh": "下午",
+   "definitionEn": "the part of the day after noon and before evening."
+  },
+  "remembers": {
+   "definitionEn": "It is the third-person singular of remember.",
+   "ipa": "/rɪˈmɛmbərz/",
+   "meaningZh": "记得（remember 的第三人称单数）",
+   "pos": "v.",
+   "word": "remembers"
+  },
+  "quiet": {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "/ˈkwaɪət/",
+   "meaningZh": "安静的",
+   "definitionEn": "making little noise."
+  },
+  "wins": {
+   "word": "wins",
+   "pos": "v.",
+   "ipa": "/wɪnz/",
+   "meaningZh": "获胜",
+   "definitionEn": "third person singular of win."
+  },
+  "again": {
+   "word": "again",
+   "pos": "adv.",
+   "ipa": "/əˈɡɛn/",
+   "meaningZh": "再次；又",
+   "definitionEn": "one more time."
+  },
+  "works": {
+   "word": "works",
+   "pos": "v.",
+   "ipa": "/wɜrks/",
+   "meaningZh": "工作；起作用",
+   "definitionEn": "does a job; has an effect."
+  },
+  "differently": {
+   "definitionEn": "It means in another way.",
+   "ipa": "/ˈdɪfərəntli/",
+   "meaningZh": "不同地",
+   "pos": "adv.",
+   "word": "differently"
+  },
+  "social": {
+   "word": "social",
+   "pos": "adj.",
+   "ipa": "/ˈsoʊʃəl/",
+   "meaningZh": "社交的",
+   "definitionEn": "relating to interaction with other people."
+  },
+  "must": {
+   "word": "must",
+   "pos": "v.",
+   "ipa": "/mʌst/",
+   "meaningZh": "必须",
+   "definitionEn": "used to say something is necessary."
+  },
+  "survive": {
+   "word": "survive",
+   "pos": "v.",
+   "ipa": "/sərˈvaɪv/",
+   "meaningZh": "存活；生存",
+   "definitionEn": "to continue to live."
+  },
+  "checks": {
+   "word": "checks",
+   "pos": "n.",
+   "ipa": "/tʃɛks/",
+   "meaningZh": "核查；检查",
+   "definitionEn": "careful examinations."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "scientists": {
+   "word": "scientists",
+   "pos": "n.",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "meaningZh": "科学家",
+   "definitionEn": "people who study the natural world systematically."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "repeat": {
+   "definitionEn": "It means to say something again.",
+   "ipa": "/rɪˈpit/",
+   "meaningZh": "复述；重复",
+   "pos": "v.",
+   "word": "repeat"
+  },
+  "test": {
+   "word": "test",
+   "pos": "v.",
+   "ipa": "/tɛst/",
+   "meaningZh": "检验",
+   "definitionEn": "It means to try something in order to judge it."
+  },
+  "look": {
+   "word": "look",
+   "pos": "v.",
+   "ipa": "/lʊk/",
+   "meaningZh": "显得",
+   "definitionEn": "seem to be a certain way."
+  },
+  "errors": {
+   "word": "errors",
+   "pos": "n.",
+   "ipa": "/ˈɛɹɚz/",
+   "meaningZh": "错误",
+   "definitionEn": "instances of something being incorrect."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "person's": {
+   "definitionEn": "It shows that something belongs to a person.",
+   "ipa": "/ˈpɝsənz/",
+   "meaningZh": "个人的（所有格）",
+   "pos": "n.",
+   "word": "person's"
+  },
+  "decides": {
+   "word": "decides",
+   "pos": "v.",
+   "ipa": "/dɪˈsaɪdz/",
+   "meaningZh": "决定",
+   "definitionEn": "third person singular of decide."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "still": {
+   "word": "still",
+   "pos": "adv.",
+   "ipa": "/stɪl/",
+   "meaningZh": "仍然",
+   "definitionEn": "It indicates that a situation continues."
+  },
+  "made": {
+   "word": "made",
+   "pos": "v.",
+   "ipa": "/meɪd/",
+   "meaningZh": "使得",
+   "definitionEn": "It means caused something to become a certain way."
+  },
+  "fixed": {
+   "word": "fixed",
+   "pos": "adj.",
+   "ipa": "/fɪkst/",
+   "meaningZh": "固定的",
+   "definitionEn": "It describes something that does not change."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "picture": {
+   "word": "picture",
+   "pos": "n.",
+   "ipa": "/ˈpɪktʃɚ/",
+   "meaningZh": "整体情况",
+   "definitionEn": "the general state of affairs."
+  },
+  "slowly": {
+   "word": "slowly",
+   "pos": "adv.",
+   "ipa": "/ˈsloʊli/",
+   "meaningZh": "慢慢地",
+   "definitionEn": "at a low speed."
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "clearer": {
+   "word": "clearer",
+   "pos": "adj.",
+   "ipa": "/ˈklɪrər/",
+   "meaningZh": "更明确的",
+   "definitionEn": "easier to understand."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "correct": {
+   "word": "correct",
+   "pos": "v.",
+   "ipa": "/kəˈɹɛkt/",
+   "meaningZh": "纠正",
+   "definitionEn": "fix a mistake."
+  },
+  "usually": {
+   "word": "usually",
+   "pos": "adv.",
+   "ipa": "/ˈjuʒuəli/",
+   "meaningZh": "通常",
+   "definitionEn": "It means on most occasions."
+  },
+  "cannot": {
+   "word": "cannot",
+   "pos": "v.",
+   "ipa": "/ˈkænɑt/",
+   "meaningZh": "不能",
+   "definitionEn": "can not."
+  },
+  "none": {
+   "definitionEn": "It means not any of something.",
+   "ipa": "/nʌn/",
+   "meaningZh": "没有；一点也不",
+   "pos": "pron.",
+   "word": "none"
+  },
+  "means": {
+   "word": "means",
+   "pos": "v.",
+   "ipa": "/minz/",
+   "meaningZh": "意味着",
+   "definitionEn": "third person singular of mean."
+  },
+  "useless": {
+   "definitionEn": "It describes something of no use.",
+   "ipa": "/ˈjusləs/",
+   "meaningZh": "无用的",
+   "pos": "adj.",
+   "word": "useless"
+  },
+  "serves": {
+   "definitionEn": "It is the third-person singular of serve.",
+   "ipa": "/sɝvz/",
+   "meaningZh": "对……有用（serve 的第三人称单数）",
+   "pos": "v.",
+   "word": "serves"
+  },
+  "us": {
+   "word": "us",
+   "pos": "pron.",
+   "ipa": "/ʌs/",
+   "meaningZh": "我们（宾格）",
+   "definitionEn": "the object form of we."
+  },
+  "well": {
+   "word": "well",
+   "pos": "adv.",
+   "ipa": "/wɛl/",
+   "meaningZh": "好；顺利地",
+   "definitionEn": "in a good way."
+  },
+  "daily": {
+   "word": "daily",
+   "pos": "adj.",
+   "ipa": "/ˈdeɪli/",
+   "meaningZh": "日常的",
+   "definitionEn": "happening or experienced every day."
+  },
+  "life": {
+   "word": "life",
+   "pos": "n.",
+   "ipa": "/laɪf/",
+   "meaningZh": "生活",
+   "definitionEn": "the experience of living."
+  },
+  "both": {
+   "word": "both",
+   "pos": "det.",
+   "ipa": "/boʊθ/",
+   "meaningZh": "两者都",
+   "definitionEn": "It includes each of two things."
+  },
+  "ways": {
+   "word": "ways",
+   "pos": "n.",
+   "ipa": "/weɪz/",
+   "meaningZh": "方式；方法",
+   "definitionEn": "methods of doing something."
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "cross": {
+   "definitionEn": "It means to go from one side to the other.",
+   "ipa": "/krɔs/",
+   "meaningZh": "穿过",
+   "pos": "v.",
+   "word": "cross"
+  },
+  "road": {
+   "word": "road",
+   "pos": "n.",
+   "ipa": "/roʊd/",
+   "meaningZh": "道路",
+   "definitionEn": "It is a prepared surface for travel."
+  },
+  "touch": {
+   "word": "touch",
+   "pos": "n.",
+   "ipa": "/tʌtʃ/",
+   "meaningZh": "联系",
+   "definitionEn": "contact with someone."
+  },
+  "stove": {
+   "definitionEn": "It is a device used for cooking or heating.",
+   "ipa": "/stoʊv/",
+   "meaningZh": "炉灶",
+   "pos": "n.",
+   "word": "stove"
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "questions": {
+   "word": "questions",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃənz/",
+   "meaningZh": "疑问",
+   "definitionEn": "things people want to find out."
+  },
+  "climate": {
+   "definitionEn": "It is the usual weather of a place.",
+   "ipa": "/ˈklaɪmət/",
+   "meaningZh": "气候",
+   "pos": "n.",
+   "word": "climate"
+  },
+  "economy": {
+   "definitionEn": "It is the system of money and trade in a country.",
+   "ipa": "/ɪˈkɑnəmi/",
+   "meaningZh": "经济",
+   "pos": "n.",
+   "word": "economy"
+  },
+  "enough": {
+   "word": "enough",
+   "pos": "det.",
+   "ipa": "/ɪˈnʌf/",
+   "meaningZh": "足够的",
+   "definitionEn": "It indicates as much as is needed."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "claims": {
+   "word": "claims",
+   "pos": "v.",
+   "ipa": "/kleɪmz/",
+   "meaningZh": "声称；自称",
+   "definitionEn": "says something is true."
+  },
+  "deserve": {
+   "definitionEn": "It means to be worthy of something.",
+   "ipa": "/dɪˈzɝv/",
+   "meaningZh": "值得",
+   "pos": "v.",
+   "word": "deserve"
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "voice": {
+   "definitionEn": "It is the sound made when speaking.",
+   "ipa": "/vɔɪs/",
+   "meaningZh": "声音",
+   "pos": "n.",
+   "word": "voice"
+  },
+  "our": {
+   "word": "our",
+   "pos": "det.",
+   "ipa": "/ˈaʊər/",
+   "meaningZh": "我们的",
+   "definitionEn": "belonging to us."
+  },
+  "heads": {
+   "definitionEn": "They are the parts of the body with the brain.",
+   "ipa": "/hɛdz/",
+   "meaningZh": "头；脑海（复数）",
+   "pos": "n.",
+   "word": "heads"
+  },
+  "says": {
+   "word": "says",
+   "pos": "v.",
+   "ipa": "/sɛz/",
+   "meaningZh": "说",
+   "definitionEn": "third person singular of say."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "文章的主旨是什么？",
+   "options": [
+    "常识在任何情况下都是可靠的。",
+    "常识常是习惯而非真理，重大问题上应相信经过检验的科学，而非感觉。",
+    "科学永远不会犯错。",
+    "个人经历比科学研究更有说服力。"
+   ],
+   "answer": 1,
+   "explanation": "末段总结：常识在日常生活中有用，但对健康、气候、经济等重大问题，“feeling is not enough”，应信任经过检验的科学。"
+  },
+  {
+   "prompt": "文中提到两位澳大利亚医生发现溃疡由细菌引起，这个例子的目的是什么？",
+   "options": [
+    "说明常识总是正确的。",
+    "说明科学通过检验纠正常识的错误，即使起初遭到嘲笑。",
+    "说明医生比科学家更聪明。",
+    "说明诺贝尔奖很容易获得。"
+   ],
+   "answer": 1,
+   "explanation": "第二段说医生们的主张违背常识、遭到嘲笑，但他们检验了主张、找到了细菌并治愈了病人，说明科学能纠正常识错误。"
+  },
+  {
+   "prompt": "根据文章，常识为什么常常失灵？",
+   "options": [
+    "因为人们不喜欢思考。",
+    "因为大脑为快速生存而构建，会偏向已有信念、重视个人经历胜过数据。",
+    "因为科学研究总是在误导公众。",
+    "因为常识从来没有任何用处。"
+   ],
+   "answer": 1,
+   "explanation": "第三段说大脑“was built for quick survival, not for truth”，人们只注意符合已有信念的例子，个人经历感觉上比统计数据更有力。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "gut",
+   "pos": "n.",
+   "meaningZh": "直觉",
+   "exampleEn": "Trust your gut when the choice is hard."
+  },
+  {
+   "word": "habit",
+   "pos": "n.",
+   "meaningZh": "习惯",
+   "exampleEn": "Reading before bed is a good habit."
+  },
+  {
+   "word": "ulcers",
+   "pos": "n.",
+   "meaningZh": "溃疡（复数）",
+   "exampleEn": "Stress can make stomach ulcers worse."
+  },
+  {
+   "word": "bacteria",
+   "pos": "n.",
+   "meaningZh": "细菌（复数）",
+   "exampleEn": "Some bacteria cause illness in humans."
+  },
+  {
+   "word": "fails",
+   "pos": "v.",
+   "meaningZh": "失灵；失败（fail 的第三人称单数）",
+   "exampleEn": "Common sense fails when feelings replace facts."
+  },
+  {
+   "word": "evolved",
+   "pos": "adj.",
+   "meaningZh": "进化而来的",
+   "exampleEn": "Birds evolved from earlier animals."
+  },
+  {
+   "word": "bias",
+   "pos": "n.",
+   "meaningZh": "偏见；偏向",
+   "exampleEn": "We must watch out for bias in the data."
+  },
+  {
+   "word": "statistics",
+   "pos": "n.",
+   "meaningZh": "统计数据（复数）",
+   "exampleEn": "The statistics show a clear rise."
+  },
+  {
+   "word": "repeat",
+   "pos": "v.",
+   "meaningZh": "重复",
+   "exampleEn": "Scientists repeat the test to check the result."
+  },
+  {
+   "word": "survival",
+   "pos": "n.",
+   "meaningZh": "生存",
+   "exampleEn": "Food and water are keys to survival."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2022年6月 Section C Passage 2 改编"
+ }
+}

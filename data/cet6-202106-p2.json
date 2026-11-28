@@ -1,0 +1,1725 @@
+{
+ "id": "cet6-202106-p2",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-06",
+ "passage": 2,
+ "type": "真题改编",
+ "title": "Should Tourists Pay a Little More?",
+ "topic": "经济",
+ "bodyEn": [
+  "Scotland is planning to become the first part of Britain to charge visitors a tourist tax. Under the plan, hotels and holiday flats would add a small sum, perhaps two pounds, to each night of a stay. The money would go to local councils to pay for the services that visitors use: clean streets, public toilets, buses, and the upkeep of historic sites.",
+  "Britain has been slow to follow other countries. Cities across Europe already charge such a tax. Paris adds a few euros to every hotel night. Venice charges day visitors at its gates. Barcelona uses the money to repair old buildings and run night buses. In each case, the tax is small, and few tourists seem to notice it. Supporters in Scotland ask why British towns should be the exception.",
+  "The hotel industry is not pleased. Its leaders warn that even a small charge could drive visitors away, especially from small towns that depend on summer guests. A family choosing between Scotland and Ireland, they argue, might pick the cheaper trip. Jobs in hotels, cafes, and shops could suffer, and the tax would collect less than promised.",
+  "Edinburgh shows why councils want the money. Each August, the festival fills the city with visitors, and the council pays extra for street cleaning, extra buses, and repairs to worn parks. At present, that bill lands on local taxpayers, many of whom rent out no rooms and run no hotels. A tourist tax would move part of the bill to the people who create it. Other towns are watching closely: Bath, York, and parts of Cornwall have all discussed similar charges, and a clear success in Scotland could start a wider change across Britain.",
+  "Supporters answer that two pounds is tiny beside the cost of a holiday: a train ticket, a meal, or a single night in a hotel costs far more. Visitors already pay similar charges in Paris and Rome without complaint. Meanwhile, the costs of tourism fall on local people: crowded pavements, full bins, and worn paths in the hills. It is only fair, supporters say, that visitors help pay for what they use.",
+  "The argument is really about who should pay for tourism. At present, residents pay through their council tax while visitors enjoy the services for free. A modest charge, spent openly on the things visitors can see, would share the burden more fairly. The tax will not solve every problem of crowded towns, but it is a reasonable first step, and Scotland's experiment will be watched closely by the rest of Britain."
+ ],
+ "translationZh": [
+  "苏格兰正计划成为英国第一个向游客征收旅游税的地区。根据该计划，酒店和度假公寓将在每晚住宿费上加收一小笔费用，可能是两英镑。这笔钱将交给地方议会，用于支付游客使用的服务：干净的街道、公共厕所、公交车以及历史遗迹的维护。",
+  "英国在跟随其他国家方面一直行动迟缓。欧洲各地的城市已经在征收此类税费。巴黎每晚酒店住宿加收几欧元，威尼斯在城门处向一日游客收费，巴塞罗那用这笔钱修缮老建筑、运营夜间公交。在每种情况下，税费数额都很小，很少有游客注意到它。苏格兰的支持者问道，为什么英国城镇应当成为例外。",
+  "酒店业对此并不高兴。其负责人警告说，即使是小额收费也可能赶走游客，尤其是那些依赖夏季游客的小镇。他们认为，一个在苏格兰和爱尔兰之间选择的家庭可能会选择更便宜的旅行。酒店、咖啡馆和商店的工作岗位可能受到冲击，而税收收入也会少于预期。",
+  "爱丁堡说明了议会为什么想要这笔钱。每年八月，艺术节让这座城市挤满游客，议会要为街道清洁、额外公交和破损公园的维修支付额外费用。目前，这笔账单落在了当地纳税人身上，其中许多人既不向外出租房间，也不经营酒店。旅游税会把部分账单转移到造成这些开支的人身上。其他城镇也在密切关注：巴斯、约克和康沃尔的部分地区都讨论过类似的收费，苏格兰的明确成功可能在全英国引发更广泛的变革。",
+  "支持者回应说，两英镑与度假的花费相比微不足道：一张火车票、一顿饭或一晚酒店住宿都要贵得多。游客在巴黎和罗马早已毫无怨言地支付类似的费用。与此同时，旅游业的成本落在了当地人身上：拥挤的人行道、装满的垃圾箱、山间被磨坏的小路。支持者说，游客帮助支付他们所使用的服务才是公平的。",
+  "这场争论实际上是关于谁应当为旅游业买单。目前，居民通过市政税来支付，而游客却免费享受这些服务。一笔适度的收费，公开花在游客看得见的地方，将更公平地分担负担。这项税收不会解决拥挤城镇的所有问题，但它是合理的第一步，苏格兰的试验将受到英国其他地区的密切关注。"
+ ],
+ "glossary": {
+  "scotland": {
+   "definitionEn": "It is the name of a country in Britain.",
+   "ipa": "/ˈskɑtlənd/",
+   "meaningZh": "苏格兰",
+   "pos": "n.",
+   "word": "scotland"
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "planning": {
+   "definitionEn": "It means making plans for something.",
+   "ipa": "/ˈplænɪŋ/",
+   "meaningZh": "计划",
+   "pos": "v.",
+   "word": "planning"
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "become": {
+   "word": "become",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌm/",
+   "meaningZh": "变得",
+   "definitionEn": "come to be in a particular state."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "britain": {
+   "word": "britain",
+   "pos": "n.",
+   "ipa": "/ˈbrɪtən/",
+   "meaningZh": "英国",
+   "definitionEn": "the island containing England, Scotland and Wales."
+  },
+  "charge": {
+   "definitionEn": "It is an amount of money asked for a service.",
+   "ipa": "/tʃɑrdʒ/",
+   "meaningZh": "收费",
+   "pos": "n.",
+   "word": "charge"
+  },
+  "visitors": {
+   "word": "visitors",
+   "pos": "n.",
+   "ipa": "/ˈvɪzətərz/",
+   "meaningZh": "访客",
+   "definitionEn": "They are people who come to a place for a visit."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "tourist": {
+   "definitionEn": "It describes something related to visitors.",
+   "ipa": "/ˈtʊrɪst/",
+   "meaningZh": "游客的",
+   "pos": "adj.",
+   "word": "tourist"
+  },
+  "tax": {
+   "word": "tax",
+   "pos": "n.",
+   "ipa": "/tæks/",
+   "meaningZh": "税",
+   "definitionEn": "money paid to the government."
+  },
+  "under": {
+   "word": "under",
+   "pos": "prep.",
+   "ipa": "/ˈʌndɚ/",
+   "meaningZh": "在……条件下",
+   "definitionEn": "indicates the circumstances in which something occurs."
+  },
+  "plan": {
+   "word": "plan",
+   "pos": "n.",
+   "ipa": "/plæn/",
+   "meaningZh": "方案",
+   "definitionEn": "a proposal for how to deal with a situation."
+  },
+  "hotels": {
+   "definitionEn": "They are buildings where travellers stay.",
+   "ipa": "/hoʊˈtɛlz/",
+   "meaningZh": "酒店（复数）",
+   "pos": "n.",
+   "word": "hotels"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "holiday": {
+   "definitionEn": "It is a period of time away from work.",
+   "ipa": "/ˈhɑləˌdeɪ/",
+   "meaningZh": "假期；度假",
+   "pos": "n.",
+   "word": "holiday"
+  },
+  "flats": {
+   "definitionEn": "They are sets of rooms for living in.",
+   "ipa": "/flæts/",
+   "meaningZh": "公寓（复数）",
+   "pos": "n.",
+   "word": "flats"
+  },
+  "would": {
+   "word": "would",
+   "pos": "aux.",
+   "ipa": "/wʊd/",
+   "meaningZh": "将会（用于转述过去的话）",
+   "definitionEn": "It expresses a future action from a past point of view."
+  },
+  "add": {
+   "word": "add",
+   "pos": "v.",
+   "ipa": "/æd/",
+   "meaningZh": "添加；补充",
+   "definitionEn": "to put something extra with something else."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "sum": {
+   "definitionEn": "It is an amount of money.",
+   "ipa": "/sʌm/",
+   "meaningZh": "金额；数目",
+   "pos": "n.",
+   "word": "sum"
+  },
+  "perhaps": {
+   "definitionEn": "It means maybe.",
+   "ipa": "/pərˈhæps/",
+   "meaningZh": "也许；可能",
+   "pos": "adv.",
+   "word": "perhaps"
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "pounds": {
+   "definitionEn": "They are units of money in Britain.",
+   "ipa": "/paʊndz/",
+   "meaningZh": "英镑（复数）",
+   "pos": "n.",
+   "word": "pounds"
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "night": {
+   "word": "night",
+   "pos": "n.",
+   "ipa": "/naɪt/",
+   "meaningZh": "夜晚",
+   "definitionEn": "the dark part of the day."
+  },
+  "stay": {
+   "word": "stay",
+   "pos": "v.",
+   "ipa": "/steɪ/",
+   "meaningZh": "留下；停留",
+   "definitionEn": "to remain in a place."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "go": {
+   "word": "go",
+   "pos": "v.",
+   "ipa": "/ɡoʊ/",
+   "meaningZh": "相伴（与 together 连用）",
+   "definitionEn": "to occur alongside something else."
+  },
+  "local": {
+   "word": "local",
+   "pos": "adj.",
+   "ipa": "/ˈloʊkəl/",
+   "meaningZh": "当地的",
+   "definitionEn": "belonging to the nearby area."
+  },
+  "councils": {
+   "definitionEn": "They are groups that govern a town.",
+   "ipa": "/ˈkaʊnsəlz/",
+   "meaningZh": "议会（复数）",
+   "pos": "n.",
+   "word": "councils"
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "services": {
+   "definitionEn": "They are useful things provided for people.",
+   "ipa": "/ˈsɝvɪsɪz/",
+   "meaningZh": "服务（复数）",
+   "pos": "n.",
+   "word": "services"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "clean": {
+   "definitionEn": "It describes something free of dirt.",
+   "ipa": "/klin/",
+   "meaningZh": "干净的",
+   "pos": "adj.",
+   "word": "clean"
+  },
+  "streets": {
+   "word": "streets",
+   "pos": "n.",
+   "ipa": "/stɹits/",
+   "meaningZh": "街道",
+   "definitionEn": "public roads in a built-up area."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "toilets": {
+   "definitionEn": "They are devices for getting rid of body waste.",
+   "ipa": "/ˈtɔɪləts/",
+   "meaningZh": "厕所（复数）",
+   "pos": "n.",
+   "word": "toilets"
+  },
+  "buses": {
+   "definitionEn": "They are large vehicles that carry passengers.",
+   "ipa": "/ˈbʌsɪz/",
+   "meaningZh": "公交车（复数）",
+   "pos": "n.",
+   "word": "buses"
+  },
+  "upkeep": {
+   "definitionEn": "It is the care needed to keep something in good shape.",
+   "ipa": "/ˈʌpˌkip/",
+   "meaningZh": "维护；保养",
+   "pos": "n.",
+   "word": "upkeep"
+  },
+  "historic": {
+   "definitionEn": "It describes something important in history.",
+   "ipa": "/hɪˈstɔrɪk/",
+   "meaningZh": "历史性的；古迹的",
+   "pos": "adj.",
+   "word": "historic"
+  },
+  "sites": {
+   "word": "sites",
+   "pos": "n.",
+   "ipa": "/saɪts/",
+   "meaningZh": "地点；场所",
+   "definitionEn": "They are places chosen for a particular activity."
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "been": {
+   "word": "been",
+   "pos": "v.",
+   "ipa": "/bɪn/",
+   "meaningZh": "一直处于（某状态）",
+   "definitionEn": "It is the past participle of be."
+  },
+  "slow": {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "/sloʊ/",
+   "meaningZh": "缓慢的",
+   "definitionEn": "not fast."
+  },
+  "follow": {
+   "word": "follow",
+   "pos": "v.",
+   "ipa": "/ˈfɑloʊ/",
+   "meaningZh": "沿着……行驶",
+   "definitionEn": "It means to move along a path."
+  },
+  "other": {
+   "word": "other",
+   "pos": "det.",
+   "ipa": "/ˈʌðər/",
+   "meaningZh": "其他的",
+   "definitionEn": "It refers to additional or different people or things."
+  },
+  "countries": {
+   "word": "countries",
+   "pos": "n.",
+   "ipa": "/ˈkʌntɹiz/",
+   "meaningZh": "国家",
+   "definitionEn": "nations or states."
+  },
+  "cities": {
+   "word": "cities",
+   "pos": "n.",
+   "ipa": "/ˈsɪtiz/",
+   "meaningZh": "城市",
+   "definitionEn": "plural of city."
+  },
+  "across": {
+   "word": "across",
+   "pos": "prep.",
+   "ipa": "/əˈkrɔs/",
+   "meaningZh": "横跨",
+   "definitionEn": "It means from one side to the other."
+  },
+  "europe": {
+   "definitionEn": "It is the name of a continent.",
+   "ipa": "/ˈjʊrəp/",
+   "meaningZh": "欧洲",
+   "pos": "n.",
+   "word": "europe"
+  },
+  "already": {
+   "word": "already",
+   "pos": "adv.",
+   "ipa": "/ɔlˈɹɛdi/",
+   "meaningZh": "已经；原本就",
+   "definitionEn": "before or by the time in question."
+  },
+  "such": {
+   "word": "such",
+   "pos": "det.",
+   "ipa": "/sʌtʃ/",
+   "meaningZh": "这类的",
+   "definitionEn": "of the type just mentioned."
+  },
+  "paris": {
+   "word": "paris",
+   "pos": "n.",
+   "ipa": "/ˈpærɪs/",
+   "meaningZh": "巴黎",
+   "definitionEn": "It is the capital of France."
+  },
+  "adds": {
+   "definitionEn": "It is the third-person singular of add.",
+   "ipa": "/ædz/",
+   "meaningZh": "加收（add 的第三人称单数）",
+   "pos": "v.",
+   "word": "adds"
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "euros": {
+   "word": "euros",
+   "pos": "n.",
+   "ipa": "/ˈjʊroʊz/",
+   "meaningZh": "欧元",
+   "definitionEn": "They are units of currency used in many European countries."
+  },
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "hotel": {
+   "word": "hotel",
+   "pos": "n.",
+   "ipa": "/hoʊˈtɛl/",
+   "meaningZh": "酒店",
+   "definitionEn": "a place where travelers stay and pay."
+  },
+  "venice": {
+   "definitionEn": "It is the name of a city in Italy.",
+   "ipa": "/ˈvɛnɪs/",
+   "meaningZh": "威尼斯（意大利城市）",
+   "pos": "n.",
+   "word": "venice"
+  },
+  "charges": {
+   "definitionEn": "They are amounts of money asked for services.",
+   "ipa": "/ˈtʃɑrdʒɪz/",
+   "meaningZh": "收费（复数）",
+   "pos": "n.",
+   "word": "charges"
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "gates": {
+   "definitionEn": "They are openings in a wall or fence.",
+   "ipa": "/ɡeɪts/",
+   "meaningZh": "大门；城门（复数）",
+   "pos": "n.",
+   "word": "gates"
+  },
+  "barcelona": {
+   "definitionEn": "It is the name of a city in Spain.",
+   "ipa": "/ˌbɑrsəˈloʊnə/",
+   "meaningZh": "巴塞罗那（西班牙城市）",
+   "pos": "n.",
+   "word": "barcelona"
+  },
+  "uses": {
+   "definitionEn": "It is the third-person singular of use.",
+   "ipa": "/ˈjusɪz/",
+   "meaningZh": "使用（use 的第三人称单数）",
+   "pos": "v.",
+   "word": "uses"
+  },
+  "repair": {
+   "word": "repair",
+   "pos": "n.",
+   "ipa": "/ɹɪˈpɛɹ/",
+   "meaningZh": "修补处；修补痕迹",
+   "definitionEn": "a place where damage has been fixed."
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "buildings": {
+   "definitionEn": "They are structures with walls and a roof.",
+   "ipa": "/ˈbɪldɪŋz/",
+   "meaningZh": "建筑（复数）",
+   "pos": "n.",
+   "word": "buildings"
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "case": {
+   "definitionEn": "It is a particular situation.",
+   "ipa": "/keɪs/",
+   "meaningZh": "情况；事例",
+   "pos": "n.",
+   "word": "case"
+  },
+  "tourists": {
+   "definitionEn": "They are people travelling for pleasure.",
+   "ipa": "/ˈtʊrɪsts/",
+   "meaningZh": "游客（复数）",
+   "pos": "n.",
+   "word": "tourists"
+  },
+  "seem": {
+   "word": "seem",
+   "pos": "v.",
+   "ipa": "/sim/",
+   "meaningZh": "似乎；看来",
+   "definitionEn": "to appear to be true."
+  },
+  "notice": {
+   "word": "notice",
+   "pos": "v.",
+   "ipa": "/ˈnoʊtɪs/",
+   "meaningZh": "留意；观察",
+   "definitionEn": "It means to become aware of something."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "supporters": {
+   "word": "supporters",
+   "pos": "n.",
+   "ipa": "/səˈpɔrtərz/",
+   "meaningZh": "支持者",
+   "definitionEn": "people who agree with an idea."
+  },
+  "ask": {
+   "word": "ask",
+   "pos": "v.",
+   "ipa": "/æsk/",
+   "meaningZh": "询问；探究",
+   "definitionEn": "It means to pose a question."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "british": {
+   "definitionEn": "It describes something from Britain.",
+   "ipa": "/ˈbrɪtɪʃ/",
+   "meaningZh": "英国的",
+   "pos": "adj.",
+   "word": "british"
+  },
+  "towns": {
+   "definitionEn": "They are places larger than villages.",
+   "ipa": "/taʊnz/",
+   "meaningZh": "城镇（复数）",
+   "pos": "n.",
+   "word": "towns"
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "exception": {
+   "definitionEn": "It is a case different from others.",
+   "ipa": "/ɪkˈsɛpʃən/",
+   "meaningZh": "例外",
+   "pos": "n.",
+   "word": "exception"
+  },
+  "industry": {
+   "definitionEn": "It is a type of business.",
+   "ipa": "/ˈɪndəstri/",
+   "meaningZh": "行业",
+   "pos": "n.",
+   "word": "industry"
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "pleased": {
+   "word": "pleased",
+   "pos": "v.",
+   "ipa": "/plizd/",
+   "meaningZh": "愿意；喜欢",
+   "definitionEn": "wished or chose to do something."
+  },
+  "leaders": {
+   "word": "leaders",
+   "pos": "n.",
+   "ipa": "/ˈlidərz/",
+   "meaningZh": "领导人",
+   "definitionEn": "people in charge of groups."
+  },
+  "warn": {
+   "word": "warn",
+   "pos": "v.",
+   "ipa": "/wɔrn/",
+   "meaningZh": "警告；提醒",
+   "definitionEn": "to tell someone about danger."
+  },
+  "even": {
+   "word": "even",
+   "pos": "adv.",
+   "ipa": "/ˈivən/",
+   "meaningZh": "甚至；即使",
+   "definitionEn": "used to stress something surprising."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "drive": {
+   "definitionEn": "It means to force someone to leave.",
+   "ipa": "/draɪv/",
+   "meaningZh": "赶走",
+   "pos": "v.",
+   "word": "drive"
+  },
+  "away": {
+   "word": "away",
+   "pos": "adv.",
+   "ipa": "/əˈweɪ/",
+   "meaningZh": "离开，到外地",
+   "definitionEn": "to a different place."
+  },
+  "especially": {
+   "word": "especially",
+   "pos": "adv.",
+   "ipa": "/ɪˈspɛʃəli/",
+   "meaningZh": "尤其",
+   "definitionEn": "to a particularly high degree."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "depend": {
+   "word": "depend",
+   "pos": "v.",
+   "ipa": "/dɪˈpɛnd/",
+   "meaningZh": "取决于（depend on）",
+   "definitionEn": "be affected or determined by something."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "summer": {
+   "definitionEn": "It is the warmest season of the year.",
+   "ipa": "/ˈsʌmər/",
+   "meaningZh": "夏季",
+   "pos": "n.",
+   "word": "summer"
+  },
+  "guests": {
+   "definitionEn": "They are people staying at a hotel.",
+   "ipa": "/ɡɛsts/",
+   "meaningZh": "客人（复数）",
+   "pos": "n.",
+   "word": "guests"
+  },
+  "family": {
+   "word": "family",
+   "pos": "n.",
+   "ipa": "/ˈfæməli/",
+   "meaningZh": "家庭",
+   "definitionEn": "a group of related people."
+  },
+  "choosing": {
+   "definitionEn": "It means deciding between things.",
+   "ipa": "/ˈtʃuzɪŋ/",
+   "meaningZh": "选择",
+   "pos": "v.",
+   "word": "choosing"
+  },
+  "between": {
+   "word": "between",
+   "pos": "prep.",
+   "ipa": "/bɪˈtwin/",
+   "meaningZh": "在……之间",
+   "definitionEn": "It marks the space separating two things."
+  },
+  "ireland": {
+   "definitionEn": "It is the name of an island country.",
+   "ipa": "/ˈaɪərlənd/",
+   "meaningZh": "爱尔兰",
+   "pos": "n.",
+   "word": "ireland"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "might": {
+   "word": "might",
+   "pos": "aux.",
+   "ipa": "/maɪt/",
+   "meaningZh": "可能",
+   "definitionEn": "It expresses possibility."
+  },
+  "pick": {
+   "definitionEn": "It means to choose something.",
+   "ipa": "/pɪk/",
+   "meaningZh": "选择",
+   "pos": "v.",
+   "word": "pick"
+  },
+  "cheaper": {
+   "word": "cheaper",
+   "pos": "adj.",
+   "ipa": "/ˈtʃipər/",
+   "meaningZh": "运费更低的",
+   "definitionEn": "costing less for the service discussed."
+  },
+  "trip": {
+   "definitionEn": "It is a journey to a place.",
+   "ipa": "/trɪp/",
+   "meaningZh": "旅行",
+   "pos": "n.",
+   "word": "trip"
+  },
+  "jobs": {
+   "word": "jobs",
+   "pos": "n.",
+   "ipa": "/dʒɑbz/",
+   "meaningZh": "工作",
+   "definitionEn": "plural of job."
+  },
+  "cafes": {
+   "definitionEn": "They are small restaurants serving drinks.",
+   "ipa": "/kæˈfeɪz/",
+   "meaningZh": "咖啡馆（复数）",
+   "pos": "n.",
+   "word": "cafes"
+  },
+  "shops": {
+   "word": "shops",
+   "pos": "n.",
+   "ipa": "/ʃɑps/",
+   "meaningZh": "商店",
+   "definitionEn": "plural of shop."
+  },
+  "suffer": {
+   "word": "suffer",
+   "pos": "v.",
+   "ipa": "/ˈsʌfər/",
+   "meaningZh": "受苦；遭受",
+   "definitionEn": "to feel pain or harm."
+  },
+  "collect": {
+   "definitionEn": "It means to gather something.",
+   "ipa": "/kəˈlɛkt/",
+   "meaningZh": "获得；收集",
+   "pos": "v.",
+   "word": "collect"
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "promised": {
+   "word": "promised",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪst/",
+   "meaningZh": "承诺了",
+   "definitionEn": "said something would happen."
+  },
+  "edinburgh": {
+   "definitionEn": "It is the name of a city in Scotland.",
+   "ipa": "/ˈɛdənˌbərə/",
+   "meaningZh": "爱丁堡（苏格兰城市）",
+   "pos": "n.",
+   "word": "edinburgh"
+  },
+  "shows": {
+   "word": "shows",
+   "pos": "v.",
+   "ipa": "/ʃoʊz/",
+   "meaningZh": "显示；表明",
+   "definitionEn": "third person singular of show."
+  },
+  "want": {
+   "definitionEn": "It means to wish for something.",
+   "ipa": "/wɑnt/",
+   "meaningZh": "想要",
+   "pos": "v.",
+   "word": "want"
+  },
+  "august": {
+   "definitionEn": "It is the eighth month of the year.",
+   "ipa": "/ˈɔɡəst/",
+   "meaningZh": "八月",
+   "pos": "n.",
+   "word": "august"
+  },
+  "festival": {
+   "word": "festival",
+   "pos": "n.",
+   "ipa": "/ˈfɛstəvəl/",
+   "meaningZh": "节日",
+   "definitionEn": "a special event or period of celebration."
+  },
+  "fills": {
+   "definitionEn": "It is the third-person singular of fill.",
+   "ipa": "/fɪlz/",
+   "meaningZh": "挤满（fill 的第三人称单数）",
+   "pos": "v.",
+   "word": "fills"
+  },
+  "city": {
+   "word": "city",
+   "pos": "n.",
+   "ipa": "/ˈsɪti/",
+   "meaningZh": "市政府",
+   "definitionEn": "It refers to the local government of an urban area."
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "council": {
+   "word": "council",
+   "pos": "n.",
+   "ipa": "/ˈkaʊnsəl/",
+   "meaningZh": "议会",
+   "definitionEn": "a group responsible for local decisions."
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "extra": {
+   "word": "extra",
+   "pos": "adv.",
+   "ipa": "/ˈɛkstɹə/",
+   "meaningZh": "额外地",
+   "definitionEn": "beyond the usual amount."
+  },
+  "street": {
+   "word": "street",
+   "pos": "n.",
+   "ipa": "/stɹit/",
+   "meaningZh": "街道",
+   "definitionEn": "a public road in a town or city."
+  },
+  "cleaning": {
+   "word": "cleaning",
+   "pos": "v.",
+   "ipa": "/ˈklinɪŋ/",
+   "meaningZh": "打扫；清洁",
+   "definitionEn": "making a place clean."
+  },
+  "repairs": {
+   "definitionEn": "They are acts of fixing something.",
+   "ipa": "/rɪˈpɛrz/",
+   "meaningZh": "维修（复数）",
+   "pos": "n.",
+   "word": "repairs"
+  },
+  "worn": {
+   "definitionEn": "It describes something damaged by use.",
+   "ipa": "/wɔrn/",
+   "meaningZh": "磨损的",
+   "pos": "adj.",
+   "word": "worn"
+  },
+  "parks": {
+   "definitionEn": "They are public gardens.",
+   "ipa": "/pɑrks/",
+   "meaningZh": "公园（复数）",
+   "pos": "n.",
+   "word": "parks"
+  },
+  "present": {
+   "word": "present",
+   "pos": "adj.",
+   "ipa": "/ˈprɛzənt/",
+   "meaningZh": "存在的；出席的",
+   "definitionEn": "being in a place; existing."
+  },
+  "bill": {
+   "word": "bill",
+   "pos": "n.",
+   "ipa": "/bɪl/",
+   "meaningZh": "账单",
+   "definitionEn": "an amount of money owed."
+  },
+  "lands": {
+   "definitionEn": "With on, it means falls on someone.",
+   "ipa": "/lændz/",
+   "meaningZh": "落在（land on）",
+   "pos": "v.",
+   "word": "lands"
+  },
+  "taxpayers": {
+   "definitionEn": "They are people who pay tax.",
+   "ipa": "/ˈtæksˌpeɪərz/",
+   "meaningZh": "纳税人（复数）",
+   "pos": "n.",
+   "word": "taxpayers"
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "whom": {
+   "word": "whom",
+   "pos": "pron.",
+   "ipa": "/hum/",
+   "meaningZh": "谁（宾格）",
+   "definitionEn": "asks which person receives an action."
+  },
+  "rent": {
+   "definitionEn": "It is money paid to use a place.",
+   "ipa": "/rɛnt/",
+   "meaningZh": "租金",
+   "pos": "n.",
+   "word": "rent"
+  },
+  "out": {
+   "word": "out",
+   "pos": "adv.",
+   "ipa": "/aʊt/",
+   "meaningZh": "向外；出来",
+   "definitionEn": "It indicates movement from inside to outside."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "rooms": {
+   "word": "rooms",
+   "pos": "n.",
+   "ipa": "/rumz/",
+   "meaningZh": "房间",
+   "definitionEn": "plural of room."
+  },
+  "move": {
+   "word": "move",
+   "pos": "v.",
+   "ipa": "/muv/",
+   "meaningZh": "搬家",
+   "definitionEn": "to change where one lives."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "create": {
+   "definitionEn": "It means to bring something into being.",
+   "ipa": "/kriˈeɪt/",
+   "meaningZh": "造成；创造",
+   "pos": "v.",
+   "word": "create"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "watching": {
+   "definitionEn": "It means looking at something.",
+   "ipa": "/ˈwɑtʃɪŋ/",
+   "meaningZh": "观看",
+   "pos": "v.",
+   "word": "watching"
+  },
+  "closely": {
+   "word": "closely",
+   "pos": "adv.",
+   "ipa": "/ˈkloʊsli/",
+   "meaningZh": "仔细地",
+   "definitionEn": "with careful attention to details."
+  },
+  "bath": {
+   "definitionEn": "It is the name of a city in England.",
+   "ipa": "/bæθ/",
+   "meaningZh": "巴斯（英国城市）",
+   "pos": "n.",
+   "word": "bath"
+  },
+  "york": {
+   "definitionEn": "It is the name of a city in England.",
+   "ipa": "/jɔrk/",
+   "meaningZh": "约克（英国城市）",
+   "pos": "n.",
+   "word": "york"
+  },
+  "parts": {
+   "definitionEn": "They are areas of a place.",
+   "ipa": "/pɑrts/",
+   "meaningZh": "部分；地区（复数）",
+   "pos": "n.",
+   "word": "parts"
+  },
+  "cornwall": {
+   "definitionEn": "It is the name of a county in England.",
+   "ipa": "/ˈkɔrnˌwɔl/",
+   "meaningZh": "康沃尔（英国郡名）",
+   "pos": "n.",
+   "word": "cornwall"
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "discussed": {
+   "definitionEn": "It is the past form of discuss.",
+   "ipa": "/dɪˈskʌst/",
+   "meaningZh": "讨论（discuss 的过去式）",
+   "pos": "v.",
+   "word": "discussed"
+  },
+  "similar": {
+   "word": "similar",
+   "pos": "adj.",
+   "ipa": "/ˈsɪmələr/",
+   "meaningZh": "类似的",
+   "definitionEn": "alike in important ways."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "success": {
+   "word": "success",
+   "pos": "n.",
+   "ipa": "/səkˈsɛs/",
+   "meaningZh": "成功",
+   "definitionEn": "the achievement of a goal."
+  },
+  "start": {
+   "word": "start",
+   "pos": "n.",
+   "ipa": "/stɑɹt/",
+   "meaningZh": "开始",
+   "definitionEn": "the beginning of something."
+  },
+  "wider": {
+   "definitionEn": "It describes something more broad.",
+   "ipa": "/ˈwaɪdər/",
+   "meaningZh": "更广泛的",
+   "pos": "adj.",
+   "word": "wider"
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "tiny": {
+   "definitionEn": "It describes something very small.",
+   "ipa": "/ˈtaɪni/",
+   "meaningZh": "微小的",
+   "pos": "adj.",
+   "word": "tiny"
+  },
+  "beside": {
+   "word": "beside",
+   "pos": "prep.",
+   "ipa": "/bɪˈsaɪd/",
+   "meaningZh": "在……旁边",
+   "definitionEn": "at the side of."
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "train": {
+   "word": "train",
+   "pos": "v.",
+   "ipa": "/treɪn/",
+   "meaningZh": "培训",
+   "definitionEn": "to teach a skill."
+  },
+  "ticket": {
+   "word": "ticket",
+   "pos": "n.",
+   "ipa": "/ˈtɪkət/",
+   "meaningZh": "票",
+   "definitionEn": "a document that allows someone to enter."
+  },
+  "meal": {
+   "definitionEn": "It is food eaten at one time.",
+   "ipa": "/mil/",
+   "meaningZh": "一顿饭",
+   "pos": "n.",
+   "word": "meal"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "costs": {
+   "word": "costs",
+   "pos": "n.",
+   "ipa": "/kɔsts/",
+   "meaningZh": "费用，成本",
+   "definitionEn": "amounts of money paid for something."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "rome": {
+   "definitionEn": "It is the name of a city in Italy.",
+   "ipa": "/roʊm/",
+   "meaningZh": "罗马（意大利城市）",
+   "pos": "n.",
+   "word": "rome"
+  },
+  "without": {
+   "word": "without",
+   "pos": "prep.",
+   "ipa": "/wɪˈðaʊt/",
+   "meaningZh": "无需；没有",
+   "definitionEn": "indicates the absence of an action or thing."
+  },
+  "complaint": {
+   "definitionEn": "It is a statement of unhappiness.",
+   "ipa": "/kəmˈpleɪnt/",
+   "meaningZh": "抱怨",
+   "pos": "n.",
+   "word": "complaint"
+  },
+  "meanwhile": {
+   "definitionEn": "It means at the same time.",
+   "ipa": "/ˈminˌwaɪl/",
+   "meaningZh": "与此同时",
+   "pos": "adv.",
+   "word": "meanwhile"
+  },
+  "tourism": {
+   "definitionEn": "It is the business of travel for pleasure.",
+   "ipa": "/ˈtʊrɪzəm/",
+   "meaningZh": "旅游业",
+   "pos": "n.",
+   "word": "tourism"
+  },
+  "fall": {
+   "word": "fall",
+   "pos": "v.",
+   "ipa": "/fɔl/",
+   "meaningZh": "下降；落下",
+   "definitionEn": "to go down."
+  },
+  "crowded": {
+   "word": "crowded",
+   "pos": "adj.",
+   "ipa": "/ˈkɹaʊdɪd/",
+   "meaningZh": "满是……的",
+   "definitionEn": "filled with a large number of things."
+  },
+  "pavements": {
+   "definitionEn": "They are raised paths beside a road.",
+   "ipa": "/ˈpeɪvmənts/",
+   "meaningZh": "人行道（复数）",
+   "pos": "n.",
+   "word": "pavements"
+  },
+  "full": {
+   "word": "full",
+   "pos": "adj.",
+   "ipa": "/fʊl/",
+   "meaningZh": "满的；充满的",
+   "definitionEn": "holding as much as possible."
+  },
+  "bins": {
+   "definitionEn": "They are containers for rubbish.",
+   "ipa": "/bɪnz/",
+   "meaningZh": "垃圾箱（复数）",
+   "pos": "n.",
+   "word": "bins"
+  },
+  "paths": {
+   "definitionEn": "They are ways for walking.",
+   "ipa": "/pæðz/",
+   "meaningZh": "小路（复数）",
+   "pos": "n.",
+   "word": "paths"
+  },
+  "hills": {
+   "definitionEn": "They are areas of raised land.",
+   "ipa": "/hɪlz/",
+   "meaningZh": "山丘（复数）",
+   "pos": "n.",
+   "word": "hills"
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "fair": {
+   "word": "fair",
+   "pos": "adj.",
+   "ipa": "/fɛr/",
+   "meaningZh": "公平的",
+   "definitionEn": "treating everyone equally."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "argument": {
+   "definitionEn": "It is a discussion in which people disagree.",
+   "ipa": "/ˈɑrɡjumənt/",
+   "meaningZh": "争论",
+   "pos": "n.",
+   "word": "argument"
+  },
+  "really": {
+   "definitionEn": "It means in fact.",
+   "ipa": "/ˈriəli/",
+   "meaningZh": "真正地；实际上",
+   "pos": "adv.",
+   "word": "really"
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "residents": {
+   "word": "residents",
+   "pos": "n.",
+   "ipa": "/ˈrɛzɪdənts/",
+   "meaningZh": "居民",
+   "definitionEn": "They are people who live in a place."
+  },
+  "through": {
+   "word": "through",
+   "pos": "prep.",
+   "ipa": "/θru/",
+   "meaningZh": "通过；经由",
+   "definitionEn": "by means of something."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "enjoy": {
+   "word": "enjoy",
+   "pos": "v.",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "meaningZh": "喜欢；享受",
+   "definitionEn": "to get pleasure from something."
+  },
+  "free": {
+   "word": "free",
+   "pos": "adj.",
+   "ipa": "/fɹi/",
+   "meaningZh": "空闲的",
+   "definitionEn": "available for use as one wishes."
+  },
+  "modest": {
+   "word": "modest",
+   "pos": "adj.",
+   "ipa": "/ˈmɑdəst/",
+   "meaningZh": "不大的；有限的",
+   "definitionEn": "relatively small in amount."
+  },
+  "spent": {
+   "word": "spent",
+   "pos": "v.",
+   "ipa": "/spɛnt/",
+   "meaningZh": "度过",
+   "definitionEn": "passed time in a particular way."
+  },
+  "openly": {
+   "definitionEn": "It means in a way that everyone can see.",
+   "ipa": "/ˈoʊpənli/",
+   "meaningZh": "公开地",
+   "pos": "adv.",
+   "word": "openly"
+  },
+  "things": {
+   "word": "things",
+   "pos": "n.",
+   "ipa": "/θɪŋz/",
+   "meaningZh": "事情；东西",
+   "definitionEn": "plural of thing."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "see": {
+   "word": "see",
+   "pos": "v.",
+   "ipa": "/si/",
+   "meaningZh": "看出；理解",
+   "definitionEn": "It means to notice or understand something."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "burden": {
+   "definitionEn": "It is a heavy load or duty.",
+   "ipa": "/ˈbɝdən/",
+   "meaningZh": "负担",
+   "pos": "n.",
+   "word": "burden"
+  },
+  "fairly": {
+   "definitionEn": "It means in a just way.",
+   "ipa": "/ˈfɛrli/",
+   "meaningZh": "公平地",
+   "pos": "adv.",
+   "word": "fairly"
+  },
+  "will": {
+   "word": "will",
+   "pos": "v.",
+   "ipa": "/wɪl/",
+   "meaningZh": "将；会",
+   "definitionEn": "used to talk about the future."
+  },
+  "solve": {
+   "definitionEn": "It means to find an answer.",
+   "ipa": "/sɑlv/",
+   "meaningZh": "解决",
+   "pos": "v.",
+   "word": "solve"
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "reasonable": {
+   "definitionEn": "It describes something fair and sensible.",
+   "ipa": "/ˈrizənəbəl/",
+   "meaningZh": "合理的",
+   "pos": "adj.",
+   "word": "reasonable"
+  },
+  "step": {
+   "word": "step",
+   "pos": "n.",
+   "ipa": "/stɛp/",
+   "meaningZh": "一步；步骤",
+   "definitionEn": "one action in a series."
+  },
+  "scotland's": {
+   "definitionEn": "It shows that something belongs to Scotland.",
+   "ipa": "/ˈskɑtləndz/",
+   "meaningZh": "苏格兰的（所有格）",
+   "pos": "n.",
+   "word": "scotland's"
+  },
+  "experiment": {
+   "definitionEn": "It is a test carried out to learn something.",
+   "ipa": "/ɪkˈspɛrəmənt/",
+   "meaningZh": "试验；尝试",
+   "pos": "n.",
+   "word": "experiment"
+  },
+  "watched": {
+   "word": "watched",
+   "pos": "v.",
+   "ipa": "/wɑtʃt/",
+   "meaningZh": "观看；看护",
+   "definitionEn": "It means looked at something over a period of time."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "rest": {
+   "word": "rest",
+   "pos": "n.",
+   "ipa": "/ɹɛst/",
+   "meaningZh": "休息",
+   "definitionEn": "a period of relaxation."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "苏格兰为什么想征收旅游税？",
+   "options": [
+    "为了让酒店赚更多的钱。",
+    "为了支付游客使用的公共服务，如街道清洁、公交和遗迹维护。",
+    "为了减少来苏格兰的游客数量。",
+    "为了取代市政税。"
+   ],
+   "answer": 1,
+   "explanation": "第一段说税款将交给地方议会，“to pay for the services that visitors use: clean streets, public toilets, buses, and the upkeep of historic sites”。"
+  },
+  {
+   "prompt": "根据文章，欧洲其他城市征收旅游税的情况如何？",
+   "options": [
+    "只有巴黎征收，数额很大。",
+    "巴黎、威尼斯、巴塞罗那等城市已征收，税额很小，游客很少注意到。",
+    "欧洲城市都拒绝征收旅游税。",
+    "欧洲的旅游税只针对本地居民。"
+   ],
+   "answer": 1,
+   "explanation": "第二段列举巴黎、威尼斯、巴塞罗那的做法，并说“the tax is small, and few tourists seem to notice it”。"
+  },
+  {
+   "prompt": "作者对征收旅游税的态度是什么？",
+   "options": [
+    "坚决反对，认为会毁掉旅游业。",
+    "认为是一项合理的第一步，能更公平地分担旅游成本。",
+    "认为税收应当越高越好。",
+    "认为只有大城市才需要征税。"
+   ],
+   "answer": 1,
+   "explanation": "末段说“it is a reasonable first step”，适度的收费能“share the burden more fairly”。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "night",
+   "pos": "n.",
+   "meaningZh": "夜晚；一晚",
+   "exampleEn": "The hotel charges fifty pounds for one night."
+  },
+  {
+   "word": "upkeep",
+   "pos": "n.",
+   "meaningZh": "维护；保养",
+   "exampleEn": "The upkeep of the old bridge costs a lot."
+  },
+  {
+   "word": "slow",
+   "pos": "adj.",
+   "meaningZh": "缓慢的；迟缓的",
+   "exampleEn": "Our town has been slow to build new roads."
+  },
+  {
+   "word": "charge",
+   "pos": "n.",
+   "meaningZh": "收费",
+   "exampleEn": "There is a small charge for the museum."
+  },
+  {
+   "word": "historic",
+   "pos": "adj.",
+   "meaningZh": "历史的；古迹的",
+   "exampleEn": "The town is famous for its historic sites."
+  },
+  {
+   "word": "supporters",
+   "pos": "n.",
+   "meaningZh": "支持者（复数）",
+   "exampleEn": "Supporters of the plan spoke at the meeting."
+  },
+  {
+   "word": "crowded",
+   "pos": "adj.",
+   "meaningZh": "拥挤的",
+   "exampleEn": "The crowded train was late again."
+  },
+  {
+   "word": "bins",
+   "pos": "n.",
+   "meaningZh": "垃圾箱（复数）",
+   "exampleEn": "Please put the rubbish in the bins."
+  },
+  {
+   "word": "modest",
+   "pos": "adj.",
+   "meaningZh": "适度的；不大的",
+   "exampleEn": "They asked for a modest rise in pay."
+  },
+  {
+   "word": "residents",
+   "pos": "n.",
+   "meaningZh": "居民（复数）",
+   "exampleEn": "Residents asked for cleaner streets."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2021年6月 Section C Passage 2 改编"
+ }
+}

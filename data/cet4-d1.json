@@ -1,0 +1,998 @@
+{
+  "id": "cet4-d1",
+  "level": "CET-4",
+  "collection": "daily",
+  "day": 1,
+  "type": "真题改编",
+  "title": "When the Shuttle Needs Help",
+  "topic": "科技",
+  "bodyEn": [
+    "A hospital tested a self-driving shuttle that carried visitors from the parking lot to the main entrance. The vehicle could follow a fixed route and stop for people crossing its path. In thick fog, however, it sometimes failed to read marks on the road. An attendant had to take control when that happened.",
+    "At first, the supplier gave each attendant a guide to read before the first shift. The guide listed conditions in which the shuttle might need help. During a trial, however, the screen showed the same warning for a dirty sensor and for a blocked road. After seeing the warning several times for minor problems, some attendants began to ignore it.",
+    "The hospital asked the supplier to give urgent messages a distinct sound. It also added short practice sessions in which attendants had to decide when to take over. A written guide can explain what a machine is designed to do, but practice gives workers a chance to recognize trouble before they face it with passengers on board."
+  ],
+  "translationZh": [
+    "一家医院试用了一辆自动驾驶接驳车，把访客从停车场送到主入口。车辆可以沿固定路线行驶，也能在有人横穿其行驶路线时停车。不过在浓雾中，它有时无法识别路面标记。遇到这种情况，随车工作人员必须接管车辆。",
+    "起初，供应商给每位随车工作人员发了一本指南，让他们在第一次值班前阅读。指南列出了接驳车可能需要人工协助的情况。但在一次试运行中，传感器变脏和道路被堵时，屏幕显示的是同一种警告。有些工作人员几次看到小问题触发同一警告后，就开始忽略它。",
+    "医院要求供应商为紧急消息配上独特的提示音，并增设了简短的练习，让随车工作人员判断何时接管车辆。书面指南可以解释机器的设计用途，而实际练习能让工作人员有机会先练习识别故障，再应对实际载客时遇到的故障。"
+  ],
+  "glossary": {
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一辆",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "hospital": {
+      "word": "hospital",
+      "pos": "n.",
+      "ipa": "/ˈhɑspɪtəl/",
+      "meaningZh": "医院",
+      "definitionEn": "It is a place where ill or injured people receive care."
+    },
+    "tested": {
+      "word": "tested",
+      "pos": "v.",
+      "ipa": "/ˈtɛstɪd/",
+      "meaningZh": "试用",
+      "definitionEn": "It means tried something to see how it worked."
+    },
+    "self-driving": {
+      "word": "self-driving",
+      "pos": "adj.",
+      "ipa": "/ˌsɛlfˈdraɪvɪŋ/",
+      "meaningZh": "自动驾驶的",
+      "definitionEn": "It describes a vehicle that can guide itself."
+    },
+    "shuttle": {
+      "word": "shuttle",
+      "pos": "n.",
+      "ipa": "/ˈʃʌtəl/",
+      "meaningZh": "接驳车",
+      "definitionEn": "It is a vehicle that travels regularly between nearby places."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，引出定语从句",
+      "definitionEn": "It introduces a clause describing a noun."
+    },
+    "carried": {
+      "word": "carried",
+      "pos": "v.",
+      "ipa": "/ˈkærid/",
+      "meaningZh": "运送",
+      "definitionEn": "It means transported people or things."
+    },
+    "visitors": {
+      "word": "visitors",
+      "pos": "n.",
+      "ipa": "/ˈvɪzətərz/",
+      "meaningZh": "访客",
+      "definitionEn": "They are people who come to a place for a visit."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "从",
+      "definitionEn": "It marks the starting point."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "parking": {
+      "word": "parking",
+      "pos": "n.",
+      "ipa": "/ˈpɑrkɪŋ/",
+      "meaningZh": "停车",
+      "definitionEn": "It is the activity of leaving a vehicle in a place."
+    },
+    "lot": {
+      "word": "lot",
+      "pos": "n.",
+      "ipa": "/lɑt/",
+      "meaningZh": "场地",
+      "definitionEn": "It is an area of land used for a particular purpose."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "到；往",
+      "definitionEn": "It marks a destination."
+    },
+    "main": {
+      "word": "main",
+      "pos": "adj.",
+      "ipa": "/meɪn/",
+      "meaningZh": "主要的",
+      "definitionEn": "It describes the most important item of its kind."
+    },
+    "entrance": {
+      "word": "entrance",
+      "pos": "n.",
+      "ipa": "/ˈɛntrəns/",
+      "meaningZh": "入口",
+      "definitionEn": "It is a place where people enter."
+    },
+    "vehicle": {
+      "word": "vehicle",
+      "pos": "n.",
+      "ipa": "/ˈviəkəl/",
+      "meaningZh": "车辆",
+      "definitionEn": "It is a machine used for transport."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses past ability."
+    },
+    "follow": {
+      "word": "follow",
+      "pos": "v.",
+      "ipa": "/ˈfɑloʊ/",
+      "meaningZh": "沿着……行驶",
+      "definitionEn": "It means to move along a path."
+    },
+    "fixed": {
+      "word": "fixed",
+      "pos": "adj.",
+      "ipa": "/fɪkst/",
+      "meaningZh": "固定的",
+      "definitionEn": "It describes something that does not change."
+    },
+    "route": {
+      "word": "route",
+      "pos": "n.",
+      "ipa": "/rut/",
+      "meaningZh": "路线",
+      "definitionEn": "It is the way from one place to another."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "It joins words or ideas."
+    },
+    "stop": {
+      "word": "stop",
+      "pos": "v.",
+      "ipa": "/stɑp/",
+      "meaningZh": "停下",
+      "definitionEn": "It means to cease moving."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔr/",
+      "meaningZh": "为；因",
+      "definitionEn": "It indicates whom an action is for or why it occurs."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "They are human beings."
+    },
+    "crossing": {
+      "word": "crossing",
+      "pos": "v.",
+      "ipa": "/ˈkrɔsɪŋ/",
+      "meaningZh": "横穿",
+      "definitionEn": "It means going from one side to the other."
+    },
+    "its": {
+      "word": "its",
+      "pos": "det.",
+      "ipa": "/ɪts/",
+      "meaningZh": "它的",
+      "definitionEn": "It shows that something belongs to the thing mentioned."
+    },
+    "path": {
+      "word": "path",
+      "pos": "n.",
+      "ipa": "/pæθ/",
+      "meaningZh": "行进路线",
+      "definitionEn": "It is the course along which something moves."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "It marks a time, situation, or setting."
+    },
+    "thick": {
+      "word": "thick",
+      "pos": "adj.",
+      "ipa": "/θɪk/",
+      "meaningZh": "浓的",
+      "definitionEn": "It describes fog that is hard to see through."
+    },
+    "fog": {
+      "word": "fog",
+      "pos": "n.",
+      "ipa": "/fɑɡ/",
+      "meaningZh": "雾",
+      "definitionEn": "It is a thick cloud of tiny water drops near the ground."
+    },
+    "however": {
+      "word": "however",
+      "pos": "adv.",
+      "ipa": "/haʊˈɛvər/",
+      "meaningZh": "然而",
+      "definitionEn": "It signals a contrast."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它",
+      "definitionEn": "It refers to a thing already mentioned."
+    },
+    "sometimes": {
+      "word": "sometimes",
+      "pos": "adv.",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "meaningZh": "有时",
+      "definitionEn": "It means on some occasions."
+    },
+    "failed": {
+      "word": "failed",
+      "pos": "v.",
+      "ipa": "/feɪld/",
+      "meaningZh": "未能",
+      "definitionEn": "It means did not succeed in doing something."
+    },
+    "read": {
+      "word": "read",
+      "pos": "v.",
+      "ipa": "/rid/",
+      "meaningZh": "识别；读取",
+      "definitionEn": "It means to detect and interpret markings or signals."
+    },
+    "marks": {
+      "word": "marks",
+      "pos": "n.",
+      "ipa": "/mɑrks/",
+      "meaningZh": "标记",
+      "definitionEn": "They are visible signs on a surface."
+    },
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "It indicates position on a surface."
+    },
+    "road": {
+      "word": "road",
+      "pos": "n.",
+      "ipa": "/roʊd/",
+      "meaningZh": "道路",
+      "definitionEn": "It is a prepared surface for travel."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一名",
+      "definitionEn": "It introduces a singular noun before a vowel sound."
+    },
+    "attendant": {
+      "word": "attendant",
+      "pos": "n.",
+      "ipa": "/əˈtɛndənt/",
+      "meaningZh": "随车工作人员",
+      "definitionEn": "It is a worker who helps or supervises people using a service."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "必须（had to）",
+      "definitionEn": "With to, it expresses a past necessity."
+    },
+    "take": {
+      "word": "take",
+      "pos": "v.",
+      "ipa": "/teɪk/",
+      "meaningZh": "取得；接管",
+      "definitionEn": "It means to assume responsibility or command."
+    },
+    "control": {
+      "word": "control",
+      "pos": "n.",
+      "ipa": "/kənˈtroʊl/",
+      "meaningZh": "控制权",
+      "definitionEn": "It is the power to direct what something does."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces the time of an event."
+    },
+    "happened": {
+      "word": "happened",
+      "pos": "v.",
+      "ipa": "/ˈhæpənd/",
+      "meaningZh": "发生",
+      "definitionEn": "It means occurred."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在（某时）",
+      "definitionEn": "It points to a time or position."
+    },
+    "first": {
+      "word": "first",
+      "pos": "adv.",
+      "ipa": "/fɝst/",
+      "meaningZh": "起初（at first）",
+      "definitionEn": "In this phrase, it means in the beginning."
+    },
+    "supplier": {
+      "word": "supplier",
+      "pos": "n.",
+      "ipa": "/səˈplaɪər/",
+      "meaningZh": "供应商",
+      "definitionEn": "It is a person or company that provides goods or services."
+    },
+    "gave": {
+      "word": "gave",
+      "pos": "v.",
+      "ipa": "/ɡeɪv/",
+      "meaningZh": "给了",
+      "definitionEn": "It means handed or provided something to someone."
+    },
+    "each": {
+      "word": "each",
+      "pos": "det.",
+      "ipa": "/itʃ/",
+      "meaningZh": "每个",
+      "definitionEn": "It refers to every member separately."
+    },
+    "guide": {
+      "word": "guide",
+      "pos": "n.",
+      "ipa": "/ɡaɪd/",
+      "meaningZh": "指南",
+      "definitionEn": "It is a document that explains how to do something."
+    },
+    "before": {
+      "word": "before",
+      "pos": "prep.",
+      "ipa": "/bɪˈfɔr/",
+      "meaningZh": "在……之前",
+      "definitionEn": "It means earlier than a particular time or event."
+    },
+    "shift": {
+      "word": "shift",
+      "pos": "n.",
+      "ipa": "/ʃɪft/",
+      "meaningZh": "班次",
+      "definitionEn": "It is a scheduled period of work."
+    },
+    "listed": {
+      "word": "listed",
+      "pos": "v.",
+      "ipa": "/ˈlɪstɪd/",
+      "meaningZh": "列出",
+      "definitionEn": "It means gave items in a list."
+    },
+    "conditions": {
+      "word": "conditions",
+      "pos": "n.",
+      "ipa": "/kənˈdɪʃənz/",
+      "meaningZh": "情况；条件",
+      "definitionEn": "They are circumstances that affect what happens."
+    },
+    "which": {
+      "word": "which",
+      "pos": "pron.",
+      "ipa": "/wɪtʃ/",
+      "meaningZh": "关系代词，指前述情况",
+      "definitionEn": "It links a clause to the thing it describes."
+    },
+    "might": {
+      "word": "might",
+      "pos": "aux.",
+      "ipa": "/maɪt/",
+      "meaningZh": "可能",
+      "definitionEn": "It expresses possibility."
+    },
+    "need": {
+      "word": "need",
+      "pos": "v.",
+      "ipa": "/nid/",
+      "meaningZh": "需要",
+      "definitionEn": "It means to require something."
+    },
+    "help": {
+      "word": "help",
+      "pos": "n.",
+      "ipa": "/hɛlp/",
+      "meaningZh": "帮助；协助",
+      "definitionEn": "It is support given to someone or something."
+    },
+    "during": {
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊrɪŋ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "It means within a period or event."
+    },
+    "trial": {
+      "word": "trial",
+      "pos": "n.",
+      "ipa": "/ˈtraɪəl/",
+      "meaningZh": "试验；试运行",
+      "definitionEn": "It is a test to see whether something works."
+    },
+    "screen": {
+      "word": "screen",
+      "pos": "n.",
+      "ipa": "/skrin/",
+      "meaningZh": "屏幕",
+      "definitionEn": "It is a surface that displays images or information."
+    },
+    "showed": {
+      "word": "showed",
+      "pos": "v.",
+      "ipa": "/ʃoʊd/",
+      "meaningZh": "显示",
+      "definitionEn": "It means displayed something so people could see it."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的",
+      "definitionEn": "It describes something identical to another."
+    },
+    "warning": {
+      "word": "warning",
+      "pos": "n.",
+      "ipa": "/ˈwɔrnɪŋ/",
+      "meaningZh": "警告；警报",
+      "definitionEn": "It is a message about danger or a problem."
+    },
+    "dirty": {
+      "word": "dirty",
+      "pos": "adj.",
+      "ipa": "/ˈdɝti/",
+      "meaningZh": "脏的",
+      "definitionEn": "It describes something covered in dirt."
+    },
+    "sensor": {
+      "word": "sensor",
+      "pos": "n.",
+      "ipa": "/ˈsɛnsər/",
+      "meaningZh": "传感器",
+      "definitionEn": "It is a device that detects a physical condition."
+    },
+    "blocked": {
+      "word": "blocked",
+      "pos": "adj.",
+      "ipa": "/blɑkt/",
+      "meaningZh": "被堵住的",
+      "definitionEn": "It describes a place that cannot be passed through."
+    },
+    "after": {
+      "word": "after",
+      "pos": "prep.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "It means later than an event or action."
+    },
+    "seeing": {
+      "word": "seeing",
+      "pos": "v.",
+      "ipa": "/ˈsiɪŋ/",
+      "meaningZh": "看到",
+      "definitionEn": "It means noticing something with the eyes."
+    },
+    "several": {
+      "word": "several",
+      "pos": "det.",
+      "ipa": "/ˈsɛvərəl/",
+      "meaningZh": "几次；若干",
+      "definitionEn": "It means more than two but not many."
+    },
+    "times": {
+      "word": "times",
+      "pos": "n.",
+      "ipa": "/taɪmz/",
+      "meaningZh": "次数；回",
+      "definitionEn": "They are occasions when something occurs."
+    },
+    "minor": {
+      "word": "minor",
+      "pos": "adj.",
+      "ipa": "/ˈmaɪnər/",
+      "meaningZh": "轻微的",
+      "definitionEn": "It describes something of little seriousness."
+    },
+    "problems": {
+      "word": "problems",
+      "pos": "n.",
+      "ipa": "/ˈprɑbləmz/",
+      "meaningZh": "问题",
+      "definitionEn": "They are difficulties that need attention."
+    },
+    "some": {
+      "word": "some",
+      "pos": "det.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些",
+      "definitionEn": "It indicates an unspecified number or amount."
+    },
+    "attendants": {
+      "word": "attendants",
+      "pos": "n.",
+      "ipa": "/əˈtɛndənts/",
+      "meaningZh": "随车工作人员",
+      "definitionEn": "They are workers who assist or supervise users of a service."
+    },
+    "began": {
+      "word": "began",
+      "pos": "v.",
+      "ipa": "/bɪˈɡæn/",
+      "meaningZh": "开始",
+      "definitionEn": "It means started doing something."
+    },
+    "ignore": {
+      "word": "ignore",
+      "pos": "v.",
+      "ipa": "/ɪɡˈnɔr/",
+      "meaningZh": "忽视",
+      "definitionEn": "It means to pay no attention to something."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "要求；请求",
+      "definitionEn": "It means requested that someone do something."
+    },
+    "give": {
+      "word": "give",
+      "pos": "v.",
+      "ipa": "/ɡɪv/",
+      "meaningZh": "提供；赋予",
+      "definitionEn": "It means to provide something."
+    },
+    "urgent": {
+      "word": "urgent",
+      "pos": "adj.",
+      "ipa": "/ˈɝdʒənt/",
+      "meaningZh": "紧急的",
+      "definitionEn": "It describes something that needs immediate attention."
+    },
+    "messages": {
+      "word": "messages",
+      "pos": "n.",
+      "ipa": "/ˈmɛsɪdʒɪz/",
+      "meaningZh": "消息；提示",
+      "definitionEn": "They are pieces of information sent to someone."
+    },
+    "distinct": {
+      "word": "distinct",
+      "pos": "adj.",
+      "ipa": "/dɪˈstɪŋkt/",
+      "meaningZh": "明显不同的",
+      "definitionEn": "It describes something easy to tell apart from others."
+    },
+    "sound": {
+      "word": "sound",
+      "pos": "n.",
+      "ipa": "/saʊnd/",
+      "meaningZh": "声音",
+      "definitionEn": "It is something that can be heard."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds another fact."
+    },
+    "added": {
+      "word": "added",
+      "pos": "v.",
+      "ipa": "/ˈædɪd/",
+      "meaningZh": "增设；添加",
+      "definitionEn": "It means included something extra."
+    },
+    "short": {
+      "word": "short",
+      "pos": "adj.",
+      "ipa": "/ʃɔrt/",
+      "meaningZh": "简短的",
+      "definitionEn": "It describes something lasting little time."
+    },
+    "practice": {
+      "word": "practice",
+      "pos": "n.",
+      "ipa": "/ˈpræktɪs/",
+      "meaningZh": "练习",
+      "definitionEn": "It is repeated activity to improve a skill."
+    },
+    "sessions": {
+      "word": "sessions",
+      "pos": "n.",
+      "ipa": "/ˈsɛʃənz/",
+      "meaningZh": "场次；时段",
+      "definitionEn": "They are periods set aside for an activity."
+    },
+    "decide": {
+      "word": "decide",
+      "pos": "v.",
+      "ipa": "/dɪˈsaɪd/",
+      "meaningZh": "决定；判断",
+      "definitionEn": "It means to make a choice."
+    },
+    "over": {
+      "word": "over",
+      "pos": "adv.",
+      "ipa": "/ˈoʊvər/",
+      "meaningZh": "接管（take over）",
+      "definitionEn": "With take, it means assuming control."
+    },
+    "written": {
+      "word": "written",
+      "pos": "adj.",
+      "ipa": "/ˈrɪtən/",
+      "meaningZh": "书面的",
+      "definitionEn": "It describes something expressed in writing."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能够",
+      "definitionEn": "It expresses ability or possibility."
+    },
+    "explain": {
+      "word": "explain",
+      "pos": "v.",
+      "ipa": "/ɪkˈspleɪn/",
+      "meaningZh": "解释",
+      "definitionEn": "It means to make something clear."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么；所……的事",
+      "definitionEn": "It introduces the thing being described or asked about."
+    },
+    "machine": {
+      "word": "machine",
+      "pos": "n.",
+      "ipa": "/məˈʃin/",
+      "meaningZh": "机器",
+      "definitionEn": "It is a device that performs work."
+    },
+    "is": {
+      "word": "is",
+      "pos": "aux.",
+      "ipa": "/ɪz/",
+      "meaningZh": "构成被动语态",
+      "definitionEn": "It combines with a participle to form the passive."
+    },
+    "designed": {
+      "word": "designed",
+      "pos": "v.",
+      "ipa": "/dɪˈzaɪnd/",
+      "meaningZh": "被设计用于",
+      "definitionEn": "It means planned for a particular purpose."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/du/",
+      "meaningZh": "做；执行",
+      "definitionEn": "It means to perform an action."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It introduces a contrast."
+    },
+    "gives": {
+      "word": "gives",
+      "pos": "v.",
+      "ipa": "/ɡɪvz/",
+      "meaningZh": "给予；提供",
+      "definitionEn": "It means provides something to someone."
+    },
+    "workers": {
+      "word": "workers",
+      "pos": "n.",
+      "ipa": "/ˈwɝkərz/",
+      "meaningZh": "工作人员",
+      "definitionEn": "They are people who do a job."
+    },
+    "chance": {
+      "word": "chance",
+      "pos": "n.",
+      "ipa": "/tʃæns/",
+      "meaningZh": "机会",
+      "definitionEn": "It is an opportunity to do something."
+    },
+    "recognize": {
+      "word": "recognize",
+      "pos": "v.",
+      "ipa": "/ˈrɛkəɡnaɪz/",
+      "meaningZh": "识别；察觉",
+      "definitionEn": "It means to identify something or realize what it is."
+    },
+    "trouble": {
+      "word": "trouble",
+      "pos": "n.",
+      "ipa": "/ˈtrʌbəl/",
+      "meaningZh": "麻烦；故障",
+      "definitionEn": "It is a difficult or problematic situation."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "face": {
+      "word": "face",
+      "pos": "v.",
+      "ipa": "/feɪs/",
+      "meaningZh": "面对；应对",
+      "definitionEn": "It means to deal with something difficult."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "在……的情况下",
+      "definitionEn": "It introduces a circumstance accompanying an action."
+    },
+    "passengers": {
+      "word": "passengers",
+      "pos": "n.",
+      "ipa": "/ˈpæsəndʒərz/",
+      "meaningZh": "乘客",
+      "definitionEn": "They are people traveling in a vehicle without driving it."
+    },
+    "board": {
+      "word": "board",
+      "pos": "n.",
+      "ipa": "/bɔrd/",
+      "meaningZh": "在车上（on board）",
+      "definitionEn": "In this phrase, it means aboard a vehicle."
+    },
+    "that@1.52": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "指前面发生的事",
+      "definitionEn": "It refers to the situation just described."
+    },
+    "to@1.39": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@1.48": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@2.10": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@2.58": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@3.6": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@3.23": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@3.26": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@3.39": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "to@3.47": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "first@2.14": {
+      "word": "first",
+      "pos": "adj.",
+      "ipa": "/fɝst/",
+      "meaningZh": "第一的",
+      "definitionEn": "It describes the earliest item in a sequence."
+    },
+    "read@2.11": {
+      "word": "read",
+      "pos": "v.",
+      "ipa": "/rid/",
+      "meaningZh": "阅读",
+      "definitionEn": "It means to understand the words in a written text."
+    },
+    "when@3.25": {
+      "word": "when",
+      "pos": "adv.",
+      "ipa": "/wɛn/",
+      "meaningZh": "何时",
+      "definitionEn": "It introduces the time someone must decide on."
+    },
+    "before@3.50": {
+      "word": "before",
+      "pos": "conj.",
+      "ipa": "/bɪˈfɔr/",
+      "meaningZh": "在……以前",
+      "definitionEn": "It introduces an event that occurs later."
+    },
+    "on@3.56": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在（车辆）上（on board）",
+      "definitionEn": "With board, it indicates being aboard a vehicle."
+    },
+    "it@2.60": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它，指警告",
+      "definitionEn": "It refers to the warning just mentioned."
+    },
+    "it@3.53": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它，指故障",
+      "definitionEn": "It refers to the trouble just mentioned."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "为什么有些随车工作人员开始忽略警告？",
+      "options": [
+        "屏幕在起雾时无法显示消息。",
+        "他们多次看到小故障触发同一种警告。",
+        "试运行时没有人为他们解释固定路线。",
+        "供应商关闭了紧急提示音。"
+      ],
+      "answer": 1,
+      "explanation": "第二段说“After seeing the warning several times for minor problems”，说明同样的警告多次由小问题触发，工作人员因此开始忽视它。"
+    },
+    {
+      "prompt": "文章主要说明了什么？",
+      "options": [
+        "自动驾驶接驳车适合取代人工服务。",
+        "固定路线可以解决车辆的识别问题。",
+        "书面说明足以让工作人员应付故障。",
+        "清晰的警报和实际训练有助于人员在自动驾驶失灵时介入。"
+      ],
+      "answer": 3,
+      "explanation": "第二段指出两种问题会触发“the same warning”，第三段则安排“a distinct sound”和“practice sessions”，对应区分警报和练习接管两项改进。"
+    },
+    {
+      "prompt": "第三段的“distinct”在文中最接近哪个意思？",
+      "options": [
+        "容易与其他声音区分的",
+        "持续时间较长的",
+        "只能在车外听到的",
+        "随故障反复响起的"
+      ],
+      "answer": 0,
+      "explanation": "前一段的问题是“the same warning”，第三段要求为紧急消息配上“a distinct sound”，目的是让紧急提示容易与其他警报区分。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "shuttle",
+      "pos": "n.",
+      "meaningZh": "接驳车",
+      "exampleEn": "A shuttle connects the two airport terminals."
+    },
+    {
+      "word": "route",
+      "pos": "n.",
+      "meaningZh": "路线",
+      "exampleEn": "We chose a quieter route through the hills."
+    },
+    {
+      "word": "attendant",
+      "pos": "n.",
+      "meaningZh": "随车工作人员",
+      "exampleEn": "An attendant helped us find our seats."
+    },
+    {
+      "word": "supplier",
+      "pos": "n.",
+      "meaningZh": "供应商",
+      "exampleEn": "The cafe switched to a local supplier."
+    },
+    {
+      "word": "trial",
+      "pos": "n.",
+      "meaningZh": "试验；试运行",
+      "exampleEn": "The library ran a trial before extending its hours."
+    },
+    {
+      "word": "sensor",
+      "pos": "n.",
+      "meaningZh": "传感器",
+      "exampleEn": "A sensor turns the lights off when the room is empty."
+    },
+    {
+      "word": "urgent",
+      "pos": "adj.",
+      "meaningZh": "紧急的",
+      "exampleEn": "Please call me if the matter is urgent."
+    },
+    {
+      "word": "distinct",
+      "pos": "adj.",
+      "meaningZh": "明显不同的",
+      "exampleEn": "The two birds make distinct calls."
+    }
+  ],
+  "source": {
+    "examReference": "CET-4 历年真题·科技类阅读改编"
+  }
+}

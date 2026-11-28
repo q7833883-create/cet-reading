@@ -1,0 +1,1709 @@
+{
+  "id": "cet6-202306-p2",
+  "level": "CET-6",
+  "collection": "papers",
+  "day": null,
+  "session": "2023-06",
+  "passage": 2,
+  "type": "真题改编",
+  "title": "Teaching Children to Read: Science vs. Habit",
+  "topic": "教育",
+  "bodyEn": [
+    "Reading looks simple, but teaching a child to read is one of the hardest jobs in education. For years, American schools have argued over the best method. One side favors phonics: teaching children the link between letters and sounds, so they can sound out new words step by step. The other side favors immersion: surrounding children with books and letting them pick up reading naturally, much as they picked up speech. Both sides claim to follow the science. Only one of them does. The argument matters because reading opens every other subject: a child who cannot read well struggles in math, science, and history too.",
+    "Decades of research support phonics. Studies that follow thousands of children from their first school years show that clear teaching of letter sounds gives beginners a reliable tool. When a child meets an unknown word, phonics tells her what to do: break the word into sounds and build it back up. Children taught this way read more accurately, and the advantage lasts for years. The evidence is so strong that reading scientists now call the case closed.",
+    "Yet in many classrooms, phonics is still treated as old-fashioned. Teachers trained in the immersion method were told that sounding out words would kill a child's love of books. They were urged to let children guess unknown words from pictures or from the sense of the story. The result is visible in test scores: in state after state, about a third of fourth-grade pupils cannot read at a basic level, even after years of schooling. Some teachers now mix both methods, but without a clear plan the guessing habit often wins.",
+    "One state shows what happens when schools follow the evidence. Mississippi, long near the bottom of national reading tables, passed a law in 2013 requiring schools to teach reading by the science. Teachers received new training, young pupils were tested early, and children who fell behind were given extra help instead of being moved on. Within a few years, the state's fourth-grade reading scores rose sharply, passing several richer states.",
+    "The lesson reaches beyond one state or one subject. Good teaching should rest on what careful studies have shown to work, not on habit or fashion. When schools ignore the science, children pay the price. When they follow it, even the poorest state can climb the tables. A reading lesson built on evidence gives every child the same fair start, whatever school they attend."
+  ],
+  "translationZh": [
+    "阅读看起来简单，但教孩子阅读是教育中最难的工作之一。多年来，美国学校一直在争论最好的方法。一方支持自然拼读法：教孩子字母与发音之间的联系，让他们能一步步拼读出生词。另一方支持沉浸式教学：让孩子置身于书海中，自然而然地学会阅读，就像他们自然学会说话一样。双方都声称遵循科学，只有一方真正做到了。这场争论很重要，因为阅读开启了其他所有学科：一个阅读不好的孩子在数学、科学和历史学习上也会吃力。",
+    "数十年的研究支持自然拼读法。追踪数千名儿童从入学第一年的研究表明，清晰地教授字母发音能给初学者一个可靠的工具。当孩子遇到生词时，拼读法告诉她该怎么做：把单词拆成音，再拼回去。这样教出来的孩子读得更准确，而且优势持续多年。证据如此有力，阅读科学家现在称此案已成定论。",
+    "然而，在许多课堂上，拼读法仍被视为过时。接受沉浸式教学训练的教师被告知，拼读会扼杀孩子对书的热爱。他们被敦促让孩子根据图画或故事的意思猜测生词。结果在考试成绩上一目了然：在一个又一个州，约三分之一的四年级学生即使经过多年学校教育，仍达不到基础阅读水平。一些教师现在混合使用两种方法，但没有明确的计划时，猜测的习惯常常占上风。",
+    "一个州展示了学校遵循证据时会发生什么。密西西比州长期在全国阅读排名中垫底，2013 年通过一项法律，要求学校按科学方法教阅读。教师接受了新的培训，低年级学生很早就接受测试，落后的孩子得到额外帮助，而不是被直接升上去。几年之内，该州四年级阅读成绩大幅上升，超过了几个更富裕的州。",
+    "这一教训超越了一个州或一门学科。好的教学应当建立在严谨研究证明有效的方法之上，而不是习惯或潮流之上。当学校忽视科学时，孩子要付出代价。当学校遵循科学时，即使是最贫穷的州也能爬上排名榜。建立在证据之上的阅读课给每个孩子同样的公平起点，无论他们上哪所学校。"
+  ],
+  "glossary": {
+    "reading": {
+      "word": "reading",
+      "pos": "n.",
+      "ipa": "/ˈriːdɪŋ/",
+      "meaningZh": "阅读",
+      "definitionEn": "It is the act of reading."
+    },
+    "looks": {
+      "word": "looks",
+      "pos": "v.",
+      "ipa": "/lʊks/",
+      "meaningZh": "看",
+      "definitionEn": "It is the third-person form of look."
+    },
+    "simple": {
+      "word": "simple",
+      "pos": "adj.",
+      "ipa": "/ˈsɪmpəl/",
+      "meaningZh": "简单的",
+      "definitionEn": "It means not hard."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It shows a contrast."
+    },
+    "teaching": {
+      "word": "teaching",
+      "pos": "v.",
+      "ipa": "/ˈtiːtʃɪŋ/",
+      "meaningZh": "教",
+      "definitionEn": "It is the present participle of teach."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "child": {
+      "word": "child",
+      "pos": "n.",
+      "ipa": "/tʃaɪld/",
+      "meaningZh": "孩子",
+      "definitionEn": "It is a young person."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tuː/",
+      "meaningZh": "到；向；为了",
+      "definitionEn": "It shows direction or purpose."
+    },
+    "read": {
+      "word": "read",
+      "pos": "v.",
+      "ipa": "/riːd/",
+      "meaningZh": "读；阅读",
+      "definitionEn": "It means to look at words and understand them."
+    },
+    "is": {
+      "word": "is",
+      "pos": "v.",
+      "ipa": "/ɪz/",
+      "meaningZh": "是",
+      "definitionEn": "It is a form of the verb be."
+    },
+    "one": {
+      "word": "one",
+      "pos": "pron.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It refers to a single person or thing."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "的；关于",
+      "definitionEn": "It shows a relation between things."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "hardest": {
+      "word": "hardest",
+      "pos": "adj.",
+      "ipa": "/ˈhɑːrdəst/",
+      "meaningZh": "最难的",
+      "definitionEn": "It means the most hard."
+    },
+    "jobs": {
+      "word": "jobs",
+      "pos": "n.",
+      "ipa": "/dʒɑːbz/",
+      "meaningZh": "工作",
+      "definitionEn": "They are paid positions."
+    },
+    "in": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进来；在内",
+      "definitionEn": "It means inside."
+    },
+    "education": {
+      "word": "education",
+      "pos": "n.",
+      "ipa": "/ˌɛdʒəˈkeɪʃən/",
+      "meaningZh": "教育",
+      "definitionEn": "It is teaching and learning."
+    },
+    "for": {
+      "word": "for",
+      "pos": "conj.",
+      "ipa": "/fɔːr/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "years": {
+      "word": "years",
+      "pos": "n.",
+      "ipa": "/jɪərz/",
+      "meaningZh": "年",
+      "definitionEn": "They are periods of twelve months."
+    },
+    "american": {
+      "word": "american",
+      "pos": "adj.",
+      "ipa": "/əˈmɛrəkən/",
+      "meaningZh": "美国的",
+      "definitionEn": "It relates to America."
+    },
+    "schools": {
+      "word": "schools",
+      "pos": "n.",
+      "ipa": "/skuːlz/",
+      "meaningZh": "学校",
+      "definitionEn": "They are places where students learn."
+    },
+    "have": {
+      "word": "have",
+      "pos": "v.",
+      "ipa": "/hæv/",
+      "meaningZh": "有；拥有",
+      "definitionEn": "It means to own or to hold something."
+    },
+    "argued": {
+      "word": "argued",
+      "pos": "v.",
+      "ipa": "/ˈɑːrɡjuːd/",
+      "meaningZh": "论证（过去式）",
+      "definitionEn": "It is the past form of argue."
+    },
+    "over": {
+      "word": "over",
+      "pos": "adv.",
+      "ipa": "/ˈoʊvər/",
+      "meaningZh": "结束；越过",
+      "definitionEn": "It means finished or across."
+    },
+    "best": {
+      "word": "best",
+      "pos": "adj.",
+      "ipa": "/bɛst/",
+      "meaningZh": "最好的",
+      "definitionEn": "It means the most good."
+    },
+    "method": {
+      "word": "method",
+      "pos": "n.",
+      "ipa": "/ˈmɛθəd/",
+      "meaningZh": "方法",
+      "definitionEn": "It is a way of doing something."
+    },
+    "side": {
+      "word": "side",
+      "pos": "n.",
+      "ipa": "/saɪd/",
+      "meaningZh": "一边；方面",
+      "definitionEn": "It is one part of something."
+    },
+    "favors": {
+      "word": "favors",
+      "pos": "v.",
+      "ipa": "/ˈfeɪvərz/",
+      "meaningZh": "支持；偏爱",
+      "definitionEn": "It is the third-person form of favor."
+    },
+    "phonics": {
+      "word": "phonics",
+      "pos": "n.",
+      "ipa": "/ˈfɑːnɪks/",
+      "meaningZh": "自然拼读法",
+      "definitionEn": "It is teaching by letter sounds."
+    },
+    "children": {
+      "word": "children",
+      "pos": "n.",
+      "ipa": "/ˈtʃɪldrən/",
+      "meaningZh": "孩子们",
+      "definitionEn": "They are young people."
+    },
+    "link": {
+      "word": "link",
+      "pos": "n.",
+      "ipa": "/lɪŋk/",
+      "meaningZh": "联系；链接",
+      "definitionEn": "It is a connection."
+    },
+    "between": {
+      "word": "between",
+      "pos": "prep.",
+      "ipa": "/bɪˈtwiːn/",
+      "meaningZh": "在……之间",
+      "definitionEn": "It shows a position in the middle of two things."
+    },
+    "letters": {
+      "word": "letters",
+      "pos": "n.",
+      "ipa": "/ˈlɛtərz/",
+      "meaningZh": "信",
+      "definitionEn": "They are written messages."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和",
+      "definitionEn": "It joins words or ideas."
+    },
+    "sounds": {
+      "word": "sounds",
+      "pos": "n.",
+      "ipa": "/saʊndz/",
+      "meaningZh": "声音",
+      "definitionEn": "They are what you hear."
+    },
+    "so": {
+      "word": "so",
+      "pos": "conj.",
+      "ipa": "/soʊ/",
+      "meaningZh": "所以",
+      "definitionEn": "It shows a result."
+    },
+    "they": {
+      "word": "they",
+      "pos": "pron.",
+      "ipa": "/ðeɪ/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to other people or things."
+    },
+    "can": {
+      "word": "can",
+      "pos": "aux.",
+      "ipa": "/kæn/",
+      "meaningZh": "能；可以",
+      "definitionEn": "It shows ability or permission."
+    },
+    "sound": {
+      "word": "sound",
+      "pos": "n.",
+      "ipa": "/saʊnd/",
+      "meaningZh": "声音",
+      "definitionEn": "It is what you hear."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "出去",
+      "definitionEn": "It means away from inside."
+    },
+    "new": {
+      "word": "new",
+      "pos": "adj.",
+      "ipa": "/nuː/",
+      "meaningZh": "新的",
+      "definitionEn": "It means recently made."
+    },
+    "words": {
+      "word": "words",
+      "pos": "n.",
+      "ipa": "/wɜːrdz/",
+      "meaningZh": "词",
+      "definitionEn": "They are units of language."
+    },
+    "step": {
+      "word": "step",
+      "pos": "n.",
+      "ipa": "/stɛp/",
+      "meaningZh": "步骤；步",
+      "definitionEn": "It is one action in a series."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "由；被；通过",
+      "definitionEn": "It shows the doer or a method."
+    },
+    "other": {
+      "word": "other",
+      "pos": "adj.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "其他的；另外的",
+      "definitionEn": "It means different from the one mentioned."
+    },
+    "immersion": {
+      "word": "immersion",
+      "pos": "n.",
+      "ipa": "/ɪˈmɜːrʃən/",
+      "meaningZh": "沉浸",
+      "definitionEn": "It is being surrounded by something."
+    },
+    "surrounding": {
+      "word": "surrounding",
+      "pos": "v.",
+      "ipa": "/səˈraʊndɪŋ/",
+      "meaningZh": "围绕",
+      "definitionEn": "It is the present participle of surround."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "和；用；带有",
+      "definitionEn": "It shows togetherness or a tool."
+    },
+    "books": {
+      "word": "books",
+      "pos": "n.",
+      "ipa": "/bʊks/",
+      "meaningZh": "书",
+      "definitionEn": "They are sets of printed pages."
+    },
+    "letting": {
+      "word": "letting",
+      "pos": "v.",
+      "ipa": "/ˈlɛtɪŋ/",
+      "meaningZh": "让",
+      "definitionEn": "It is the present participle of let."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们；它们",
+      "definitionEn": "It refers to people or things already mentioned."
+    },
+    "pick": {
+      "word": "pick",
+      "pos": "v.",
+      "ipa": "/pɪk/",
+      "meaningZh": "学会；拾起",
+      "definitionEn": "It means to learn or to take."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "向上",
+      "definitionEn": "It means to a higher place."
+    },
+    "naturally": {
+      "word": "naturally",
+      "pos": "adv.",
+      "ipa": "/ˈnætʃərəli/",
+      "meaningZh": "自然而然地",
+      "definitionEn": "It means in a natural way."
+    },
+    "much": {
+      "word": "much",
+      "pos": "adj.",
+      "ipa": "/mʌtʃ/",
+      "meaningZh": "许多的；大量的",
+      "definitionEn": "It refers to a large amount."
+    },
+    "as": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "当；因为",
+      "definitionEn": "It shows a time or a reason."
+    },
+    "picked": {
+      "word": "picked",
+      "pos": "v.",
+      "ipa": "/pɪkt/",
+      "meaningZh": "学会（过去式）",
+      "definitionEn": "It is the past form of pick."
+    },
+    "speech": {
+      "word": "speech",
+      "pos": "n.",
+      "ipa": "/spiːtʃ/",
+      "meaningZh": "演讲；说话",
+      "definitionEn": "It is a talk given to people."
+    },
+    "both": {
+      "word": "both",
+      "pos": "pron.",
+      "ipa": "/boʊθ/",
+      "meaningZh": "两者；双方",
+      "definitionEn": "It refers to two things together."
+    },
+    "sides": {
+      "word": "sides",
+      "pos": "n.",
+      "ipa": "/saɪdz/",
+      "meaningZh": "方面",
+      "definitionEn": "They are parts of something."
+    },
+    "claim": {
+      "word": "claim",
+      "pos": "v.",
+      "ipa": "/kleɪm/",
+      "meaningZh": "声称；主张",
+      "definitionEn": "It means to say something is true."
+    },
+    "follow": {
+      "word": "follow",
+      "pos": "v.",
+      "ipa": "/ˈfɑːloʊ/",
+      "meaningZh": "跟随",
+      "definitionEn": "It means to come after."
+    },
+    "science": {
+      "word": "science",
+      "pos": "n.",
+      "ipa": "/ˈsaɪəns/",
+      "meaningZh": "科学",
+      "definitionEn": "It is the study of nature."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "只；仅仅",
+      "definitionEn": "It means no more than."
+    },
+    "does": {
+      "word": "does",
+      "pos": "v.",
+      "ipa": "/dʌz/",
+      "meaningZh": "做（第三人称单数）",
+      "definitionEn": "It is the third-person form of do."
+    },
+    "argument": {
+      "word": "argument",
+      "pos": "n.",
+      "ipa": "/ˈɑːrɡjəmənt/",
+      "meaningZh": "争论；论点",
+      "definitionEn": "It is a discussion of ideas."
+    },
+    "matters": {
+      "word": "matters",
+      "pos": "v.",
+      "ipa": "/ˈmætərz/",
+      "meaningZh": "要紧",
+      "definitionEn": "It is the third-person form of matter."
+    },
+    "because": {
+      "word": "because",
+      "pos": "conj.",
+      "ipa": "/bɪˈkɔːz/",
+      "meaningZh": "因为",
+      "definitionEn": "It gives a reason."
+    },
+    "opens": {
+      "word": "opens",
+      "pos": "v.",
+      "ipa": "/ˈoʊpənz/",
+      "meaningZh": "打开；开启",
+      "definitionEn": "It is the third-person form of open."
+    },
+    "every": {
+      "word": "every",
+      "pos": "adj.",
+      "ipa": "/ˈɛvri/",
+      "meaningZh": "每一个；所有的",
+      "definitionEn": "It means all of a group."
+    },
+    "subject": {
+      "word": "subject",
+      "pos": "n.",
+      "ipa": "/ˈsʌbdʒɪkt/",
+      "meaningZh": "学科；主题",
+      "definitionEn": "It is a branch of study."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/huː/",
+      "meaningZh": "谁",
+      "definitionEn": "It asks about or refers to a person."
+    },
+    "cannot": {
+      "word": "cannot",
+      "pos": "aux.",
+      "ipa": "/ˈkænɑːt/",
+      "meaningZh": "不能；无法",
+      "definitionEn": "It means not able to do something."
+    },
+    "well": {
+      "word": "well",
+      "pos": "adv.",
+      "ipa": "/wɛl/",
+      "meaningZh": "好地",
+      "definitionEn": "It means in a good way."
+    },
+    "struggles": {
+      "word": "struggles",
+      "pos": "v.",
+      "ipa": "/ˈstrʌɡəlz/",
+      "meaningZh": "吃力；挣扎",
+      "definitionEn": "It is the third-person form of struggle."
+    },
+    "math": {
+      "word": "math",
+      "pos": "n.",
+      "ipa": "/mæθ/",
+      "meaningZh": "数学",
+      "definitionEn": "It is the study of numbers."
+    },
+    "history": {
+      "word": "history",
+      "pos": "n.",
+      "ipa": "/ˈhɪstəri/",
+      "meaningZh": "历史",
+      "definitionEn": "It is the study of past events."
+    },
+    "too": {
+      "word": "too",
+      "pos": "adv.",
+      "ipa": "/tuː/",
+      "meaningZh": "太；也",
+      "definitionEn": "It means more than enough."
+    },
+    "decades": {
+      "word": "decades",
+      "pos": "n.",
+      "ipa": "/ˈdɛkeɪdz/",
+      "meaningZh": "数十年",
+      "definitionEn": "They are periods of ten years."
+    },
+    "research": {
+      "word": "research",
+      "pos": "n.",
+      "ipa": "/rɪˈsɜːrtʃ/",
+      "meaningZh": "研究；调查",
+      "definitionEn": "It is careful work to find new facts."
+    },
+    "support": {
+      "word": "support",
+      "pos": "v.",
+      "ipa": "/səˈpɔːrt/",
+      "meaningZh": "支持；支撑",
+      "definitionEn": "It means to help or to hold up."
+    },
+    "studies": {
+      "word": "studies",
+      "pos": "n.",
+      "ipa": "/ˈstʌdiz/",
+      "meaningZh": "研究",
+      "definitionEn": "They are careful works to learn."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那；那个",
+      "definitionEn": "It points to something farther away."
+    },
+    "thousands": {
+      "word": "thousands",
+      "pos": "n.",
+      "ipa": "/ˈθaʊzəndz/",
+      "meaningZh": "数千",
+      "definitionEn": "It means several thousand."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "从；来自",
+      "definitionEn": "It shows a starting point."
+    },
+    "their": {
+      "word": "their",
+      "pos": "pron.",
+      "ipa": "/ðɛər/",
+      "meaningZh": "他们的；它们的",
+      "definitionEn": "It shows that something belongs to them."
+    },
+    "first": {
+      "word": "first",
+      "pos": "adv.",
+      "ipa": "/fɜːrst/",
+      "meaningZh": "首先",
+      "definitionEn": "It means before anything else."
+    },
+    "school": {
+      "word": "school",
+      "pos": "n.",
+      "ipa": "/skuːl/",
+      "meaningZh": "学校",
+      "definitionEn": "It is a place where students learn."
+    },
+    "show": {
+      "word": "show",
+      "pos": "v.",
+      "ipa": "/ʃoʊ/",
+      "meaningZh": "显示；表明",
+      "definitionEn": "It means to make something clear."
+    },
+    "clear": {
+      "word": "clear",
+      "pos": "adj.",
+      "ipa": "/klɪər/",
+      "meaningZh": "清楚的；清晰的",
+      "definitionEn": "It means easy to understand."
+    },
+    "letter": {
+      "word": "letter",
+      "pos": "n.",
+      "ipa": "/ˈlɛtər/",
+      "meaningZh": "信；字母",
+      "definitionEn": "It is a written message or a sign."
+    },
+    "gives": {
+      "word": "gives",
+      "pos": "v.",
+      "ipa": "/ɡɪvz/",
+      "meaningZh": "给",
+      "definitionEn": "It is the third-person form of give."
+    },
+    "beginners": {
+      "word": "beginners",
+      "pos": "n.",
+      "ipa": "/bɪˈɡɪnərz/",
+      "meaningZh": "初学者",
+      "definitionEn": "They are people starting to learn."
+    },
+    "reliable": {
+      "word": "reliable",
+      "pos": "adj.",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "meaningZh": "可靠的",
+      "definitionEn": "It means able to be trusted."
+    },
+    "tool": {
+      "word": "tool",
+      "pos": "n.",
+      "ipa": "/tuːl/",
+      "meaningZh": "工具",
+      "definitionEn": "It is something used to do work."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It shows a time."
+    },
+    "meets": {
+      "word": "meets",
+      "pos": "v.",
+      "ipa": "/miːts/",
+      "meaningZh": "遇见",
+      "definitionEn": "It is the third-person form of meet."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "unknown": {
+      "word": "unknown",
+      "pos": "adj.",
+      "ipa": "/ʌnˈnoʊn/",
+      "meaningZh": "未知的；不认识的",
+      "definitionEn": "It means not known."
+    },
+    "word": {
+      "word": "word",
+      "pos": "n.",
+      "ipa": "/wɜːrd/",
+      "meaningZh": "词",
+      "definitionEn": "It is a unit of language."
+    },
+    "tells": {
+      "word": "tells",
+      "pos": "v.",
+      "ipa": "/tɛlz/",
+      "meaningZh": "告诉",
+      "definitionEn": "It is the third-person form of tell."
+    },
+    "her": {
+      "word": "her",
+      "pos": "pron.",
+      "ipa": "/hɜːr/",
+      "meaningZh": "她的",
+      "definitionEn": "It shows that something belongs to a woman."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么",
+      "definitionEn": "It asks about a thing or an idea."
+    },
+    "do": {
+      "word": "do",
+      "pos": "v.",
+      "ipa": "/duː/",
+      "meaningZh": "做；干",
+      "definitionEn": "It means to perform an action."
+    },
+    "break": {
+      "word": "break",
+      "pos": "v.",
+      "ipa": "/breɪk/",
+      "meaningZh": "拆开；打破",
+      "definitionEn": "It means to divide into parts."
+    },
+    "into": {
+      "word": "into",
+      "pos": "prep.",
+      "ipa": "/ˈɪntuː/",
+      "meaningZh": "进入；成为",
+      "definitionEn": "It shows movement to the inside."
+    },
+    "build": {
+      "word": "build",
+      "pos": "v.",
+      "ipa": "/bɪld/",
+      "meaningZh": "建造；建立",
+      "definitionEn": "It means to make something by joining parts."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它；这",
+      "definitionEn": "It refers to a thing or an idea."
+    },
+    "back": {
+      "word": "back",
+      "pos": "adv.",
+      "ipa": "/bæk/",
+      "meaningZh": "回来；返回",
+      "definitionEn": "It means to the place before."
+    },
+    "taught": {
+      "word": "taught",
+      "pos": "v.",
+      "ipa": "/tɔːt/",
+      "meaningZh": "教（过去式）",
+      "definitionEn": "It is the past form of teach."
+    },
+    "this": {
+      "word": "this",
+      "pos": "pron.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这；这个",
+      "definitionEn": "It points to something near."
+    },
+    "way": {
+      "word": "way",
+      "pos": "n.",
+      "ipa": "/weɪ/",
+      "meaningZh": "方式；方法；道路",
+      "definitionEn": "It is how something is done."
+    },
+    "more": {
+      "word": "more",
+      "pos": "adv.",
+      "ipa": "/mɔːr/",
+      "meaningZh": "更多地",
+      "definitionEn": "It shows a larger amount."
+    },
+    "accurately": {
+      "word": "accurately",
+      "pos": "adv.",
+      "ipa": "/ˈækjərətli/",
+      "meaningZh": "准确地",
+      "definitionEn": "It means in a correct way."
+    },
+    "advantage": {
+      "word": "advantage",
+      "pos": "n.",
+      "ipa": "/ædˈvæntɪdʒ/",
+      "meaningZh": "优点；优势",
+      "definitionEn": "It is a good point."
+    },
+    "lasts": {
+      "word": "lasts",
+      "pos": "v.",
+      "ipa": "/læsts/",
+      "meaningZh": "持续",
+      "definitionEn": "It is the third-person form of last."
+    },
+    "evidence": {
+      "word": "evidence",
+      "pos": "n.",
+      "ipa": "/ˈɛvɪdəns/",
+      "meaningZh": "证据；证明",
+      "definitionEn": "It is proof of a fact."
+    },
+    "strong": {
+      "word": "strong",
+      "pos": "adj.",
+      "ipa": "/strɔːŋ/",
+      "meaningZh": "强壮的；强烈的",
+      "definitionEn": "It means having power."
+    },
+    "scientists": {
+      "word": "scientists",
+      "pos": "n.",
+      "ipa": "/ˈsaɪəntɪsts/",
+      "meaningZh": "科学家",
+      "definitionEn": "They are people who study science."
+    },
+    "now": {
+      "word": "now",
+      "pos": "adv.",
+      "ipa": "/naʊ/",
+      "meaningZh": "现在",
+      "definitionEn": "It means at this time."
+    },
+    "call": {
+      "word": "call",
+      "pos": "v.",
+      "ipa": "/kɔːl/",
+      "meaningZh": "打电话；称呼",
+      "definitionEn": "It means to phone or to name."
+    },
+    "case": {
+      "word": "case",
+      "pos": "n.",
+      "ipa": "/keɪs/",
+      "meaningZh": "情况；案例",
+      "definitionEn": "It is an example of something."
+    },
+    "closed": {
+      "word": "closed",
+      "pos": "adj.",
+      "ipa": "/kloʊzd/",
+      "meaningZh": "关闭的",
+      "definitionEn": "It means shut."
+    },
+    "yet": {
+      "word": "yet",
+      "pos": "conj.",
+      "ipa": "/jɛt/",
+      "meaningZh": "但是；然而",
+      "definitionEn": "It shows a contrast."
+    },
+    "many": {
+      "word": "many",
+      "pos": "adj.",
+      "ipa": "/ˈmɛni/",
+      "meaningZh": "许多的",
+      "definitionEn": "It refers to a large number."
+    },
+    "classrooms": {
+      "word": "classrooms",
+      "pos": "n.",
+      "ipa": "/ˈklæsruːmz/",
+      "meaningZh": "教室",
+      "definitionEn": "They are rooms for teaching."
+    },
+    "still": {
+      "word": "still",
+      "pos": "adv.",
+      "ipa": "/stɪl/",
+      "meaningZh": "仍然",
+      "definitionEn": "It means continuing."
+    },
+    "treated": {
+      "word": "treated",
+      "pos": "v.",
+      "ipa": "/ˈtriːtɪd/",
+      "meaningZh": "对待（过去式）",
+      "definitionEn": "It is the past form of treat."
+    },
+    "old-fashioned": {
+      "word": "old-fashioned",
+      "pos": "adj.",
+      "ipa": "/ˈoʊld fæʃənd/",
+      "meaningZh": "过时的",
+      "definitionEn": "It means not modern."
+    },
+    "teachers": {
+      "word": "teachers",
+      "pos": "n.",
+      "ipa": "/ˈtiːtʃərz/",
+      "meaningZh": "教师",
+      "definitionEn": "They are people who teach."
+    },
+    "trained": {
+      "word": "trained",
+      "pos": "v.",
+      "ipa": "/treɪnd/",
+      "meaningZh": "训练（过去式）",
+      "definitionEn": "It is the past form of train."
+    },
+    "were": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɜːr/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It is the past form of be."
+    },
+    "told": {
+      "word": "told",
+      "pos": "v.",
+      "ipa": "/toʊld/",
+      "meaningZh": "告诉（过去式）",
+      "definitionEn": "It is the past form of tell."
+    },
+    "sounding": {
+      "word": "sounding",
+      "pos": "v.",
+      "ipa": "/ˈsaʊndɪŋ/",
+      "meaningZh": "拼读",
+      "definitionEn": "It is the present participle of sound."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "会；愿意",
+      "definitionEn": "It shows a possible action or a wish."
+    },
+    "kill": {
+      "word": "kill",
+      "pos": "v.",
+      "ipa": "/kɪl/",
+      "meaningZh": "扼杀；杀死",
+      "definitionEn": "It means to end something."
+    },
+    "child's": {
+      "word": "child's",
+      "pos": "n.",
+      "ipa": "/tʃaɪldz/",
+      "meaningZh": "孩子的",
+      "definitionEn": "It shows possession by a child."
+    },
+    "love": {
+      "word": "love",
+      "pos": "n.",
+      "ipa": "/lʌv/",
+      "meaningZh": "爱",
+      "definitionEn": "It is a strong warm feeling."
+    },
+    "urged": {
+      "word": "urged",
+      "pos": "v.",
+      "ipa": "/ɜːrdʒd/",
+      "meaningZh": "敦促（过去式）",
+      "definitionEn": "It is the past form of urge."
+    },
+    "let": {
+      "word": "let",
+      "pos": "v.",
+      "ipa": "/lɛt/",
+      "meaningZh": "让；允许",
+      "definitionEn": "It means to allow something."
+    },
+    "guess": {
+      "word": "guess",
+      "pos": "v.",
+      "ipa": "/ɡɛs/",
+      "meaningZh": "猜测",
+      "definitionEn": "It means to give an answer without proof."
+    },
+    "pictures": {
+      "word": "pictures",
+      "pos": "n.",
+      "ipa": "/ˈpɪktʃərz/",
+      "meaningZh": "图片",
+      "definitionEn": "They are images."
+    },
+    "or": {
+      "word": "or",
+      "pos": "conj.",
+      "ipa": "/ɔːr/",
+      "meaningZh": "或",
+      "definitionEn": "It shows a choice."
+    },
+    "sense": {
+      "word": "sense",
+      "pos": "n.",
+      "ipa": "/sɛns/",
+      "meaningZh": "意义；感觉",
+      "definitionEn": "It is the meaning of words."
+    },
+    "story": {
+      "word": "story",
+      "pos": "n.",
+      "ipa": "/ˈstɔːri/",
+      "meaningZh": "故事",
+      "definitionEn": "It is a telling of events."
+    },
+    "result": {
+      "word": "result",
+      "pos": "n.",
+      "ipa": "/rɪˈzʌlt/",
+      "meaningZh": "结果",
+      "definitionEn": "It is what happens after an action."
+    },
+    "visible": {
+      "word": "visible",
+      "pos": "adj.",
+      "ipa": "/ˈvɪzəbəl/",
+      "meaningZh": "可见的；明显的",
+      "definitionEn": "It means able to be seen."
+    },
+    "test": {
+      "word": "test",
+      "pos": "n.",
+      "ipa": "/tɛst/",
+      "meaningZh": "测试；考试",
+      "definitionEn": "It is a check of knowledge."
+    },
+    "scores": {
+      "word": "scores",
+      "pos": "n.",
+      "ipa": "/skɔːrz/",
+      "meaningZh": "分数；得分",
+      "definitionEn": "They are numbers showing results."
+    },
+    "state": {
+      "word": "state",
+      "pos": "n.",
+      "ipa": "/steɪt/",
+      "meaningZh": "状态；州",
+      "definitionEn": "It is a condition or a region."
+    },
+    "after": {
+      "word": "after",
+      "pos": "conj.",
+      "ipa": "/ˈæftər/",
+      "meaningZh": "在……之后",
+      "definitionEn": "It shows a later time."
+    },
+    "about": {
+      "word": "about",
+      "pos": "adv.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "大约",
+      "definitionEn": "It means nearly."
+    },
+    "third": {
+      "word": "third",
+      "pos": "adj.",
+      "ipa": "/θɜːrd/",
+      "meaningZh": "第三的",
+      "definitionEn": "It means coming after the second."
+    },
+    "fourth-grade": {
+      "word": "fourth-grade",
+      "pos": "adj.",
+      "ipa": "/fɔːrθ ɡreɪd/",
+      "meaningZh": "四年级的",
+      "definitionEn": "It relates to the fourth school year."
+    },
+    "pupils": {
+      "word": "pupils",
+      "pos": "n.",
+      "ipa": "/ˈpjuːpəlz/",
+      "meaningZh": "小学生",
+      "definitionEn": "They are young school children."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "在；向；以",
+      "definitionEn": "It shows a place, a time or a rate."
+    },
+    "basic": {
+      "word": "basic",
+      "pos": "adj.",
+      "ipa": "/ˈbeɪsɪk/",
+      "meaningZh": "基础的",
+      "definitionEn": "It means simple and needed."
+    },
+    "level": {
+      "word": "level",
+      "pos": "n.",
+      "ipa": "/ˈlɛvəl/",
+      "meaningZh": "水平；层次",
+      "definitionEn": "It is a position on a scale."
+    },
+    "even": {
+      "word": "even",
+      "pos": "conj.",
+      "ipa": "/ˈiːvən/",
+      "meaningZh": "即使",
+      "definitionEn": "It adds a surprising condition."
+    },
+    "schooling": {
+      "word": "schooling",
+      "pos": "n.",
+      "ipa": "/ˈskuːlɪŋ/",
+      "meaningZh": "学校教育",
+      "definitionEn": "It is education at school."
+    },
+    "some": {
+      "word": "some",
+      "pos": "pron.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些；某些",
+      "definitionEn": "It refers to an amount that is not exact."
+    },
+    "mix": {
+      "word": "mix",
+      "pos": "v.",
+      "ipa": "/mɪks/",
+      "meaningZh": "混合",
+      "definitionEn": "It means to put things together."
+    },
+    "methods": {
+      "word": "methods",
+      "pos": "n.",
+      "ipa": "/ˈmɛθədz/",
+      "meaningZh": "方法",
+      "definitionEn": "They are ways of doing things."
+    },
+    "without": {
+      "word": "without",
+      "pos": "adv.",
+      "ipa": "/wɪˈðaʊt/",
+      "meaningZh": "没有",
+      "definitionEn": "It means not having something."
+    },
+    "plan": {
+      "word": "plan",
+      "pos": "n.",
+      "ipa": "/plæn/",
+      "meaningZh": "计划",
+      "definitionEn": "It is a set of steps to reach a goal."
+    },
+    "guessing": {
+      "word": "guessing",
+      "pos": "n.",
+      "ipa": "/ˈɡɛsɪŋ/",
+      "meaningZh": "猜测",
+      "definitionEn": "It is trying to answer without proof."
+    },
+    "habit": {
+      "word": "habit",
+      "pos": "n.",
+      "ipa": "/ˈhæbɪt/",
+      "meaningZh": "习惯",
+      "definitionEn": "It is something done regularly."
+    },
+    "often": {
+      "word": "often",
+      "pos": "adv.",
+      "ipa": "/ˈɔːfən/",
+      "meaningZh": "经常",
+      "definitionEn": "It means many times."
+    },
+    "wins": {
+      "word": "wins",
+      "pos": "v.",
+      "ipa": "/wɪnz/",
+      "meaningZh": "获胜；占上风",
+      "definitionEn": "It is the third-person form of win."
+    },
+    "shows": {
+      "word": "shows",
+      "pos": "v.",
+      "ipa": "/ʃoʊz/",
+      "meaningZh": "显示",
+      "definitionEn": "It is the third-person form of show."
+    },
+    "happens": {
+      "word": "happens",
+      "pos": "v.",
+      "ipa": "/ˈhæpənz/",
+      "meaningZh": "发生",
+      "definitionEn": "It is the third-person form of happen."
+    },
+    "mississippi": {
+      "word": "mississippi",
+      "pos": "n.",
+      "ipa": "/ˌmɪsəˈsɪpi/",
+      "meaningZh": "密西西比州",
+      "definitionEn": "It is a state in the US."
+    },
+    "long": {
+      "word": "long",
+      "pos": "adj.",
+      "ipa": "/lɔːŋ/",
+      "meaningZh": "长的；长久的",
+      "definitionEn": "It means great in length or time."
+    },
+    "near": {
+      "word": "near",
+      "pos": "adj.",
+      "ipa": "/nɪər/",
+      "meaningZh": "近的",
+      "definitionEn": "It means close in place or time."
+    },
+    "bottom": {
+      "word": "bottom",
+      "pos": "n.",
+      "ipa": "/ˈbɑːtəm/",
+      "meaningZh": "底部",
+      "definitionEn": "It is the lowest part."
+    },
+    "national": {
+      "word": "national",
+      "pos": "adj.",
+      "ipa": "/ˈnæʃənəl/",
+      "meaningZh": "国家的；全国的",
+      "definitionEn": "It relates to a nation."
+    },
+    "tables": {
+      "word": "tables",
+      "pos": "n.",
+      "ipa": "/ˈteɪbəlz/",
+      "meaningZh": "桌子",
+      "definitionEn": "They are flat surfaces."
+    },
+    "passed": {
+      "word": "passed",
+      "pos": "v.",
+      "ipa": "/pæst/",
+      "meaningZh": "通过（过去式）",
+      "definitionEn": "It is the past form of pass."
+    },
+    "law": {
+      "word": "law",
+      "pos": "n.",
+      "ipa": "/lɔː/",
+      "meaningZh": "法律",
+      "definitionEn": "It is a rule made by a government."
+    },
+    "requiring": {
+      "word": "requiring",
+      "pos": "v.",
+      "ipa": "/rɪˈkwaɪərɪŋ/",
+      "meaningZh": "要求",
+      "definitionEn": "It is the present participle of require."
+    },
+    "teach": {
+      "word": "teach",
+      "pos": "v.",
+      "ipa": "/tiːtʃ/",
+      "meaningZh": "教；教导",
+      "definitionEn": "It means to give knowledge."
+    },
+    "received": {
+      "word": "received",
+      "pos": "v.",
+      "ipa": "/rɪˈsiːvd/",
+      "meaningZh": "收到（过去式）",
+      "definitionEn": "It is the past form of receive."
+    },
+    "training": {
+      "word": "training",
+      "pos": "n.",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "meaningZh": "训练",
+      "definitionEn": "It is teaching a skill."
+    },
+    "young": {
+      "word": "young",
+      "pos": "adj.",
+      "ipa": "/jʌŋ/",
+      "meaningZh": "年轻的",
+      "definitionEn": "It means not old."
+    },
+    "tested": {
+      "word": "tested",
+      "pos": "v.",
+      "ipa": "/ˈtɛstɪd/",
+      "meaningZh": "测试（过去式）",
+      "definitionEn": "It is the past form of test."
+    },
+    "early": {
+      "word": "early",
+      "pos": "adv.",
+      "ipa": "/ˈɜːrli/",
+      "meaningZh": "早地",
+      "definitionEn": "It means before the usual time."
+    },
+    "fell": {
+      "word": "fell",
+      "pos": "v.",
+      "ipa": "/fɛl/",
+      "meaningZh": "落下；下降（过去式）",
+      "definitionEn": "It is the past form of fall."
+    },
+    "behind": {
+      "word": "behind",
+      "pos": "prep.",
+      "ipa": "/bɪˈhaɪnd/",
+      "meaningZh": "在……后面",
+      "definitionEn": "It shows a position at the back."
+    },
+    "given": {
+      "word": "given",
+      "pos": "v.",
+      "ipa": "/ˈɡɪvən/",
+      "meaningZh": "给（过去分词）",
+      "definitionEn": "It is the past participle of give."
+    },
+    "extra": {
+      "word": "extra",
+      "pos": "adj.",
+      "ipa": "/ˈɛkstrə/",
+      "meaningZh": "额外的；多余的",
+      "definitionEn": "It means more than needed."
+    },
+    "help": {
+      "word": "help",
+      "pos": "v.",
+      "ipa": "/hɛlp/",
+      "meaningZh": "帮助",
+      "definitionEn": "It means to make something easier."
+    },
+    "instead": {
+      "word": "instead",
+      "pos": "adv.",
+      "ipa": "/ɪnˈstɛd/",
+      "meaningZh": "代替",
+      "definitionEn": "It means in place of something."
+    },
+    "being": {
+      "word": "being",
+      "pos": "v.",
+      "ipa": "/ˈbiːɪŋ/",
+      "meaningZh": "是；存在",
+      "definitionEn": "It is the present participle of be."
+    },
+    "moved": {
+      "word": "moved",
+      "pos": "v.",
+      "ipa": "/muːvd/",
+      "meaningZh": "移动（过去式）",
+      "definitionEn": "It is the past form of move."
+    },
+    "on": {
+      "word": "on",
+      "pos": "adv.",
+      "ipa": "/ɑːn/",
+      "meaningZh": "继续；开着",
+      "definitionEn": "It means continuing."
+    },
+    "within": {
+      "word": "within",
+      "pos": "prep.",
+      "ipa": "/wɪˈðɪn/",
+      "meaningZh": "在……之内",
+      "definitionEn": "It means inside a limit."
+    },
+    "few": {
+      "word": "few",
+      "pos": "adj.",
+      "ipa": "/fjuː/",
+      "meaningZh": "很少的；几乎没有的",
+      "definitionEn": "It refers to a small number."
+    },
+    "state's": {
+      "word": "state's",
+      "pos": "n.",
+      "ipa": "/steɪts/",
+      "meaningZh": "该州的",
+      "definitionEn": "It shows possession by a state."
+    },
+    "rose": {
+      "word": "rose",
+      "pos": "v.",
+      "ipa": "/roʊz/",
+      "meaningZh": "上升（过去式）",
+      "definitionEn": "It is the past form of rise."
+    },
+    "sharply": {
+      "word": "sharply",
+      "pos": "adv.",
+      "ipa": "/ˈʃɑːrpli/",
+      "meaningZh": "急剧地",
+      "definitionEn": "It means in a sharp way."
+    },
+    "passing": {
+      "word": "passing",
+      "pos": "v.",
+      "ipa": "/ˈpæsɪŋ/",
+      "meaningZh": "超过",
+      "definitionEn": "It is the present participle of pass."
+    },
+    "several": {
+      "word": "several",
+      "pos": "adj.",
+      "ipa": "/ˈsɛvrəl/",
+      "meaningZh": "几个；若干",
+      "definitionEn": "It means more than two but not many."
+    },
+    "richer": {
+      "word": "richer",
+      "pos": "adj.",
+      "ipa": "/ˈrɪtʃər/",
+      "meaningZh": "更富有的",
+      "definitionEn": "It means more rich."
+    },
+    "states": {
+      "word": "states",
+      "pos": "n.",
+      "ipa": "/steɪts/",
+      "meaningZh": "状态",
+      "definitionEn": "They are conditions."
+    },
+    "lesson": {
+      "word": "lesson",
+      "pos": "n.",
+      "ipa": "/ˈlɛsən/",
+      "meaningZh": "教训；启示；课程",
+      "definitionEn": "It is something learned."
+    },
+    "reaches": {
+      "word": "reaches",
+      "pos": "v.",
+      "ipa": "/ˈriːtʃɪz/",
+      "meaningZh": "到达",
+      "definitionEn": "It is the third-person form of reach."
+    },
+    "beyond": {
+      "word": "beyond",
+      "pos": "prep.",
+      "ipa": "/bɪˈjɑːnd/",
+      "meaningZh": "超出；超越",
+      "definitionEn": "It means past a limit."
+    },
+    "good": {
+      "word": "good",
+      "pos": "adj.",
+      "ipa": "/ɡʊd/",
+      "meaningZh": "好的",
+      "definitionEn": "It means of high quality."
+    },
+    "should": {
+      "word": "should",
+      "pos": "aux.",
+      "ipa": "/ʃʊd/",
+      "meaningZh": "应该；应当",
+      "definitionEn": "It shows duty or advice."
+    },
+    "rest": {
+      "word": "rest",
+      "pos": "v.",
+      "ipa": "/rɛst/",
+      "meaningZh": "休息",
+      "definitionEn": "It means to stop work and relax."
+    },
+    "careful": {
+      "word": "careful",
+      "pos": "adj.",
+      "ipa": "/ˈkɛərfəl/",
+      "meaningZh": "仔细的；小心的",
+      "definitionEn": "It means paying attention."
+    },
+    "shown": {
+      "word": "shown",
+      "pos": "v.",
+      "ipa": "/ʃoʊn/",
+      "meaningZh": "显示（过去分词）",
+      "definitionEn": "It is the past participle of show."
+    },
+    "work": {
+      "word": "work",
+      "pos": "n.",
+      "ipa": "/wɜːrk/",
+      "meaningZh": "工作",
+      "definitionEn": "It is a job or an activity."
+    },
+    "not": {
+      "word": "not",
+      "pos": "adv.",
+      "ipa": "/nɑːt/",
+      "meaningZh": "不；没有",
+      "definitionEn": "It makes a sentence negative."
+    },
+    "fashion": {
+      "word": "fashion",
+      "pos": "n.",
+      "ipa": "/ˈfæʃən/",
+      "meaningZh": "潮流；时尚",
+      "definitionEn": "It is the popular way."
+    },
+    "ignore": {
+      "word": "ignore",
+      "pos": "v.",
+      "ipa": "/ɪɡˈnɔːr/",
+      "meaningZh": "忽视",
+      "definitionEn": "It means to pay no attention."
+    },
+    "pay": {
+      "word": "pay",
+      "pos": "v.",
+      "ipa": "/peɪ/",
+      "meaningZh": "支付；付出",
+      "definitionEn": "It means to give money for something."
+    },
+    "price": {
+      "word": "price",
+      "pos": "n.",
+      "ipa": "/praɪs/",
+      "meaningZh": "价格",
+      "definitionEn": "It is the money asked for something."
+    },
+    "poorest": {
+      "word": "poorest",
+      "pos": "adj.",
+      "ipa": "/ˈpʊərəst/",
+      "meaningZh": "最贫穷的",
+      "definitionEn": "It means the most poor."
+    },
+    "climb": {
+      "word": "climb",
+      "pos": "v.",
+      "ipa": "/klaɪm/",
+      "meaningZh": "攀登；上升",
+      "definitionEn": "It means to go up."
+    },
+    "built": {
+      "word": "built",
+      "pos": "v.",
+      "ipa": "/bɪlt/",
+      "meaningZh": "建立（过去式）",
+      "definitionEn": "It is the past form of build."
+    },
+    "same": {
+      "word": "same",
+      "pos": "adj.",
+      "ipa": "/seɪm/",
+      "meaningZh": "相同的；同样的",
+      "definitionEn": "It means not different."
+    },
+    "fair": {
+      "word": "fair",
+      "pos": "adj.",
+      "ipa": "/fɛər/",
+      "meaningZh": "公平的",
+      "definitionEn": "It means just and equal."
+    },
+    "start": {
+      "word": "start",
+      "pos": "n.",
+      "ipa": "/stɑːrt/",
+      "meaningZh": "开始；起点",
+      "definitionEn": "It is the first step."
+    },
+    "whatever": {
+      "word": "whatever",
+      "pos": "pron.",
+      "ipa": "/wʌtˈɛvər/",
+      "meaningZh": "无论什么",
+      "definitionEn": "It means no matter what."
+    },
+    "attend": {
+      "word": "attend",
+      "pos": "v.",
+      "ipa": "/əˈtɛnd/",
+      "meaningZh": "就读；出席",
+      "definitionEn": "It means to go to something."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "研究表明，自然拼读法有什么优势？",
+      "options": [
+        "它能让孩子靠猜测读出生词。",
+        "它给初学者一个可靠的工具，孩子读得更准确，优势持续多年。",
+        "它比沉浸式教学更能培养阅读兴趣。",
+        "它不需要教师接受任何培训。"
+      ],
+      "answer": 1,
+      "explanation": "第二段写道，清晰教授字母发音给初学者可靠的工具，孩子读得更准确，优势持续多年，因此 B 正确。"
+    },
+    {
+      "prompt": "为什么许多课堂仍不采用拼读法？",
+      "options": [
+        "因为拼读法已被证明无效。",
+        "因为接受沉浸式教学训练的教师被告知拼读会扼杀孩子对书的热爱。",
+        "因为拼读法成本太高。",
+        "因为家长反对拼读法。"
+      ],
+      "answer": 1,
+      "explanation": "第三段写道，接受沉浸式教学训练的教师被告知拼读会扼杀孩子对书的热爱，因此 B 正确。"
+    },
+    {
+      "prompt": "密西西比州的例子说明了什么？",
+      "options": [
+        "富裕的州阅读成绩必然更好。",
+        "遵循科学方法教学后，长期垫底的州几年内阅读成绩大幅上升，超过几个更富裕的州。",
+        "通过法律强制教学没有效果。",
+        "落后的孩子应该直接升年级。"
+      ],
+      "answer": 1,
+      "explanation": "第四段写道，密西西比州 2013 年立法按科学方法教阅读，几年内四年级阅读成绩大幅上升，超过几个更富裕的州，因此 B 正确。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "phonics",
+      "pos": "n.",
+      "meaningZh": "自然拼读法",
+      "exampleEn": "Phonics helps young children read new words by their sounds."
+    },
+    {
+      "word": "immersion",
+      "pos": "n.",
+      "meaningZh": "沉浸式（教学）",
+      "exampleEn": "Immersion in a new language can help adults learn fast."
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaningZh": "可靠的",
+      "exampleEn": "A reliable friend keeps promises."
+    },
+    {
+      "word": "accurately",
+      "pos": "adv.",
+      "meaningZh": "准确地",
+      "exampleEn": "She answered all the questions accurately."
+    },
+    {
+      "word": "old-fashioned",
+      "pos": "adj.",
+      "meaningZh": "过时的；老式的",
+      "exampleEn": "Some people still use old-fashioned maps on trips."
+    },
+    {
+      "word": "guess",
+      "pos": "v.",
+      "meaningZh": "猜测",
+      "exampleEn": "Try to guess the meaning of the word from the story."
+    },
+    {
+      "word": "require",
+      "pos": "v.",
+      "meaningZh": "要求；需要",
+      "exampleEn": "The new rule requires all students to read daily."
+    },
+    {
+      "word": "sharply",
+      "pos": "adv.",
+      "meaningZh": "急剧地；大幅度地",
+      "exampleEn": "Prices rose sharply after the cold winter."
+    },
+    {
+      "word": "climb",
+      "pos": "v.",
+      "meaningZh": "攀登；上升",
+      "exampleEn": "The team climbed to the top of the league table."
+    },
+    {
+      "word": "fashion",
+      "pos": "n.",
+      "meaningZh": "潮流；时尚",
+      "exampleEn": "Teaching methods should not follow fashion alone."
+    }
+  ],
+  "source": {
+    "examReference": "CET-6 2023年6月 Section C Passage 2 改编"
+  }
+}

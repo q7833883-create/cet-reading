@@ -1,0 +1,1322 @@
+{
+ "id": "cet4-202112-p1",
+ "level": "CET-4",
+ "collection": "papers",
+ "day": null,
+ "session": "2021-12",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "Who Pays for Working from Home?",
+ "topic": "社会",
+ "bodyEn": [
+  "When the pandemic sent office workers home, many companies discovered a pleasant surprise: they could save a lot of money on office space. A firm with two hundred workers could give up half its floors and cut its rent by thousands of dollars a month. What the companies saved, however, did not disappear. Much of the cost simply moved from the office to the workers' homes.",
+  "At home, workers now pay for the heat, light, and internet that their office once provided. They buy their own desks and chairs, and they pay higher electricity bills for computers that run all day. One worker in the report, a mother of two in Manchester, said her monthly bills rose by about 60 pounds after she began working from home. Her employer, meanwhile, saved far more than that on rent alone. The company called remote work a success. For her, it felt like a pay cut she had never agreed to.",
+  "The problem is not working from home itself. Many workers like the shorter day and the time saved on travel. The problem is who pays for it. If the office moves into a worker's living room, the employer should share the cost of running it. Some companies already do this. They pay a monthly allowance for internet and power, or they send workers a proper chair and screen. These companies treat the home office as part of the workplace, not as a free gift from the worker.",
+  "Experts say this is the fair way forward. Remote work can last, but only if the savings are shared. A small monthly payment costs a company far less than the rent it saves, and it tells workers that their home is not being used for free. When employers pay their share, working from home stops being a hidden cost for staff and becomes what it promised to be: a better way to work for both sides."
+ ],
+ "translationZh": [
+  "当疫情把上班族送回家办公时，许多公司发现了一个令人愉快的意外：它们可以在办公场地方面省下很多钱。一家拥有两百名员工的公司可以退掉一半楼层，每月减少数千美元租金。然而，公司省下的钱并没有消失，其中大部分成本只是从办公室转移到了员工家里。",
+  "在家里，员工现在要为过去由办公室提供的暖气、照明和网络付费。他们自己购买桌椅，还要为整天运转的电脑支付更高的电费。报告中的一位员工是曼彻斯特两个孩子的母亲，她说开始居家办公后，每月账单增加了约 60 英镑。与此同时，她的雇主仅在租金一项上省下的钱就远超这个数。公司称远程办公是一次成功。对她而言，这感觉像是一次她从未同意过的降薪。",
+  "问题不在于居家办公本身。许多员工喜欢更短的工作日和省下的通勤时间。问题在于由谁来买单。如果办公室搬进了员工的客厅，雇主就应当分担维持它的成本。一些公司已经这样做了：它们按月发放网络和电费补贴，或者给员工寄去合适的椅子和显示器。这些公司把家庭办公室看作工作场所的一部分，而不是员工免费提供的礼物。",
+  "专家说，这是公平的前进方向。远程办公可以持续下去，但前提是节省下来的钱要共享。一笔小小的月度补贴对公司的花费远低于它省下的租金，同时也向员工表明，他们的家不是被无偿使用的。当雇主支付自己的一份时，居家办公就不再是员工的隐性成本，而会成为它所承诺的样子：对双方都更好的工作方式。"
+ ],
+ "glossary": {
+  "when": {
+   "word": "when",
+   "pos": "conj.",
+   "ipa": "/wɛn/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces the time of an event."
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "pandemic": {
+   "definitionEn": "It is a disease that spreads over a wide area.",
+   "ipa": "/pænˈdɛmɪk/",
+   "meaningZh": "疫情；大流行病",
+   "pos": "n.",
+   "word": "pandemic"
+  },
+  "sent": {
+   "definitionEn": "It is the past form of send.",
+   "ipa": "/sɛnt/",
+   "meaningZh": "寄送（send 的过去式）",
+   "pos": "v.",
+   "word": "sent"
+  },
+  "office": {
+   "word": "office",
+   "pos": "n.",
+   "ipa": "/ˈɔfɪs/",
+   "meaningZh": "办公室",
+   "definitionEn": "a room where people work at desks."
+  },
+  "workers": {
+   "word": "workers",
+   "pos": "n.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "工作人员",
+   "definitionEn": "They are people who do a job."
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "companies": {
+   "word": "companies",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəniz/",
+   "meaningZh": "公司",
+   "definitionEn": "plural of company."
+  },
+  "discovered": {
+   "word": "discovered",
+   "pos": "v.",
+   "ipa": "/dɪˈskʌvɚd/",
+   "meaningZh": "发现；得知",
+   "definitionEn": "learned something previously unknown."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "pleasant": {
+   "definitionEn": "It describes something that gives pleasure.",
+   "ipa": "/ˈplɛzənt/",
+   "meaningZh": "令人愉快的",
+   "pos": "adj.",
+   "word": "pleasant"
+  },
+  "surprise": {
+   "definitionEn": "It is an unexpected event.",
+   "ipa": "/sərˈpraɪz/",
+   "meaningZh": "令人惊讶的事",
+   "pos": "n.",
+   "word": "surprise"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "could": {
+   "word": "could",
+   "pos": "aux.",
+   "ipa": "/kʊd/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses past ability."
+  },
+  "save": {
+   "word": "save",
+   "pos": "v.",
+   "ipa": "/seɪv/",
+   "meaningZh": "节省",
+   "definitionEn": "to avoid spending some money."
+  },
+  "lot": {
+   "word": "lot",
+   "pos": "n.",
+   "ipa": "/lɑt/",
+   "meaningZh": "场地",
+   "definitionEn": "It is an area of land used for a particular purpose."
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "space": {
+   "word": "space",
+   "pos": "n.",
+   "ipa": "/speɪs/",
+   "meaningZh": "空间，货位",
+   "definitionEn": "room available for goods."
+  },
+  "firm": {
+   "definitionEn": "It is a business company.",
+   "ipa": "/fɝm/",
+   "meaningZh": "公司",
+   "pos": "n.",
+   "word": "firm"
+  },
+  "with": {
+   "word": "with",
+   "pos": "prep.",
+   "ipa": "/wɪð/",
+   "meaningZh": "在……的情况下",
+   "definitionEn": "It introduces a circumstance accompanying an action."
+  },
+  "two": {
+   "word": "two",
+   "pos": "num.",
+   "ipa": "/tu/",
+   "meaningZh": "二；两个",
+   "definitionEn": "It is the number after one."
+  },
+  "hundred": {
+   "word": "hundred",
+   "pos": "num.",
+   "ipa": "/ˈhʌndrəd/",
+   "meaningZh": "百",
+   "definitionEn": "ten groups of ten."
+  },
+  "give": {
+   "word": "give",
+   "pos": "v.",
+   "ipa": "/ɡɪv/",
+   "meaningZh": "提供；赋予",
+   "definitionEn": "It means to provide something."
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "half": {
+   "word": "half",
+   "pos": "n.",
+   "ipa": "/hæf/",
+   "meaningZh": "一半",
+   "definitionEn": "one of two equal parts."
+  },
+  "its": {
+   "word": "its",
+   "pos": "det.",
+   "ipa": "/ɪts/",
+   "meaningZh": "它的",
+   "definitionEn": "It shows that something belongs to the thing mentioned."
+  },
+  "floors": {
+   "definitionEn": "They are the levels of a building.",
+   "ipa": "/flɔrz/",
+   "meaningZh": "楼层（复数）",
+   "pos": "n.",
+   "word": "floors"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "cut": {
+   "word": "cut",
+   "pos": "v.",
+   "ipa": "/kʌt/",
+   "meaningZh": "切断",
+   "definitionEn": "to divide or separate."
+  },
+  "rent": {
+   "definitionEn": "It is money paid to use a place.",
+   "ipa": "/rɛnt/",
+   "meaningZh": "租金",
+   "pos": "n.",
+   "word": "rent"
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "thousands": {
+   "definitionEn": "They are amounts of several thousand.",
+   "ipa": "/ˈθaʊzəndz/",
+   "meaningZh": "数千",
+   "pos": "n.",
+   "word": "thousands"
+  },
+  "dollars": {
+   "word": "dollars",
+   "pos": "n.",
+   "ipa": "/ˈdɑlərz/",
+   "meaningZh": "美元",
+   "definitionEn": "units of money used in the United States."
+  },
+  "month": {
+   "word": "month",
+   "pos": "n.",
+   "ipa": "/mʌnθ/",
+   "meaningZh": "月",
+   "definitionEn": "one of the twelve divisions of a year."
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "saved": {
+   "definitionEn": "It is the past form of save.",
+   "ipa": "/seɪvd/",
+   "meaningZh": "节省（save 的过去式）",
+   "pos": "v.",
+   "word": "saved"
+  },
+  "however": {
+   "word": "however",
+   "pos": "adv.",
+   "ipa": "/haʊˈɛvər/",
+   "meaningZh": "然而",
+   "definitionEn": "It signals a contrast."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "disappear": {
+   "word": "disappear",
+   "pos": "v.",
+   "ipa": "/ˌdɪsəˈpɪr/",
+   "meaningZh": "消失",
+   "definitionEn": "to stop existing."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "simply": {
+   "word": "simply",
+   "pos": "adv.",
+   "ipa": "/ˈsɪmpli/",
+   "meaningZh": "只是",
+   "definitionEn": "used to emphasize a straightforward explanation."
+  },
+  "moved": {
+   "word": "moved",
+   "pos": "v.",
+   "ipa": "/muvd/",
+   "meaningZh": "打动；搬家",
+   "definitionEn": "caused strong feeling; changed home."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "homes": {
+   "definitionEn": "They are places where people live.",
+   "ipa": "/hoʊmz/",
+   "meaningZh": "家（复数）",
+   "pos": "n.",
+   "word": "homes"
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "now": {
+   "word": "now",
+   "pos": "adv.",
+   "ipa": "/naʊ/",
+   "meaningZh": "现在",
+   "definitionEn": "at the present time."
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "heat": {
+   "definitionEn": "It is warmth from a heater or fire.",
+   "ipa": "/hit/",
+   "meaningZh": "暖气；热量",
+   "pos": "n.",
+   "word": "heat"
+  },
+  "light": {
+   "definitionEn": "It is the brightness that lets us see.",
+   "ipa": "/laɪt/",
+   "meaningZh": "照明；光",
+   "pos": "n.",
+   "word": "light"
+  },
+  "internet": {
+   "definitionEn": "It is the worldwide computer network.",
+   "ipa": "/ˈɪntərˌnɛt/",
+   "meaningZh": "互联网",
+   "pos": "n.",
+   "word": "internet"
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "once": {
+   "word": "once",
+   "pos": "adv.",
+   "ipa": "/wʌns/",
+   "meaningZh": "曾经",
+   "definitionEn": "at some time in the past."
+  },
+  "provided": {
+   "definitionEn": "It is the past form of provide.",
+   "ipa": "/prəˈvaɪdɪd/",
+   "meaningZh": "提供（provide 的过去式）",
+   "pos": "v.",
+   "word": "provided"
+  },
+  "buy": {
+   "definitionEn": "It means to get something by paying money.",
+   "ipa": "/baɪ/",
+   "meaningZh": "购买",
+   "pos": "v.",
+   "word": "buy"
+  },
+  "own": {
+   "word": "own",
+   "pos": "adj.",
+   "ipa": "/oʊn/",
+   "meaningZh": "自己的",
+   "definitionEn": "It emphasizes that something belongs to the people mentioned."
+  },
+  "desks": {
+   "word": "desks",
+   "pos": "n.",
+   "ipa": "/dɛsks/",
+   "meaningZh": "课桌",
+   "definitionEn": "They are tables used for study or work."
+  },
+  "chairs": {
+   "definitionEn": "They are seats for one person each.",
+   "ipa": "/tʃɛrz/",
+   "meaningZh": "椅子（复数）",
+   "pos": "n.",
+   "word": "chairs"
+  },
+  "higher": {
+   "word": "higher",
+   "pos": "adj.",
+   "ipa": "/ˈhaɪɚ/",
+   "meaningZh": "较高的",
+   "definitionEn": "greater in amount or level."
+  },
+  "electricity": {
+   "definitionEn": "It is the form of energy that powers lights and machines.",
+   "ipa": "/ɪˌlɛkˈtrɪsəti/",
+   "meaningZh": "电",
+   "pos": "n.",
+   "word": "electricity"
+  },
+  "bills": {
+   "definitionEn": "They are papers asking for payment.",
+   "ipa": "/bɪlz/",
+   "meaningZh": "账单（复数）",
+   "pos": "n.",
+   "word": "bills"
+  },
+  "computers": {
+   "definitionEn": "They are machines that store and process information.",
+   "ipa": "/kəmˈpjutərz/",
+   "meaningZh": "计算机（复数）",
+   "pos": "n.",
+   "word": "computers"
+  },
+  "run": {
+   "word": "run",
+   "pos": "v.",
+   "ipa": "/rʌn/",
+   "meaningZh": "用完（与 out of 连用）",
+   "definitionEn": "used up a supply in the expression run out of."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "day": {
+   "word": "day",
+   "pos": "n.",
+   "ipa": "/deɪ/",
+   "meaningZh": "一天",
+   "definitionEn": "It is a period of twenty-four hours."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "worker": {
+   "word": "worker",
+   "pos": "n.",
+   "ipa": "/ˈwɝkɚ/",
+   "meaningZh": "劳动者",
+   "definitionEn": "a person who does paid work."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "report": {
+   "word": "report",
+   "pos": "v.",
+   "ipa": "/rɪˈpɔrt/",
+   "meaningZh": "报告",
+   "definitionEn": "to tell people about something."
+  },
+  "mother": {
+   "word": "mother",
+   "pos": "n.",
+   "ipa": "/ˈmʌðər/",
+   "meaningZh": "母亲",
+   "definitionEn": "a female parent."
+  },
+  "manchester": {
+   "definitionEn": "It is the name of a city in England.",
+   "ipa": "/ˈmæntʃɛstər/",
+   "meaningZh": "曼彻斯特（英国城市）",
+   "pos": "n.",
+   "word": "manchester"
+  },
+  "said": {
+   "word": "said",
+   "pos": "v.",
+   "ipa": "/sɛd/",
+   "meaningZh": "说；表示",
+   "definitionEn": "It means expressed something in words."
+  },
+  "her": {
+   "word": "her",
+   "pos": "det.",
+   "ipa": "/hɝ/",
+   "meaningZh": "她的",
+   "definitionEn": "It shows that something belongs or relates to a female person."
+  },
+  "monthly": {
+   "word": "monthly",
+   "pos": "adj.",
+   "ipa": "/ˈmʌnθli/",
+   "meaningZh": "每月的",
+   "definitionEn": "happening once a month."
+  },
+  "rose": {
+   "word": "rose",
+   "pos": "v.",
+   "ipa": "/ɹoʊz/",
+   "meaningZh": "上升了",
+   "definitionEn": "increased in amount."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "pounds": {
+   "definitionEn": "They are units of money in Britain.",
+   "ipa": "/paʊndz/",
+   "meaningZh": "英镑（复数）",
+   "pos": "n.",
+   "word": "pounds"
+  },
+  "after": {
+   "word": "after",
+   "pos": "prep.",
+   "ipa": "/ˈæftər/",
+   "meaningZh": "在……之后",
+   "definitionEn": "It means later than an event or action."
+  },
+  "she": {
+   "word": "she",
+   "pos": "pron.",
+   "ipa": "/ʃi/",
+   "meaningZh": "她",
+   "definitionEn": "It refers to a female person already mentioned."
+  },
+  "began": {
+   "word": "began",
+   "pos": "v.",
+   "ipa": "/bɪˈɡæn/",
+   "meaningZh": "开始",
+   "definitionEn": "It means started doing something."
+  },
+  "working": {
+   "word": "working",
+   "pos": "adj.",
+   "ipa": "/ˈwɝkɪŋ/",
+   "meaningZh": "仍正常运作的",
+   "definitionEn": "It describes something that continues to serve a practical purpose."
+  },
+  "employer": {
+   "definitionEn": "It is a person or company that pays workers.",
+   "ipa": "/ɪmˈplɔɪər/",
+   "meaningZh": "雇主",
+   "pos": "n.",
+   "word": "employer"
+  },
+  "meanwhile": {
+   "definitionEn": "It means at the same time.",
+   "ipa": "/ˈminˌwaɪl/",
+   "meaningZh": "与此同时",
+   "pos": "adv.",
+   "word": "meanwhile"
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "alone": {
+   "word": "alone",
+   "pos": "adv.",
+   "ipa": "/əˈloʊn/",
+   "meaningZh": "独自地",
+   "definitionEn": "without other people present."
+  },
+  "company": {
+   "word": "company",
+   "pos": "n.",
+   "ipa": "/ˈkʌmpəni/",
+   "meaningZh": "公司",
+   "definitionEn": "an organization that does business."
+  },
+  "called": {
+   "word": "called",
+   "pos": "v.",
+   "ipa": "/kɔld/",
+   "meaningZh": "打了电话",
+   "definitionEn": "made a telephone call."
+  },
+  "remote": {
+   "definitionEn": "It describes work done away from the office.",
+   "ipa": "/rɪˈmoʊt/",
+   "meaningZh": "远程的",
+   "pos": "adj.",
+   "word": "remote"
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "success": {
+   "word": "success",
+   "pos": "n.",
+   "ipa": "/səkˈsɛs/",
+   "meaningZh": "成功",
+   "definitionEn": "the achievement of a goal."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "felt": {
+   "word": "felt",
+   "pos": "v.",
+   "ipa": "/fɛlt/",
+   "meaningZh": "感到",
+   "definitionEn": "experienced an emotion or sensation."
+  },
+  "like": {
+   "definitionEn": "It shows similarity to something else.",
+   "ipa": "/laɪk/",
+   "meaningZh": "像；如同",
+   "pos": "prep.",
+   "word": "like"
+  },
+  "had": {
+   "word": "had",
+   "pos": "aux.",
+   "ipa": "/hæd/",
+   "meaningZh": "必须（had to）",
+   "definitionEn": "With to, it expresses a past necessity."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "agreed": {
+   "word": "agreed",
+   "pos": "v.",
+   "ipa": "/əˈɡrid/",
+   "meaningZh": "同意了",
+   "definitionEn": "reached a shared opinion."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "itself": {
+   "word": "itself",
+   "pos": "pron.",
+   "ipa": "/ɪtˈsɛlf/",
+   "meaningZh": "它自己",
+   "definitionEn": "the thing referred to, and nothing else."
+  },
+  "shorter": {
+   "definitionEn": "It describes something less long.",
+   "ipa": "/ˈʃɔrtər/",
+   "meaningZh": "更短的",
+   "pos": "adj.",
+   "word": "shorter"
+  },
+  "time": {
+   "word": "time",
+   "pos": "n.",
+   "ipa": "/taɪm/",
+   "meaningZh": "时间",
+   "definitionEn": "It is a period available for doing something."
+  },
+  "travel": {
+   "definitionEn": "It is the act of going from one place to another.",
+   "ipa": "/ˈtrævəl/",
+   "meaningZh": "通勤；旅行",
+   "pos": "n.",
+   "word": "travel"
+  },
+  "who": {
+   "word": "who",
+   "pos": "pron.",
+   "ipa": "/hu/",
+   "meaningZh": "关系代词，指人",
+   "definitionEn": "It introduces a clause describing a person."
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "if": {
+   "word": "if",
+   "pos": "conj.",
+   "ipa": "/ɪf/",
+   "meaningZh": "如果",
+   "definitionEn": "introduces a condition."
+  },
+  "moves": {
+   "definitionEn": "It is the third-person singular of move.",
+   "ipa": "/muvz/",
+   "meaningZh": "转移；移动（move 的第三人称单数）",
+   "pos": "v.",
+   "word": "moves"
+  },
+  "into": {
+   "word": "into",
+   "pos": "prep.",
+   "ipa": "/ˈɪntu/",
+   "meaningZh": "成为；变成",
+   "definitionEn": "It introduces the result of a change in form."
+  },
+  "worker's": {
+   "definitionEn": "It shows that something belongs to a worker.",
+   "ipa": "/ˈwɝkərz/",
+   "meaningZh": "员工的（所有格）",
+   "pos": "n.",
+   "word": "worker's"
+  },
+  "living": {
+   "word": "living",
+   "pos": "v.",
+   "ipa": "/ˈlɪvɪŋ/",
+   "meaningZh": "生活；活着",
+   "definitionEn": "being alive."
+  },
+  "room": {
+   "word": "room",
+   "pos": "n.",
+   "ipa": "/rum/",
+   "meaningZh": "余地；空间",
+   "definitionEn": "It is the freedom or opportunity to do something."
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "running": {
+   "definitionEn": "It means working or operating.",
+   "ipa": "/ˈrʌnɪŋ/",
+   "meaningZh": "运转",
+   "pos": "v.",
+   "word": "running"
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "already": {
+   "word": "already",
+   "pos": "adv.",
+   "ipa": "/ɔlˈɹɛdi/",
+   "meaningZh": "已经；原本就",
+   "definitionEn": "before or by the time in question."
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "allowance": {
+   "definitionEn": "It is money paid regularly to help with costs.",
+   "ipa": "/əˈlaʊəns/",
+   "meaningZh": "补贴；津贴",
+   "pos": "n.",
+   "word": "allowance"
+  },
+  "power": {
+   "definitionEn": "It is the energy that runs machines.",
+   "ipa": "/ˈpaʊər/",
+   "meaningZh": "电；电力",
+   "pos": "n.",
+   "word": "power"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "send": {
+   "definitionEn": "It means to cause something to go somewhere.",
+   "ipa": "/sɛnd/",
+   "meaningZh": "寄送；发送",
+   "pos": "v.",
+   "word": "send"
+  },
+  "proper": {
+   "definitionEn": "It describes something right for a purpose.",
+   "ipa": "/ˈprɑpər/",
+   "meaningZh": "合适的",
+   "pos": "adj.",
+   "word": "proper"
+  },
+  "chair": {
+   "definitionEn": "It is a seat for one person.",
+   "ipa": "/tʃɛr/",
+   "meaningZh": "椅子",
+   "pos": "n.",
+   "word": "chair"
+  },
+  "screen": {
+   "word": "screen",
+   "pos": "n.",
+   "ipa": "/skrin/",
+   "meaningZh": "屏幕",
+   "definitionEn": "It is a surface that displays images or information."
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "treat": {
+   "definitionEn": "It means to deal with something in a certain way.",
+   "ipa": "/trit/",
+   "meaningZh": "对待；看待",
+   "pos": "v.",
+   "word": "treat"
+  },
+  "as": {
+   "word": "as",
+   "pos": "conj.",
+   "ipa": "/æz/",
+   "meaningZh": "当……时",
+   "definitionEn": "It introduces what happens at the same time."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "workplace": {
+   "definitionEn": "It is the place where people work.",
+   "ipa": "/ˈwɝkˌpleɪs/",
+   "meaningZh": "工作场所",
+   "pos": "n.",
+   "word": "workplace"
+  },
+  "free": {
+   "word": "free",
+   "pos": "adj.",
+   "ipa": "/fɹi/",
+   "meaningZh": "空闲的",
+   "definitionEn": "available for use as one wishes."
+  },
+  "gift": {
+   "definitionEn": "It is something given to someone.",
+   "ipa": "/ɡɪft/",
+   "meaningZh": "礼物",
+   "pos": "n.",
+   "word": "gift"
+  },
+  "experts": {
+   "word": "experts",
+   "pos": "n.",
+   "ipa": "/ˈɛkspɜrts/",
+   "meaningZh": "专家",
+   "definitionEn": "people with special knowledge."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "fair": {
+   "word": "fair",
+   "pos": "adj.",
+   "ipa": "/fɛr/",
+   "meaningZh": "公平的",
+   "definitionEn": "treating everyone equally."
+  },
+  "way": {
+   "word": "way",
+   "pos": "n.",
+   "ipa": "/weɪ/",
+   "meaningZh": "路上；途中（on the way）",
+   "definitionEn": "In this phrase, it refers to a journey toward a place."
+  },
+  "forward": {
+   "word": "forward",
+   "pos": "adv.",
+   "ipa": "/ˈfɔrwərd/",
+   "meaningZh": "向前",
+   "definitionEn": "toward the front."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "last": {
+   "definitionEn": "It means to continue for a period of time.",
+   "ipa": "/læst/",
+   "meaningZh": "持续",
+   "pos": "v.",
+   "word": "last"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "only": {
+   "word": "only",
+   "pos": "adv.",
+   "ipa": "/ˈoʊnli/",
+   "meaningZh": "仅；只",
+   "definitionEn": "It limits what is allowed or included."
+  },
+  "savings": {
+   "definitionEn": "They are amounts of money saved.",
+   "ipa": "/ˈseɪvɪŋz/",
+   "meaningZh": "节省下来的钱",
+   "pos": "n.",
+   "word": "savings"
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "shared": {
+   "word": "shared",
+   "pos": "v.",
+   "ipa": "/ʃɛrd/",
+   "meaningZh": "分享；分着吃",
+   "definitionEn": "It means divided something among people."
+  },
+  "small": {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "/smɔl/",
+   "meaningZh": "小的",
+   "definitionEn": "It describes something below the usual size."
+  },
+  "payment": {
+   "definitionEn": "It is money paid for something.",
+   "ipa": "/ˈpeɪmənt/",
+   "meaningZh": "付款；费用",
+   "pos": "n.",
+   "word": "payment"
+  },
+  "costs": {
+   "word": "costs",
+   "pos": "n.",
+   "ipa": "/kɔsts/",
+   "meaningZh": "费用，成本",
+   "definitionEn": "amounts of money paid for something."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "saves": {
+   "definitionEn": "It is the third-person singular of save.",
+   "ipa": "/seɪvz/",
+   "meaningZh": "节省（save 的第三人称单数）",
+   "pos": "v.",
+   "word": "saves"
+  },
+  "tells": {
+   "word": "tells",
+   "pos": "v.",
+   "ipa": "/tɛlz/",
+   "meaningZh": "讲述；表明",
+   "definitionEn": "third person singular of tell."
+  },
+  "being": {
+   "word": "being",
+   "pos": "n.",
+   "ipa": "/ˈbiɪŋ/",
+   "meaningZh": "存在；作为",
+   "definitionEn": "the state of existing."
+  },
+  "used": {
+   "word": "used",
+   "pos": "v.",
+   "ipa": "/juzd/",
+   "meaningZh": "利用",
+   "definitionEn": "made use of something for a purpose."
+  },
+  "employers": {
+   "word": "employers",
+   "pos": "n.",
+   "ipa": "/ɪmˈplɔɪɚz/",
+   "meaningZh": "雇主",
+   "definitionEn": "people or organizations that hire workers."
+  },
+  "stops": {
+   "word": "stops",
+   "pos": "n.",
+   "ipa": "/stɑps/",
+   "meaningZh": "站点",
+   "definitionEn": "places where passengers can board or leave a vehicle."
+  },
+  "hidden": {
+   "definitionEn": "It describes something not easy to see.",
+   "ipa": "/ˈhɪdən/",
+   "meaningZh": "隐藏的",
+   "pos": "adj.",
+   "word": "hidden"
+  },
+  "staff": {
+   "word": "staff",
+   "pos": "n.",
+   "ipa": "/stæf/",
+   "meaningZh": "工作人员",
+   "definitionEn": "the people employed at a place."
+  },
+  "becomes": {
+   "word": "becomes",
+   "pos": "v.",
+   "ipa": "/bɪˈkʌmz/",
+   "meaningZh": "变得",
+   "definitionEn": "comes to be."
+  },
+  "promised": {
+   "word": "promised",
+   "pos": "v.",
+   "ipa": "/ˈprɑmɪst/",
+   "meaningZh": "承诺了",
+   "definitionEn": "said something would happen."
+  },
+  "be": {
+   "word": "be",
+   "pos": "aux.",
+   "ipa": "/bi/",
+   "meaningZh": "与现在分词连用表示过程",
+   "definitionEn": "used before an -ing form for an ongoing action."
+  },
+  "better": {
+   "word": "better",
+   "pos": "adv.",
+   "ipa": "/ˈbɛtər/",
+   "meaningZh": "更好地",
+   "definitionEn": "It means in a more effective way."
+  },
+  "both": {
+   "word": "both",
+   "pos": "det.",
+   "ipa": "/boʊθ/",
+   "meaningZh": "两者都",
+   "definitionEn": "It includes each of two things."
+  },
+  "sides": {
+   "definitionEn": "They are the two parts of a situation.",
+   "ipa": "/saɪdz/",
+   "meaningZh": "方面（复数）",
+   "pos": "n.",
+   "word": "sides"
+  },
+  "like@3.11": {
+   "word": "like",
+   "pos": "v.",
+   "ipa": "/laɪk/",
+   "meaningZh": "喜欢",
+   "definitionEn": "It means to enjoy something."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "居家办公后，员工的哪些开支增加了？",
+   "options": [
+    "午餐和交通费用。",
+    "取暖、照明、网络、电费以及桌椅等费用。",
+    "孩子的学费和医疗费用。",
+    "公司的租金和办公设备费用。"
+   ],
+   "answer": 1,
+   "explanation": "第二段说员工在家要支付“heat, light, and internet”，还要自购桌椅、支付更高的电费。"
+  },
+  {
+   "prompt": "文中曼彻斯特那位母亲的例子说明了什么？",
+   "options": [
+    "她通过居家办公挣到了更多的钱。",
+    "公司省下的租金远超她增加的开支，对她而言像一次未经同意的降薪。",
+    "她不喜欢居家办公，想要回到办公室。",
+    "她的雇主已经全额报销了她的家庭开支。"
+   ],
+   "answer": 1,
+   "explanation": "第二段写道她的账单每月增加约 60 英镑，而雇主省下的租金“far more than that”，她感到“like a pay cut she had never agreed to”。"
+  },
+  {
+   "prompt": "作者对居家办公的态度是什么？",
+   "options": [
+    "应当取消居家办公，让所有人回办公室。",
+    "居家办公可以继续，但雇主应当分担成本、分享节省。",
+    "居家办公只对公司有利，对员工毫无好处。",
+    "员工应当无偿承担全部居家办公成本。"
+   ],
+   "answer": 1,
+   "explanation": "第四段说“Remote work can last, but only if the savings are shared”，雇主支付自己的一份才是公平的做法。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "pandemic",
+   "pos": "n.",
+   "meaningZh": "疫情；大流行病",
+   "exampleEn": "During the pandemic, many shops closed for months."
+  },
+  {
+   "word": "rent",
+   "pos": "n.",
+   "meaningZh": "租金",
+   "exampleEn": "The rent for a small flat here is quite high."
+  },
+  {
+   "word": "disappear",
+   "pos": "v.",
+   "meaningZh": "消失",
+   "exampleEn": "The snow will disappear when spring comes."
+  },
+  {
+   "word": "electricity",
+   "pos": "n.",
+   "meaningZh": "电",
+   "exampleEn": "Please turn off the lights to save electricity."
+  },
+  {
+   "word": "meanwhile",
+   "pos": "adv.",
+   "meaningZh": "与此同时",
+   "exampleEn": "She cooked dinner; meanwhile, he cleaned the room."
+  },
+  {
+   "word": "allowance",
+   "pos": "n.",
+   "meaningZh": "补贴；津贴",
+   "exampleEn": "The company gives workers a travel allowance each month."
+  },
+  {
+   "word": "proper",
+   "pos": "adj.",
+   "meaningZh": "合适的",
+   "exampleEn": "Wear proper shoes for the mountain walk."
+  },
+  {
+   "word": "share",
+   "pos": "v.",
+   "meaningZh": "分享；分担",
+   "exampleEn": "Good friends share both joy and trouble."
+  },
+  {
+   "word": "fair",
+   "pos": "adj.",
+   "meaningZh": "公平的",
+   "exampleEn": "It is only fair that everyone pays the same price."
+  },
+  {
+   "word": "success",
+   "pos": "n.",
+   "meaningZh": "成功",
+   "exampleEn": "The new library was a great success."
+  }
+ ],
+ "source": {
+  "examReference": "CET-4 2021年12月 Section C Passage 1 改编"
+ }
+}

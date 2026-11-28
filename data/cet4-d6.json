@@ -1,0 +1,925 @@
+{
+  "id": "cet4-d6",
+  "level": "CET-4",
+  "collection": "daily",
+  "day": 6,
+  "type": "原创故事",
+  "title": "A Lantern for the Ferry",
+  "topic": "文化",
+  "bodyEn": [
+    "On the morning of the lantern festival, Mina carried a blue paper lantern to the harbor. Her family usually painted a fish on each lantern to wish local boats a safe return. This year Mina had painted a key. Her uncle looked at it and asked whether she had run out of paint for the scales.",
+    "Mina shook her head. A ferry crew had brought her family back during a storm the previous spring. She remembered the captain using a key to open a dry cabin for them. She wanted her lantern to tell that story. Her uncle turned the lantern slowly in his hands. Then he brought out an old photograph of a lantern with a pair of shoes on it.",
+    "His mother had painted those shoes to thank a neighbor who walked her home through deep snow. That evening, Mina hung her lantern beside the others. When a small boy pointed at the key, she told him about the ferry. By the end of the festival, he had decided what to paint on his own lantern next year."
+  ],
+  "translationZh": [
+    "灯节那天早上，米娜提着一盏蓝色纸灯笼来到港口。她家通常会在每盏灯笼上画一条鱼，祈愿当地的船只平安归来。今年，米娜画了一把钥匙。叔叔看了看，问她是不是画鱼鳞的颜料用完了。",
+    "米娜摇了摇头。上一年春天的一场暴风雨中，一艘渡轮的船员把她一家送了回来。她记得船长用钥匙打开了一间干燥的舱室，让他们进去。她想用灯笼讲述这段经历。叔叔把灯笼拿在手里慢慢转了转，然后拿出一张旧照片，照片里的灯笼上画着一双鞋。",
+    "那双鞋是叔叔的母亲画的，为的是感谢一位曾经陪她踏过厚厚的积雪走回家的邻居。那天晚上，米娜把自己的灯笼挂在其他灯笼旁边。一个小男孩指着钥匙时，她给他讲了渡轮的事。到灯节结束时，男孩已经决定明年要在自己的灯笼上画什么了。"
+  ],
+  "glossary": {
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在（某日）",
+      "definitionEn": "used to identify a day or occasion."
+    },
+    "the": {
+      "word": "the",
+      "pos": "det.",
+      "ipa": "/ðə/",
+      "meaningZh": "该，这些",
+      "definitionEn": "refers to a specific person or thing."
+    },
+    "morning": {
+      "word": "morning",
+      "pos": "n.",
+      "ipa": "/ˈmɔrnɪŋ/",
+      "meaningZh": "早晨",
+      "definitionEn": "the early part of the day."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/əv/",
+      "meaningZh": "……的",
+      "definitionEn": "shows a connection between two things."
+    },
+    "lantern": {
+      "word": "lantern",
+      "pos": "n.",
+      "ipa": "/ˈlæntərn/",
+      "meaningZh": "灯笼",
+      "definitionEn": "a light inside a protective case."
+    },
+    "festival": {
+      "word": "festival",
+      "pos": "n.",
+      "ipa": "/ˈfɛstəvəl/",
+      "meaningZh": "节日",
+      "definitionEn": "a special event or period of celebration."
+    },
+    "mina": {
+      "word": "Mina",
+      "pos": "prop n.",
+      "ipa": "/ˈminə/",
+      "meaningZh": "米娜",
+      "definitionEn": "a given name."
+    },
+    "carried": {
+      "word": "carried",
+      "pos": "v.",
+      "ipa": "/ˈkærid/",
+      "meaningZh": "提着，携带",
+      "definitionEn": "held and took something somewhere."
+    },
+    "a": {
+      "word": "a",
+      "pos": "det.",
+      "ipa": "/ə/",
+      "meaningZh": "一个",
+      "definitionEn": "used before a nonspecific singular noun."
+    },
+    "blue": {
+      "word": "blue",
+      "pos": "adj.",
+      "ipa": "/blu/",
+      "meaningZh": "蓝色的",
+      "definitionEn": "having the color of a clear sky."
+    },
+    "paper": {
+      "word": "paper",
+      "pos": "n.",
+      "ipa": "/ˈpeɪpər/",
+      "meaningZh": "纸",
+      "definitionEn": "thin material used for writing or making things."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "到，向",
+      "definitionEn": "indicates movement toward a place or person."
+    },
+    "harbor": {
+      "word": "harbor",
+      "pos": "n.",
+      "ipa": "/ˈhɑrbər/",
+      "meaningZh": "港口",
+      "definitionEn": "a sheltered place where boats can stay."
+    },
+    "her": {
+      "word": "her",
+      "pos": "det.",
+      "ipa": "/hɝ/",
+      "meaningZh": "她的",
+      "definitionEn": "belonging to the woman mentioned."
+    },
+    "family": {
+      "word": "family",
+      "pos": "n.",
+      "ipa": "/ˈfæməli/",
+      "meaningZh": "家庭",
+      "definitionEn": "a group of related people."
+    },
+    "usually": {
+      "word": "usually",
+      "pos": "adv.",
+      "ipa": "/ˈjuʒuəli/",
+      "meaningZh": "通常",
+      "definitionEn": "in most cases."
+    },
+    "painted": {
+      "word": "painted",
+      "pos": "v.",
+      "ipa": "/ˈpeɪntɪd/",
+      "meaningZh": "画了",
+      "definitionEn": "made a picture using paint."
+    },
+    "fish": {
+      "word": "fish",
+      "pos": "n.",
+      "ipa": "/fɪʃ/",
+      "meaningZh": "鱼",
+      "definitionEn": "an animal with gills that lives in water."
+    },
+    "each": {
+      "word": "each",
+      "pos": "det.",
+      "ipa": "/itʃ/",
+      "meaningZh": "每一个",
+      "definitionEn": "refers to every member of a group individually."
+    },
+    "wish": {
+      "word": "wish",
+      "pos": "v.",
+      "ipa": "/wɪʃ/",
+      "meaningZh": "祝愿",
+      "definitionEn": "to express a hope for someone's good fortune."
+    },
+    "local": {
+      "word": "local",
+      "pos": "adj.",
+      "ipa": "/ˈloʊkəl/",
+      "meaningZh": "当地的",
+      "definitionEn": "belonging to the nearby area."
+    },
+    "boats": {
+      "word": "boats",
+      "pos": "n.",
+      "ipa": "/boʊts/",
+      "meaningZh": "船只",
+      "definitionEn": "vehicles that travel on water."
+    },
+    "safe": {
+      "word": "safe",
+      "pos": "adj.",
+      "ipa": "/seɪf/",
+      "meaningZh": "安全的",
+      "definitionEn": "free from harm or danger."
+    },
+    "return": {
+      "word": "return",
+      "pos": "n.",
+      "ipa": "/rɪˈtɝn/",
+      "meaningZh": "归来",
+      "definitionEn": "the act of coming back."
+    },
+    "this": {
+      "word": "this",
+      "pos": "det.",
+      "ipa": "/ðɪs/",
+      "meaningZh": "这，今",
+      "definitionEn": "refers to the current or nearby thing."
+    },
+    "year": {
+      "word": "year",
+      "pos": "n.",
+      "ipa": "/jɪr/",
+      "meaningZh": "年",
+      "definitionEn": "a period of twelve months."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "used with a past participle for an earlier past action."
+    },
+    "key": {
+      "word": "key",
+      "pos": "n.",
+      "ipa": "/ki/",
+      "meaningZh": "钥匙",
+      "definitionEn": "an object used to open a lock."
+    },
+    "uncle": {
+      "word": "uncle",
+      "pos": "n.",
+      "ipa": "/ˈʌŋkəl/",
+      "meaningZh": "叔叔，舅舅",
+      "definitionEn": "the brother of a parent or husband of a parent's sibling."
+    },
+    "looked": {
+      "word": "looked",
+      "pos": "v.",
+      "ipa": "/lʊkt/",
+      "meaningZh": "看了",
+      "definitionEn": "directed one's eyes toward something."
+    },
+    "at": {
+      "word": "at",
+      "pos": "prep.",
+      "ipa": "/æt/",
+      "meaningZh": "朝；向",
+      "definitionEn": "indicates the target of an action."
+    },
+    "it": {
+      "word": "it",
+      "pos": "pron.",
+      "ipa": "/ɪt/",
+      "meaningZh": "它",
+      "definitionEn": "refers to a thing already mentioned."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和，而且",
+      "definitionEn": "links words or ideas."
+    },
+    "asked": {
+      "word": "asked",
+      "pos": "v.",
+      "ipa": "/æskt/",
+      "meaningZh": "询问",
+      "definitionEn": "put a question to someone."
+    },
+    "whether": {
+      "word": "whether",
+      "pos": "conj.",
+      "ipa": "/ˈwɛðər/",
+      "meaningZh": "是否",
+      "definitionEn": "introduces an indirect yes-or-no question."
+    },
+    "she": {
+      "word": "she",
+      "pos": "pron.",
+      "ipa": "/ʃi/",
+      "meaningZh": "她",
+      "definitionEn": "the woman already mentioned."
+    },
+    "run": {
+      "word": "run",
+      "pos": "v.",
+      "ipa": "/rʌn/",
+      "meaningZh": "用完（与 out of 连用）",
+      "definitionEn": "used up a supply in the expression run out of."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "耗尽（与 run 连用）",
+      "definitionEn": "indicates that nothing is left in run out of."
+    },
+    "paint": {
+      "word": "paint",
+      "pos": "n.",
+      "ipa": "/peɪnt/",
+      "meaningZh": "颜料",
+      "definitionEn": "a colored liquid used to make pictures or cover surfaces."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔr/",
+      "meaningZh": "用于，留给",
+      "definitionEn": "used to indicate purpose or the person something is meant for."
+    },
+    "scales": {
+      "word": "scales",
+      "pos": "n.",
+      "ipa": "/skeɪlz/",
+      "meaningZh": "鱼鳞",
+      "definitionEn": "small flat plates covering a fish."
+    },
+    "shook": {
+      "word": "shook",
+      "pos": "v.",
+      "ipa": "/ʃʊk/",
+      "meaningZh": "摇动",
+      "definitionEn": "moved from side to side."
+    },
+    "head": {
+      "word": "head",
+      "pos": "n.",
+      "ipa": "/hɛd/",
+      "meaningZh": "头",
+      "definitionEn": "the part of the body containing the face and brain."
+    },
+    "ferry": {
+      "word": "ferry",
+      "pos": "n.",
+      "ipa": "/ˈfɛri/",
+      "meaningZh": "渡轮",
+      "definitionEn": "a boat that carries people or vehicles across water."
+    },
+    "crew": {
+      "word": "crew",
+      "pos": "n.",
+      "ipa": "/kru/",
+      "meaningZh": "船员",
+      "definitionEn": "the people who work on a ship or boat."
+    },
+    "brought": {
+      "word": "brought",
+      "pos": "v.",
+      "ipa": "/brɔt/",
+      "meaningZh": "带来，送到",
+      "definitionEn": "took someone or something to a place."
+    },
+    "back": {
+      "word": "back",
+      "pos": "adv.",
+      "ipa": "/bæk/",
+      "meaningZh": "回来",
+      "definitionEn": "in the direction of an earlier place."
+    },
+    "during": {
+      "word": "during",
+      "pos": "prep.",
+      "ipa": "/ˈdʊrɪŋ/",
+      "meaningZh": "在……期间",
+      "definitionEn": "within the time of an event."
+    },
+    "storm": {
+      "word": "storm",
+      "pos": "n.",
+      "ipa": "/stɔrm/",
+      "meaningZh": "暴风雨",
+      "definitionEn": "a period of severe weather with strong winds."
+    },
+    "previous": {
+      "word": "previous",
+      "pos": "adj.",
+      "ipa": "/ˈpriviəs/",
+      "meaningZh": "上一个的",
+      "definitionEn": "coming before the one being discussed."
+    },
+    "spring": {
+      "word": "spring",
+      "pos": "n.",
+      "ipa": "/sprɪŋ/",
+      "meaningZh": "春天",
+      "definitionEn": "the season between winter and summer."
+    },
+    "remembered": {
+      "word": "remembered",
+      "pos": "v.",
+      "ipa": "/rɪˈmɛmbərd/",
+      "meaningZh": "记得",
+      "definitionEn": "recalled something from the past."
+    },
+    "captain": {
+      "word": "captain",
+      "pos": "n.",
+      "ipa": "/ˈkæptən/",
+      "meaningZh": "船长",
+      "definitionEn": "the person in command of a ship."
+    },
+    "using": {
+      "word": "using",
+      "pos": "v.",
+      "ipa": "/ˈjuzɪŋ/",
+      "meaningZh": "使用",
+      "definitionEn": "doing something with a tool."
+    },
+    "open": {
+      "word": "open",
+      "pos": "v.",
+      "ipa": "/ˈoʊpən/",
+      "meaningZh": "打开",
+      "definitionEn": "to uncover or unlock an entrance."
+    },
+    "dry": {
+      "word": "dry",
+      "pos": "adj.",
+      "ipa": "/draɪ/",
+      "meaningZh": "干燥的",
+      "definitionEn": "free from water or moisture."
+    },
+    "cabin": {
+      "word": "cabin",
+      "pos": "n.",
+      "ipa": "/ˈkæbɪn/",
+      "meaningZh": "舱室",
+      "definitionEn": "an enclosed room on a ship."
+    },
+    "them": {
+      "word": "them",
+      "pos": "pron.",
+      "ipa": "/ðɛm/",
+      "meaningZh": "他们",
+      "definitionEn": "the people already mentioned."
+    },
+    "wanted": {
+      "word": "wanted",
+      "pos": "v.",
+      "ipa": "/ˈwɑntɪd/",
+      "meaningZh": "想要",
+      "definitionEn": "wished for something to happen."
+    },
+    "tell": {
+      "word": "tell",
+      "pos": "v.",
+      "ipa": "/tɛl/",
+      "meaningZh": "讲述，传达",
+      "definitionEn": "to communicate an account of events."
+    },
+    "that": {
+      "word": "that",
+      "pos": "det.",
+      "ipa": "/ðæt/",
+      "meaningZh": "那个",
+      "definitionEn": "refers to the particular thing just mentioned."
+    },
+    "story": {
+      "word": "story",
+      "pos": "n.",
+      "ipa": "/ˈstɔri/",
+      "meaningZh": "故事",
+      "definitionEn": "an account of events."
+    },
+    "turned": {
+      "word": "turned",
+      "pos": "v.",
+      "ipa": "/tɝnd/",
+      "meaningZh": "转动",
+      "definitionEn": "moved something around."
+    },
+    "slowly": {
+      "word": "slowly",
+      "pos": "adv.",
+      "ipa": "/ˈsloʊli/",
+      "meaningZh": "慢慢地",
+      "definitionEn": "at a low speed."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……里面",
+      "definitionEn": "indicates position inside something."
+    },
+    "his": {
+      "word": "his",
+      "pos": "det.",
+      "ipa": "/hɪz/",
+      "meaningZh": "他的",
+      "definitionEn": "belonging to the man mentioned."
+    },
+    "hands": {
+      "word": "hands",
+      "pos": "n.",
+      "ipa": "/hændz/",
+      "meaningZh": "手",
+      "definitionEn": "the parts at the ends of the arms used for holding things."
+    },
+    "then": {
+      "word": "then",
+      "pos": "adv.",
+      "ipa": "/ðɛn/",
+      "meaningZh": "随后",
+      "definitionEn": "after that."
+    },
+    "he": {
+      "word": "he",
+      "pos": "pron.",
+      "ipa": "/hi/",
+      "meaningZh": "他",
+      "definitionEn": "the man already mentioned."
+    },
+    "an": {
+      "word": "an",
+      "pos": "det.",
+      "ipa": "/ən/",
+      "meaningZh": "一个",
+      "definitionEn": "used before a nonspecific noun starting with a vowel sound."
+    },
+    "old": {
+      "word": "old",
+      "pos": "adj.",
+      "ipa": "/oʊld/",
+      "meaningZh": "旧的",
+      "definitionEn": "made or existing a long time ago."
+    },
+    "photograph": {
+      "word": "photograph",
+      "pos": "n.",
+      "ipa": "/ˈfoʊtəˌɡræf/",
+      "meaningZh": "照片",
+      "definitionEn": "a picture taken with a camera."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "带有",
+      "definitionEn": "indicates a feature or thing that is present."
+    },
+    "pair": {
+      "word": "pair",
+      "pos": "n.",
+      "ipa": "/pɛr/",
+      "meaningZh": "一双",
+      "definitionEn": "two matching things used together."
+    },
+    "shoes": {
+      "word": "shoes",
+      "pos": "n.",
+      "ipa": "/ʃuz/",
+      "meaningZh": "鞋子",
+      "definitionEn": "things worn to protect the feet."
+    },
+    "mother": {
+      "word": "mother",
+      "pos": "n.",
+      "ipa": "/ˈmʌðər/",
+      "meaningZh": "母亲",
+      "definitionEn": "a female parent."
+    },
+    "those": {
+      "word": "those",
+      "pos": "det.",
+      "ipa": "/ðoʊz/",
+      "meaningZh": "那些",
+      "definitionEn": "refers to particular things already mentioned."
+    },
+    "thank": {
+      "word": "thank",
+      "pos": "v.",
+      "ipa": "/θæŋk/",
+      "meaningZh": "感谢",
+      "definitionEn": "to express gratitude to someone."
+    },
+    "neighbor": {
+      "word": "neighbor",
+      "pos": "n.",
+      "ipa": "/ˈneɪbər/",
+      "meaningZh": "邻居",
+      "definitionEn": "a person who lives nearby."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "……的人",
+      "definitionEn": "introduces information about a person."
+    },
+    "walked": {
+      "word": "walked",
+      "pos": "v.",
+      "ipa": "/wɔkt/",
+      "meaningZh": "陪……步行",
+      "definitionEn": "went somewhere on foot with someone."
+    },
+    "home": {
+      "word": "home",
+      "pos": "adv.",
+      "ipa": "/hoʊm/",
+      "meaningZh": "向家里",
+      "definitionEn": "toward one's home or family."
+    },
+    "through": {
+      "word": "through",
+      "pos": "prep.",
+      "ipa": "/θru/",
+      "meaningZh": "穿过",
+      "definitionEn": "indicates movement across or within something."
+    },
+    "deep": {
+      "word": "deep",
+      "pos": "adj.",
+      "ipa": "/dip/",
+      "meaningZh": "厚的，深的",
+      "definitionEn": "extending far down from the surface."
+    },
+    "snow": {
+      "word": "snow",
+      "pos": "n.",
+      "ipa": "/snoʊ/",
+      "meaningZh": "雪",
+      "definitionEn": "soft white ice crystals that fall in cold weather."
+    },
+    "evening": {
+      "word": "evening",
+      "pos": "n.",
+      "ipa": "/ˈivnɪŋ/",
+      "meaningZh": "晚上",
+      "definitionEn": "the period between late afternoon and night."
+    },
+    "hung": {
+      "word": "hung",
+      "pos": "v.",
+      "ipa": "/hʌŋ/",
+      "meaningZh": "悬挂",
+      "definitionEn": "attached something so that it was supported from above."
+    },
+    "beside": {
+      "word": "beside",
+      "pos": "prep.",
+      "ipa": "/bɪˈsaɪd/",
+      "meaningZh": "在……旁边",
+      "definitionEn": "at the side of."
+    },
+    "others": {
+      "word": "others",
+      "pos": "pron.",
+      "ipa": "/ˈʌðərz/",
+      "meaningZh": "其他的灯笼",
+      "definitionEn": "the remaining things in a group."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "at the time something happens."
+    },
+    "small": {
+      "word": "small",
+      "pos": "adj.",
+      "ipa": "/smɔl/",
+      "meaningZh": "年幼的",
+      "definitionEn": "young or little in size."
+    },
+    "boy": {
+      "word": "boy",
+      "pos": "n.",
+      "ipa": "/bɔɪ/",
+      "meaningZh": "男孩",
+      "definitionEn": "a male child."
+    },
+    "pointed": {
+      "word": "pointed",
+      "pos": "v.",
+      "ipa": "/ˈpɔɪntɪd/",
+      "meaningZh": "指向",
+      "definitionEn": "showed the direction with a finger."
+    },
+    "told": {
+      "word": "told",
+      "pos": "v.",
+      "ipa": "/toʊld/",
+      "meaningZh": "告诉，讲述",
+      "definitionEn": "gave information in words."
+    },
+    "him": {
+      "word": "him",
+      "pos": "pron.",
+      "ipa": "/hɪm/",
+      "meaningZh": "他（宾格）",
+      "definitionEn": "refers to a male person as an object."
+    },
+    "about": {
+      "word": "about",
+      "pos": "prep.",
+      "ipa": "/əˈbaʊt/",
+      "meaningZh": "关于",
+      "definitionEn": "on the subject of."
+    },
+    "by": {
+      "word": "by",
+      "pos": "prep.",
+      "ipa": "/baɪ/",
+      "meaningZh": "到……时",
+      "definitionEn": "indicates the latest time something happened."
+    },
+    "end": {
+      "word": "end",
+      "pos": "n.",
+      "ipa": "/ɛnd/",
+      "meaningZh": "结束",
+      "definitionEn": "the final point in time."
+    },
+    "decided": {
+      "word": "decided",
+      "pos": "v.",
+      "ipa": "/dɪˈsaɪdɪd/",
+      "meaningZh": "决定",
+      "definitionEn": "made a choice after thinking."
+    },
+    "what": {
+      "word": "what",
+      "pos": "pron.",
+      "ipa": "/wʌt/",
+      "meaningZh": "什么",
+      "definitionEn": "introduces an indirect question about a thing or choice."
+    },
+    "own": {
+      "word": "own",
+      "pos": "adj.",
+      "ipa": "/oʊn/",
+      "meaningZh": "自己的",
+      "definitionEn": "belonging to the person mentioned."
+    },
+    "next": {
+      "word": "next",
+      "pos": "adj.",
+      "ipa": "/nɛkst/",
+      "meaningZh": "下一个的",
+      "definitionEn": "coming immediately afterward."
+    },
+    "for@2.31": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔr/",
+      "meaningZh": "为（某人）",
+      "definitionEn": "indicates who benefits from an action."
+    },
+    "to@1.26": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "to@2.26": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "to@2.37": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "to@3.7": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "to@3.51": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "不定式标记",
+      "definitionEn": "used before the base form of a verb."
+    },
+    "on@1.23": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates that something is on a surface."
+    },
+    "on@2.65": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates that something is on a surface."
+    },
+    "on@3.53": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "indicates that something is on a surface."
+    },
+    "of@1.52": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/əv/",
+      "meaningZh": "缺少的东西（与 run out 连用）",
+      "definitionEn": "introduces what has been used up after run out."
+    },
+    "brought@2.52": {
+      "word": "brought",
+      "pos": "v.",
+      "ipa": "/brɔt/",
+      "meaningZh": "拿出（与 out 连用）",
+      "definitionEn": "took something out for someone to see."
+    },
+    "out@2.53": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "出来",
+      "definitionEn": "from a place where something was kept."
+    },
+    "her@3.13": {
+      "word": "her",
+      "pos": "pron.",
+      "ipa": "/hɝ/",
+      "meaningZh": "她（宾格）",
+      "definitionEn": "refers to the woman as an object."
+    },
+    "paint@3.52": {
+      "word": "paint",
+      "pos": "v.",
+      "ipa": "/peɪnt/",
+      "meaningZh": "画",
+      "definitionEn": "to make a picture with paint."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "米娜为什么在灯笼上画了一把钥匙？",
+      "options": [
+        "因为画鱼鳞的颜料用完了。",
+        "因为叔叔建议她照着旧照片画。",
+        "因为她想讲述一家人在渡轮上得到帮助的经历。",
+        "因为小男孩请她画一把钥匙。"
+      ],
+      "answer": 2,
+      "explanation": "第二段说 “She remembered the captain using a key to open a dry cabin for them.” 钥匙对应船长打开舱室帮助她一家人的经历。"
+    },
+    {
+      "prompt": "米娜的叔叔拿出旧照片，最可能是为了说明什么？",
+      "options": [
+        "家里以前也有人用不同的图案表达个人谢意。",
+        "鱼的图案是为了纪念一位船长。",
+        "灯笼上画的鞋代表对船只平安归来的祝愿。",
+        "米娜应该把钥匙换成家人熟悉的鱼。"
+      ],
+      "answer": 0,
+      "explanation": "第二段说照片中的灯笼上有鞋，第三段解释 “His mother had painted those shoes to thank a neighbor”。叔叔借家里的旧例说明，用图案记录一段个人经历、表达谢意，早就有人做过。"
+    },
+    {
+      "prompt": "哪个选项最能概括这个故事？",
+      "options": [
+        "旧照片比口述故事更能保存家族记忆。",
+        "节庆传统可以通过新的图案承载个人故事。",
+        "港口的灯节主要是为了感谢渡轮船员。",
+        "要学会制作传统灯笼，需要先了解每个图案的固定含义。"
+      ],
+      "answer": 1,
+      "explanation": "米娜想让灯笼讲述遇到渡轮的故事，文中说 “She wanted her lantern to tell that story.” 她仍参加灯节，却画了一个有个人意义的新图案，还把故事讲给了小男孩。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "lantern",
+      "pos": "n.",
+      "meaningZh": "灯笼",
+      "exampleEn": "A red lantern hung outside the restaurant."
+    },
+    {
+      "word": "harbor",
+      "pos": "n.",
+      "meaningZh": "港口",
+      "exampleEn": "The fishing boats returned to the harbor before dark."
+    },
+    {
+      "word": "scales",
+      "pos": "n.",
+      "meaningZh": "鱼鳞",
+      "exampleEn": "The silver scales shone in the sunlight."
+    },
+    {
+      "word": "ferry",
+      "pos": "n.",
+      "meaningZh": "渡轮",
+      "exampleEn": "We took the first ferry across the river."
+    },
+    {
+      "word": "crew",
+      "pos": "n.",
+      "meaningZh": "船员",
+      "exampleEn": "The crew checked every seat before departure."
+    },
+    {
+      "word": "previous",
+      "pos": "adj.",
+      "meaningZh": "上一个的",
+      "exampleEn": "We met at a conference the previous summer."
+    },
+    {
+      "word": "cabin",
+      "pos": "n.",
+      "meaningZh": "舱室",
+      "exampleEn": "The cabin had two beds and a small round window."
+    },
+    {
+      "word": "photograph",
+      "pos": "n.",
+      "meaningZh": "照片",
+      "exampleEn": "A photograph of the old bridge hangs in the library."
+    },
+    {
+      "word": "hung",
+      "pos": "v.",
+      "meaningZh": "悬挂",
+      "exampleEn": "The artist hung three paintings near the entrance."
+    }
+  ],
+  "source": {}
+}

@@ -1,0 +1,1641 @@
+{
+ "id": "cet6-202206-p1",
+ "level": "CET-6",
+ "collection": "papers",
+ "day": null,
+ "session": "2022-06",
+ "passage": 1,
+ "type": "真题改编",
+ "title": "In Defense of Elite Universities",
+ "topic": "教育",
+ "bodyEn": [
+  "Every year, critics attack America's elite universities. They are too costly, too proud of their old names, and too far from real work. A degree from Harvard or Stanford, the critics say, is a luxury badge, not an education. The attack is popular, but much of it misses the point.",
+  "Take cost first. The published price is frightening: more than 80,000 dollars a year for study, housing, and food. Yet few students pay it. Rich universities use their wealth to help poorer students, and many families pay far less than the headline price. At some top schools, students from modest homes pay nothing at all. The real problem is not that these schools are dear, but that many able students never apply, because they believe the price is beyond them.",
+  "Then there is the charge of elitism. Elite schools do admit the children of the rich more often than others, and that is a fair criticism. But they also admit more poor students than they once did, and they spend heavily on aid. More importantly, the charge misses what these places do. They gather bright young people from many countries, give them great teachers and libraries, and let them argue about hard questions for four years. That mixture is hard to copy.",
+  "The money behind this aid is large. Harvard holds an endowment of more than 50 billion dollars, built up over centuries from gifts. Each year, a share of that wealth pays for grants that cut the price for poorer families. A student from a farming family in Kansas may pay nothing for study and housing, while a classmate from a rich home pays the full price. The system is not perfect, but it does what few public universities can do: it makes the cost depend on what a family can afford, not on a single fixed price.",
+  "The third charge is that elite schools do not teach job skills. It is true that a history or philosophy degree does not train a student for one job. But that is the point of a university education. Jobs change; the skills of clear thinking, writing, and judgment last a lifetime. Employers know this, which is why they hire graduates of these schools for work the graduates have never done before. The university teaches people how to learn, and learning is the skill every job needs.",
+  "Elite universities have real faults, and they should open their doors wider. But the answer is not to tear them down. Their wealth, their teachers, and their mix of students are a public good, paid for in part by gifts from past students. The task is to share that good more fairly, not to pretend it has no value."
+ ],
+ "translationZh": [
+  "每年，批评者都会攻击美国的精英大学。它们太贵、太看重古老的名声、离实际工作太远。批评者说，哈佛或斯坦福的学位是一枚奢侈徽章，而不是教育。这种攻击很受欢迎，但其中大部分都没有抓住要点。",
+  "先说费用。公布的价格令人震惊：学习、住宿和伙食一年超过 8 万美元。然而很少有学生真正支付这个价格。富有的大学用它们的财富帮助较贫困的学生，许多家庭支付的远低于标价。在一些顶尖学校，来自普通家庭的学生完全不用付费。真正的问题不是这些学校太贵，而是许多有能力的学生从不申请，因为他们认为价格高不可攀。",
+  "然后是指责其精英主义。精英学校确实比其他学校更常录取富家子弟，这一批评是公允的。但它们录取贫困学生的数量也比过去多了，并且在资助上投入巨大。更重要的是，这一指责忽略了这些学校的作用：它们汇聚了来自许多国家的优秀年轻人，提供优秀的师资和图书馆，让他们就难题争论四年。这种组合很难复制。",
+  "这笔资助背后的资金规模很大。仅哈佛一家就拥有超过 500 亿美元的捐赠基金，是几个世纪以来靠捐赠积累起来的。每年，这笔财富的一部分用于发放助学金，降低贫困家庭的费用。一名来自堪萨斯农家的学生可能不用为学习和住宿付任何费用，而一名来自富裕家庭的同学则支付全价。这个制度并不完美，但它做到了很少有公立大学能做到的事：让费用取决于家庭的负担能力，而不是单一的固定价格。",
+  "第三项指责是精英学校不教授就业技能。历史或哲学学位确实不会把学生训练成只适合一份工作的人。但这正是大学教育的意义所在。工作会变，而清晰思考、写作和判断的技能会持续一生。雇主明白这一点，所以他们会雇用这些学校的毕业生去做毕业生从未做过的工作。大学教人如何学习，而学习是每份工作都需要的技能。",
+  "精英大学确实存在问题，应当把大门开得更宽。但答案不是拆掉它们。它们的财富、师资和学生构成是一种公共财富，部分由往届学生的捐赠资助。任务是更公平地分享这一财富，而不是假装它毫无价值。"
+ ],
+ "glossary": {
+  "every": {
+   "word": "every",
+   "pos": "det.",
+   "ipa": "/ˈɛvri/",
+   "meaningZh": "每个",
+   "definitionEn": "used to refer to each member of a group."
+  },
+  "year": {
+   "word": "year",
+   "pos": "n.",
+   "ipa": "/jɪr/",
+   "meaningZh": "年",
+   "definitionEn": "a period of twelve months."
+  },
+  "critics": {
+   "word": "critics",
+   "pos": "n.",
+   "ipa": "/ˈkrɪtɪks/",
+   "meaningZh": "批评者",
+   "definitionEn": "people who judge and point out faults."
+  },
+  "attack": {
+   "word": "attack",
+   "pos": "n.",
+   "ipa": "/əˈtæk/",
+   "meaningZh": "发作；攻击",
+   "definitionEn": "a sudden short period of illness."
+  },
+  "america's": {
+   "definitionEn": "It shows that something belongs to America.",
+   "ipa": "/əˈmɛrɪkəz/",
+   "meaningZh": "美国的（所有格）",
+   "pos": "n.",
+   "word": "america's"
+  },
+  "elite": {
+   "definitionEn": "It describes a small group thought to be the best.",
+   "ipa": "/ɪˈlit/",
+   "meaningZh": "精英的",
+   "pos": "adj.",
+   "word": "elite"
+  },
+  "universities": {
+   "definitionEn": "They are places of higher learning.",
+   "ipa": "/ˌjunəˈvɝsətiz/",
+   "meaningZh": "大学（复数）",
+   "pos": "n.",
+   "word": "universities"
+  },
+  "they": {
+   "word": "they",
+   "pos": "pron.",
+   "ipa": "/ðeɪ/",
+   "meaningZh": "他们",
+   "definitionEn": "It refers to people or things already mentioned."
+  },
+  "are": {
+   "word": "are",
+   "pos": "v.",
+   "ipa": "/ɑɹ/",
+   "meaningZh": "是；处于",
+   "definitionEn": "expresses a present state or identity."
+  },
+  "too": {
+   "word": "too",
+   "pos": "adv.",
+   "ipa": "/tu/",
+   "meaningZh": "也；太",
+   "definitionEn": "as well; more than enough."
+  },
+  "costly": {
+   "definitionEn": "It describes something that costs a lot.",
+   "ipa": "/ˈkɔstli/",
+   "meaningZh": "昂贵的",
+   "pos": "adj.",
+   "word": "costly"
+  },
+  "proud": {
+   "definitionEn": "It describes someone pleased with something.",
+   "ipa": "/praʊd/",
+   "meaningZh": "自豪的；看重的",
+   "pos": "adj.",
+   "word": "proud"
+  },
+  "of": {
+   "word": "of",
+   "pos": "prep.",
+   "ipa": "/ʌv/",
+   "meaningZh": "……的",
+   "definitionEn": "It links a thing to its subject, whole, or owner."
+  },
+  "their": {
+   "word": "their",
+   "pos": "det.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "他们的",
+   "definitionEn": "It shows that something belongs or relates to them."
+  },
+  "old": {
+   "word": "old",
+   "pos": "adj.",
+   "ipa": "/oʊld/",
+   "meaningZh": "旧的",
+   "definitionEn": "made or existing a long time ago."
+  },
+  "names": {
+   "definitionEn": "They are words used to call people or things.",
+   "ipa": "/neɪmz/",
+   "meaningZh": "名字；名声（复数）",
+   "pos": "n.",
+   "word": "names"
+  },
+  "and": {
+   "word": "and",
+   "pos": "conj.",
+   "ipa": "/ænd/",
+   "meaningZh": "和；并且",
+   "definitionEn": "It joins words or ideas."
+  },
+  "far": {
+   "word": "far",
+   "pos": "adv.",
+   "ipa": "/fɑɹ/",
+   "meaningZh": "远；大大地",
+   "definitionEn": "emphasizes the size of a difference."
+  },
+  "from": {
+   "word": "from",
+   "pos": "prep.",
+   "ipa": "/frʌm/",
+   "meaningZh": "从",
+   "definitionEn": "It marks the starting point."
+  },
+  "real": {
+   "word": "real",
+   "pos": "adj.",
+   "ipa": "/ˈriəl/",
+   "meaningZh": "真正的；真实的",
+   "definitionEn": "true; not imagined."
+  },
+  "work": {
+   "word": "work",
+   "pos": "n.",
+   "ipa": "/wɝk/",
+   "meaningZh": "工程；工作",
+   "definitionEn": "It is the activity carried out for a particular purpose."
+  },
+  "a": {
+   "word": "a",
+   "pos": "art.",
+   "ipa": "/ə/",
+   "meaningZh": "一个；一辆",
+   "definitionEn": "It introduces a singular noun."
+  },
+  "degree": {
+   "definitionEn": "It is a qualification from a university.",
+   "ipa": "/dɪˈɡri/",
+   "meaningZh": "学位",
+   "pos": "n.",
+   "word": "degree"
+  },
+  "harvard": {
+   "definitionEn": "It is the name of a university in the US.",
+   "ipa": "/ˈhɑrvərd/",
+   "meaningZh": "哈佛（大学名）",
+   "pos": "n.",
+   "word": "harvard"
+  },
+  "or": {
+   "word": "or",
+   "pos": "conj.",
+   "ipa": "/ɔr/",
+   "meaningZh": "或者",
+   "definitionEn": "It connects alternatives."
+  },
+  "stanford": {
+   "definitionEn": "It is the name of a university in the US.",
+   "ipa": "/ˈstænfərd/",
+   "meaningZh": "斯坦福（大学名）",
+   "pos": "n.",
+   "word": "stanford"
+  },
+  "the": {
+   "word": "the",
+   "pos": "art.",
+   "ipa": "/ðə/",
+   "meaningZh": "这；该",
+   "definitionEn": "It identifies a specific person or thing."
+  },
+  "say": {
+   "word": "say",
+   "pos": "v.",
+   "ipa": "/seɪ/",
+   "meaningZh": "说",
+   "definitionEn": "to express something in words."
+  },
+  "is": {
+   "word": "is",
+   "pos": "aux.",
+   "ipa": "/ɪz/",
+   "meaningZh": "构成被动语态",
+   "definitionEn": "It combines with a participle to form the passive."
+  },
+  "luxury": {
+   "definitionEn": "It is something costly and not necessary.",
+   "ipa": "/ˈlʌkʃəri/",
+   "meaningZh": "奢侈品；奢华",
+   "pos": "n.",
+   "word": "luxury"
+  },
+  "badge": {
+   "definitionEn": "It is a small sign worn to show something.",
+   "ipa": "/bædʒ/",
+   "meaningZh": "徽章；标志",
+   "pos": "n.",
+   "word": "badge"
+  },
+  "not": {
+   "word": "not",
+   "pos": "adv.",
+   "ipa": "/nɑt/",
+   "meaningZh": "不；没有",
+   "definitionEn": "makes a statement negative."
+  },
+  "an": {
+   "word": "an",
+   "pos": "art.",
+   "ipa": "/ən/",
+   "meaningZh": "一个；一名",
+   "definitionEn": "It introduces a singular noun before a vowel sound."
+  },
+  "education": {
+   "word": "education",
+   "pos": "n.",
+   "ipa": "/ˌɛdʒəˈkeɪʃən/",
+   "meaningZh": "教育",
+   "definitionEn": "learning at school or college."
+  },
+  "popular": {
+   "definitionEn": "It describes something liked by many people.",
+   "ipa": "/ˈpɑpjələr/",
+   "meaningZh": "受欢迎的",
+   "pos": "adj.",
+   "word": "popular"
+  },
+  "but": {
+   "word": "but",
+   "pos": "conj.",
+   "ipa": "/bʌt/",
+   "meaningZh": "但是",
+   "definitionEn": "It introduces a contrast."
+  },
+  "much": {
+   "word": "much",
+   "pos": "det.",
+   "ipa": "/mʌtʃ/",
+   "meaningZh": "许多；大量",
+   "definitionEn": "a large amount of something."
+  },
+  "it": {
+   "word": "it",
+   "pos": "pron.",
+   "ipa": "/ɪt/",
+   "meaningZh": "它",
+   "definitionEn": "It refers to a thing already mentioned."
+  },
+  "misses": {
+   "definitionEn": "It is the third-person singular of miss.",
+   "ipa": "/ˈmɪsɪz/",
+   "meaningZh": "错过；忽略（miss 的第三人称单数）",
+   "pos": "v.",
+   "word": "misses"
+  },
+  "point": {
+   "word": "point",
+   "pos": "n.",
+   "ipa": "/pɔɪnt/",
+   "meaningZh": "目的；用意",
+   "definitionEn": "It is the purpose of doing something."
+  },
+  "take": {
+   "word": "take",
+   "pos": "v.",
+   "ipa": "/teɪk/",
+   "meaningZh": "服用；拿",
+   "definitionEn": "to swallow medicine; to hold something."
+  },
+  "cost": {
+   "word": "cost",
+   "pos": "v.",
+   "ipa": "/kɔst/",
+   "meaningZh": "耗资",
+   "definitionEn": "It means required a particular amount of money."
+  },
+  "first": {
+   "word": "first",
+   "pos": "adv.",
+   "ipa": "/fɝst/",
+   "meaningZh": "起初（at first）",
+   "definitionEn": "In this phrase, it means in the beginning."
+  },
+  "published": {
+   "definitionEn": "It describes something made public.",
+   "ipa": "/ˈpʌblɪʃt/",
+   "meaningZh": "公布的",
+   "pos": "adj.",
+   "word": "published"
+  },
+  "price": {
+   "word": "price",
+   "pos": "n.",
+   "ipa": "/praɪs/",
+   "meaningZh": "价格",
+   "definitionEn": "the amount of money something costs."
+  },
+  "frightening": {
+   "definitionEn": "It describes something that shocks people.",
+   "ipa": "/ˈfraɪtənɪŋ/",
+   "meaningZh": "令人震惊的；吓人的",
+   "pos": "adj.",
+   "word": "frightening"
+  },
+  "more": {
+   "word": "more",
+   "pos": "adv.",
+   "ipa": "/mɔr/",
+   "meaningZh": "更",
+   "definitionEn": "to a greater degree."
+  },
+  "than": {
+   "word": "than",
+   "pos": "conj.",
+   "ipa": "/ðæn/",
+   "meaningZh": "比",
+   "definitionEn": "It introduces the second part of a comparison."
+  },
+  "dollars": {
+   "word": "dollars",
+   "pos": "n.",
+   "ipa": "/ˈdɑlərz/",
+   "meaningZh": "美元",
+   "definitionEn": "units of money used in the United States."
+  },
+  "for": {
+   "word": "for",
+   "pos": "prep.",
+   "ipa": "/fɔr/",
+   "meaningZh": "为；因",
+   "definitionEn": "It indicates whom an action is for or why it occurs."
+  },
+  "study": {
+   "word": "study",
+   "pos": "n.",
+   "ipa": "/ˈstʌdi/",
+   "meaningZh": "学习",
+   "definitionEn": "It is the activity of trying to learn something."
+  },
+  "housing": {
+   "word": "housing",
+   "pos": "n.",
+   "ipa": "/ˈhaʊzɪŋ/",
+   "meaningZh": "住宅",
+   "definitionEn": "buildings where people live."
+  },
+  "food": {
+   "word": "food",
+   "pos": "n.",
+   "ipa": "/fud/",
+   "meaningZh": "食物",
+   "definitionEn": "things people eat."
+  },
+  "yet": {
+   "word": "yet",
+   "pos": "conj.",
+   "ipa": "/jɛt/",
+   "meaningZh": "然而",
+   "definitionEn": "used to introduce a contrast."
+  },
+  "few": {
+   "word": "few",
+   "pos": "det.",
+   "ipa": "/fju/",
+   "meaningZh": "很少的",
+   "definitionEn": "not many."
+  },
+  "students": {
+   "word": "students",
+   "pos": "n.",
+   "ipa": "/ˈstudənts/",
+   "meaningZh": "学生",
+   "definitionEn": "They are people who study at a school or other institution."
+  },
+  "pay": {
+   "word": "pay",
+   "pos": "n.",
+   "ipa": "/peɪ/",
+   "meaningZh": "工资",
+   "definitionEn": "money earned for work."
+  },
+  "rich": {
+   "word": "rich",
+   "pos": "adj.",
+   "ipa": "/rɪtʃ/",
+   "meaningZh": "富裕的；富有的",
+   "definitionEn": "having much money."
+  },
+  "use": {
+   "word": "use",
+   "pos": "v.",
+   "ipa": "/juz/",
+   "meaningZh": "利用",
+   "definitionEn": "put something to a purpose."
+  },
+  "wealth": {
+   "definitionEn": "It is a large amount of money.",
+   "ipa": "/wɛlθ/",
+   "meaningZh": "财富",
+   "pos": "n.",
+   "word": "wealth"
+  },
+  "to": {
+   "word": "to",
+   "pos": "prep.",
+   "ipa": "/tu/",
+   "meaningZh": "到；往",
+   "definitionEn": "It marks a destination."
+  },
+  "help": {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "/hɛlp/",
+   "meaningZh": "帮助",
+   "definitionEn": "to do something useful for someone."
+  },
+  "poorer": {
+   "definitionEn": "It describes people with less money.",
+   "ipa": "/ˈpʊrər/",
+   "meaningZh": "较贫困的",
+   "pos": "adj.",
+   "word": "poorer"
+  },
+  "many": {
+   "word": "many",
+   "pos": "pron.",
+   "ipa": "/ˈmɛni/",
+   "meaningZh": "许多人",
+   "definitionEn": "refers to a large number of people."
+  },
+  "families": {
+   "word": "families",
+   "pos": "n.",
+   "ipa": "/ˈfæməliz/",
+   "meaningZh": "家庭，家人",
+   "definitionEn": "groups of related people."
+  },
+  "less": {
+   "word": "less",
+   "pos": "adv.",
+   "ipa": "/lɛs/",
+   "meaningZh": "不那么；较少",
+   "definitionEn": "It indicates a smaller degree."
+  },
+  "headline": {
+   "word": "headline",
+   "pos": "adj.",
+   "ipa": "/ˈhɛdˌlaɪn/",
+   "meaningZh": "最受关注的",
+   "definitionEn": "prominently presented as the main figure."
+  },
+  "at": {
+   "word": "at",
+   "pos": "prep.",
+   "ipa": "/æt/",
+   "meaningZh": "在（某时）",
+   "definitionEn": "It points to a time or position."
+  },
+  "some": {
+   "word": "some",
+   "pos": "det.",
+   "ipa": "/sʌm/",
+   "meaningZh": "一些",
+   "definitionEn": "It indicates an unspecified number or amount."
+  },
+  "top": {
+   "definitionEn": "It describes the highest level.",
+   "ipa": "/tɑp/",
+   "meaningZh": "顶尖的",
+   "pos": "adj.",
+   "word": "top"
+  },
+  "schools": {
+   "word": "schools",
+   "pos": "n.",
+   "ipa": "/skulz/",
+   "meaningZh": "学校",
+   "definitionEn": "plural of school."
+  },
+  "modest": {
+   "word": "modest",
+   "pos": "adj.",
+   "ipa": "/ˈmɑdəst/",
+   "meaningZh": "不大的；有限的",
+   "definitionEn": "relatively small in amount."
+  },
+  "homes": {
+   "definitionEn": "They are places where people live.",
+   "ipa": "/hoʊmz/",
+   "meaningZh": "家（复数）",
+   "pos": "n.",
+   "word": "homes"
+  },
+  "nothing": {
+   "word": "nothing",
+   "pos": "pron.",
+   "ipa": "/ˈnʌθɪŋ/",
+   "meaningZh": "什么也没有",
+   "definitionEn": "not anything."
+  },
+  "all": {
+   "word": "all",
+   "pos": "det.",
+   "ipa": "/ɔl/",
+   "meaningZh": "所有的；全部",
+   "definitionEn": "the whole amount of something."
+  },
+  "problem": {
+   "word": "problem",
+   "pos": "n.",
+   "ipa": "/ˈprɑbləm/",
+   "meaningZh": "问题",
+   "definitionEn": "a difficult situation."
+  },
+  "that": {
+   "word": "that",
+   "pos": "pron.",
+   "ipa": "/ðæt/",
+   "meaningZh": "关系代词，引出定语从句",
+   "definitionEn": "It introduces a clause describing a noun."
+  },
+  "these": {
+   "word": "these",
+   "pos": "pron.",
+   "ipa": "/ðiz/",
+   "meaningZh": "这些",
+   "definitionEn": "It refers to plural things just mentioned."
+  },
+  "dear": {
+   "definitionEn": "It describes something costly.",
+   "ipa": "/dɪr/",
+   "meaningZh": "昂贵的",
+   "pos": "adj.",
+   "word": "dear"
+  },
+  "able": {
+   "word": "able",
+   "pos": "adj.",
+   "ipa": "/ˈeɪbəl/",
+   "meaningZh": "能够的；有能力的",
+   "definitionEn": "having the power or skill to do something."
+  },
+  "never": {
+   "definitionEn": "It means not at any time.",
+   "ipa": "/ˈnɛvər/",
+   "meaningZh": "从未；永不",
+   "pos": "adv.",
+   "word": "never"
+  },
+  "apply": {
+   "definitionEn": "It means to ask formally for something.",
+   "ipa": "/əˈplaɪ/",
+   "meaningZh": "申请",
+   "pos": "v.",
+   "word": "apply"
+  },
+  "because": {
+   "word": "because",
+   "pos": "conj.",
+   "ipa": "/bɪˈkʌz/",
+   "meaningZh": "因为",
+   "definitionEn": "introduces a reason."
+  },
+  "believe": {
+   "definitionEn": "It means to accept that something is true.",
+   "ipa": "/bɪˈliv/",
+   "meaningZh": "相信",
+   "pos": "v.",
+   "word": "believe"
+  },
+  "beyond": {
+   "definitionEn": "It means further than something.",
+   "ipa": "/bɪˈjɑnd/",
+   "meaningZh": "超出；以外",
+   "pos": "prep.",
+   "word": "beyond"
+  },
+  "them": {
+   "word": "them",
+   "pos": "pron.",
+   "ipa": "/ðɛm/",
+   "meaningZh": "他们",
+   "definitionEn": "the people already mentioned."
+  },
+  "then": {
+   "word": "then",
+   "pos": "adv.",
+   "ipa": "/ðɛn/",
+   "meaningZh": "随后",
+   "definitionEn": "after that."
+  },
+  "there": {
+   "word": "there",
+   "pos": "adv.",
+   "ipa": "/ðɛr/",
+   "meaningZh": "在那里",
+   "definitionEn": "It refers to a place already mentioned."
+  },
+  "charge": {
+   "definitionEn": "It is an amount of money asked for a service.",
+   "ipa": "/tʃɑrdʒ/",
+   "meaningZh": "收费",
+   "pos": "n.",
+   "word": "charge"
+  },
+  "elitism": {
+   "definitionEn": "It is the belief that an elite group should rule.",
+   "ipa": "/ɪˈlitɪzəm/",
+   "meaningZh": "精英主义",
+   "pos": "n.",
+   "word": "elitism"
+  },
+  "do": {
+   "word": "do",
+   "pos": "v.",
+   "ipa": "/du/",
+   "meaningZh": "做；执行",
+   "definitionEn": "It means to perform an action."
+  },
+  "admit": {
+   "definitionEn": "It means to allow someone to enter a school.",
+   "ipa": "/ədˈmɪt/",
+   "meaningZh": "录取；接纳",
+   "pos": "v.",
+   "word": "admit"
+  },
+  "children": {
+   "word": "children",
+   "pos": "n.",
+   "ipa": "/ˈtʃɪldrən/",
+   "meaningZh": "子女",
+   "definitionEn": "sons and daughters."
+  },
+  "often": {
+   "word": "often",
+   "pos": "adv.",
+   "ipa": "/ˈɔfən/",
+   "meaningZh": "经常；多常",
+   "definitionEn": "It refers to the frequency of an action."
+  },
+  "others": {
+   "word": "others",
+   "pos": "pron.",
+   "ipa": "/ˈʌðərz/",
+   "meaningZh": "其他的灯笼",
+   "definitionEn": "the remaining things in a group."
+  },
+  "fair": {
+   "word": "fair",
+   "pos": "adj.",
+   "ipa": "/fɛr/",
+   "meaningZh": "公平的",
+   "definitionEn": "treating everyone equally."
+  },
+  "criticism": {
+   "definitionEn": "It is a judgment that something is wrong.",
+   "ipa": "/ˈkrɪtɪˌsɪzəm/",
+   "meaningZh": "批评；指责",
+   "pos": "n.",
+   "word": "criticism"
+  },
+  "also": {
+   "word": "also",
+   "pos": "adv.",
+   "ipa": "/ˈɔlsoʊ/",
+   "meaningZh": "也；还",
+   "definitionEn": "It adds another fact."
+  },
+  "poor": {
+   "word": "poor",
+   "pos": "adj.",
+   "ipa": "/pʊr/",
+   "meaningZh": "贫困的",
+   "definitionEn": "having little money."
+  },
+  "once": {
+   "word": "once",
+   "pos": "adv.",
+   "ipa": "/wʌns/",
+   "meaningZh": "曾经",
+   "definitionEn": "at some time in the past."
+  },
+  "did": {
+   "word": "did",
+   "pos": "aux.",
+   "ipa": "/dɪd/",
+   "meaningZh": "构成过去时否定",
+   "definitionEn": "supports negation in the simple past."
+  },
+  "spend": {
+   "word": "spend",
+   "pos": "v.",
+   "ipa": "/spɛnd/",
+   "meaningZh": "花费（时间）",
+   "definitionEn": "to use time."
+  },
+  "heavily": {
+   "word": "heavily",
+   "pos": "adv.",
+   "ipa": "/ˈhɛvəli/",
+   "meaningZh": "沉重地；大量地",
+   "definitionEn": "to a great degree."
+  },
+  "on": {
+   "word": "on",
+   "pos": "prep.",
+   "ipa": "/ɑn/",
+   "meaningZh": "在……上",
+   "definitionEn": "It indicates position on a surface."
+  },
+  "aid": {
+   "definitionEn": "It is money given to help students.",
+   "ipa": "/eɪd/",
+   "meaningZh": "资助；援助",
+   "pos": "n.",
+   "word": "aid"
+  },
+  "importantly": {
+   "definitionEn": "It means in a way that matters a lot.",
+   "ipa": "/ɪmˈpɔrtəntli/",
+   "meaningZh": "重要的是",
+   "pos": "adv.",
+   "word": "importantly"
+  },
+  "what": {
+   "word": "what",
+   "pos": "pron.",
+   "ipa": "/wʌt/",
+   "meaningZh": "什么；所……的事",
+   "definitionEn": "It introduces the thing being described or asked about."
+  },
+  "places": {
+   "word": "places",
+   "pos": "n.",
+   "ipa": "/ˈpleɪsɪz/",
+   "meaningZh": "地方",
+   "definitionEn": "particular areas or locations."
+  },
+  "gather": {
+   "definitionEn": "It means to bring people together.",
+   "ipa": "/ˈɡæðər/",
+   "meaningZh": "汇聚；聚集",
+   "pos": "v.",
+   "word": "gather"
+  },
+  "bright": {
+   "definitionEn": "It describes something giving out strong light.",
+   "ipa": "/braɪt/",
+   "meaningZh": "明亮的",
+   "pos": "adj.",
+   "word": "bright"
+  },
+  "young": {
+   "word": "young",
+   "pos": "adj.",
+   "ipa": "/jʌŋ/",
+   "meaningZh": "年轻的",
+   "definitionEn": "having lived a short time."
+  },
+  "people": {
+   "word": "people",
+   "pos": "n.",
+   "ipa": "/ˈpipəl/",
+   "meaningZh": "人们",
+   "definitionEn": "They are human beings."
+  },
+  "countries": {
+   "word": "countries",
+   "pos": "n.",
+   "ipa": "/ˈkʌntɹiz/",
+   "meaningZh": "国家",
+   "definitionEn": "nations or states."
+  },
+  "give": {
+   "word": "give",
+   "pos": "v.",
+   "ipa": "/ɡɪv/",
+   "meaningZh": "提供；赋予",
+   "definitionEn": "It means to provide something."
+  },
+  "great": {
+   "word": "great",
+   "pos": "adj.",
+   "ipa": "/ɡreɪt/",
+   "meaningZh": "伟大的；巨大的",
+   "definitionEn": "very large or important."
+  },
+  "teachers": {
+   "word": "teachers",
+   "pos": "n.",
+   "ipa": "/ˈtitʃərz/",
+   "meaningZh": "教师",
+   "definitionEn": "plural of teacher."
+  },
+  "libraries": {
+   "definitionEn": "They are places with many books.",
+   "ipa": "/ˈlaɪˌbrɛriz/",
+   "meaningZh": "图书馆（复数）",
+   "pos": "n.",
+   "word": "libraries"
+  },
+  "let": {
+   "definitionEn": "With down, it means to disappoint someone.",
+   "ipa": "/lɛt/",
+   "meaningZh": "使失望（let down）",
+   "pos": "v.",
+   "word": "let"
+  },
+  "argue": {
+   "word": "argue",
+   "pos": "v.",
+   "ipa": "/ˈɑrɡju/",
+   "meaningZh": "认为；争论",
+   "definitionEn": "to give reasons for an idea; to disagree angrily."
+  },
+  "about": {
+   "word": "about",
+   "pos": "prep.",
+   "ipa": "/əˈbaʊt/",
+   "meaningZh": "关于",
+   "definitionEn": "It introduces the subject under discussion."
+  },
+  "hard": {
+   "word": "hard",
+   "pos": "adj.",
+   "ipa": "/hɑɹd/",
+   "meaningZh": "困难的",
+   "definitionEn": "requiring considerable effort."
+  },
+  "questions": {
+   "word": "questions",
+   "pos": "n.",
+   "ipa": "/ˈkwɛstʃənz/",
+   "meaningZh": "疑问",
+   "definitionEn": "things people want to find out."
+  },
+  "four": {
+   "word": "four",
+   "pos": "num.",
+   "ipa": "/fɔr/",
+   "meaningZh": "四",
+   "definitionEn": "the number after three."
+  },
+  "years": {
+   "word": "years",
+   "pos": "n.",
+   "ipa": "/jɪrz/",
+   "meaningZh": "年",
+   "definitionEn": "plural of year."
+  },
+  "mixture": {
+   "definitionEn": "It is a combination of different things.",
+   "ipa": "/ˈmɪkstʃər/",
+   "meaningZh": "组合；混合",
+   "pos": "n.",
+   "word": "mixture"
+  },
+  "copy": {
+   "word": "copy",
+   "pos": "v.",
+   "ipa": "/ˈkɑpi/",
+   "meaningZh": "仿制；照着做",
+   "definitionEn": "It means to make something like an existing example."
+  },
+  "money": {
+   "word": "money",
+   "pos": "n.",
+   "ipa": "/ˈmʌni/",
+   "meaningZh": "钱",
+   "definitionEn": "what people use to pay for things."
+  },
+  "behind": {
+   "word": "behind",
+   "pos": "prep.",
+   "ipa": "/bɪˈhaɪnd/",
+   "meaningZh": "在……之后；背后",
+   "definitionEn": "at the back of something."
+  },
+  "this": {
+   "word": "this",
+   "pos": "det.",
+   "ipa": "/ðɪs/",
+   "meaningZh": "这种；这个",
+   "definitionEn": "It points to something just mentioned or nearby."
+  },
+  "large": {
+   "word": "large",
+   "pos": "adj.",
+   "ipa": "/lɑɹdʒ/",
+   "meaningZh": "大型的",
+   "definitionEn": "of considerable size."
+  },
+  "holds": {
+   "definitionEn": "It is the third-person singular of hold.",
+   "ipa": "/hoʊldz/",
+   "meaningZh": "拥有（hold 的第三人称单数）",
+   "pos": "v.",
+   "word": "holds"
+  },
+  "endowment": {
+   "definitionEn": "It is a large sum of money given to a school.",
+   "ipa": "/ɪnˈdaʊmənt/",
+   "meaningZh": "捐赠基金",
+   "pos": "n.",
+   "word": "endowment"
+  },
+  "billion": {
+   "word": "billion",
+   "pos": "num.",
+   "ipa": "/ˈbɪljən/",
+   "meaningZh": "十亿",
+   "definitionEn": "It is one thousand million."
+  },
+  "built": {
+   "definitionEn": "It is the past form of build.",
+   "ipa": "/bɪlt/",
+   "meaningZh": "构建；形成（build 的过去式）",
+   "pos": "v.",
+   "word": "built"
+  },
+  "up": {
+   "word": "up",
+   "pos": "adv.",
+   "ipa": "/ʌp/",
+   "meaningZh": "排成队（line up）",
+   "definitionEn": "With line, it indicates forming a queue."
+  },
+  "over": {
+   "word": "over",
+   "pos": "prep.",
+   "ipa": "/ˈoʊvər/",
+   "meaningZh": "在……期间；超过",
+   "definitionEn": "during a period of time."
+  },
+  "centuries": {
+   "word": "centuries",
+   "pos": "n.",
+   "ipa": "/ˈsɛntʃəriz/",
+   "meaningZh": "世纪",
+   "definitionEn": "periods of one hundred years."
+  },
+  "gifts": {
+   "definitionEn": "They are natural abilities.",
+   "ipa": "/ɡɪfts/",
+   "meaningZh": "天赋（复数）",
+   "pos": "n.",
+   "word": "gifts"
+  },
+  "each": {
+   "word": "each",
+   "pos": "det.",
+   "ipa": "/itʃ/",
+   "meaningZh": "每个",
+   "definitionEn": "It refers to every member separately."
+  },
+  "share": {
+   "word": "share",
+   "pos": "n.",
+   "ipa": "/ʃɛɹ/",
+   "meaningZh": "比例",
+   "definitionEn": "a portion of a whole."
+  },
+  "pays": {
+   "word": "pays",
+   "pos": "v.",
+   "ipa": "/peɪz/",
+   "meaningZh": "支付；带来回报",
+   "definitionEn": "gives money; brings a result."
+  },
+  "grants": {
+   "definitionEn": "They are sums of money given to help.",
+   "ipa": "/ɡrænts/",
+   "meaningZh": "助学金（复数）",
+   "pos": "n.",
+   "word": "grants"
+  },
+  "cut": {
+   "word": "cut",
+   "pos": "v.",
+   "ipa": "/kʌt/",
+   "meaningZh": "切断",
+   "definitionEn": "to divide or separate."
+  },
+  "student": {
+   "word": "student",
+   "pos": "n.",
+   "ipa": "/ˈstudənt/",
+   "meaningZh": "学生",
+   "definitionEn": "It is a person who studies at a school or other institution."
+  },
+  "farming": {
+   "word": "farming",
+   "pos": "n.",
+   "ipa": "/ˈfɑrmɪŋ/",
+   "meaningZh": "耕作；务农",
+   "definitionEn": "the work of growing crops or raising animals."
+  },
+  "family": {
+   "word": "family",
+   "pos": "n.",
+   "ipa": "/ˈfæməli/",
+   "meaningZh": "家庭",
+   "definitionEn": "a group of related people."
+  },
+  "in": {
+   "word": "in",
+   "pos": "prep.",
+   "ipa": "/ɪn/",
+   "meaningZh": "在……中",
+   "definitionEn": "It marks a time, situation, or setting."
+  },
+  "kansas": {
+   "definitionEn": "It is the name of a state in the US.",
+   "ipa": "/ˈkænzəs/",
+   "meaningZh": "堪萨斯（美国州名）",
+   "pos": "n.",
+   "word": "kansas"
+  },
+  "may": {
+   "word": "may",
+   "pos": "aux.",
+   "ipa": "/meɪ/",
+   "meaningZh": "可能",
+   "definitionEn": "expresses a possibility."
+  },
+  "while": {
+   "word": "while",
+   "pos": "conj.",
+   "ipa": "/waɪl/",
+   "meaningZh": "当……时；同时",
+   "definitionEn": "It introduces an event occurring at the same time."
+  },
+  "classmate": {
+   "definitionEn": "It is a student in the same class.",
+   "ipa": "/ˈklæsˌmeɪt/",
+   "meaningZh": "同班同学",
+   "pos": "n.",
+   "word": "classmate"
+  },
+  "home": {
+   "word": "home",
+   "pos": "adv.",
+   "ipa": "/hoʊm/",
+   "meaningZh": "回家",
+   "definitionEn": "It means toward the place where someone lives."
+  },
+  "full": {
+   "word": "full",
+   "pos": "adj.",
+   "ipa": "/fʊl/",
+   "meaningZh": "满的；充满的",
+   "definitionEn": "holding as much as possible."
+  },
+  "system": {
+   "word": "system",
+   "pos": "n.",
+   "ipa": "/ˈsɪstəm/",
+   "meaningZh": "系统",
+   "definitionEn": "a set of components operating together."
+  },
+  "perfect": {
+   "definitionEn": "It describes something without any fault.",
+   "ipa": "/ˈpɝfɪkt/",
+   "meaningZh": "完美的",
+   "pos": "adj.",
+   "word": "perfect"
+  },
+  "does": {
+   "word": "does",
+   "pos": "v.",
+   "ipa": "/dʌz/",
+   "meaningZh": "做",
+   "definitionEn": "third person singular of do."
+  },
+  "public": {
+   "word": "public",
+   "pos": "n.",
+   "ipa": "/ˈpʌblɪk/",
+   "meaningZh": "公众",
+   "definitionEn": "It means ordinary people in general."
+  },
+  "can": {
+   "word": "can",
+   "pos": "aux.",
+   "ipa": "/kæn/",
+   "meaningZh": "能够",
+   "definitionEn": "It expresses ability or possibility."
+  },
+  "makes": {
+   "word": "makes",
+   "pos": "v.",
+   "ipa": "/meɪks/",
+   "meaningZh": "使得",
+   "definitionEn": "causes something to have a particular quality."
+  },
+  "depend": {
+   "word": "depend",
+   "pos": "v.",
+   "ipa": "/dɪˈpɛnd/",
+   "meaningZh": "取决于（depend on）",
+   "definitionEn": "be affected or determined by something."
+  },
+  "afford": {
+   "word": "afford",
+   "pos": "v.",
+   "ipa": "/əˈfɔrd/",
+   "meaningZh": "负担得起",
+   "definitionEn": "to have enough money or time for something."
+  },
+  "single": {
+   "word": "single",
+   "pos": "adj.",
+   "ipa": "/ˈsɪŋɡəl/",
+   "meaningZh": "单独一个的",
+   "definitionEn": "It means only one."
+  },
+  "fixed": {
+   "word": "fixed",
+   "pos": "adj.",
+   "ipa": "/fɪkst/",
+   "meaningZh": "固定的",
+   "definitionEn": "It describes something that does not change."
+  },
+  "third": {
+   "definitionEn": "It is the number after second.",
+   "ipa": "/θɝd/",
+   "meaningZh": "第三",
+   "pos": "adj.",
+   "word": "third"
+  },
+  "teach": {
+   "word": "teach",
+   "pos": "v.",
+   "ipa": "/titʃ/",
+   "meaningZh": "教导",
+   "definitionEn": "to help someone learn."
+  },
+  "job": {
+   "word": "job",
+   "pos": "n.",
+   "ipa": "/dʒɑb/",
+   "meaningZh": "工作",
+   "definitionEn": "a paid position of employment."
+  },
+  "skills": {
+   "definitionEn": "They are abilities learned by practice.",
+   "ipa": "/skɪlz/",
+   "meaningZh": "技能（复数）",
+   "pos": "n.",
+   "word": "skills"
+  },
+  "true": {
+   "definitionEn": "It describes something real and correct.",
+   "ipa": "/tru/",
+   "meaningZh": "真正的",
+   "pos": "adj.",
+   "word": "true"
+  },
+  "history": {
+   "word": "history",
+   "pos": "n.",
+   "ipa": "/ˈhɪstəri/",
+   "meaningZh": "历史",
+   "definitionEn": "It is the record of past events."
+  },
+  "philosophy": {
+   "definitionEn": "It is the study of ideas about life.",
+   "ipa": "/fɪˈlɑsəfi/",
+   "meaningZh": "哲学",
+   "pos": "n.",
+   "word": "philosophy"
+  },
+  "train": {
+   "word": "train",
+   "pos": "v.",
+   "ipa": "/treɪn/",
+   "meaningZh": "培训",
+   "definitionEn": "to teach a skill."
+  },
+  "one": {
+   "word": "one",
+   "pos": "num.",
+   "ipa": "/wʌn/",
+   "meaningZh": "一个",
+   "definitionEn": "It indicates a single thing."
+  },
+  "university": {
+   "word": "university",
+   "pos": "n.",
+   "ipa": "/ˌjunəˈvɜrsəti/",
+   "meaningZh": "大学",
+   "definitionEn": "a place of higher education."
+  },
+  "jobs": {
+   "word": "jobs",
+   "pos": "n.",
+   "ipa": "/dʒɑbz/",
+   "meaningZh": "工作",
+   "definitionEn": "plural of job."
+  },
+  "change": {
+   "word": "change",
+   "pos": "v.",
+   "ipa": "/tʃeɪndʒ/",
+   "meaningZh": "改变",
+   "definitionEn": "make something different."
+  },
+  "clear": {
+   "word": "clear",
+   "pos": "adj.",
+   "ipa": "/klɪr/",
+   "meaningZh": "明确的；清楚的",
+   "definitionEn": "easy to understand."
+  },
+  "thinking": {
+   "definitionEn": "It is the use of the mind.",
+   "ipa": "/ˈθɪŋkɪŋ/",
+   "meaningZh": "思考",
+   "pos": "n.",
+   "word": "thinking"
+  },
+  "writing": {
+   "definitionEn": "It is the act of putting words on paper.",
+   "ipa": "/ˈraɪtɪŋ/",
+   "meaningZh": "写作",
+   "pos": "n.",
+   "word": "writing"
+  },
+  "judgment": {
+   "definitionEn": "It is the ability to make good decisions.",
+   "ipa": "/ˈdʒʌdʒmənt/",
+   "meaningZh": "判断力",
+   "pos": "n.",
+   "word": "judgment"
+  },
+  "last": {
+   "definitionEn": "It means to continue for a period of time.",
+   "ipa": "/læst/",
+   "meaningZh": "持续",
+   "pos": "v.",
+   "word": "last"
+  },
+  "lifetime": {
+   "definitionEn": "It is the time a person lives.",
+   "ipa": "/ˈlaɪfˌtaɪm/",
+   "meaningZh": "一生；终身",
+   "pos": "n.",
+   "word": "lifetime"
+  },
+  "employers": {
+   "word": "employers",
+   "pos": "n.",
+   "ipa": "/ɪmˈplɔɪɚz/",
+   "meaningZh": "雇主",
+   "definitionEn": "people or organizations that hire workers."
+  },
+  "know": {
+   "word": "know",
+   "pos": "v.",
+   "ipa": "/noʊ/",
+   "meaningZh": "知道",
+   "definitionEn": "to have information about something."
+  },
+  "which": {
+   "word": "which",
+   "pos": "pron.",
+   "ipa": "/wɪtʃ/",
+   "meaningZh": "关系代词，指前述情况",
+   "definitionEn": "It links a clause to the thing it describes."
+  },
+  "why": {
+   "word": "why",
+   "pos": "adv.",
+   "ipa": "/waɪ/",
+   "meaningZh": "为什么",
+   "definitionEn": "It introduces the reason being asked about."
+  },
+  "hire": {
+   "definitionEn": "It means to give someone a job.",
+   "ipa": "/ˈhaɪər/",
+   "meaningZh": "雇用",
+   "pos": "v.",
+   "word": "hire"
+  },
+  "graduates": {
+   "word": "graduates",
+   "pos": "n.",
+   "ipa": "/ˈɡrædʒuəts/",
+   "meaningZh": "毕业生",
+   "definitionEn": "people who have finished college."
+  },
+  "have": {
+   "word": "have",
+   "pos": "v.",
+   "ipa": "/hæv/",
+   "meaningZh": "有",
+   "definitionEn": "to possess or have available."
+  },
+  "done": {
+   "definitionEn": "It is the past participle of do.",
+   "ipa": "/dʌn/",
+   "meaningZh": "做过（do 的过去分词）",
+   "pos": "v.",
+   "word": "done"
+  },
+  "before": {
+   "word": "before",
+   "pos": "prep.",
+   "ipa": "/bɪˈfɔr/",
+   "meaningZh": "在……之前",
+   "definitionEn": "It means earlier than a particular time or event."
+  },
+  "teaches": {
+   "definitionEn": "It is the third-person singular of teach.",
+   "ipa": "/ˈtitʃɪz/",
+   "meaningZh": "教会（teach 的第三人称单数）",
+   "pos": "v.",
+   "word": "teaches"
+  },
+  "how": {
+   "word": "how",
+   "pos": "adv.",
+   "ipa": "/haʊ/",
+   "meaningZh": "如何",
+   "definitionEn": "It introduces the way something happens."
+  },
+  "learn": {
+   "word": "learn",
+   "pos": "v.",
+   "ipa": "/lɝn/",
+   "meaningZh": "了解；得知",
+   "definitionEn": "gain knowledge about something."
+  },
+  "learning": {
+   "definitionEn": "It is the act of gaining knowledge.",
+   "ipa": "/ˈlɝnɪŋ/",
+   "meaningZh": "学习",
+   "pos": "n.",
+   "word": "learning"
+  },
+  "skill": {
+   "definitionEn": "It is an ability learned by practice.",
+   "ipa": "/skɪl/",
+   "meaningZh": "技能",
+   "pos": "n.",
+   "word": "skill"
+  },
+  "needs": {
+   "word": "needs",
+   "pos": "v.",
+   "ipa": "/nidz/",
+   "meaningZh": "需要；必须",
+   "definitionEn": "It means requires something."
+  },
+  "faults": {
+   "definitionEn": "They are weaknesses or mistakes.",
+   "ipa": "/fɔlts/",
+   "meaningZh": "缺点；过错（复数）",
+   "pos": "n.",
+   "word": "faults"
+  },
+  "should": {
+   "word": "should",
+   "pos": "v.",
+   "ipa": "/ʃʊd/",
+   "meaningZh": "应该",
+   "definitionEn": "used to give advice."
+  },
+  "open": {
+   "word": "open",
+   "pos": "adj.",
+   "ipa": "/ˈoʊpən/",
+   "meaningZh": "敞开的；未决的",
+   "definitionEn": "not closed; not yet decided."
+  },
+  "doors": {
+   "word": "doors",
+   "pos": "n.",
+   "ipa": "/dɔɹz/",
+   "meaningZh": "大门（open its doors 指向公众开放）",
+   "definitionEn": "entrances to a building, here suggesting access for the public."
+  },
+  "wider": {
+   "definitionEn": "It describes something more broad.",
+   "ipa": "/ˈwaɪdər/",
+   "meaningZh": "更广泛的",
+   "pos": "adj.",
+   "word": "wider"
+  },
+  "answer": {
+   "word": "answer",
+   "pos": "n.",
+   "ipa": "/ˈænsər/",
+   "meaningZh": "答案；回答",
+   "definitionEn": "a reply to a question."
+  },
+  "tear": {
+   "definitionEn": "It means to pull something apart.",
+   "ipa": "/tɛr/",
+   "meaningZh": "拆掉；撕开",
+   "pos": "v.",
+   "word": "tear"
+  },
+  "down": {
+   "word": "down",
+   "pos": "adv.",
+   "ipa": "/daʊn/",
+   "meaningZh": "向下；慢下来",
+   "definitionEn": "to a lower speed or level."
+  },
+  "mix": {
+   "word": "mix",
+   "pos": "n.",
+   "ipa": "/mɪks/",
+   "meaningZh": "混合",
+   "definitionEn": "a combination of different things."
+  },
+  "good": {
+   "word": "good",
+   "pos": "n.",
+   "ipa": "/ɡʊd/",
+   "meaningZh": "善；好处",
+   "definitionEn": "something right or helpful."
+  },
+  "paid": {
+   "word": "paid",
+   "pos": "v.",
+   "ipa": "/peɪd/",
+   "meaningZh": "付费",
+   "definitionEn": "gave money in exchange for something."
+  },
+  "part": {
+   "word": "part",
+   "pos": "n.",
+   "ipa": "/pɑrt/",
+   "meaningZh": "部分",
+   "definitionEn": "It is a portion of a whole."
+  },
+  "by": {
+   "word": "by",
+   "pos": "prep.",
+   "ipa": "/baɪ/",
+   "meaningZh": "因；由于",
+   "definitionEn": "It introduces the cause of a feeling or reaction."
+  },
+  "past": {
+   "word": "past",
+   "pos": "n.",
+   "ipa": "/pæst/",
+   "meaningZh": "过去",
+   "definitionEn": "time before now."
+  },
+  "task": {
+   "word": "task",
+   "pos": "n.",
+   "ipa": "/tæsk/",
+   "meaningZh": "任务",
+   "definitionEn": "an activity given to someone to do."
+  },
+  "fairly": {
+   "definitionEn": "It means in a just way.",
+   "ipa": "/ˈfɛrli/",
+   "meaningZh": "公平地",
+   "pos": "adv.",
+   "word": "fairly"
+  },
+  "pretend": {
+   "definitionEn": "It means to act as if something were true.",
+   "ipa": "/prɪˈtɛnd/",
+   "meaningZh": "假装",
+   "pos": "v.",
+   "word": "pretend"
+  },
+  "has": {
+   "word": "has",
+   "pos": "aux.",
+   "ipa": "/hæz/",
+   "meaningZh": "构成现在完成时",
+   "definitionEn": "marks a past action that is relevant now."
+  },
+  "no": {
+   "word": "no",
+   "pos": "det.",
+   "ipa": "/noʊ/",
+   "meaningZh": "没有",
+   "definitionEn": "indicates the absence of something."
+  },
+  "value": {
+   "word": "value",
+   "pos": "n.",
+   "ipa": "/ˈvælju/",
+   "meaningZh": "价值；益处",
+   "definitionEn": "the usefulness of something."
+  }
+ },
+ "questions": [
+  {
+   "prompt": "根据文章，关于精英大学学费，作者强调了什么事实？",
+   "options": [
+    "所有学生都必须支付每年 8 万多美元的全额费用。",
+    "很少有学生支付标价，许多普通家庭的学生付得很少甚至不用付费。",
+    "精英大学从不向贫困学生提供资助。",
+    "学费高是因为学校把钱都花在了广告上。"
+   ],
+   "answer": 1,
+   "explanation": "第二段说“few students pay it”，许多家庭“pay far less than the headline price”，一些普通家庭的学生“pay nothing at all”。"
+  },
+  {
+   "prompt": "针对“精英大学不教就业技能”的指责，作者如何反驳？",
+   "options": [
+    "承认大学确实毫无用处。",
+    "认为大学应当只开设职业培训课程。",
+    "认为大学教育的意义在于教会人学习，清晰思考、写作和判断的技能终身受用。",
+    "认为雇主从不雇用精英大学的毕业生。"
+   ],
+   "answer": 2,
+   "explanation": "第四段说大学教育的关键是“The university teaches people how to learn”，思考、写作和判断的技能“last a lifetime”。"
+  },
+  {
+   "prompt": "作者对精英大学的总体态度是什么？",
+   "options": [
+    "应当彻底废除精英大学。",
+    "精英大学毫无缺点，不需要任何改变。",
+    "肯定其价值，同时认为应当把大门开得更宽、更公平地分享。",
+    "认为只有富家子弟才配上精英大学。"
+   ],
+   "answer": 2,
+   "explanation": "末段说精英大学“have real faults, and they should open their doors wider”，但其财富与师资是公共财富，“The task is to share that good more fairly”。"
+  }
+ ],
+ "coreVocabulary": [
+  {
+   "word": "critics",
+   "pos": "n.",
+   "meaningZh": "批评者（复数）",
+   "exampleEn": "Critics of the plan say it costs too much."
+  },
+  {
+   "word": "luxury",
+   "pos": "n.",
+   "meaningZh": "奢侈品；奢华",
+   "exampleEn": "A sports car is a luxury for most people."
+  },
+  {
+   "word": "badge",
+   "pos": "n.",
+   "meaningZh": "徽章；标志",
+   "exampleEn": "The guard wore a badge on his coat."
+  },
+  {
+   "word": "published",
+   "pos": "adj.",
+   "meaningZh": "公布的",
+   "exampleEn": "The published price is higher than the real one."
+  },
+  {
+   "word": "frightening",
+   "pos": "adj.",
+   "meaningZh": "令人震惊的；吓人的",
+   "exampleEn": "The frightening news spread fast."
+  },
+  {
+   "word": "modest",
+   "pos": "adj.",
+   "meaningZh": "普通的；不富裕的",
+   "exampleEn": "They live in a modest house."
+  },
+  {
+   "word": "admit",
+   "pos": "v.",
+   "meaningZh": "录取；接纳",
+   "exampleEn": "The school will admit two hundred students."
+  },
+  {
+   "word": "mixture",
+   "pos": "n.",
+   "meaningZh": "组合；混合",
+   "exampleEn": "The class is a mixture of young and old."
+  },
+  {
+   "word": "philosophy",
+   "pos": "n.",
+   "meaningZh": "哲学",
+   "exampleEn": "She studies philosophy at university."
+  },
+  {
+   "word": "lifetime",
+   "pos": "n.",
+   "meaningZh": "一生；终身",
+   "exampleEn": "Reading is a skill for a lifetime."
+  }
+ ],
+ "source": {
+  "examReference": "CET-6 2022年6月 Section C Passage 1 改编"
+ }
+}

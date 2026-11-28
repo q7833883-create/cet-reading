@@ -1,0 +1,944 @@
+{
+  "id": "cet4-d2",
+  "level": "CET-4",
+  "collection": "daily",
+  "day": 2,
+  "type": "新闻",
+  "title": "Swimming Returns to the Seine",
+  "topic": "环境",
+  "bodyEn": [
+    "On July 5, 2025, Paris began a new chapter in the history of the Seine. The city opened three designated sites where the public could swim in the river. Swimming there had generally been illegal since 1923. Pollution was one reason for the ban, and boats on the river also posed a risk.",
+    "The reopening followed a cleanup project that cost 1.4 billion euros. The work was linked to the 2024 Olympics, when athletes competed in the river. Officials said the water met European quality standards on most days. On the opening morning, swimmers lined up with towels and entered the water while lifeguards watched. Some people cheered from the deck as swimmers climbed out.",
+    "Other residents were less eager to get in. One man who watched from a bridge said he would wait until the river looked cleaner. The opening left an important safety rule in place: people could swim only in the designated areas. The cleanup had made part of the river available for recreation, but the Seine was still a working waterway."
+  ],
+  "translationZh": [
+    "2025 年 7 月 5 日，巴黎开启了塞纳河历史的新篇章。市政府开放了三处指定地点，供公众在河中游泳。自 1923 年起，在这条河里游泳通常是违法的。污染是禁令出台的原因之一，河上航行的船只也带来风险。",
+    "塞纳河重新开放前，当地实施了一项耗资 14 亿欧元的治理工程。工程与 2024 年奥运会有关，当时有运动员在这条河里比赛。官员表示，大部分日子的水质符合欧洲标准。开放当天早晨，游泳者带着毛巾排队，在救生员的看护下入水。有人站在平台上，看着游泳者爬上岸时为他们欢呼。",
+    "其他居民下水的意愿没那么强。一名在桥上观望的男子说，他会等到河水看起来更干净再下水。开放后，一条重要的安全规定继续生效：人们只能在指定区域游泳。治理工程让部分河段可供休闲，但塞纳河仍是一条承担通航功能的水道。"
+  ],
+  "glossary": {
+    "on": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在（某一天）",
+      "definitionEn": "It indicates the day when something happens."
+    },
+    "july": {
+      "word": "july",
+      "pos": "n.",
+      "ipa": "/dʒuˈlaɪ/",
+      "meaningZh": "七月",
+      "definitionEn": "It is the seventh month of the year."
+    },
+    "paris": {
+      "word": "paris",
+      "pos": "n.",
+      "ipa": "/ˈpærɪs/",
+      "meaningZh": "巴黎",
+      "definitionEn": "It is the capital of France."
+    },
+    "began": {
+      "word": "began",
+      "pos": "v.",
+      "ipa": "/bɪˈɡæn/",
+      "meaningZh": "开启；开始",
+      "definitionEn": "It means started an activity or period."
+    },
+    "a": {
+      "word": "a",
+      "pos": "art.",
+      "ipa": "/ə/",
+      "meaningZh": "一个；一辆",
+      "definitionEn": "It introduces a singular noun."
+    },
+    "new": {
+      "word": "new",
+      "pos": "adj.",
+      "ipa": "/nu/",
+      "meaningZh": "新的",
+      "definitionEn": "It describes something that has just begun or appeared."
+    },
+    "chapter": {
+      "word": "chapter",
+      "pos": "n.",
+      "ipa": "/ˈtʃæptər/",
+      "meaningZh": "阶段；篇章",
+      "definitionEn": "It is a distinct period in the history of something."
+    },
+    "in": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "在……中",
+      "definitionEn": "It marks a time, situation, or setting."
+    },
+    "the": {
+      "word": "the",
+      "pos": "art.",
+      "ipa": "/ðə/",
+      "meaningZh": "这；该",
+      "definitionEn": "It identifies a specific person or thing."
+    },
+    "history": {
+      "word": "history",
+      "pos": "n.",
+      "ipa": "/ˈhɪstəri/",
+      "meaningZh": "历史",
+      "definitionEn": "It is the record of past events."
+    },
+    "of": {
+      "word": "of",
+      "pos": "prep.",
+      "ipa": "/ʌv/",
+      "meaningZh": "……的",
+      "definitionEn": "It links a thing to its subject, whole, or owner."
+    },
+    "seine": {
+      "word": "seine",
+      "pos": "n.",
+      "ipa": "/seɪn/",
+      "meaningZh": "塞纳河",
+      "definitionEn": "It is the river that flows through Paris."
+    },
+    "city": {
+      "word": "city",
+      "pos": "n.",
+      "ipa": "/ˈsɪti/",
+      "meaningZh": "市政府",
+      "definitionEn": "It refers to the local government of an urban area."
+    },
+    "opened": {
+      "word": "opened",
+      "pos": "v.",
+      "ipa": "/ˈoʊpənd/",
+      "meaningZh": "开放",
+      "definitionEn": "It means made a place available for use."
+    },
+    "three": {
+      "word": "three",
+      "pos": "num.",
+      "ipa": "/θri/",
+      "meaningZh": "三",
+      "definitionEn": "It is the number after two."
+    },
+    "designated": {
+      "word": "designated",
+      "pos": "adj.",
+      "ipa": "/ˈdɛzɪɡˌneɪtɪd/",
+      "meaningZh": "指定的",
+      "definitionEn": "It describes something officially chosen for a purpose."
+    },
+    "sites": {
+      "word": "sites",
+      "pos": "n.",
+      "ipa": "/saɪts/",
+      "meaningZh": "地点；场所",
+      "definitionEn": "They are places chosen for a particular activity."
+    },
+    "where": {
+      "word": "where",
+      "pos": "adv.",
+      "ipa": "/wɛr/",
+      "meaningZh": "在……的地方",
+      "definitionEn": "It introduces a clause about a place."
+    },
+    "public": {
+      "word": "public",
+      "pos": "n.",
+      "ipa": "/ˈpʌblɪk/",
+      "meaningZh": "公众",
+      "definitionEn": "It means ordinary people in general."
+    },
+    "could": {
+      "word": "could",
+      "pos": "aux.",
+      "ipa": "/kʊd/",
+      "meaningZh": "可以；获准",
+      "definitionEn": "It expresses permission in a past situation."
+    },
+    "swim": {
+      "word": "swim",
+      "pos": "v.",
+      "ipa": "/swɪm/",
+      "meaningZh": "游泳",
+      "definitionEn": "It means to move through water using the body."
+    },
+    "river": {
+      "word": "river",
+      "pos": "n.",
+      "ipa": "/ˈrɪvər/",
+      "meaningZh": "河流",
+      "definitionEn": "It is a large natural stream of water."
+    },
+    "swimming": {
+      "word": "swimming",
+      "pos": "n.",
+      "ipa": "/ˈswɪmɪŋ/",
+      "meaningZh": "游泳",
+      "definitionEn": "It is the activity of moving through water using the body."
+    },
+    "there": {
+      "word": "there",
+      "pos": "adv.",
+      "ipa": "/ðɛr/",
+      "meaningZh": "在那里",
+      "definitionEn": "It refers to a place already mentioned."
+    },
+    "had": {
+      "word": "had",
+      "pos": "aux.",
+      "ipa": "/hæd/",
+      "meaningZh": "构成过去完成时",
+      "definitionEn": "It combines with a past participle to describe an earlier past event."
+    },
+    "generally": {
+      "word": "generally",
+      "pos": "adv.",
+      "ipa": "/ˈdʒɛnərəli/",
+      "meaningZh": "通常；总体上",
+      "definitionEn": "It means in most cases."
+    },
+    "been": {
+      "word": "been",
+      "pos": "v.",
+      "ipa": "/bɪn/",
+      "meaningZh": "一直处于（某状态）",
+      "definitionEn": "It is the past participle of be."
+    },
+    "illegal": {
+      "word": "illegal",
+      "pos": "adj.",
+      "ipa": "/ɪˈliɡəl/",
+      "meaningZh": "违法的",
+      "definitionEn": "It describes something prohibited by law."
+    },
+    "since": {
+      "word": "since",
+      "pos": "prep.",
+      "ipa": "/sɪns/",
+      "meaningZh": "自从",
+      "definitionEn": "It marks the start of a period continuing to a reference time."
+    },
+    "pollution": {
+      "word": "pollution",
+      "pos": "n.",
+      "ipa": "/pəˈluʃən/",
+      "meaningZh": "污染",
+      "definitionEn": "It is the presence of harmful substances in the environment."
+    },
+    "was": {
+      "word": "was",
+      "pos": "v.",
+      "ipa": "/wʌz/",
+      "meaningZh": "是（过去式）",
+      "definitionEn": "It links a past subject to its description."
+    },
+    "one": {
+      "word": "one",
+      "pos": "num.",
+      "ipa": "/wʌn/",
+      "meaningZh": "一个",
+      "definitionEn": "It indicates a single thing."
+    },
+    "reason": {
+      "word": "reason",
+      "pos": "n.",
+      "ipa": "/ˈrizən/",
+      "meaningZh": "原因",
+      "definitionEn": "It is why something happens."
+    },
+    "for": {
+      "word": "for",
+      "pos": "prep.",
+      "ipa": "/fɔr/",
+      "meaningZh": "为；因",
+      "definitionEn": "It indicates whom an action is for or why it occurs."
+    },
+    "ban": {
+      "word": "ban",
+      "pos": "n.",
+      "ipa": "/bæn/",
+      "meaningZh": "禁令",
+      "definitionEn": "It is an official rule against an activity."
+    },
+    "and": {
+      "word": "and",
+      "pos": "conj.",
+      "ipa": "/ænd/",
+      "meaningZh": "和；并且",
+      "definitionEn": "It joins words or ideas."
+    },
+    "boats": {
+      "word": "boats",
+      "pos": "n.",
+      "ipa": "/boʊts/",
+      "meaningZh": "船只",
+      "definitionEn": "They are vehicles that travel on water."
+    },
+    "also": {
+      "word": "also",
+      "pos": "adv.",
+      "ipa": "/ˈɔlsoʊ/",
+      "meaningZh": "也；还",
+      "definitionEn": "It adds another fact."
+    },
+    "posed": {
+      "word": "posed",
+      "pos": "v.",
+      "ipa": "/poʊzd/",
+      "meaningZh": "造成；带来",
+      "definitionEn": "It means created a danger or difficulty."
+    },
+    "risk": {
+      "word": "risk",
+      "pos": "n.",
+      "ipa": "/rɪsk/",
+      "meaningZh": "风险",
+      "definitionEn": "It is the possibility of harm or loss."
+    },
+    "reopening": {
+      "word": "reopening",
+      "pos": "n.",
+      "ipa": "/riˈoʊpənɪŋ/",
+      "meaningZh": "重新开放",
+      "definitionEn": "It is the act of opening something again."
+    },
+    "followed": {
+      "word": "followed",
+      "pos": "v.",
+      "ipa": "/ˈfɑloʊd/",
+      "meaningZh": "在……之后发生",
+      "definitionEn": "It means came after something."
+    },
+    "cleanup": {
+      "word": "cleanup",
+      "pos": "n.",
+      "ipa": "/ˈklinʌp/",
+      "meaningZh": "清理；治理",
+      "definitionEn": "It is an effort to remove pollution or dirt."
+    },
+    "project": {
+      "word": "project",
+      "pos": "n.",
+      "ipa": "/ˈprɑdʒɛkt/",
+      "meaningZh": "工程；项目",
+      "definitionEn": "It is a planned piece of work."
+    },
+    "that": {
+      "word": "that",
+      "pos": "pron.",
+      "ipa": "/ðæt/",
+      "meaningZh": "关系代词，引出定语从句",
+      "definitionEn": "It introduces a clause describing a noun."
+    },
+    "cost": {
+      "word": "cost",
+      "pos": "v.",
+      "ipa": "/kɔst/",
+      "meaningZh": "耗资",
+      "definitionEn": "It means required a particular amount of money."
+    },
+    "billion": {
+      "word": "billion",
+      "pos": "num.",
+      "ipa": "/ˈbɪljən/",
+      "meaningZh": "十亿",
+      "definitionEn": "It is one thousand million."
+    },
+    "euros": {
+      "word": "euros",
+      "pos": "n.",
+      "ipa": "/ˈjʊroʊz/",
+      "meaningZh": "欧元",
+      "definitionEn": "They are units of currency used in many European countries."
+    },
+    "work": {
+      "word": "work",
+      "pos": "n.",
+      "ipa": "/wɝk/",
+      "meaningZh": "工程；工作",
+      "definitionEn": "It is the activity carried out for a particular purpose."
+    },
+    "linked": {
+      "word": "linked",
+      "pos": "v.",
+      "ipa": "/lɪŋkt/",
+      "meaningZh": "与……相关",
+      "definitionEn": "It means connected two things."
+    },
+    "to": {
+      "word": "to",
+      "pos": "prep.",
+      "ipa": "/tu/",
+      "meaningZh": "与……有联系（linked to）",
+      "definitionEn": "It introduces what something is connected with."
+    },
+    "olympics": {
+      "word": "olympics",
+      "pos": "n.",
+      "ipa": "/oʊˈlɪmpɪks/",
+      "meaningZh": "奥运会",
+      "definitionEn": "They are an international sporting competition."
+    },
+    "when": {
+      "word": "when",
+      "pos": "conj.",
+      "ipa": "/wɛn/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces the time of an event."
+    },
+    "athletes": {
+      "word": "athletes",
+      "pos": "n.",
+      "ipa": "/ˈæθlits/",
+      "meaningZh": "运动员",
+      "definitionEn": "They are people who compete in sports."
+    },
+    "competed": {
+      "word": "competed",
+      "pos": "v.",
+      "ipa": "/kəmˈpitɪd/",
+      "meaningZh": "参加比赛",
+      "definitionEn": "It means took part in a contest."
+    },
+    "officials": {
+      "word": "officials",
+      "pos": "n.",
+      "ipa": "/əˈfɪʃəlz/",
+      "meaningZh": "官员",
+      "definitionEn": "They are people holding positions of authority."
+    },
+    "said": {
+      "word": "said",
+      "pos": "v.",
+      "ipa": "/sɛd/",
+      "meaningZh": "说；表示",
+      "definitionEn": "It means expressed something in words."
+    },
+    "water": {
+      "word": "water",
+      "pos": "n.",
+      "ipa": "/ˈwɔtər/",
+      "meaningZh": "水；河水",
+      "definitionEn": "It is the liquid found in rivers and lakes."
+    },
+    "met": {
+      "word": "met",
+      "pos": "v.",
+      "ipa": "/mɛt/",
+      "meaningZh": "达到；符合",
+      "definitionEn": "It means satisfied a condition or requirement."
+    },
+    "european": {
+      "word": "european",
+      "pos": "adj.",
+      "ipa": "/ˌjʊrəˈpiən/",
+      "meaningZh": "欧洲的",
+      "definitionEn": "It describes something related to Europe."
+    },
+    "quality": {
+      "word": "quality",
+      "pos": "n.",
+      "ipa": "/ˈkwɑləti/",
+      "meaningZh": "质量",
+      "definitionEn": "It is how good or poor something is."
+    },
+    "standards": {
+      "word": "standards",
+      "pos": "n.",
+      "ipa": "/ˈstændərdz/",
+      "meaningZh": "标准",
+      "definitionEn": "They are accepted levels used to judge something."
+    },
+    "most": {
+      "word": "most",
+      "pos": "det.",
+      "ipa": "/moʊst/",
+      "meaningZh": "大部分",
+      "definitionEn": "It means more than half or nearly all."
+    },
+    "days": {
+      "word": "days",
+      "pos": "n.",
+      "ipa": "/deɪz/",
+      "meaningZh": "日子；天",
+      "definitionEn": "They are periods of twenty-four hours."
+    },
+    "opening": {
+      "word": "opening",
+      "pos": "n.",
+      "ipa": "/ˈoʊpənɪŋ/",
+      "meaningZh": "开放；启用",
+      "definitionEn": "It is the act of making a place available for use."
+    },
+    "morning": {
+      "word": "morning",
+      "pos": "n.",
+      "ipa": "/ˈmɔrnɪŋ/",
+      "meaningZh": "早晨",
+      "definitionEn": "It is the early part of the day."
+    },
+    "swimmers": {
+      "word": "swimmers",
+      "pos": "n.",
+      "ipa": "/ˈswɪmərz/",
+      "meaningZh": "游泳者",
+      "definitionEn": "They are people who swim."
+    },
+    "lined": {
+      "word": "lined",
+      "pos": "v.",
+      "ipa": "/laɪnd/",
+      "meaningZh": "排队（lined up）",
+      "definitionEn": "With up, it means stood in a line."
+    },
+    "up": {
+      "word": "up",
+      "pos": "adv.",
+      "ipa": "/ʌp/",
+      "meaningZh": "排成队（line up）",
+      "definitionEn": "With line, it indicates forming a queue."
+    },
+    "with": {
+      "word": "with",
+      "pos": "prep.",
+      "ipa": "/wɪð/",
+      "meaningZh": "带着",
+      "definitionEn": "It indicates what someone has or carries."
+    },
+    "towels": {
+      "word": "towels",
+      "pos": "n.",
+      "ipa": "/ˈtaʊəlz/",
+      "meaningZh": "毛巾",
+      "definitionEn": "They are pieces of cloth used for drying."
+    },
+    "entered": {
+      "word": "entered",
+      "pos": "v.",
+      "ipa": "/ˈɛntərd/",
+      "meaningZh": "进入",
+      "definitionEn": "It means went into a place."
+    },
+    "while": {
+      "word": "while",
+      "pos": "conj.",
+      "ipa": "/waɪl/",
+      "meaningZh": "当……时；同时",
+      "definitionEn": "It introduces an event occurring at the same time."
+    },
+    "lifeguards": {
+      "word": "lifeguards",
+      "pos": "n.",
+      "ipa": "/ˈlaɪfɡɑrdz/",
+      "meaningZh": "救生员",
+      "definitionEn": "They are people employed to keep swimmers safe."
+    },
+    "watched": {
+      "word": "watched",
+      "pos": "v.",
+      "ipa": "/wɑtʃt/",
+      "meaningZh": "观看；看护",
+      "definitionEn": "It means looked at something over a period of time."
+    },
+    "some": {
+      "word": "some",
+      "pos": "det.",
+      "ipa": "/sʌm/",
+      "meaningZh": "一些",
+      "definitionEn": "It indicates an unspecified number or amount."
+    },
+    "people": {
+      "word": "people",
+      "pos": "n.",
+      "ipa": "/ˈpipəl/",
+      "meaningZh": "人们",
+      "definitionEn": "They are human beings."
+    },
+    "cheered": {
+      "word": "cheered",
+      "pos": "v.",
+      "ipa": "/tʃɪrd/",
+      "meaningZh": "欢呼",
+      "definitionEn": "It means shouted to show approval or excitement."
+    },
+    "from": {
+      "word": "from",
+      "pos": "prep.",
+      "ipa": "/frʌm/",
+      "meaningZh": "从",
+      "definitionEn": "It marks the starting point."
+    },
+    "deck": {
+      "word": "deck",
+      "pos": "n.",
+      "ipa": "/dɛk/",
+      "meaningZh": "平台",
+      "definitionEn": "It is a flat raised surface people can stand on."
+    },
+    "as": {
+      "word": "as",
+      "pos": "conj.",
+      "ipa": "/æz/",
+      "meaningZh": "当……时",
+      "definitionEn": "It introduces what happens at the same time."
+    },
+    "climbed": {
+      "word": "climbed",
+      "pos": "v.",
+      "ipa": "/klaɪmd/",
+      "meaningZh": "攀爬",
+      "definitionEn": "It means moved up using the feet or hands."
+    },
+    "out": {
+      "word": "out",
+      "pos": "adv.",
+      "ipa": "/aʊt/",
+      "meaningZh": "向外；出来",
+      "definitionEn": "It indicates movement from inside to outside."
+    },
+    "other": {
+      "word": "other",
+      "pos": "det.",
+      "ipa": "/ˈʌðər/",
+      "meaningZh": "其他的",
+      "definitionEn": "It refers to additional or different people or things."
+    },
+    "residents": {
+      "word": "residents",
+      "pos": "n.",
+      "ipa": "/ˈrɛzɪdənts/",
+      "meaningZh": "居民",
+      "definitionEn": "They are people who live in a place."
+    },
+    "were": {
+      "word": "were",
+      "pos": "v.",
+      "ipa": "/wɝ/",
+      "meaningZh": "处于；是（过去式）",
+      "definitionEn": "It links a past plural subject to a description."
+    },
+    "less": {
+      "word": "less",
+      "pos": "adv.",
+      "ipa": "/lɛs/",
+      "meaningZh": "不那么；较少",
+      "definitionEn": "It indicates a smaller degree."
+    },
+    "eager": {
+      "word": "eager",
+      "pos": "adj.",
+      "ipa": "/ˈiɡər/",
+      "meaningZh": "渴望的；热切的",
+      "definitionEn": "It describes someone who strongly wants to do something."
+    },
+    "get": {
+      "word": "get",
+      "pos": "v.",
+      "ipa": "/ɡɛt/",
+      "meaningZh": "进入（get in）",
+      "definitionEn": "With in, it means to enter a place or the water."
+    },
+    "man": {
+      "word": "man",
+      "pos": "n.",
+      "ipa": "/mæn/",
+      "meaningZh": "男子",
+      "definitionEn": "It is an adult male person."
+    },
+    "who": {
+      "word": "who",
+      "pos": "pron.",
+      "ipa": "/hu/",
+      "meaningZh": "关系代词，指人",
+      "definitionEn": "It introduces a clause describing a person."
+    },
+    "bridge": {
+      "word": "bridge",
+      "pos": "n.",
+      "ipa": "/brɪdʒ/",
+      "meaningZh": "桥",
+      "definitionEn": "It is a structure that carries people or vehicles across an obstacle."
+    },
+    "he": {
+      "word": "he",
+      "pos": "pron.",
+      "ipa": "/hi/",
+      "meaningZh": "他",
+      "definitionEn": "It refers to a male person already mentioned."
+    },
+    "would": {
+      "word": "would",
+      "pos": "aux.",
+      "ipa": "/wʊd/",
+      "meaningZh": "将会（用于转述过去的话）",
+      "definitionEn": "It expresses a future action from a past point of view."
+    },
+    "wait": {
+      "word": "wait",
+      "pos": "v.",
+      "ipa": "/weɪt/",
+      "meaningZh": "等待",
+      "definitionEn": "It means to stay or delay acting until something happens."
+    },
+    "until": {
+      "word": "until",
+      "pos": "conj.",
+      "ipa": "/ənˈtɪl/",
+      "meaningZh": "直到",
+      "definitionEn": "It marks when a situation or action ends."
+    },
+    "looked": {
+      "word": "looked",
+      "pos": "v.",
+      "ipa": "/lʊkt/",
+      "meaningZh": "看起来",
+      "definitionEn": "It means appeared to be."
+    },
+    "cleaner": {
+      "word": "cleaner",
+      "pos": "adj.",
+      "ipa": "/ˈklinər/",
+      "meaningZh": "更干净的",
+      "definitionEn": "It describes something with less dirt or pollution."
+    },
+    "left": {
+      "word": "left",
+      "pos": "v.",
+      "ipa": "/lɛft/",
+      "meaningZh": "使继续保持",
+      "definitionEn": "It means kept something in an existing condition."
+    },
+    "an": {
+      "word": "an",
+      "pos": "art.",
+      "ipa": "/ən/",
+      "meaningZh": "一个；一名",
+      "definitionEn": "It introduces a singular noun before a vowel sound."
+    },
+    "important": {
+      "word": "important",
+      "pos": "adj.",
+      "ipa": "/ɪmˈpɔrtənt/",
+      "meaningZh": "重要的",
+      "definitionEn": "It describes something that matters."
+    },
+    "safety": {
+      "word": "safety",
+      "pos": "n.",
+      "ipa": "/ˈseɪfti/",
+      "meaningZh": "安全",
+      "definitionEn": "It is the condition of being protected from harm."
+    },
+    "rule": {
+      "word": "rule",
+      "pos": "n.",
+      "ipa": "/rul/",
+      "meaningZh": "规定",
+      "definitionEn": "It is an instruction about what is allowed or required."
+    },
+    "place": {
+      "word": "place",
+      "pos": "n.",
+      "ipa": "/pleɪs/",
+      "meaningZh": "生效（in place）",
+      "definitionEn": "In this phrase, it means established and still operating."
+    },
+    "only": {
+      "word": "only",
+      "pos": "adv.",
+      "ipa": "/ˈoʊnli/",
+      "meaningZh": "仅；只",
+      "definitionEn": "It limits what is allowed or included."
+    },
+    "areas": {
+      "word": "areas",
+      "pos": "n.",
+      "ipa": "/ˈɛriəz/",
+      "meaningZh": "区域",
+      "definitionEn": "They are parts of a place or surface."
+    },
+    "made": {
+      "word": "made",
+      "pos": "v.",
+      "ipa": "/meɪd/",
+      "meaningZh": "使得",
+      "definitionEn": "It means caused something to become a certain way."
+    },
+    "part": {
+      "word": "part",
+      "pos": "n.",
+      "ipa": "/pɑrt/",
+      "meaningZh": "部分",
+      "definitionEn": "It is a portion of a whole."
+    },
+    "available": {
+      "word": "available",
+      "pos": "adj.",
+      "ipa": "/əˈveɪləbəl/",
+      "meaningZh": "可使用的",
+      "definitionEn": "It describes something that can be used."
+    },
+    "recreation": {
+      "word": "recreation",
+      "pos": "n.",
+      "ipa": "/ˌrɛkriˈeɪʃən/",
+      "meaningZh": "休闲；娱乐",
+      "definitionEn": "It is activity done for enjoyment in free time."
+    },
+    "but": {
+      "word": "but",
+      "pos": "conj.",
+      "ipa": "/bʌt/",
+      "meaningZh": "但是",
+      "definitionEn": "It introduces a contrast."
+    },
+    "still": {
+      "word": "still",
+      "pos": "adv.",
+      "ipa": "/stɪl/",
+      "meaningZh": "仍然",
+      "definitionEn": "It indicates that a situation continues."
+    },
+    "working": {
+      "word": "working",
+      "pos": "adj.",
+      "ipa": "/ˈwɝkɪŋ/",
+      "meaningZh": "仍正常运作的",
+      "definitionEn": "It describes something that continues to serve a practical purpose."
+    },
+    "waterway": {
+      "word": "waterway",
+      "pos": "n.",
+      "ipa": "/ˈwɔtərweɪ/",
+      "meaningZh": "水道；航道",
+      "definitionEn": "It is a river or channel that boats use for travel."
+    },
+    "on@1.44": {
+      "word": "on",
+      "pos": "prep.",
+      "ipa": "/ɑn/",
+      "meaningZh": "在……上",
+      "definitionEn": "It indicates position on a surface or body of water."
+    },
+    "to@3.6": {
+      "word": "to",
+      "pos": "part.",
+      "ipa": "/tu/",
+      "meaningZh": "用于动词原形前",
+      "definitionEn": "It marks an infinitive."
+    },
+    "was@2.13": {
+      "word": "was",
+      "pos": "aux.",
+      "ipa": "/wʌz/",
+      "meaningZh": "构成过去时被动语态",
+      "definitionEn": "It combines with a participle to form a past passive."
+    },
+    "in@3.8": {
+      "word": "in",
+      "pos": "adv.",
+      "ipa": "/ɪn/",
+      "meaningZh": "进入水中（get in）",
+      "definitionEn": "With get, it indicates movement into the water."
+    },
+    "in@3.32": {
+      "word": "in",
+      "pos": "prep.",
+      "ipa": "/ɪn/",
+      "meaningZh": "处于生效状态（in place）",
+      "definitionEn": "In this phrase, it indicates that a rule remains in effect."
+    }
+  },
+  "questions": [
+    {
+      "prompt": "治理工程与哪项活动有关？",
+      "options": [
+        "一场在巴黎举行的青少年游泳比赛",
+        "2024 年奥运会",
+        "一次欧洲水质监测会议",
+        "塞纳河上的年度船展"
+      ],
+      "answer": 1,
+      "explanation": "第二段明确写道“The work was linked to the 2024 Olympics”，接着说明当时有运动员在河中比赛。"
+    },
+    {
+      "prompt": "哪项最能概括本文？",
+      "options": [
+        "巴黎主要靠限制船只来改善市民健康。",
+        "居民的反对导致巴黎取消了河中游泳项目。",
+        "塞纳河经过污染治理后向公众有限度地恢复开放游泳。",
+        "塞纳河目前主要作为竞技体育场地使用。"
+      ],
+      "answer": 2,
+      "explanation": "第一段交代三处游泳点开放，第二段介绍先前的“cleanup project”，最后一段指出“only in the designated areas”，共同说明恢复开放有范围限制。"
+    },
+    {
+      "prompt": "从第三段可以推断出什么？",
+      "options": [
+        "官方开放部分河段后，仍有人对河水的清洁程度有所顾虑。",
+        "所有观看者最终都下了水。",
+        "巴黎已经停止使用塞纳河通航。",
+        "市政府会把整条河划为游泳区。"
+      ],
+      "answer": 0,
+      "explanation": "第三段写道“he would wait until the river looked cleaner”，表明这名居民觉得还要等河水看起来更干净才愿意下水。"
+    }
+  ],
+  "coreVocabulary": [
+    {
+      "word": "chapter",
+      "pos": "n.",
+      "meaningZh": "阶段；篇章",
+      "exampleEn": "The move marked a new chapter in her life."
+    },
+    {
+      "word": "pollution",
+      "pos": "n.",
+      "meaningZh": "污染",
+      "exampleEn": "The town planted trees to help reduce air pollution."
+    },
+    {
+      "word": "posed",
+      "pos": "v.",
+      "meaningZh": "造成；带来",
+      "exampleEn": "Poor lighting posed a risk to cyclists."
+    },
+    {
+      "word": "cleanup",
+      "pos": "n.",
+      "meaningZh": "清理；治理",
+      "exampleEn": "Volunteers helped with the beach cleanup."
+    },
+    {
+      "word": "standards",
+      "pos": "n.",
+      "meaningZh": "标准",
+      "exampleEn": "The new building meets modern safety standards."
+    },
+    {
+      "word": "lifeguards",
+      "pos": "n.",
+      "meaningZh": "救生员",
+      "exampleEn": "Two lifeguards stood beside the pool."
+    },
+    {
+      "word": "designated",
+      "pos": "adj.",
+      "meaningZh": "指定的",
+      "exampleEn": "Please leave your bicycle in the designated area."
+    },
+    {
+      "word": "recreation",
+      "pos": "n.",
+      "meaningZh": "休闲；娱乐",
+      "exampleEn": "The village set aside land for outdoor recreation."
+    }
+  ],
+  "source": {
+    "name": "Euronews",
+    "date": "2025-07-05",
+    "url": "https://www.euronews.com/2025/07/05/parisians-take-a-historic-plunge-into-the-seine-after-more-than-a-century"
+  }
+}

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>四六级每日阅读</title>
+<style>
+  :root{
+    --bg:#FAF9F6; --ink:#20262A; --teal:#185E53; --teal-soft:#E3EFEB;
+    --muted:#6B7280; --line:#E5E1D8; --card:#FFFFFF; --wrong:#A33B2E; --wrong-soft:#FBEDEA;
+    --radius:12px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.6;}
+  .wrap{max-width:680px;margin:0 auto;padding:0 16px 96px;}
+  header.top{padding:20px 0 8px;}
+  h1{font-size:24px;line-height:1.3;margin:0 0 4px;}
+  .subtitle{color:var(--muted);font-size:14px;margin:0 0 14px;}
+  .tabs{display:flex;gap:8px;margin:0 0 10px;}
+  .tabs button,.navbtn{
+    flex:1;min-height:44px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;font-size:16px;color:var(--ink);cursor:pointer;}
+  .tabs button.active{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600;}
+  .mainnav{display:flex;gap:8px;margin:0 0 14px;}
+  .mainnav button.active{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600;}
+  .progress{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:12px 14px;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:14px;}
+  .progress b{color:var(--teal);}
+  .daystrip{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:14px;
+    -webkit-overflow-scrolling:touch;}
+  .daystrip button{
+    flex:0 0 auto;min-width:56px;min-height:44px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;font-size:14px;cursor:pointer;color:var(--ink);position:relative;}
+  .daystrip button.active{border-color:var(--teal);background:var(--teal-soft);font-weight:700;}
+  .daystrip button .tag{display:block;font-size:11px;color:var(--teal);}
+  .daystrip button.done::after{content:"✓";position:absolute;top:2px;right:6px;color:var(--teal);font-size:12px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;margin-bottom:14px;}
+  .badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;}
+  .badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;
+    background:var(--teal-soft);color:var(--teal);}
+  .badge.grey{background:#F0EFEA;color:var(--muted);}
+  h2.title{font-size:21px;line-height:1.35;margin:0 0 6px;}
+  .meta{color:var(--muted);font-size:13px;margin:0 0 12px;}
+  .meta a{color:var(--teal);}
+  .body p{font-size:18px;line-height:1.75;margin:0 0 14px;}
+  .body p:last-child{margin-bottom:0;}
+  .w{cursor:pointer;border-radius:4px;padding:0 1px;}
+  .w:hover{background:var(--teal-soft);}
+  .w:focus{outline:2px solid var(--teal);outline-offset:1px;background:var(--teal-soft);}
+  .w.sel{background:var(--teal);color:#fff;}
+  .tr-toggle{width:100%;min-height:44px;border:1px solid var(--teal);background:#fff;color:var(--teal);
+    border-radius:10px;font-size:15px;cursor:pointer;margin-top:14px;}
+  .translation{margin-top:12px;border-top:1px dashed var(--line);padding-top:12px;}
+  .translation p{font-size:16px;line-height:1.7;margin:0 0 10px;color:#3A4147;}
+  .sec-title{font-size:17px;margin:0 0 10px;}
+  .vocab-item{border-top:1px solid var(--line);padding:10px 0;}
+  .vocab-item:first-of-type{border-top:none;}
+  .vocab-item .vw{font-weight:700;font-size:16px;}
+  .vocab-item .vw .pos{font-weight:400;color:var(--muted);font-size:13px;margin-left:6px;}
+  .vocab-item .ex{color:var(--muted);font-size:14px;margin:4px 0 0;}
+  .q{border-top:1px solid var(--line);padding:14px 0 4px;}
+  .q:first-of-type{border-top:none;padding-top:4px;}
+  .q .prompt{font-weight:600;margin:0 0 10px;}
+  .opt{display:block;width:100%;text-align:left;min-height:44px;padding:10px 12px;margin:0 0 8px;
+    border:1px solid var(--line);background:#fff;border-radius:10px;font-size:15px;cursor:pointer;color:var(--ink);}
+  .opt:hover{border-color:var(--teal);}
+  .opt.picked{border-color:var(--teal);background:var(--teal-soft);}
+  .opt.correct{border-color:var(--teal);background:var(--teal-soft);}
+  .opt.wrong-pick{border-color:var(--wrong);background:var(--wrong-soft);}
+  .opt:disabled{cursor:default;opacity:1;}
+  .expl{display:none;background:#F6F4EE;border-radius:8px;padding:10px 12px;font-size:14px;margin:2px 0 10px;}
+  .expl.show{display:block;}
+  .expl b{color:var(--teal);}
+  .expl b.bad{color:var(--wrong);}
+  .submit{width:100%;min-height:48px;border:none;border-radius:10px;background:var(--teal);color:#fff;
+    font-size:16px;font-weight:600;cursor:pointer;margin-top:6px;}
+  .submit:disabled{background:#B9BDB9;cursor:not-allowed;}
+  .score{font-size:16px;font-weight:700;margin:12px 0 4px;}
+  .redo{width:100%;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;
+    font-size:15px;cursor:pointer;margin-top:10px;}
+  .hint{color:var(--muted);font-size:13px;margin:8px 0 0;}
+  .empty{color:var(--muted);text-align:center;padding:28px 0;font-size:15px;}
+  .vocab-toolbar{display:flex;gap:8px;align-items:center;margin-bottom:12px;}
+  .vocab-toolbar button{flex:1;min-height:44px;border:1px solid var(--teal);background:#fff;color:var(--teal);
+    border-radius:10px;font-size:15px;cursor:pointer;}
+  .vocab-toolbar button.on{background:var(--teal);color:#fff;}
+  .saved-item{border-top:1px solid var(--line);padding:12px 0;cursor:pointer;}
+  .saved-item:first-of-type{border-top:none;}
+  .saved-item .vw{font-weight:700;font-size:17px;}
+  .saved-item .vw .pos{font-weight:400;color:var(--muted);font-size:13px;margin-left:6px;}
+  .saved-item .ipa{color:var(--muted);font-size:14px;}
+  .saved-item .mean{margin-top:4px;}
+  .saved-item .src{color:var(--muted);font-size:12px;margin-top:6px;}
+  .saved-item .rm{float:right;border:1px solid var(--line);background:#fff;border-radius:8px;
+    min-height:32px;padding:2px 10px;font-size:13px;cursor:pointer;color:var(--muted);}
+  body.selftest .saved-item .mean{visibility:hidden;}
+  body.selftest .saved-item.revealed .mean{visibility:visible;}
+  body.selftest .saved-item .tap-hint{display:block;color:var(--teal);font-size:12px;margin-top:4px;}
+  .saved-item .tap-hint{display:none;}
+  .backdrop{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:40;}
+  .sheet{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;
+    border-radius:16px 16px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,.18);
+    padding:16px 18px calc(18px + env(safe-area-inset-bottom));max-height:62vh;overflow:auto;}
+  .sheet .sw{font-size:22px;font-weight:700;}
+  .sheet .sipa{color:var(--muted);margin-left:8px;}
+  .sheet .spos{color:var(--teal);font-size:14px;margin-top:2px;}
+  .sheet .smean{font-size:17px;margin-top:8px;}
+  .sheet .sdef{color:var(--muted);font-size:14px;margin-top:4px;}
+  .sheet .row{display:flex;gap:8px;margin-top:14px;}
+  .sheet .row button{flex:1;min-height:48px;border-radius:10px;font-size:16px;cursor:pointer;}
+  .sheet .star{border:none;background:var(--teal);color:#fff;font-weight:600;}
+  .sheet .star.saved{background:#fff;border:1px solid var(--teal);color:var(--teal);}
+  .sheet .close{border:1px solid var(--line);background:#fff;}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:18px 0 8px;}
+  .warn{background:#FFF4E0;border:1px solid #E8C87A;color:#7A5A12;border-radius:10px;
+    padding:10px 12px;font-size:14px;margin-bottom:14px;}
+  .filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;}
+  .filter-row button{min-height:36px;padding:4px 14px;border:1px solid var(--line);background:#fff;border-radius:999px;font-size:14px;cursor:pointer;color:var(--ink);}
+  .filter-row button.active{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600;}
+  .filter-label{font-size:13px;color:var(--muted);margin:0 0 6px;}
+  .paper-item{border-top:1px solid var(--line);padding:12px 0;cursor:pointer;}
+  .paper-item:first-of-type{border-top:none;}
+  .paper-item .pt{font-weight:700;font-size:16px;}
+  .paper-item .pm{color:var(--muted);font-size:13px;margin-top:2px;}
+  .backbtn{width:100%;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;font-size:15px;cursor:pointer;margin-bottom:14px;}
+  [hidden]{display:none !important;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>四六级每日阅读</h1>
+    <p class="subtitle">每天一篇短阅读，点词即查，做完打卡；真题库覆盖 2021–2026 年 11 场仔细阅读。</p>
+    <div class="tabs" role="tablist" aria-label="级别">
+      <button id="tab-cet4" role="tab" aria-selected="true">四级 CET-4</button>
+      <button id="tab-cet6" role="tab" aria-selected="false">六级 CET-6</button>
+    </div>
+    <div class="mainnav">
+      <button id="nav-read" class="navbtn active">阅读</button>
+      <button id="nav-papers" class="navbtn">真题库</button>
+      <button id="nav-vocab" class="navbtn">生词本 <span id="vocab-count"></span></button>
+    </div>
+  </header>
+
+  <div id="storage-warn" class="warn" hidden>此设备暂时无法保存学习记录（浏览器存储不可用），本次使用内仍可正常阅读与做题。</div>
+
+  <main>
+    <section id="view-read">
+      <button class="backbtn" id="back-to-papers" hidden>← 返回真题库</button>
+      <div class="progress" id="progress"></div>
+      <div class="daystrip" id="daystrip" role="tablist" aria-label="日期"></div>
+      <article class="card" id="article"></article>
+      <section class="card" id="core-vocab-card">
+        <h3 class="sec-title">核心词汇</h3>
+        <div id="core-vocab"></div>
+      </section>
+      <section class="card" id="quiz-card">
+        <h3 class="sec-title">阅读理解</h3>
+        <div id="quiz"></div>
+      </section>
+    </section>
+
+    <section id="view-papers" hidden>
+      <div class="progress" id="papers-progress"></div>
+      <div class="card">
+        <p class="filter-label">年份</p>
+        <div class="filter-row" id="filter-year"></div>
+        <p class="filter-label">场次</p>
+        <div class="filter-row" id="filter-session"></div>
+      </div>
+      <div class="card" id="papers-list"></div>
+    </section>
+
+    <section id="view-vocab" hidden>
+      <div class="vocab-toolbar">
+        <button id="selftest-btn">自测模式：关</button>
+      </div>
+      <p class="hint" id="selftest-hint" hidden>自测模式已开启：释义被遮住，点任意一条可揭晓，再点遮住。</p>
+      <div class="card" id="vocab-list"></div>
+    </section>
+  </main>
+
+  <footer>内容为真题改编与原创短文，仅供学习使用 · 数据保存在本机浏览器</footer>
+</div>
+
+<div class="backdrop" id="backdrop" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="单词释义" hidden>
+  <div id="sheet-body"></div>
+  <div class="row">
+    <button class="star" id="sheet-star">☆ 收藏</button>
+    <button class="close" id="sheet-close">关闭</button>
+  </div>
+</div>
+
+<noscript><p style="padding:16px">本页面需要开启 JavaScript 才能使用点词翻译和做题功能。</p></noscript>
+
+<script>
+"use strict";
+const DATA = /*__DATA_JSON__*/;
+
+/* ---------- storage (localStorage + in-memory fallback) ---------- */
+const LS_KEYS = { settings: "cet-reading:v1:settings", vocab: "cet-reading:v1:vocabulary", progress: "cet-reading:v1:progress" };
+const memFallback = {};
+let storageOK = true;
+try { localStorage.setItem("__cet_test__", "1"); localStorage.removeItem("__cet_test__"); } catch (e) { storageOK = false; }
+function lsGet(key, fallback) {
+  if (!storageOK) return (key in memFallback) ? memFallback[key] : fallback;
+  try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); }
+  catch (e) { return fallback; }
+}
+function lsSet(key, val) {
+  if (!storageOK) { memFallback[key] = val; return; }
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { storageOK = false; memFallback[key] = val; }
+}
+if (!storageOK) document.getElementById("storage-warn").hidden = false;
+
+/* ---------- helpers ---------- */
+const $ = (s) => document.querySelector(s);
+const TOKEN_RE = /[A-Za-z]+(?:['’‑-][A-Za-z]+)*/g;
+function normTok(t) { return t.toLowerCase().replace(/’/g, "'").replace(/‑/g, "-"); }
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function todayStr(d) {
+  d = d || new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function dateDiffDays(a, b) { // b - a in calendar days (UTC-safe)
+  const pa = a.split("-").map(Number), pb = b.split("-").map(Number);
+  return Math.round((Date.UTC(pb[0], pb[1] - 1, pb[2]) - Date.UTC(pa[0], pa[1] - 1, pa[2])) / 86400000);
+}
+function addDaysStr(iso, n) {
+  const p = iso.split("-").map(Number);
+  const d = new Date(Date.UTC(p[0], p[1] - 1, p[2]) + n * 86400000);
+  return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
+}
+function wordCount(paras) {
+  let n = 0;
+  for (const p of paras) n += (p.match(TOKEN_RE) || []).length;
+  return n;
+}
+function minutesFor(words) { return Math.max(1, Math.ceil(words / 100)); }
+
+/* ---------- state ---------- */
+let settings = lsGet(LS_KEYS.settings, {});
+if (!settings.level) settings.level = "CET-4";
+if (!settings.startedOn) { settings.startedOn = todayStr(); lsSet(LS_KEYS.settings, settings); }
+if (typeof settings.showTranslation !== "boolean") settings.showTranslation = false;
+let vocab = lsGet(LS_KEYS.vocab, {});
+let progress = lsGet(LS_KEYS.progress, {});
+if (!progress.completedOn) progress.completedOn = {};
+if (!Array.isArray(progress.checkInDates)) progress.checkInDates = [];
+
+let currentLevel = settings.level;
+let currentDay = recommendedDay();
+let currentArticle = null;
+let currentCollection = "daily";
+let currentPaperId = null;
+let paperYear = "全部";
+let paperSession = "全部";
+let quizState = {}; // qIndex -> picked option index
+let quizSubmitted = false;
+let lastFocus = null;
+
+function articlesOf(level) {
+  return DATA.articles.filter(a => a.level === level && a.collection === "daily").sort((x, y) => x.day - y.day);
+}
+function papersOf(level) {
+  return DATA.articles.filter(a => a.collection === "papers" && a.level === level)
+    .sort((x, y) => (x.session < y.session ? -1 : x.session > y.session ? 1 : x.passage - y.passage));
+}
+function getPaperById(id) { return DATA.articles.find(a => a.id === id) || null; }
+function sessionLabel(s) { return s.slice(0, 4) + "年" + (s.slice(5) === "06" ? "6月" : "12月"); }
+function paperLabel(a) { return a.level + " " + sessionLabel(a.session) + " P" + a.passage; }
+function articleLabel(a) { return a.collection === "papers" ? paperLabel(a) : a.level + " Day " + a.day; }
+function getArticle(level, day) {
+  return DATA.articles.find(a => a.level === level && a.day === day) || null;
+}
+function recommendedDay() {
+  const diff = dateDiffDays(settings.startedOn, todayStr());
+  return Math.min(7, Math.max(1, diff + 1));
+}
+function isCompleted(articleId) { return !!progress.completedOn[articleId]; }
+function streakDays() {
+  const set = new Set(progress.checkInDates);
+  let d = todayStr();
+  if (!set.has(d)) d = addDaysStr(d, -1);
+  let n = 0;
+  while (set.has(d)) { n++; d = addDaysStr(d, -1); }
+  return n;
+}
+
+/* ---------- glossary lookup ---------- */
+function lookupGloss(article, normKey, posKey) {
+  const g = article.glossary;
+  if (g[posKey]) return { entry: g[posKey], key: posKey };
+  if (g[normKey]) return { entry: g[normKey], key: normKey };
+  const cands = [];
+  if (normKey.endsWith("'s")) cands.push(normKey.slice(0, -2));
+  if (normKey.endsWith("'")) cands.push(normKey.slice(0, -1));
+  if (/ies$/.test(normKey)) cands.push(normKey.slice(0, -3) + "y");
+  else if (/es$/.test(normKey)) cands.push(normKey.slice(0, -2));
+  else if (/s$/.test(normKey) && !/ss$/.test(normKey)) cands.push(normKey.slice(0, -1));
+  if (/ed$/.test(normKey)) { cands.push(normKey.slice(0, -2)); cands.push(normKey.slice(0, -2) + "e"); }
+  if (/ing$/.test(normKey)) { cands.push(normKey.slice(0, -3)); cands.push(normKey.slice(0, -3) + "e"); }
+  for (const c of cands) if (g[c]) return { entry: g[c], key: c };
+  return null;
+}
+
+/* ---------- render: progress + day strip ---------- */
+function renderProgress() {
+  const list = articlesOf(currentLevel);
+  const done = list.filter(a => isCompleted(a.id)).length;
+  const days = new Set(progress.checkInDates).size;
+  const papersDone = DATA.articles.filter(a => a.collection === "papers" && isCompleted(a.id)).length;
+  $("#progress").innerHTML =
+    "已读文章 <b>" + done + " / " + list.length + "</b>" +
+    "<span>真题库已读 <b>" + papersDone + " / 44</b></span>" +
+    "<span>已读 <b>" + days + "</b> 天</span>" +
+    "<span>连续打卡 <b>" + streakDays() + "</b> 天</span>" +
+    "<span>今日推荐 Day " + recommendedDay() + "</span>";
+}
+function renderDayStrip() {
+  const el = $("#daystrip");
+  el.innerHTML = "";
+  for (const a of articlesOf(currentLevel)) {
+    const b = document.createElement("button");
+    b.setAttribute("role", "tab");
+    b.setAttribute("aria-selected", a.day === currentDay ? "true" : "false");
+    if (a.day === currentDay) b.className = "active";
+    if (isCompleted(a.id)) b.classList.add("done");
+    b.innerHTML = "Day " + a.day + (a.day === recommendedDay() ? '<span class="tag">今日</span>' : "");
+    b.addEventListener("click", () => { currentDay = a.day; quizState = {}; quizSubmitted = false; renderAll(); });
+    el.appendChild(b);
+  }
+}
+
+/* ---------- render: article ---------- */
+function tokenizeParagraph(text, paraIdx, article) {
+  let html = "";
+  let last = 0;
+  let wno = 0;
+  text.replace(TOKEN_RE, function (tok, offset) {
+    html += esc(text.slice(last, offset));
+    wno++;
+    const key = normTok(tok);
+    const posKey = key + "@" + paraIdx + "." + wno;
+    html += '<span class="w" tabindex="0" role="button" data-k="' + esc(key) + '" data-pos="' + esc(posKey) + '" data-tok="' + esc(tok) + '">' + esc(tok) + "</span>";
+    last = offset + tok.length;
+    return tok;
+  });
+  html += esc(text.slice(last));
+  return html;
+}
+function renderArticle() {
+  const a = currentCollection === "papers" ? getPaperById(currentPaperId) : getArticle(currentLevel, currentDay);
+  currentArticle = a;
+  const box = $("#article");
+  if (!a) { box.innerHTML = "<p>暂无文章。</p>"; $("#core-vocab").innerHTML = ""; $("#quiz").innerHTML = ""; return; }
+  const words = wordCount(a.bodyEn);
+  const typeBadge = a.type === "真题改编" ? "真题改编" : a.type === "原创故事" ? "原创故事" : "新闻";
+  let srcHtml = "";
+  if (a.type === "新闻" && a.source && a.source.url) {
+    srcHtml = '<p class="meta">来源：' + esc(a.source.name || "") + " · " + esc(a.source.date || "") +
+      ' · <a href="' + esc(a.source.url) + '" target="_blank" rel="noopener">原文链接</a></p>';
+  } else if (a.type === "真题改编" && a.source && a.source.examReference) {
+    srcHtml = '<p class="meta">改编自：' + esc(a.source.examReference) + "</p>";
+  }
+  let html = '<div class="badges"><span class="badge">' + esc(typeBadge) + '</span>' +
+    '<span class="badge grey">' + esc(a.topic) + '</span>' +
+    (isCompleted(a.id) ? '<span class="badge">已完成 ✓</span>' : "") + "</div>";
+  html += '<h2 class="title">' + esc(a.title) + "</h2>";
+  const where = currentCollection === "papers"
+    ? esc(sessionLabel(a.session)) + " · Passage " + a.passage
+    : "Day " + a.day;
+  html += '<p class="meta">' + esc(a.level) + " · " + where + " · " + words + " 词 · 约 " + minutesFor(words) + " 分钟</p>";
+  html += srcHtml;
+  html += '<div class="body">';
+  a.bodyEn.forEach((p, i) => { html += "<p>" + tokenizeParagraph(p, i + 1, a) + "</p>"; });
+  html += "</div>";
+  html += '<button class="tr-toggle" id="tr-toggle">' + (settings.showTranslation ? "收起全文翻译" : "显示全文翻译") + "</button>";
+  html += '<div class="translation" id="translation" ' + (settings.showTranslation ? "" : "hidden") + ">";
+  a.translationZh.forEach(p => { html += "<p>" + esc(p) + "</p>"; });
+  html += "</div>";
+  box.innerHTML = html;
+  $("#tr-toggle").addEventListener("click", () => {
+    settings.showTranslation = !settings.showTranslation;
+    lsSet(LS_KEYS.settings, settings);
+    $("#translation").hidden = !settings.showTranslation;
+    $("#tr-toggle").textContent = settings.showTranslation ? "收起全文翻译" : "显示全文翻译";
+  });
+  box.querySelectorAll(".w").forEach(sp => {
+    sp.addEventListener("click", () => openSheet(sp));
+    sp.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet(sp); }
+    });
+  });
+  renderCoreVocab(a);
+  renderQuiz(a);
+}
+
+/* ---------- render: core vocab + quiz ---------- */
+function renderCoreVocab(a) {
+  const el = $("#core-vocab");
+  el.innerHTML = a.coreVocabulary.map(c =>
+    '<div class="vocab-item"><div class="vw">' + esc(c.word) + '<span class="pos">' + esc(c.pos) + "</span></div>" +
+    "<div>" + esc(c.meaningZh) + "</div>" +
+    '<div class="ex">' + esc(c.exampleEn) + "</div></div>"
+  ).join("");
+}
+function renderQuiz(a) {
+  const box = $("#quiz");
+  let html = "";
+  a.questions.forEach((q, qi) => {
+    html += '<div class="q" data-qi="' + qi + '"><p class="prompt">' + (qi + 1) + ". " + esc(q.prompt) + "</p>";
+    q.options.forEach((opt, oi) => {
+      const picked = quizState[qi] === oi;
+      let cls = "opt" + (picked ? " picked" : "");
+      if (quizSubmitted) {
+        if (oi === q.answer) cls += " correct";
+        else if (picked) cls += " wrong-pick";
+      }
+      html += '<button class="' + cls + '" data-qi="' + qi + '" data-oi="' + oi + '"' +
+        (quizSubmitted ? " disabled" : "") + ">" + "ABCD"[oi] + ". " + esc(opt) + "</button>";
+    });
+    html += '<div class="expl' + (quizSubmitted ? " show" : "") + '" id="expl-' + qi + '"></div></div>';
+  });
+  const answered = Object.keys(quizState).length;
+  html += '<button class="submit" id="quiz-submit" ' + (quizSubmitted || answered < a.questions.length ? "disabled" : "") + ">" +
+    (quizSubmitted ? "已交卷" : "交卷（已选 " + answered + " / " + a.questions.length + "）") + "</button>";
+  if (quizSubmitted) {
+    const score = a.questions.reduce((s, q, qi) => s + (quizState[qi] === q.answer ? 1 : 0), 0);
+    html = '<p class="score">得分：' + score + " / " + a.questions.length + "（已打卡 ✓）</p>" + html;
+    html += '<button class="redo" id="quiz-redo">重做本篇</button>';
+  } else {
+    html += '<p class="hint">三题都选好才能交卷。交卷后立即出分并打卡。</p>';
+  }
+  box.innerHTML = html;
+  box.querySelectorAll(".opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (quizSubmitted) return;
+      quizState[+btn.dataset.qi] = +btn.dataset.oi;
+      renderQuiz(a);
+    });
+  });
+  const submit = $("#quiz-submit");
+  if (submit && !quizSubmitted) {
+    submit.addEventListener("click", () => {
+      quizSubmitted = true;
+      markCompleted(a.id);
+      renderQuiz(a);
+      renderProgress();
+      renderDayStrip();
+    });
+  }
+  if (quizSubmitted) {
+    a.questions.forEach((q, qi) => {
+      const el = $("#expl-" + qi);
+      const ok = quizState[qi] === q.answer;
+      el.innerHTML = (ok ? "<b>✓ 回答正确</b>" : '<b class="bad">✗ 回答错误，正确答案是 ' + "ABCD"[q.answer] + "</b>") +
+        "<br>" + esc(q.explanation);
+    });
+    const redo = $("#quiz-redo");
+    if (redo) redo.addEventListener("click", () => { quizState = {}; quizSubmitted = false; renderQuiz(a); });
+  }
+}
+function markCompleted(articleId) {
+  const today = todayStr();
+  if (!progress.completedOn[articleId]) progress.completedOn[articleId] = today;
+  if (!progress.checkInDates.includes(today)) progress.checkInDates.push(today);
+  lsSet(LS_KEYS.progress, progress);
+}
+
+/* ---------- papers library ---------- */
+function renderPapersList() {
+  const all = papersOf(currentLevel);
+  const done = all.filter(a => isCompleted(a.id)).length;
+  $("#papers-progress").innerHTML = "真题库 · " + esc(currentLevel) + " 已读 <b>" + done + " / " + all.length + "</b>" +
+    "<span>全部 44 篇 · 2021–2026 年 11 场</span>";
+  const years = ["全部", "2021", "2022", "2023", "2024", "2025", "2026"];
+  $("#filter-year").innerHTML = "";
+  years.forEach(y => {
+    const b = document.createElement("button");
+    b.textContent = y === "全部" ? "全部年份" : y + "年";
+    if (paperYear === y) b.className = "active";
+    b.addEventListener("click", () => { paperYear = y; renderPapersList(); });
+    $("#filter-year").appendChild(b);
+  });
+  const sessions = [["全部", "全部场次"], ["06", "6月"], ["12", "12月"]];
+  $("#filter-session").innerHTML = "";
+  sessions.forEach(([v, label]) => {
+    const b = document.createElement("button");
+    b.textContent = label;
+    if (paperSession === v) b.className = "active";
+    b.addEventListener("click", () => { paperSession = v; renderPapersList(); });
+    $("#filter-session").appendChild(b);
+  });
+  const list = all.filter(a =>
+    (paperYear === "全部" || a.session.slice(0, 4) === paperYear) &&
+    (paperSession === "全部" || a.session.slice(5) === paperSession));
+  const el = $("#papers-list");
+  if (!list.length) { el.innerHTML = '<div class="empty">该筛选下暂无文章。</div>'; return; }
+  el.innerHTML = list.map(a => {
+    const words = wordCount(a.bodyEn);
+    return '<div class="paper-item" data-id="' + esc(a.id) + '">' +
+      '<div class="pt">' + esc(a.title) + (isCompleted(a.id) ? " ✓" : "") + "</div>" +
+      '<div class="pm">' + esc(sessionLabel(a.session)) + " · Passage " + a.passage + " · " + esc(a.topic) +
+      " · " + words + " 词 · 约 " + minutesFor(words) + " 分钟</div></div>";
+  }).join("");
+  el.querySelectorAll(".paper-item").forEach(item => {
+    item.addEventListener("click", () => openPaper(item.dataset.id));
+  });
+}
+function openPaper(id) {
+  currentCollection = "papers";
+  currentPaperId = id;
+  quizState = {}; quizSubmitted = false;
+  showView("read");
+  renderAll();
+}
+
+/* ---------- word sheet ---------- */
+let sheetCtx = null; // {article, glossKey, word, entry}
+function openSheet(span) {
+  const a = currentArticle;
+  if (!a) return;
+  const normKey = span.dataset.k;
+  const posKey = span.dataset.pos;
+  const found = lookupGloss(a, normKey, posKey);
+  lastFocus = span;
+  document.querySelectorAll(".w.sel").forEach(x => x.classList.remove("sel"));
+  span.classList.add("sel");
+  const body = $("#sheet-body");
+  const star = $("#sheet-star");
+  if (!found) {
+    sheetCtx = null;
+    body.innerHTML = '<div class="sw">' + esc(span.dataset.tok) + "</div>" +
+      '<div class="smean">暂无释义</div>' +
+      '<div class="sdef">这个词不在本篇释义表中。</div>';
+    star.hidden = true;
+  } else {
+    sheetCtx = { article: a, glossKey: found.key, word: found.entry.word, entry: found.entry };
+    body.innerHTML = '<div><span class="sw">' + esc(found.entry.word) + '</span><span class="sipa">' + esc(found.entry.ipa) + "</span></div>" +
+      '<div class="spos">' + esc(found.entry.pos) + "</div>" +
+      '<div class="smean">' + esc(found.entry.meaningZh) + "</div>" +
+      '<div class="sdef">' + esc(found.entry.definitionEn) + "</div>";
+    star.hidden = false;
+    refreshStar();
+  }
+  $("#backdrop").hidden = false;
+  $("#sheet").hidden = false;
+  document.body.style.overflow = "hidden";
+  $("#sheet-close").focus();
+}
+function vocabKey(articleId, glossKey) { return articleId + "::" + glossKey; }
+function refreshStar() {
+  const star = $("#sheet-star");
+  if (!sheetCtx) return;
+  const saved = !!vocab[vocabKey(sheetCtx.article.id, sheetCtx.glossKey)];
+  star.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+  star.classList.toggle("saved", saved);
+}
+function closeSheet() {
+  $("#backdrop").hidden = true;
+  $("#sheet").hidden = true;
+  document.body.style.overflow = "";
+  document.querySelectorAll(".w.sel").forEach(x => x.classList.remove("sel"));
+  if (lastFocus) lastFocus.focus();
+}
+$("#sheet-close").addEventListener("click", closeSheet);
+$("#backdrop").addEventListener("click", closeSheet);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !$("#sheet").hidden) closeSheet();
+});
+$("#sheet-star").addEventListener("click", () => {
+  if (!sheetCtx) return;
+  const k = vocabKey(sheetCtx.article.id, sheetCtx.glossKey);
+  if (vocab[k]) delete vocab[k];
+  else {
+    vocab[k] = {
+      articleId: sheetCtx.article.id, glossKey: sheetCtx.glossKey,
+      word: sheetCtx.entry.word, pos: sheetCtx.entry.pos, ipa: sheetCtx.entry.ipa,
+      meaningZh: sheetCtx.entry.meaningZh, definitionEn: sheetCtx.entry.definitionEn,
+      savedAt: new Date().toISOString()
+    };
+  }
+  lsSet(LS_KEYS.vocab, vocab);
+  refreshStar();
+  renderVocabCount();
+});
+
+/* ---------- vocab view ---------- */
+function renderVocabCount() {
+  const n = Object.keys(vocab).length;
+  $("#vocab-count").textContent = n ? "(" + n + ")" : "";
+}
+function renderVocabList() {
+  const list = Object.values(vocab).sort((x, y) => (y.savedAt || "").localeCompare(x.savedAt || ""));
+  const el = $("#vocab-list");
+  if (!list.length) {
+    el.innerHTML = '<div class="empty">生词本还是空的。<br>点正文里的单词，再点星标即可收藏。</div>';
+    return;
+  }
+  el.innerHTML = list.map(v => {
+    const key = vocabKey(v.articleId, v.glossKey);
+    const art = DATA.articles.find(x => x.id === v.articleId);
+    const label = art ? articleLabel(art) : v.articleId;
+    return '<div class="saved-item" data-key="' + esc(key) + '">' +
+      '<button class="rm" data-key="' + esc(key) + '">删除</button>' +
+      '<div class="vw">' + esc(v.word) + '<span class="pos">' + esc(v.pos) + "</span></div>" +
+      '<div class="ipa">' + esc(v.ipa || "") + "</div>" +
+      '<div class="mean">' + esc(v.meaningZh) + "<br><span style=\"color:var(--muted);font-size:14px\">" + esc(v.definitionEn || "") + "</span></div>" +
+      '<div class="tap-hint">点一下揭晓 / 再点遮住</div>' +
+      '<div class="src">来自 ' + esc(label) + "</div></div>";
+  }).join("");
+  el.querySelectorAll(".rm").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      delete vocab[btn.dataset.key];
+      lsSet(LS_KEYS.vocab, vocab);
+      renderVocabList();
+      renderVocabCount();
+    });
+  });
+  el.querySelectorAll(".saved-item").forEach(item => {
+    item.addEventListener("click", () => {
+      if (document.body.classList.contains("selftest")) item.classList.toggle("revealed");
+    });
+  });
+}
+$("#selftest-btn").addEventListener("click", () => {
+  const on = document.body.classList.toggle("selftest");
+  $("#selftest-btn").textContent = "自测模式：" + (on ? "开" : "关");
+  $("#selftest-btn").classList.toggle("on", on);
+  $("#selftest-hint").hidden = !on;
+  document.querySelectorAll(".saved-item.revealed").forEach(x => x.classList.remove("revealed"));
+});
+
+/* ---------- navigation ---------- */
+function showView(which) {
+  $("#view-read").hidden = which !== "read";
+  $("#view-vocab").hidden = which !== "vocab";
+  $("#view-papers").hidden = which !== "papers";
+  $("#nav-read").classList.toggle("active", which === "read");
+  $("#nav-vocab").classList.toggle("active", which === "vocab");
+  $("#nav-papers").classList.toggle("active", which === "papers");
+  if (which === "vocab") renderVocabList();
+  if (which === "papers") renderPapersList();
+  window.scrollTo({ top: 0 });
+}
+$("#nav-read").addEventListener("click", () => { currentCollection = "daily"; showView("read"); renderAll(); });
+$("#nav-vocab").addEventListener("click", () => showView("vocab"));
+$("#nav-papers").addEventListener("click", () => showView("papers"));
+$("#back-to-papers").addEventListener("click", () => showView("papers"));
+function setLevel(level) {
+  currentLevel = level;
+  settings.level = level;
+  lsSet(LS_KEYS.settings, settings);
+  currentDay = recommendedDay();
+  quizState = {}; quizSubmitted = false;
+  $("#tab-cet4").classList.toggle("active", level === "CET-4");
+  $("#tab-cet6").classList.toggle("active", level === "CET-6");
+  $("#tab-cet4").setAttribute("aria-selected", level === "CET-4" ? "true" : "false");
+  $("#tab-cet6").setAttribute("aria-selected", level === "CET-6" ? "true" : "false");
+  if (!$("#view-papers").hidden) { renderPapersList(); return; }
+  if (currentCollection === "papers" && currentPaperId) {
+    const other = currentPaperId.replace(/^cet[46]/, level === "CET-4" ? "cet4" : "cet6");
+    if (getPaperById(other)) { currentPaperId = other; renderAll(); return; }
+  }
+  currentCollection = "daily";
+  renderAll();
+}
+$("#tab-cet4").addEventListener("click", () => setLevel("CET-4"));
+$("#tab-cet6").addEventListener("click", () => setLevel("CET-6"));
+
+/* ---------- recompute recommendation on focus / midnight ---------- */
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) { const d = recommendedDay(); if (d !== currentDay) { /* keep current article; only day strip changes */ renderDayStrip(); renderProgress(); } }
+});
+setInterval(() => { renderDayStrip(); renderProgress(); }, 60000);
+
+/* ---------- boot ---------- */
+function renderAll() {
+  renderProgress();
+  $("#back-to-papers").hidden = currentCollection !== "papers";
+  $("#daystrip").style.display = currentCollection === "papers" ? "none" : "";
+  renderDayStrip();
+  renderArticle();
+  renderVocabCount();
+}
+$("#tab-cet4").classList.toggle("active", currentLevel === "CET-4");
+$("#tab-cet6").classList.toggle("active", currentLevel === "CET-6");
+renderAll();
+</script>
+</body>
+</html>
