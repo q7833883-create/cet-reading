@@ -279,7 +279,10 @@
 const DATA = /*__DATA_JSON__*/;
 
 /* ---------- storage (localStorage + in-memory fallback) ---------- */
-const LS_KEYS = { settings: "cet-reading:v1:settings", vocab: "cet-reading:v1:vocabulary", progress: "cet-reading:v1:progress" };
+const LS_KEYS = {
+  settings: "cet-reading:v1:settings", vocab: "cet-reading:v1:vocabulary",
+  progress: "cet-reading:v1:progress", lookups: "cet-reading:v1:word-lookups"
+};
 const memFallback = {};
 let storageOK = true;
 try { localStorage.setItem("__cet_test__", "1"); localStorage.removeItem("__cet_test__"); } catch (e) { storageOK = false; }
@@ -325,6 +328,7 @@ if (!settings.level) settings.level = "CET-4";
 if (!settings.startedOn) { settings.startedOn = todayStr(); lsSet(LS_KEYS.settings, settings); }
 if (typeof settings.showTranslation !== "boolean") settings.showTranslation = false;
 let vocab = lsGet(LS_KEYS.vocab, {});
+let lookups = lsGet(LS_KEYS.lookups, {});
 let progress = lsGet(LS_KEYS.progress, {});
 if (!progress.completedOn) progress.completedOn = {};
 if (!Array.isArray(progress.checkInDates)) progress.checkInDates = [];
@@ -477,7 +481,10 @@ function renderArticle() {
   box.querySelectorAll(".w").forEach(sp => {
     sp.addEventListener("click", () => openSheet(sp));
     sp.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSheet(sp); }
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        if (!e.repeat) openSheet(sp);
+      }
     });
   });
   renderCoreVocab(a);
@@ -610,10 +617,10 @@ function openPaper(id) {
 }
 
 /* ---------- word sheet ---------- */
-let sheetCtx = null; // {article, glossKey, word, entry}
+let sheetCtx = null;
 function openSheet(span) {
   const a = currentArticle;
-  if (!a) return;
+  if (!a || !$("#sheet").hidden) return;
   const normKey = span.dataset.k;
   const posKey = span.dataset.pos;
   const found = lookupGloss(a, normKey, posKey);
@@ -629,7 +636,8 @@ function openSheet(span) {
       '<div class="sdef">这个词不在本篇释义表中。</div>';
     star.hidden = true;
   } else {
-    sheetCtx = { article: a, glossKey: found.key, word: found.entry.word, entry: found.entry };
+    sheetCtx = { article: a, glossKey: found.key, lookupWord: normKey, entry: found.entry };
+    recordLookup(sheetCtx);
     body.innerHTML = '<div><span class="sw">' + esc(found.entry.word) + '</span><span class="sipa">' + esc(found.entry.ipa) + "</span></div>" +
       '<div class="spos">' + esc(found.entry.pos) + "</div>" +
       '<div class="smean">' + esc(found.entry.meaningZh) + "</div>" +
@@ -643,14 +651,57 @@ function openSheet(span) {
   $("#sheet-close").focus();
 }
 function vocabKey(articleId, glossKey) { return articleId + "::" + glossKey; }
+function savedLookupWord(item) {
+  return item.lookupWord || normTok(item.glossKey.split("@")[0]);
+}
+function sheetSavedKey(ctx) {
+  const key = vocabKey(ctx.article.id, ctx.glossKey);
+  if (Object.hasOwn(vocab, key)) return key;
+  return Object.keys(vocab).find(k => vocab[k].autoSaved && savedLookupWord(vocab[k]) === ctx.lookupWord);
+}
+function saveVocab(ctx, autoSaved) {
+  const { article, glossKey, lookupWord, entry } = ctx;
+  vocab[vocabKey(article.id, glossKey)] = {
+    articleId: article.id, glossKey, lookupWord, autoSaved,
+    word: entry.word, pos: entry.pos, ipa: entry.ipa,
+    meaningZh: entry.meaningZh, definitionEn: entry.definitionEn,
+    savedAt: new Date().toISOString()
+  };
+  lsSet(LS_KEYS.vocab, vocab);
+  renderVocabCount();
+}
+function removeVocab(key) {
+  const item = vocab[key];
+  if (!item) return;
+  delete vocab[key];
+  lsSet(LS_KEYS.vocab, vocab);
+  lookups = lsGet(LS_KEYS.lookups, lookups);
+  delete lookups[savedLookupWord(item)];
+  lsSet(LS_KEYS.lookups, lookups);
+  renderVocabCount();
+}
+function recordLookup(ctx) {
+  lookups = lsGet(LS_KEYS.lookups, lookups);
+  const word = ctx.lookupWord;
+  const count = (Object.hasOwn(lookups, word) ? lookups[word] : 0) + 1;
+  lookups[word] = count;
+  lsSet(LS_KEYS.lookups, lookups);
+  vocab = lsGet(LS_KEYS.vocab, vocab);
+  if (count >= 2 && !sheetSavedKey(ctx) && !Object.values(vocab).some(item => savedLookupWord(item) === word)) {
+    saveVocab(ctx, true);
+  } else {
+    renderVocabCount();
+  }
+}
 function refreshStar() {
   const star = $("#sheet-star");
   if (!sheetCtx) return;
-  const saved = !!vocab[vocabKey(sheetCtx.article.id, sheetCtx.glossKey)];
+  const saved = Boolean(sheetSavedKey(sheetCtx));
   star.textContent = saved ? "★ 已收藏" : "☆ 收藏";
   star.classList.toggle("saved", saved);
 }
 function closeSheet() {
+  sheetCtx = null;
   $("#backdrop").hidden = true;
   $("#sheet").hidden = true;
   document.body.style.overflow = "";
@@ -664,19 +715,11 @@ document.addEventListener("keydown", (e) => {
 });
 $("#sheet-star").addEventListener("click", () => {
   if (!sheetCtx) return;
-  const k = vocabKey(sheetCtx.article.id, sheetCtx.glossKey);
-  if (vocab[k]) delete vocab[k];
-  else {
-    vocab[k] = {
-      articleId: sheetCtx.article.id, glossKey: sheetCtx.glossKey,
-      word: sheetCtx.entry.word, pos: sheetCtx.entry.pos, ipa: sheetCtx.entry.ipa,
-      meaningZh: sheetCtx.entry.meaningZh, definitionEn: sheetCtx.entry.definitionEn,
-      savedAt: new Date().toISOString()
-    };
-  }
-  lsSet(LS_KEYS.vocab, vocab);
+  vocab = lsGet(LS_KEYS.vocab, vocab);
+  const key = sheetSavedKey(sheetCtx);
+  if (key) removeVocab(key);
+  else saveVocab(sheetCtx, false);
   refreshStar();
-  renderVocabCount();
 });
 
 /* ---------- vocab view ---------- */
@@ -688,7 +731,7 @@ function renderVocabList() {
   const list = Object.values(vocab).sort((x, y) => (y.savedAt || "").localeCompare(x.savedAt || ""));
   const el = $("#vocab-list");
   if (!list.length) {
-    el.innerHTML = '<div class="empty">生词本还是空的。<br>点正文里的单词，再点星标即可收藏。</div>';
+    el.innerHTML = '<div class="empty">生词本还是空的。<br>同一个词查两次会自动收藏，也可以点释义里的星标。</div>';
     return;
   }
   el.innerHTML = list.map(v => {
@@ -706,10 +749,9 @@ function renderVocabList() {
   el.querySelectorAll(".rm").forEach(btn => {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
-      delete vocab[btn.dataset.key];
-      lsSet(LS_KEYS.vocab, vocab);
+      vocab = lsGet(LS_KEYS.vocab, vocab);
+      removeVocab(btn.dataset.key);
       renderVocabList();
-      renderVocabCount();
     });
   });
   el.querySelectorAll(".saved-item").forEach(item => {
@@ -718,6 +760,13 @@ function renderVocabList() {
     });
   });
 }
+window.addEventListener("storage", e => {
+  if (e.key !== LS_KEYS.vocab) return;
+  vocab = lsGet(LS_KEYS.vocab, {});
+  renderVocabCount();
+  refreshStar();
+  if (!$("#view-vocab").hidden) renderVocabList();
+});
 $("#selftest-btn").addEventListener("click", () => {
   const on = document.body.classList.toggle("selftest");
   $("#selftest-btn").textContent = "自测模式：" + (on ? "开" : "关");
